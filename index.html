@@ -28,13 +28,13 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 section{padding:56px 0}.st{font-size:clamp(30px,4vw,46px);margin:8px 0 14px}.sd{color:var(--muted);max-width:720px;margin-bottom:30px}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .how div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.how b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sun);font-family:Fraunces;font-size:20px}.how h3{font-size:22px;margin:12px 0 6px}.how p{color:var(--muted);font-size:15px}
-.base{display:grid;grid-template-columns:300px 1fr;gap:36px;background:var(--ink);color:#fff;border-radius:24px;padding:32px;align-items:center}
+.base{display:grid;grid-template-columns:380px 1fr;gap:36px;background:var(--ink);color:#fff;border-radius:24px;padding:32px;align-items:center}
 .base .eb{color:var(--sun)}.base .sd{color:#C9D3E3}
 .base img{width:100%;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
 .base ul{list-style:none;margin:16px 0 22px;display:grid;grid-template-columns:1fr 1fr;gap:8px}.base li{font-size:15px;color:#E7ECF5}.base li:before{content:"✓ ";color:var(--sun);font-weight:800}
 .price{font-family:Fraunces;font-weight:800;font-size:46px;color:var(--sun)}.price small{font-size:15px;color:#C9D3E3;font-family:Inter;font-weight:400;margin-left:8px}
 .base .btn{background:var(--sun);color:var(--ink)}.base .btn:hover{background:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
 .card:hover{box-shadow:0 18px 40px rgba(19,35,63,.12);transform:translateY(-3px)}
 .card img{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--paper2)}
@@ -47,6 +47,24 @@ section{padding:56px 0}.st{font-size:clamp(30px,4vw,46px);margin:8px 0 14px}.sd{
 .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
 .faq summary{cursor:pointer;font-weight:700}.faq p{color:var(--muted);margin-top:10px;font-size:15px}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px;text-align:center}
+.filters{position:sticky;top:62px;z-index:5;background:rgba(245,240,228,.94);backdrop-filter:blur(8px);padding:12px 0;margin-bottom:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filters button{font:600 14px Inter;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:9px 15px;border-radius:99px;cursor:pointer;transition:.15s}
+.filters button.on,.filters button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filters input{flex:1;min-width:200px;font:500 15px Inter;border:1.5px solid var(--line);border-radius:99px;padding:10px 16px;background:#fff;color:var(--ink);outline:none}
+.filters input:focus{border-color:var(--teal)}
+.card{border-top:5px solid var(--a)}
+.th{position:relative;display:block;overflow:hidden}.th img{aspect-ratio:6/5;display:block;transition:transform .35s}.card:hover .th img{transform:scale(1.03)}
+.badge{position:absolute;right:12px;top:12px;background:var(--sun);color:var(--ink);font-weight:800;font-size:12px;padding:6px 10px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.vg{display:flex;align-items:center;gap:7px;color:var(--a)}.vg i{width:9px;height:9px;border-radius:50%;background:var(--a)}
+.inc{list-style:none;display:grid;gap:5px;margin:2px 0 6px}.inc li{font-size:14px;color:var(--muted);padding-left:22px;position:relative}
+.inc li:before{content:"✓";position:absolute;left:0;top:0;width:16px;height:16px;border-radius:50%;background:color-mix(in srgb,var(--a) 15%,#fff);color:var(--a);font-size:10px;font-weight:800;display:grid;place-items:center;margin-top:2px}
+.pr{display:flex;align-items:baseline;gap:8px;white-space:nowrap}.pr span{font-size:13px;color:var(--muted)}
+.btn.buy{background:var(--sun);color:var(--ink);font-weight:800;box-shadow:0 6px 0 #C98A12;transform:translateY(-2px)}
+.btn.buy:hover{background:#FFC24D;transform:translateY(0);box-shadow:0 3px 0 #C98A12}.btn.buy em{font-style:normal;margin-left:4px}
+.up{font-size:13px;color:var(--muted);text-align:center;margin-top:4px}.up b{color:var(--teal)}.up s{opacity:.7}
+.empty{display:none;text-align:center;color:var(--muted);padding:30px}
+.mbar{display:none}
+@media(max-width:820px){.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;background:var(--ink);color:#fff;border-radius:16px;padding:10px 10px 10px 16px;align-items:center;justify-content:space-between;box-shadow:0 10px 30px rgba(19,35,63,.35)}.mbar span{font-size:13px}.mbar b{display:block;font-family:Fraunces;font-size:17px}.mbar .btn{padding:11px 14px;background:var(--sun);color:var(--ink)}body{padding-bottom:80px}.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.filters button{white-space:nowrap;flex:none}.filters input{min-width:220px;flex:none}.price small{display:block;margin:4px 0 0}.base{padding:22px}}
 @media(max-width:820px){.hg,.base{grid-template-columns:1fr}.bz{max-width:240px;order:-1}.how{grid-template-columns:1fr}.base ul{grid-template-columns:1fr}.base img{max-width:260px;margin:0 auto}}
 </style>
 <!-- Meta Pixel Code -->
@@ -82,161 +100,178 @@ src="https://www.facebook.com/tr?id=1415542057289419&ev=PageView&noscript=1"
 <div><b>3</b><h3>Receba na hora</h3><p>Pagamento aprovado (Pix ou cartão), a página de acesso abre com os links dos seus PDFs.</p></div></div></div></section>
 
 <section style="padding-top:0"><div class="wrap"><div class="base">
-<img src="img/extremoz/base_comum.jpg" alt="Capa da Base Comum">
+<img src="img/extremoz/card_base_comum.jpg" alt="Apostila Base Comum">
 <div><div class="eb">Para todos os 16 cargos</div><h2 class="st">Apostila Base Comum</h2>
 <p class="sd" style="margin-bottom:0">Os conhecimentos gerais da prova objetiva, organizados na ordem do edital.</p>
 <ul><li>Língua Portuguesa (10 questões)</li><li>Informática (5 questões)</li><li>Conhecimentos Gerais de Extremoz</li><li>Lei Orgânica e Estatuto (Lei 305/1997)</li><li>Guia da prova discursiva</li><li>Simulado + caderno extra (60 questões)</li></ul>
 <div class="price">R$ 29,90<small>ou R$ 19,90 junto com uma específica</small></div>
-<a class="btn" href="https://pay.kiwify.com.br/zxmgBeB" onclick="ck('base_comum',29.90)" style="margin-top:12px">Comprar só a Base Comum</a></div></div></div></section>
+<a class="btn buy" href="https://pay.kiwify.com.br/zxmgBeB" onclick="ck('base_comum',29.90)" style="margin-top:14px">Comprar a Base Comum <em>→</em></a></div></div></div></section>
 
 <section id="cargos" style="padding-top:0"><div class="wrap"><div class="eb">Apostilas específicas</div><h2 class="st">Escolha o seu cargo</h2>
-<p class="sd">R$ 24,90 cada. Na página de pagamento, marque “Leve também a Base Comum” e fique com o material completo por R$ 44,80.</p>
-<div class="grid"><article class="card" data-k="anos_iniciais">
-  <img src="img/extremoz/anos_iniciais.jpg" alt="Capa da apostila Professor dos Anos Iniciais do Ensino Fundamental" loading="lazy">
+<p class="sd">Cada cargo tem a sua cor e o seu ícone. Escolha o seu, compre a específica e, no checkout, leve a Base Comum por R$ 19,90 (economia de R$ 10).</p>
+<div class="filters" id="flt"><button class="on" data-f="all">Todos</button><button data-f="inf">Infantil e Anos Iniciais</button><button data-f="prof">Professores 6º ao 9º</button><button data-f="inc">Inclusão</button><button data-f="eq">Equipe multiprofissional</button><input id="q" type="search" placeholder="Buscar cargo… ex: matemática"></div>
+<div class="grid" id="grid"><article class="card" style="--a:#E8590C" data-g="inf" data-n="professor dos anos iniciais">
+  <a class="th" href="https://pay.kiwify.com.br/tiATiYl" onclick="ck('anos_iniciais',24.90)"><img src="img/extremoz/card_anos_iniciais.jpg" alt="Apostila Professor dos Anos Iniciais" loading="lazy"><span class="badge">Mais vagas</span></a>
   <div class="cb">
-    <div class="vg">150 vagas</div>
-    <h3>Prof. dos Anos Iniciais do Ensino Fundamental</h3>
-    <div class="chips"><span>BNCC</span><span>PPP E PLANEJAMENTO</span><span>AVALIAÇÃO</span><span>INCLUSÃO</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/tiATiYl" onclick="ck('anos_iniciais',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Anos Iniciais · 150 vagas</div>
+    <h3>Professor dos Anos Iniciais</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>30 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/tiATiYl" onclick="ck('anos_iniciais',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="ed_infantil">
-  <img src="img/extremoz/ed_infantil.jpg" alt="Capa da apostila Professor de Educação Infantil" loading="lazy">
+</article><article class="card" style="--a:#D99A00" data-g="inf" data-n="professor de educação infantil">
+  <a class="th" href="https://pay.kiwify.com.br/KoyAH3g" onclick="ck('ed_infantil',24.90)"><img src="img/extremoz/card_ed_infantil.jpg" alt="Apostila Professor de Educação Infantil" loading="lazy"><span class="badge">Mais vagas</span></a>
   <div class="cb">
-    <div class="vg">115 vagas</div>
-    <h3>Prof. de Educação Infantil</h3>
-    <div class="chips"><span>DCNEI</span><span>BNCC DA EI</span><span>CAMPOS DE EXPERIÊNCIAS</span><span>EDUCAR E CUIDAR</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/KoyAH3g" onclick="ck('ed_infantil',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Ed. Infantil · 115 vagas</div>
+    <h3>Professor de Educação Infantil</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/KoyAH3g" onclick="ck('ed_infantil',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="aee">
-  <img src="img/extremoz/aee.jpg" alt="Capa da apostila Pedagogo – Apoio/AEE" loading="lazy">
+</article><article class="card" style="--a:#3B5BDB" data-g="inc" data-n="pedagogo aee">
+  <a class="th" href="https://pay.kiwify.com.br/GUcQHrT" onclick="ck('aee',24.90)"><img src="img/extremoz/card_aee.jpg" alt="Apostila Pedagogo AEE" loading="lazy"><span class="badge">Mais vagas</span></a>
   <div class="cb">
-    <div class="vg">37 vagas</div>
-    <h3>Pedagogo – Apoio/AEE</h3>
-    <div class="chips"><span>EDUCAÇÃO INCLUSIVA</span><span>LBI</span><span>SALA DE RECURSOS</span><span>PLANO DE AEE</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/GUcQHrT" onclick="ck('aee',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Inclusão · 37 vagas</div>
+    <h3>Pedagogo AEE</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/GUcQHrT" onclick="ck('aee',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="portugues">
-  <img src="img/extremoz/portugues.jpg" alt="Capa da apostila Professor de Língua Portuguesa" loading="lazy">
+</article><article class="card" style="--a:#C2255C" data-g="prof" data-n="professor de língua portuguesa">
+  <a class="th" href="https://pay.kiwify.com.br/MSUhG1i" onclick="ck('portugues',24.90)"><img src="img/extremoz/card_portugues.jpg" alt="Apostila Professor de Língua Portuguesa" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">30 vagas</div>
-    <h3>Prof. de Língua Portuguesa</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>LINGUÍSTICA</span><span>GÊNEROS</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/MSUhG1i" onclick="ck('portugues',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Linguagens · 30 vagas</div>
+    <h3>Professor de Língua Portuguesa</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/MSUhG1i" onclick="ck('portugues',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="matematica">
-  <img src="img/extremoz/matematica.jpg" alt="Capa da apostila Professor de Matemática" loading="lazy">
+</article><article class="card" style="--a:#1971C2" data-g="prof" data-n="professor de matemática">
+  <a class="th" href="https://pay.kiwify.com.br/V7CmLPv" onclick="ck('matematica',24.90)"><img src="img/extremoz/card_matematica.jpg" alt="Apostila Professor de Matemática" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">29 vagas</div>
-    <h3>Prof. de Matemática</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>NÚMEROS</span><span>ÁLGEBRA</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/V7CmLPv" onclick="ck('matematica',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Exatas · 29 vagas</div>
+    <h3>Professor de Matemática</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/V7CmLPv" onclick="ck('matematica',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="historia">
-  <img src="img/extremoz/historia.jpg" alt="Capa da apostila Professor de História" loading="lazy">
+</article><article class="card" style="--a:#8D5524" data-g="prof" data-n="professor de história">
+  <a class="th" href="https://pay.kiwify.com.br/Clgf8Bk" onclick="ck('historia',24.90)"><img src="img/extremoz/card_historia.jpg" alt="Apostila Professor de História" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">25 vagas</div>
-    <h3>Prof. de História</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>HISTÓRIA GERAL</span><span>HISTÓRIA DO BRASIL</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/Clgf8Bk" onclick="ck('historia',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Humanas · 25 vagas</div>
+    <h3>Professor de História</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/Clgf8Bk" onclick="ck('historia',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="ciencias">
-  <img src="img/extremoz/ciencias.jpg" alt="Capa da apostila Professor de Ciências" loading="lazy">
+</article><article class="card" style="--a:#2B8A3E" data-g="prof" data-n="professor de ciências">
+  <a class="th" href="https://pay.kiwify.com.br/81CuHiE" onclick="ck('ciencias',24.90)"><img src="img/extremoz/card_ciencias.jpg" alt="Apostila Professor de Ciências" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">25 vagas</div>
-    <h3>Prof. de Ciências</h3>
-    <div class="chips"><span>MATÉRIA E ENERGIA</span><span>VIDA E EVOLUÇÃO</span><span>ECOSSISTEMAS</span><span>TERRA E UNIVERSO</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/81CuHiE" onclick="ck('ciencias',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Natureza · 25 vagas</div>
+    <h3>Professor de Ciências</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/81CuHiE" onclick="ck('ciencias',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="libras">
-  <img src="img/extremoz/libras.jpg" alt="Capa da apostila Professor Intérprete de Libras" loading="lazy">
+</article><article class="card" style="--a:#AE3EC9" data-g="inc" data-n="professor intérprete de libras">
+  <a class="th" href="https://pay.kiwify.com.br/msBP8Ag" onclick="ck('libras',24.90)"><img src="img/extremoz/card_libras.jpg" alt="Apostila Professor Intérprete de Libras" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">23 vagas</div>
-    <h3>Prof. Intérprete de Libras</h3>
-    <div class="chips"><span>INCLUSÃO</span><span>LEGISLAÇÃO DA LIBRAS</span><span>PARÂMETROS</span><span>CULTURA SURDA</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/msBP8Ag" onclick="ck('libras',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Inclusão · 23 vagas</div>
+    <h3>Professor Intérprete de Libras</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/msBP8Ag" onclick="ck('libras',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="ingles">
-  <img src="img/extremoz/ingles.jpg" alt="Capa da apostila Professor de Língua Inglesa" loading="lazy">
+</article><article class="card" style="--a:#E03131" data-g="prof" data-n="professor de língua inglesa">
+  <a class="th" href="https://pay.kiwify.com.br/B15FDsQ" onclick="ck('ingles',24.90)"><img src="img/extremoz/card_ingles.jpg" alt="Apostila Professor de Língua Inglesa" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">21 vagas</div>
-    <h3>Prof. de Língua Inglesa</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>LÍNGUA FRANCA</span><span>LEITURA</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/B15FDsQ" onclick="ck('ingles',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Linguagens · 21 vagas</div>
+    <h3>Professor de Língua Inglesa</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/B15FDsQ" onclick="ck('ingles',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="psicologo">
-  <img src="img/extremoz/psicologo.jpg" alt="Capa da apostila Psicólogo – da Educação" loading="lazy">
+</article><article class="card" style="--a:#862E9C" data-g="eq" data-n="psicólogo">
+  <a class="th" href="https://pay.kiwify.com.br/vX6YaXf" onclick="ck('psicologo',24.90)"><img src="img/extremoz/card_psicologo.jpg" alt="Apostila Psicólogo" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">19 vagas</div>
-    <h3>Psicólogo da Educação</h3>
-    <div class="chips"><span>EQUIPE MULTIPROFISSIONAL</span><span>PSICOLOGIA ESCOLAR</span><span>DESENVOLVIMENTO</span><span>AVALIAÇÃO</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/vX6YaXf" onclick="ck('psicologo',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Equipe · 19 vagas</div>
+    <h3>Psicólogo</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/vX6YaXf" onclick="ck('psicologo',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="assistente_social">
-  <img src="img/extremoz/assistente_social.jpg" alt="Capa da apostila Assistente Social – da Educação" loading="lazy">
+</article><article class="card" style="--a:#087F5B" data-g="eq" data-n="assistente social">
+  <a class="th" href="https://pay.kiwify.com.br/tCAoYyC" onclick="ck('assistente_social',24.90)"><img src="img/extremoz/card_assistente_social.jpg" alt="Apostila Assistente Social" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">18 vagas</div>
-    <h3>Assistente Social da Educação</h3>
-    <div class="chips"><span>EQUIPE MULTIPROFISSIONAL</span><span>EVASÃO</span><span>SERVIÇO SOCIAL</span><span>ÉTICA</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/tCAoYyC" onclick="ck('assistente_social',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Equipe · 18 vagas</div>
+    <h3>Assistente Social</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/tCAoYyC" onclick="ck('assistente_social',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="ensino_religioso">
-  <img src="img/extremoz/ensino_religioso.jpg" alt="Capa da apostila Professor de Ensino Religioso" loading="lazy">
+</article><article class="card" style="--a:#5F3DC4" data-g="prof" data-n="professor de ensino religioso">
+  <a class="th" href="https://pay.kiwify.com.br/2Dik3nX" onclick="ck('ensino_religioso',24.90)"><img src="img/extremoz/card_ensino_religioso.jpg" alt="Apostila Professor de Ensino Religioso" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">17 vagas</div>
-    <h3>Prof. de Ensino Religioso</h3>
-    <div class="chips"><span>LAICIDADE</span><span>BNCC</span><span>MATRIZES RELIGIOSAS</span><span>DIREITOS HUMANOS</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/2Dik3nX" onclick="ck('ensino_religioso',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Humanas · 17 vagas</div>
+    <h3>Professor de Ensino Religioso</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/2Dik3nX" onclick="ck('ensino_religioso',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="geografia">
-  <img src="img/extremoz/geografia.jpg" alt="Capa da apostila Professor de Geografia" loading="lazy">
+</article><article class="card" style="--a:#0C8599" data-g="prof" data-n="professor de geografia">
+  <a class="th" href="https://pay.kiwify.com.br/bJyDzDp" onclick="ck('geografia',24.90)"><img src="img/extremoz/card_geografia.jpg" alt="Apostila Professor de Geografia" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">15 vagas</div>
-    <h3>Prof. de Geografia</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>CARTOGRAFIA</span><span>NATUREZA</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/bJyDzDp" onclick="ck('geografia',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Humanas · 15 vagas</div>
+    <h3>Professor de Geografia</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/bJyDzDp" onclick="ck('geografia',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="ed_fisica">
-  <img src="img/extremoz/ed_fisica.jpg" alt="Capa da apostila Professor de Educação Física" loading="lazy">
+</article><article class="card" style="--a:#5C940D" data-g="prof" data-n="professor de educação física">
+  <a class="th" href="https://pay.kiwify.com.br/2rl5Vgr" onclick="ck('ed_fisica',24.90)"><img src="img/extremoz/card_ed_fisica.jpg" alt="Apostila Professor de Educação Física" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">14 vagas</div>
-    <h3>Prof. de Educação Física</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>CULTURA CORPORAL</span><span>ESPORTES</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/2rl5Vgr" onclick="ck('ed_fisica',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Linguagens · 14 vagas</div>
+    <h3>Professor de Educação Física</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/2rl5Vgr" onclick="ck('ed_fisica',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="artes">
-  <img src="img/extremoz/artes.jpg" alt="Capa da apostila Professor de Artes" loading="lazy">
+</article><article class="card" style="--a:#E64980" data-g="prof" data-n="professor de artes">
+  <a class="th" href="https://pay.kiwify.com.br/aZRAOtD" onclick="ck('artes',24.90)"><img src="img/extremoz/card_artes.jpg" alt="Apostila Professor de Artes" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">9 vagas</div>
-    <h3>Prof. de Artes</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>ARTES VISUAIS</span><span>MÚSICA</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/aZRAOtD" onclick="ck('artes',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Linguagens · 9 vagas</div>
+    <h3>Professor de Artes</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/aZRAOtD" onclick="ck('artes',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
-</article><article class="card" data-k="informatica">
-  <img src="img/extremoz/informatica.jpg" alt="Capa da apostila Professor de Informática" loading="lazy">
+</article><article class="card" style="--a:#495057" data-g="prof" data-n="professor de informática">
+  <a class="th" href="https://pay.kiwify.com.br/cpJj42R" onclick="ck('informatica',24.90)"><img src="img/extremoz/card_informatica.jpg" alt="Apostila Professor de Informática" loading="lazy"></a>
   <div class="cb">
-    <div class="vg">5 vagas</div>
-    <h3>Prof. de Informática</h3>
-    <div class="chips"><span>BNCC</span><span>AVALIAÇÃO</span><span>HARDWARE</span><span>REDES</span></div>
-    <div class="pr"><b>R$ 24,90</b><small>+ Base Comum por R$ 19,90 no checkout</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/cpJj42R" onclick="ck('informatica',24.90)">Comprar específica</a>
+    <div class="vg"><i></i>Tecnologia · 5 vagas</div>
+    <h3>Professor de Informática</h3>
+    <ul class="inc"><li>Todo o conteúdo do edital</li><li>20 questões comentadas</li><li>Temas prováveis da discursiva</li></ul>
+    <div class="pr"><b>R$ 24,90</b><span>no Pix ou cartão</span></div>
+    <a class="btn buy" href="https://pay.kiwify.com.br/cpJj42R" onclick="ck('informatica',24.90)">Quero esta apostila <em>→</em></a>
+    <p class="up">+ Base Comum no checkout: <b>R$ 19,90</b> <s>29,90</s></p>
   </div>
 </article></div>
-<p class="combo"><b>Específica + Base Comum = R$ 44,80.</b> O desconto da Base Comum aparece no próprio checkout.</p></div></section>
+<p class="empty" id="empty">Nenhum cargo encontrado.</p><p class="combo"><b>Específica + Base Comum = R$ 44,80</b> (separadas sairiam R$ 54,80). O desconto aparece no próprio checkout.</p></div></section>
 
 <section class="faq" style="padding-top:0"><div class="wrap"><div class="eb">Dúvidas</div><h2 class="st">Perguntas frequentes</h2>
 <details><summary>Como recebo a apostila?</summary><p>Logo após a aprovação do pagamento você é levado a uma página de acesso com os links dos PDFs. Salve a página ou baixe os arquivos.</p></details>
@@ -245,5 +280,9 @@ src="https://www.facebook.com/tr?id=1415542057289419&ev=PageView&noscript=1"
 <details><summary>Posso pagar com Pix?</summary><p>Sim, Pix ou cartão, pela Kiwify. Compra com garantia de 7 dias.</p></details>
 </div></section>
 <footer><div class="wrap">© 2026 Papiro Concursos · Material de estudo independente, sem vínculo com o Instituto Seleção ou a Prefeitura de Extremoz.</div></footer>
+<div class="mbar"><div><span>Apostilas Extremoz 2026</span><b>a partir de R$ 24,90</b></div><a class="btn" href="#cargos">Escolher cargo</a></div>
+<script>(function(){var f='all',bs=document.querySelectorAll('#flt button'),q=document.getElementById('q'),cs=document.querySelectorAll('#grid .card');
+function ap(){var t=(q.value||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''),n=0;cs.forEach(function(c){var nm=c.dataset.n.normalize('NFD').replace(/[̀-ͯ]/g,'');var ok=(f=='all'||c.dataset.g==f)&&(!t||nm.indexOf(t)>-1);c.style.display=ok?'':'none';if(ok)n++});document.getElementById('empty').style.display=n?'none':'block'}
+bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');f=b.dataset.f;ap()}});q.oninput=ap})();</script>
 <script>function ck(k,v){try{fbq('track','InitiateCheckout',{content_ids:[k],value:v,currency:'BRL'})}catch(e){}}</script>
 </body></html>
