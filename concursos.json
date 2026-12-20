@@ -22,7 +22,7 @@
       "a_partir_de": "29,90",
       "url": "/ibge/",
       "imagem": "/img/ibge/elemento3d.webp",
-      "busca": "ibge recenseador censo agro agropecuário cesgranrio nacional brasil temporário",
+      "busca": "ibge recenseador censo agro agropecuário cesgranrio nacional brasil temporário federal",
       "capa": "/img/ibge/capa.webp",
       "questoes": 269,
       "cats": [
@@ -55,7 +55,7 @@
       ],
       "tag": "Para todo concurso",
       "tag_cor": "r",
-      "ordem": 3
+      "ordem": 4
     },
     {
       "id": "bnb",
@@ -81,7 +81,7 @@
         "pre"
       ],
       "tag_cor": "y",
-      "ordem": 2
+      "ordem": 3
     },
     {
       "id": "extremoz",
@@ -106,7 +106,7 @@
       ],
       "tag": "16 cargos",
       "tag_cor": "",
-      "ordem": 4
+      "ordem": 5
     },
     {
       "id": "policia-penal-rn",
@@ -125,6 +125,30 @@
       "url": "/policia-penal-rn.html",
       "imagem": "",
       "busca": "polícia penal rn"
+    },
+    {
+      "id": "inss",
+      "status": "aberto",
+      "destaque": false,
+      "tag": "Pré-edital",
+      "tag_cor": "y",
+      "titulo": "INSS Técnico do Seguro Social",
+      "uf": "Nacional",
+      "orgao": "Técnico do Seguro Social",
+      "edital": "Base edital 2022 · Cebraspe",
+      "banca": "Cebraspe",
+      "vagas": 0,
+      "cargos": 1,
+      "questoes": 400,
+      "cats": [
+        "pre"
+      ],
+      "ordem": 2,
+      "a_partir_de": "39,90",
+      "url": "/inss/",
+      "capa": "/img/inss/capa.webp",
+      "imagem": "/img/inss/capa.webp",
+      "busca": "inss tecnico do seguro social previdencia cebraspe nacional nivel medio federal"
     }
   ]
 }

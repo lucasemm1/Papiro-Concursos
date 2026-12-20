@@ -238,5 +238,167 @@
    "t": "Simulado completo · BNB",
    "i": []
   }
+ ],
+ "inss": [
+  {
+   "t": "Comece por aqui",
+   "i": [
+    "Como foi a última prova",
+    "Como usar esta apostila",
+    "Como estudar itens Certo/Errado",
+    "Valores que mudam todo ano"
+   ]
+  },
+  {
+   "t": "Seguridade Social e legislação previdenciária",
+   "i": [
+    "Conceito de Seguridade Social",
+    "Origem e evolução legislativa no Brasil",
+    "Organização da Seguridade Social",
+    "Princípios constitucionais da Seguridade Social",
+    "Legislação previdenciária"
+   ]
+  },
+  {
+   "t": "RGPS: segurados, filiação, inscrição e empresa",
+   "i": [
+    "Os regimes previdenciários brasileiros",
+    "Segurados obrigatórios",
+    "Segurado facultativo",
+    "Filiação e inscrição",
+    "Trabalhadores excluídos do RGPS",
+    "Empresa e empregador doméstico"
+   ]
+  },
+  {
+   "t": "Custeio, decadência, crimes e recursos",
+   "i": [
+    "Fontes de financiamento (art. 195 da CF)",
+    "Contribuição dos segurados",
+    "Contribuição das empresas e equiparados",
+    "Salário de contribuição",
+    "Arrecadação e recolhimento",
+    "Decadência e prescrição",
+    "Crimes contra a seguridade social",
+    "Recursos das decisões administrativas"
+   ]
+  },
+  {
+   "t": "Plano de Benefícios do RGPS",
+   "i": [
+    "Beneficiários",
+    "Espécies de prestações (art. 18)",
+    "Carência",
+    "Salário de benefício e renda mensal",
+    "Aposentadorias",
+    "Auxílio por incapacidade temporária",
+    "Auxílio-acidente",
+    "Salário-família e salário-maternidade",
+    "Benefícios dos dependentes",
+    "Manutenção, perda e restabelecimento da qualidade de segurado",
+    "Serviços previdenciários"
+   ]
+  },
+  {
+   "t": "LOAS, leis especiais, RPPS, EC 103, LC 142 e IN 128",
+   "i": [
+    "Lei Orgânica da Assistência Social (Lei 8.742/1993)",
+    "Seguro-defeso do pescador artesanal (Lei 10.779/2003 e Decreto 8.424/2015)",
+    "Benefícios de legislações especiais",
+    "Regimes próprios, CTC, contagem recíproca e compensação",
+    "EC 103/2019: o que mudou (resumo para revisão)",
+    "Aposentadoria da pessoa com deficiência (LC 142/2013)",
+    "IN PRES/INSS nº 128/2022",
+    "O servidor público como agente de desenvolvimento social",
+    "Saúde e qualidade de vida no serviço público"
+   ]
+  },
+  {
+   "t": "Ética no Serviço Público",
+   "i": [
+    "Decreto 1.171/1994: Código de Ética",
+    "Decreto 6.029/2007: Sistema de Gestão da Ética"
+   ]
+  },
+  {
+   "t": "Noções de Direito Constitucional",
+   "i": [
+    "Teoria dos direitos fundamentais",
+    "Direitos e deveres individuais e coletivos (art. 5º)",
+    "Direitos sociais (arts. 6º a 11)",
+    "Nacionalidade (arts. 12 e 13)",
+    "Direitos políticos (arts. 14 a 16)",
+    "Administração Pública (arts. 37 a 41)"
+   ]
+  },
+  {
+   "t": "Noções de Direito Administrativo",
+   "i": [
+    "Estado, governo e administração pública",
+    "Direito administrativo: conceito, fontes e princípios",
+    "Organização administrativa da União",
+    "Agentes públicos",
+    "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União)",
+    "Poderes administrativos",
+    "Ato administrativo",
+    "Serviços públicos",
+    "Controle da administração e responsabilidade civil do Estado",
+    "Lei 9.784/1999 (processo administrativo federal)"
+   ]
+  },
+  {
+   "t": "Noções de Informática",
+   "i": [
+    "Internet e intranet",
+    "Conceitos básicos de informática",
+    "Windows 7 e 10",
+    "LibreOffice",
+    "Navegação e correio eletrônico",
+    "Segurança da informação"
+   ]
+  },
+  {
+   "t": "Raciocínio Lógico-Matemático",
+   "i": [
+    "Proposições",
+    "Conectivos e tabela-verdade",
+    "Equivalências e negações",
+    "Tautologia, contradição e contingência",
+    "Conjuntos",
+    "Porcentagem"
+   ]
+  },
+  {
+   "t": "Língua Portuguesa",
+   "i": [
+    "Compreensão e interpretação de texto",
+    "Tipologia e gêneros textuais",
+    "Coesão e coerência",
+    "Substantivo, adjetivo, artigo e numeral",
+    "Pronomes",
+    "Verbos",
+    "Advérbio, preposição, conjunção e interjeição",
+    "Ortografia e acentuação",
+    "Crase",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Colocação pronominal",
+    "Vozes verbais e sintaxe essencial",
+    "Semântica",
+    "Como a banca cobra reescrita",
+    "Checklist da reescrita",
+    "Significação das palavras e substituição",
+    "Reorganização de orações e períodos",
+    "Níveis de formalidade e gêneros",
+    "Termos da oração",
+    "Período composto",
+    "Redação oficial (Manual de Redação da Presidência, 3ª ed.)"
+   ]
+  },
+  {
+   "t": "SIMULADO FINAL · 120 itens no formato Cebraspe",
+   "i": []
+  }
  ]
 }
