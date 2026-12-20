@@ -1,0 +1,64 @@
+{
+  "site": {
+    "instagram": "https://www.instagram.com/papiroconcursosofc/",
+    "instagram_dm": "https://ig.me/m/papiroconcursosofc",
+    "youtube": ""
+  },
+  "concursos": [
+    {
+      "id": "ibge-recenseador",
+      "status": "aberto",
+      "destaque": true,
+      "tag": "Prova em 31/01",
+      "titulo": "IBGE Recenseador",
+      "uf": "Nacional",
+      "orgao": "12º Censo Agropecuário",
+      "edital": "Edital nº 03/2026",
+      "banca": "Cesgranrio",
+      "vagas": 27279,
+      "cargos": 1,
+      "inscricoes_ate": "",
+      "prova": "2027-01-31",
+      "a_partir_de": "29,90",
+      "url": "/ibge/",
+      "imagem": "/img/ibge/elemento3d.webp",
+      "busca": "ibge recenseador censo agro agropecuário cesgranrio nacional brasil temporário"
+    },
+    {
+      "id": "extremoz",
+      "status": "aberto",
+      "destaque": true,
+      "titulo": "Educação de Extremoz",
+      "uf": "RN",
+      "orgao": "Secretaria Municipal de Educação",
+      "edital": "Edital 001/2026",
+      "banca": "Instituto Seleção",
+      "vagas": 552,
+      "cargos": 16,
+      "inscricoes_ate": "2027-01-08",
+      "prova": "2027-02-28",
+      "a_partir_de": "24,90",
+      "url": "/extremoz/",
+      "imagem": "/img/extremoz/brasao.webp",
+      "busca": "extremoz rn natal educação professor pedagogo aee libras psicólogo assistente social anos iniciais educação infantil português matemática história geografia ciências inglês artes educação física ensino religioso informática"
+    },
+    {
+      "id": "policia-penal-rn",
+      "status": "encerrado",
+      "destaque": false,
+      "titulo": "Polícia Penal RN",
+      "uf": "RN",
+      "orgao": "Polícia Penal do RN",
+      "edital": "",
+      "banca": "",
+      "vagas": 0,
+      "cargos": 1,
+      "inscricoes_ate": "",
+      "prova": "2026-09-13",
+      "a_partir_de": "",
+      "url": "/policia-penal-rn.html",
+      "imagem": "",
+      "busca": "polícia penal rn"
+    }
+  ]
+}
