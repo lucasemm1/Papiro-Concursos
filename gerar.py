@@ -1,153 +1,233 @@
 #!/usr/bin/env python3
-"""Gera a página inicial (index.html) a partir de concursos.json.
+"""Papiro Concursos v2 — gera a home (index.html) e as páginas de produto.
 
 Uso: python3 gerar.py
-Para adicionar um concurso: crie a pasta /<id>/index.html (copie /extremoz/ como modelo),
-adicione o bloco em concursos.json e rode este script.
+Dados: concursos.json (catálogo), data/produtos.py (páginas de produto), data/sumario.json (sumário das apostilas).
 """
-import json, html
+import json, html, re, sys
 from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).parent
+sys.path.insert(0, str(RAIZ / "data"))
+from produtos import PRODUTOS  # noqa: E402
+
 dados = json.loads((RAIZ / "concursos.json").read_text(encoding="utf-8"))
 site = dados["site"]
+SUM = json.loads((RAIZ / "data/sumario.json").read_text(encoding="utf-8"))
+PIXEL = (RAIZ / "data/pixel.html").read_text(encoding="utf-8")
 abertos = [c for c in dados["concursos"] if c["status"] == "aberto"]
-abertos.sort(key=lambda c: (not c.get("destaque"), c.get("prova") or "9999"))
-
-MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+abertos.sort(key=lambda c: (not c.get("destaque"), c.get("ordem", 50)))
 e = lambda t: html.escape(str(t), quote=True)
-
+MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 def br(d):
-    if not d:
-        return ""
-    a, m, di = map(int, d.split("-"))
-    return f"{di:02d}/{MESES[m-1]}/{a}"
+    a, m, di = map(int, d.split("-")); return f"{di:02d}/{MESES[m-1]}"
+
+I = {  # ícones (traço 2px, 24x24)
+ "busca": '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+ "check": '<path d="M20 6 9 17l-5-5"/>',
+ "escudo": '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+ "banco": '<path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18M12 3l9 5H3z"/>',
+ "mapa": '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
+ "escola": '<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
+ "livro": '<path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z"/><path d="M20 4h-4a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h5z"/>',
+ "alvo": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+ "camadas": '<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
+ "raio": '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+ "relogio": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ "impressora": '<path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><path d="M6 14h12v7H6z"/>',
+ "cadeado": '<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+ "lista": '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
+ "calendario": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ "pdf": '<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/>',
+ "lampada": '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',
+}
+def ic(n, extra=""):
+    return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"{extra}>{I[n]}</svg>'
+
+FONTES = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">'
+
+def head(titulo, desc, extra=""):
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(titulo)}</title><meta name="description" content="{e(desc)}">
+<meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta name="theme-color" content="#06101D">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">{FONTES}<link rel="stylesheet" href="/assets/v2.css">
+{PIXEL}{extra}
+<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script><script defer src="/_vercel/insights/script.js"></script>
+</head>"""
+
+def capa(c): return c.get("capa") or c.get("imagem", "")
+
+def header():
+    itens = "".join(f'<a href="{e(c["url"])}"><img src="{e(capa(c))}" alt="" loading="lazy"><div><b>{e(c["titulo"])}</b><small>{e(c.get("orgao",""))} · R$ {e(c["a_partir_de"])}</small></div></a>' for c in abertos)
+    return f"""<div class="tb"><b>Novo:</b> apostila pré-edital do Banco do Nordeste, com 259 questões comentadas<a href="/bnb/">Conhecer</a></div>
+<header class="hd"><div class="w">
+<a class="lg" href="/" aria-label="Papiro Concursos"><i>P</i><span>PAPIRO<small>CONCURSOS</small></span></a>
+<form class="hs" action="/" role="search">{ic('busca')}<input name="q" type="search" placeholder="Busque concurso, cargo ou matéria" aria-label="Buscar"></form>
+<nav class="nv"><div class="dd"><button type="button">Apostilas</button><div class="ddm">{itens}</div></div>
+<a href="/#objetivos">Por objetivo</a><a href="/#como">Como funciona</a><a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Atendimento</a></nav>
+<a class="b b-y" href="/#vitrine">Ver apostilas</a></div></header>"""
+
+def footer():
+    ap = "".join(f'<a href="{e(c["url"])}">{e(c["titulo"])}</a>' for c in abertos)
+    yt = f'<a href="{e(site["youtube"])}" target="_blank" rel="noopener">YouTube</a>' if site.get("youtube") else ""
+    return f"""<footer class="fo"><div class="w"><div class="cols">
+<div><a class="lg" href="/"><i>P</i><span>PAPIRO<small>CONCURSOS</small></span></a><p>Apostilas em PDF montadas em cima do edital: teoria do zero, questões comentadas no estilo da banca e simulados.</p></div>
+<div><h4>Apostilas</h4>{ap}</div>
+<div><h4>Papiro</h4><a href="/#como">Como funciona</a><a href="/#garantia">Garantia de 7 dias</a><a href="/#duvidas">Dúvidas frequentes</a></div>
+<div><h4>Fale com a gente</h4><a href="{e(site['instagram'])}" target="_blank" rel="noopener">Instagram @papiroconcursosofc</a><a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Atendimento pela DM</a>{yt}<a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Pedir apostila de um concurso</a></div>
+</div><div class="lgl"><span>© {date.today().year} Papiro Concursos · Material de estudo independente, sem vínculo com bancas ou órgãos públicos.</span><span>Pagamentos processados com segurança pela Kiwify</span></div></div></footer>"""
 
 def card(c):
-    fatos = []
-    if c.get("vagas"): fatos.append(f"<div><b>{c['vagas']:,}</b>vagas</div>".replace(',', '.'))
-    if c.get("cargos", 0) > 1: fatos.append(f"<div><b>{c['cargos']}</b>cargos</div>")
-    if c.get("prova"): fatos.append(f"<div><b>{br(c['prova'])[:6]}</b>prova</div>")
-    meta = " · ".join(x for x in [c.get("edital"), c.get("banca")] if x)
-    insc = f'<p class="dl">Inscrições até <b>{br(c["inscricoes_ate"])}</b></p>' if c.get("inscricoes_ate") else ""
-    img = f'<img src="{e(c["imagem"])}" alt="" loading="lazy">' if c.get("imagem") else ""
-    preco = f'<div class="pr"><span>a partir de</span><b>R$ {e(c["a_partir_de"])}</b></div>' if c.get("a_partir_de") else ""
-    return f"""<article class="cc" data-n="{e((c['titulo']+' '+c['uf']+' '+c.get('busca','')).lower())}">
-  <a class="cc-top" href="{e(c['url'])}">{img}<div><div class="eb">{e(c['uf'])} · {e(c['orgao'])}</div><h3>{e(c['titulo'])}</h3><p class="meta">{e(meta)}</p></div></a>
-  <div class="facts">{''.join(fatos)}</div>
-  <p class="cd" data-prova="{e(c.get('prova',''))}"></p>{insc}
-  <div class="cc-foot">{preco}<a class="btn buy" href="{e(c['url'])}">Ver apostilas <em>→</em></a></div>
-</article>"""
+    fx = []
+    if c.get("vagas"): fx.append(f"<span><b>{c['vagas']:,}</b> vagas</span>".replace(",", "."))
+    if c.get("questoes"): fx.append(f"<span><b>{c['questoes']}</b> questões</span>")
+    if c.get("prova"): fx.append(f"<span>Prova <b>{br(c['prova'])}</b></span>")
+    tag = c.get("tag"); cor = c.get("tag_cor", "")
+    bd = f'<span class="bd {cor}">{e(tag)}</span>' if tag else ""
+    busca = " ".join([c["titulo"], c["uf"], c.get("orgao", ""), c.get("banca", ""), c.get("busca", "")]).lower()
+    return f"""<a class="pc" href="{e(c['url'])}" data-n="{e(busca)}" data-c="{e(' '.join(c.get('cats', [])))}">
+<div class="im">{bd}<img src="{e(capa(c))}" alt="Capa da apostila {e(c['titulo'])}" loading="lazy"></div>
+<div class="tx"><small>{e(c['uf'])}</small><h3>{e(c['titulo'])}</h3><p class="mt">{e(c.get('orgao',''))} · {e(c.get('banca',''))}</p>
+<div class="fx">{''.join(fx)}</div><p class="cd" data-prova="{e(c.get('prova',''))}"></p>
+<div class="ft"><div><span>a partir de</span><b>R$ {e(c['a_partir_de'])}</b></div><i>Ver →</i></div></div></a>"""
 
-dest = abertos[0] if abertos else None
-cards = "\n".join(card(c) for c in abertos) or '<p class="sd">Novos concursos em breve.</p>'
-yt = site.get("youtube")
-yt_card = f'<a class="fr" href="{e(yt)}" target="_blank" rel="noopener"><b>▶</b><h3>Videoaulas no YouTube</h3><p>Aulas completas por disciplina, em sequência, de graça.</p></a>' if yt else ""
+def home():
+    cards = "\n".join(card(c) for c in abertos)
+    por_id = {c["id"]: c for c in abertos}
+    stk = [por_id[i] for i in ("portugues", "bnb", "ibge-recenseador") if i in por_id]  # o último fica no meio, por cima
+    pilha = "".join(f'<a href="{e(c["url"])}"><img src="{e(capa(c))}" alt="Capa {e(c["titulo"])}"></a>' for c in stk)
+    total_q = sum(c.get("questoes", 0) for c in abertos)
+    paginas = []
+    for p in PRODUTOS.values():
+        paginas += [f"/img/{p['img']}/pagina-{n}.webp" for n in p["paginas"]]
+    mq = "".join(f'<img src="{x}" alt="Página de apostila Papiro" loading="lazy">' for x in paginas) * 2
+    bnb = PRODUTOS["bnb"]
+    objetivos = [
+        ("banco", "#F6C24C", "Carreira bancária", "Banco do Nordeste e outros bancos, com Conhecimentos Bancários completo.", "banco"),
+        ("mapa", "#2FD39A", "IBGE e Censo", "Recenseador do 12º Censo Agro, com prova marcada para 31/01.", "ibge"),
+        ("escola", "#7DA8FF", "Prefeituras e Educação", "Professores e equipe multiprofissional de prefeituras.", "prefeitura"),
+        ("livro", "#EF6A4C", "Disciplinas para todos", "Português do zero ao avançado, para qualquer concurso.", "portugues"),
+    ]
+    obj = "".join(f'<a class="ob" href="#vitrine" data-q="{q}" style="--c:{c}"><div class="ic">{ic(i)}</div><h3>{t}</h3><p>{d}</p><em>Ver apostilas →</em></a>' for i, c, t, d, q in objetivos)
+    dif = [("alvo", "Na ordem do edital", "Cada apostila segue o conteúdo programático item por item. Nada fica de fora, nada sobra."),
+           ("lista", "Questões comentadas", f"Mais de {total_q // 100 * 100} questões no estilo da banca, com o porquê de cada resposta."),
+           ("camadas", "Simulados no formato real", "Mesmo número de questões, mesmos pesos e as regras de eliminação explicadas."),
+           ("lampada", "Teoria do zero", "Linguagem simples, exemplos resolvidos e quadros com as pegadinhas que mais derrubam."),
+           ("raio", "Acesso na hora", "Pagou, recebeu. A página de acesso abre com o seu PDF logo após a aprovação."),
+           ("impressora", "Pronta para imprimir", "Diagramação profissional em A4, para estudar no papel ou na tela.")]
+    difh = "".join(f"<div>{ic(i)}<h3>{t}</h3><p>{d}</p></div>" for i, t, d in dif)
+    faq = [("Como recebo a apostila?", "Logo após a aprovação do pagamento você é levado a uma página de acesso com o link do PDF. Salve a página nos favoritos para baixar de novo quando quiser."),
+           ("Quais as formas de pagamento?", "Pix, cartão de crédito ou boleto, pela Kiwify, uma das maiores plataformas de produtos digitais do Brasil."),
+           ("E se eu não gostar?", "Você tem 7 dias de garantia. Peça o reembolso pela própria Kiwify e recebe 100% do valor."),
+           ("O material tem vínculo com a banca ou o órgão?", "Não. É material de estudo independente, montado a partir do edital publicado."),
+           ("Meu concurso não está aqui. E agora?", "Mande o nome dele na DM do Instagram. Os concursos mais pedidos ganham apostila primeiro.")]
+    faqh = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in faq)
+    return head("Papiro Concursos — apostilas em PDF feitas em cima do edital",
+                "Apostilas para concursos em PDF: IBGE Recenseador, Banco do Nordeste, Português para Concursos e mais. Teoria do zero, questões comentadas e simulados. Acesso imediato e 7 dias de garantia.") + f"""<body>
+{header()}
+<section class="hero"><div class="w"><div>
+<span class="k">Apostilas em PDF · acesso imediato</span>
+<h1>Estude pelo material que <span class="hl">segue o edital</span>, item por item</h1>
+<p class="lead">Teoria explicada do zero, questões comentadas no estilo da banca e simulados no formato oficial. Escolha o seu concurso e comece hoje.</p>
+<form class="bs" action="/" onsubmit="return papiroBusca(this.q.value)"><input name="q" id="q" type="search" placeholder="Qual é o seu concurso? Ex.: IBGE, banco, professor" autocomplete="off"><button class="b b-y" type="submit">Buscar apostila</button></form>
+<div class="qk">Mais buscados: <a href="#vitrine" data-q="ibge">IBGE Recenseador</a><a href="#vitrine" data-q="banco">Banco do Nordeste</a><a href="#vitrine" data-q="portugues">Português</a><a href="#vitrine" data-q="professor">Professor</a></div>
+<div class="ck"><div>{ic('raio')}PDF liberado na hora</div><div>{ic('escudo')}7 dias de garantia</div><div>{ic('cadeado')}Pix, cartão ou boleto</div></div>
+</div><div class="stk">{pilha}<div class="fl a"><b>{total_q}+</b>questões comentadas</div><div class="fl c"><b>3 simulados</b>no formato do IBGE</div></div></div></section>
 
-hero_dest = ""
-if dest:
-    hero_dest = f"""<a class="hd" href="{e(dest['url'])}"><span class="tag">{e(dest.get("tag","Inscrições abertas"))}</span>{'<img src="'+e(dest['imagem'])+'" alt="">' if dest.get('imagem') else ''}
-<div class="eb">{e(dest['uf'])} · {e(dest.get('banca',''))}</div><h3>{e(dest['titulo'])}</h3>
-<p class="cd big" data-prova="{e(dest.get('prova',''))}"></p><span class="btn buy">Ver apostilas <em>→</em></span></a>"""
+<div class="bk"><div class="w"><p>Questões no estilo de</p><span>Cesgranrio</span><span>FGV</span><span>Cebraspe</span><span>Vunesp</span><span>Instituto Seleção</span></div></div>
 
-PIXEL = """<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1415542057289419');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1415542057289419&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->"""
+<section class="sec" id="objetivos"><div class="w"><span class="k">Por objetivo</span><h2 class="h2">Qual é a sua meta?</h2><p class="lead">Escolha o caminho e veja as apostilas feitas para ele.</p>
+<div class="obj">{obj}</div></div></section>
 
-pagina = f"""<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Papiro Concursos — Apostilas focadas no edital para concursos abertos</title>
-<meta name="description" content="Apostilas em PDF montadas a partir do edital de cada concurso: Base Comum + a específica do seu cargo, com questões comentadas e discursiva. Acesso imediato.">
-<meta property="og:title" content="Papiro Concursos — Apostilas focadas no edital">
-<meta property="og:description" content="Apostilas em PDF montadas a partir do edital: teoria explicada, questões comentadas e simulados.">
-<meta property="og:image" content="https://papiroconcursos.com.br/img/extremoz/base_comum.jpg">
-<link rel="icon" type="image/svg+xml" href="/logo.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/premium.css">
-{PIXEL}
-<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script><script defer src="/_vercel/insights/script.js"></script>
-</head><body>
-<div class="topbar"><b>Novo:</b> apostila pré-edital do Banco do Nordeste · <a href="/bnb/">conferir</a></div>
-<header><div class="wrap"><a class="lg" href="/"><i>P</i>PAPIRO CONCURSOS</a>
-<nav><a href="#concursos">Concursos</a><a href="#gratis">Grátis</a><a href="#duvidas">Dúvidas</a></nav></div></header>
+<section class="sec t0" id="vitrine"><div class="w"><div class="vt"><div><span class="k">Vitrine</span><h2 class="h2">Apostilas disponíveis</h2></div>
+<div class="tabs" role="tablist"><button class="on" data-f="">Todas</button><button data-f="prova">Prova marcada</button><button data-f="pre">Pré-edital</button><button data-f="disc">Disciplinas</button></div></div>
+<div class="pg" id="grid">{cards}</div>
+<p class="emp" id="empty">Não achamos esse concurso. <a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener" class="hl">Peça a sua apostila no Instagram →</a></p></div></section>
 
-<div class="hero"><div class="wrap hg"><div>
-<div class="eb">Apostilas em PDF · acesso imediato</div>
-<h1>A apostila do <em>seu</em> concurso, montada a partir do edital</h1>
-<p>Escolha o seu concurso e estude pelo material feito <b>em cima do edital</b>: teoria explicada do zero, questões comentadas no estilo da banca e simulados.</p>
-<div class="facts"><div><b>PDF</b>na hora</div><div><b>Pix</b>ou cartão</div><div><b>7 dias</b>de garantia</div></div>
-<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn buy" href="#concursos">Ver concursos abertos <em>→</em></a><a class="btn ghost" href="#gratis">Estudar de graça</a></div>
-</div>{hero_dest}</div></div>
+<section class="sec t0"><div class="w"><div class="bn"><div><span class="k">Pré-edital · Cesgranrio</span><h2>Banco do Nordeste: comece antes do edital</h2>
+<p>Todo o conteúdo do último edital do BNB, com Conhecimentos Bancários completo (peso 2 na prova), Matemática Financeira e Português.</p>
+<ul><li>259 questões comentadas</li><li>Simulado de 60 questões</li><li>FNE, Pronaf e Crediamigo</li><li>LGPD, compliance e ASG</li></ul>
+<div class="pr"><div><small>pagamento único</small><b>R$ {e(bnb['preco'])}</b></div><a class="b b-lg" style="background:#0A1729;color:#F1E6CC" href="/bnb/">Ver a apostila →</a></div></div>
+<div class="art"><img class="cv" src="/img/bnb/capa.webp" alt="Capa da apostila Banco do Nordeste" loading="lazy"><img class="e3" src="/img/bnb/elemento3d.webp" alt="" loading="lazy"></div></div></div></section>
 
-<div class="trust"><div class="wrap">
-<div><b>600+</b><span>questões comentadas</span></div>
-<div><b>100%</b><span>na ordem do edital</span></div>
-<div><b>7 dias</b><span>de garantia total</span></div>
-<div><b>Na hora</b><span>PDF liberado após o Pix</span></div>
-</div></div>
+<section class="sec"><div class="w"><span class="k">Por dentro</span><h2 class="h2">Diagramação de editora, conteúdo de professor</h2><p class="lead">Páginas reais das nossas apostilas: tabelas para revisar rápido, quadros de atenção, exemplos resolvidos e questões com gabarito comentado.</p></div>
+<div class="mq"><div class="tr">{mq}</div></div></section>
 
-<section id="concursos"><div class="wrap"><div class="eb">Provas chegando</div><h2 class="st">Concursos com apostila</h2>
-<div class="chips"><a href="#" data-q="">Todos</a><a href="#" data-q="ibge">IBGE</a><a href="#" data-q="banco">Bancários</a><a href="#" data-q="portugues">Português</a><a href="#" data-q="professor">Professor</a><a href="#" data-q="rn">Rio Grande do Norte</a></div>
-<div class="filters"><input id="q" type="search" placeholder="Buscar por cidade ou cargo… ex: professor, Extremoz"></div>
-<div class="grid" id="grid">
-{cards}
-</div><p class="empty" id="empty">Nenhum concurso encontrado. <a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Peça o seu no Instagram →</a></p>
-</div></section>
+<section class="sec t0"><div class="w"><span class="k">Por que a Papiro</span><h2 class="h2">Feita para o seu edital, não para qualquer prova</h2><div class="df">{difh}</div></div></section>
 
-<section><div class="wrap"><div class="eb">Como funciona</div><h2 class="st">Três passos até a prova</h2>
-<div class="how"><div><b>1</b><h3>Escolha o concurso</h3><p>Cada concurso tem a sua página, com vagas, datas e todas as apostilas por cargo.</p></div>
-<div><b>2</b><h3>Monte sua apostila</h3><p>Leve a apostila do seu concurso. Quando há vários cargos, você paga só pelo seu.</p></div>
-<div><b>3</b><h3>Estude na hora</h3><p>Pagamento aprovado, a página de acesso abre com os seus PDFs. Pix ou cartão, pela Kiwify.</p></div></div></div></section>
+<section class="sec t0" id="como"><div class="w"><span class="k">Como funciona</span><h2 class="h2">Do clique ao estudo em minutos</h2>
+<div class="ps"><div><b>01</b><h3>Escolha o concurso</h3><p>Cada apostila tem a sua página com o conteúdo completo, a estrutura da prova e páginas de amostra.</p></div>
+<div><b>02</b><h3>Pague como preferir</h3><p>Pix, cartão ou boleto, no checkout seguro da Kiwify.</p></div>
+<div><b>03</b><h3>Baixe e estude</h3><p>Pagamento aprovado, a página de acesso abre com o seu PDF, pronto para ler ou imprimir.</p></div></div></div></section>
 
-<section style="padding-top:0"><div class="wrap"><div class="why">
-<div><div class="eb">Por que a Papiro</div><h2 class="st">Feita para o edital, não para qualquer prova</h2></div>
-<ul><li><b>Na ordem do edital.</b> Os conteúdos seguem o anexo de cada cargo, sem enrolação.</li>
-<li><b>Questões comentadas.</b> Cada apostila traz questões no estilo da banca, com explicação.</li>
-<li><b>Discursiva.</b> Temas prováveis e guia de como montar a resposta.</li>
-<li><b>Simulados.</b> Provas completas no formato oficial, com gabarito comentado.</li></ul></div></div></section>
+<section class="sec t0" id="garantia"><div class="w"><div class="gt"><div class="sl"><div><b>7</b>DIAS</div></div>
+<div><h3>Garantia incondicional de 7 dias</h3><p>Baixou, estudou e não gostou? Peça o reembolso pela Kiwify em até 7 dias e receba 100% do valor, sem perguntas.</p></div>
+<div class="py"><span>PIX</span><span>CARTÃO</span><span>BOLETO</span></div></div></div></section>
 
-<section style="padding-top:0"><div class="wrap"><div class="guar"><div class="seal"><div><b>7</b>DIAS</div></div>
-<div><h3>Garantia incondicional de 7 dias</h3><p>Baixou, estudou e não gostou? Peça o reembolso pela Kiwify em até 7 dias e recebe 100% do valor, sem perguntas.</p></div>
-<div class="pay"><span>PIX</span><span>CARTÃO</span><span>BOLETO</span></div></div></div></section>
+<section class="sec" id="duvidas"><div class="w fq"><div><span class="k">Dúvidas</span><h2 class="h2">Perguntas frequentes</h2><p class="lead">Não achou a resposta? <a class="hl" href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Fale com a gente no Instagram.</a></p></div><div>{faqh}</div></div></section>
+{footer()}
+<script src="/assets/v2.js" defer></script>
+</body></html>"""
 
-<section id="gratis" style="padding-top:0"><div class="wrap"><div class="eb">De graça</div><h2 class="st">Comece a estudar agora</h2>
-<div class="free">{yt_card}
-<a class="fr" href="{e(site['instagram'])}" target="_blank" rel="noopener"><b>✦</b><h3>Dicas no Instagram</h3><p>Miniaulas em carrossel, novidades dos editais e avisos de novas apostilas.</p></a>
-<a class="fr" href="{e(site['instagram_dm'])}" target="_blank" rel="noopener"><b>?</b><h3>Seu concurso não está aqui?</h3><p>Manda o nome dele na DM. Os mais pedidos ganham apostila primeiro.</p></a></div></div></section>
+def produto(p):
+    c = next(x for x in dados["concursos"] if x["id"] == p["catalogo"])
+    ck = p["checkout"]
+    chips = "".join(f'<span class="{k}">{e(t)}</span>' for k, t in p["chips"])
+    kp = "".join(f"<div><b>{e(v)}</b><span>{e(l)}</span></div>" for v, l in p["kpis"])
+    rec = "".join(f"<li>{e(x)}</li>" for x in p["recebe"])
+    linhas = "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in p["tabela"]["linhas"])
+    ths = "".join(f"<th>{e(x)}</th>" for x in p["tabela"]["cab"])
+    cores = ["#F6C24C", "#2FD39A", "#7DA8FF", "#EF6A4C", "#C58BFF", "#4FD1E0", "#F59BC0", "#B8E065", "#FFB36B"]
+    mods = [m for m in SUM[p["sumario"]] if m["i"] and m["t"] not in p.get("ocultar", [])]
+    acc = ""
+    for n, m in enumerate(mods):
+        itens = "".join(f"<li>{e(re.sub(r'^PARTE \d+ · ', '', x))}</li>" for x in m["i"])
+        t = re.sub(r"^PARTE \d+ · ", "", m["t"])
+        acc += f'<details{" open" if n == 0 else ""} style="--c:{cores[n % len(cores)]}"><summary><i>{n+1:02d}</i><b>{e(t)}</b><span>{len(m["i"])} tópicos</span></summary><ol>{itens}</ol></details>'
+    pv = "".join(f'<img src="/img/{p["img"]}/pagina-{n}.webp" alt="Página {n} da apostila" loading="lazy">' for n in p["paginas"])
+    bo = "".join(f"<div>{ic(i)}<b>{e(t)}</b><span>{e(d)}</span></div>" for i, t, d in p["bonus"])
+    faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in p["faq"])
+    rel = "".join(card(x) for x in abertos if x["id"] != c["id"])[:100000]
+    prova = c.get("prova", "")
+    caixa = lambda cls: f"""<div class="bx {cls}"><div class="cv"><img src="/img/{p['img']}/capa.webp" alt="Capa da apostila {e(p['titulo'])}"></div>
+<div class="pr"><b>R$ {e(p['preco'])}</b><span>pagamento único</span></div><p class="nt">PDF com acesso imediato · Pix, cartão ou boleto</p>
+<a class="b b-y b-lg b-full" href="{ck}">Quero a apostila →</a><ul>{rec}</ul>
+<div class="sf">{ic('escudo')}<span><b style="color:var(--tx)">Garantia de 7 dias.</b> Não gostou, recebe o valor de volta. Compra segura pela Kiwify.</span></div></div>"""
+    return head(p["seo_titulo"], p["seo_desc"]) + f"""<body>
+{header()}
+<div class="w pl"><main>
+<div class="crumb"><a href="/">Início</a><span>/</span><a href="/#vitrine">Apostilas</a><span>/</span>{e(p['titulo'])}</div>
+<div style="padding:22px 0 40px"><div class="chp">{chips}</div>
+<h1 style="font-size:clamp(40px,5.4vw,68px);margin:18px 0 18px">{p['h1']}</h1><p class="lead" style="font-size:18px">{p['lead']}</p>
+<div class="kp">{kp}</div><p class="cdn" data-prova="{e(prova)}"></p></div>
+{caixa('bx-m')}
+<nav class="tn" id="tn"><a href="#prova" class="on">A prova</a><a href="#conteudo">Conteúdo completo</a><a href="#dentro">Por dentro</a><a href="#bonus">O que vem junto</a><a href="#faq">Dúvidas</a></nav>
+<section class="sec" id="prova" style="padding-top:56px"><span class="k">{e(p['prova_k'])}</span><h2 class="h2">{e(p['prova_t'])}</h2><p class="lead">{p['prova_d']}</p>
+<table class="tbl"><thead><tr>{ths}</tr></thead><tbody>{linhas}</tbody></table><p class="nb">{p['tabela']['nota']}</p></section>
+<section class="sec t0" id="conteudo"><span class="k">Conteúdo completo</span><h2 class="h2">Tudo o que está na apostila</h2><p class="lead">O sumário real, módulo por módulo. Abra cada um para ver os tópicos.</p><div class="ac">{acc}</div></section>
+<section class="sec t0" id="dentro"><span class="k">Por dentro</span><h2 class="h2">Veja as páginas antes de comprar</h2><p class="lead">Quadros de atenção, tabelas, exemplos resolvidos e questões com gabarito comentado.</p><div class="pv2">{pv}</div></section>
+<section class="sec t0" id="bonus"><span class="k">O que vem junto</span><h2 class="h2">Muito além da teoria</h2><div class="bo">{bo}</div></section>
+<section class="sec t0 fq" id="faq" style="grid-template-columns:1fr;gap:10px"><div><span class="k">Dúvidas</span><h2 class="h2">Perguntas frequentes</h2></div><div>{faq}</div></section>
+</main><aside style="padding-top:62px;align-self:stretch">{caixa('')}</aside></div>
+<section class="sec"><div class="w"><span class="k">Continue estudando</span><h2 class="h2">Outras apostilas</h2><div class="pg rel">{rel}</div></div></section>
+{footer()}
+<div class="mbar"><div><span>{e(p['titulo'])}</span><b>R$ {e(p['preco'])}</b></div><a class="b b-y" href="{ck}">Comprar</a></div>
+<script src="/assets/v2.js" defer></script>
+</body></html>"""
 
-<section class="faq" id="duvidas" style="padding-top:0"><div class="wrap"><div class="eb">Dúvidas</div><h2 class="st">Perguntas frequentes</h2>
-<details><summary>Como recebo a apostila?</summary><p>Logo após a aprovação do pagamento você é levado a uma página de acesso com os links dos PDFs. Salve a página ou baixe os arquivos.</p></details>
-<details><summary>Qual a diferença entre Base Comum e Específica?</summary><p>A Base Comum cobre as matérias que caem para todos os cargos do concurso. A Específica cobre só a parte do seu cargo. Juntas, cobrem a prova inteira.</p></details>
-<details><summary>O material tem vínculo com a banca ou o órgão?</summary><p>Não. É material de estudo independente, montado a partir do edital publicado.</p></details>
-<details><summary>Posso pagar com Pix? Tem garantia?</summary><p>Sim, Pix ou cartão, pela Kiwify, com garantia de 7 dias.</p></details>
-</div></section>
-
-<footer><div class="wrap"><div class="fcols">
-<div><a class="lg" href="/" style="margin:0"><i>P</i>PAPIRO CONCURSOS</a><p>Apostilas em PDF feitas em cima do edital, com teoria do zero, questões comentadas e simulados.</p></div>
-<div><h4>Apostilas</h4>{''.join('<a href="'+e(c['url'])+'">'+e(c['titulo'])+'</a>' for c in abertos)}</div>
-<div><h4>Papiro</h4>{('<a href="'+e(yt)+'" target="_blank" rel="noopener">YouTube</a>') if yt else ''}<a href="{e(site['instagram'])}" target="_blank" rel="noopener">Instagram @papiroconcursosofc</a><a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Pedir um concurso</a><a href="#duvidas">Dúvidas</a></div>
-</div><div class="fleg">© {date.today().year} Papiro Concursos · Material de estudo independente, sem vínculo com bancas ou órgãos públicos. Pagamentos processados pela Kiwify.</div></div></footer>
-{'<div class="mbar"><div><span>'+e(dest['titulo'])+'</span><b>a partir de R$ '+e(dest['a_partir_de'])+'</b></div><a class="btn" href="'+e(dest['url'])+'">Ver apostilas</a></div>' if dest and dest.get('a_partir_de') else ''}
-<script src="/assets/site.js" defer></script>
-</body></html>
-"""
-(RAIZ / "index.html").write_text(pagina, encoding="utf-8")
-print(f"index.html gerado com {len(abertos)} concurso(s) aberto(s).")
+(RAIZ / "index.html").write_text(home(), encoding="utf-8")
+for slug, p in PRODUTOS.items():
+    (RAIZ / p["pasta"]).mkdir(exist_ok=True)
+    (RAIZ / p["pasta"] / "index.html").write_text(produto(p), encoding="utf-8")
+# casca nova (topo e rodapé) nas páginas antigas
+for f in ["extremoz/index.html"]:
+    s = (RAIZ / f).read_text(encoding="utf-8")
+    s = re.sub(r'(<div class="tb">.*?</header>|<header>.*?</header>)', lambda m: "<!--HDR-->", s, count=1, flags=re.S)
+    s = s.replace("<!--HDR-->", header())
+    s = re.sub(r'<footer.*?</footer>', lambda m: footer(), s, count=1, flags=re.S)
+    if "/assets/shell.css" not in s:
+        s = s.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/shell.css"></head>', 1)
+    (RAIZ / f).write_text(s, encoding="utf-8")
+print(f"home + {len(PRODUTOS)} páginas de produto geradas ({len(abertos)} no catálogo).")

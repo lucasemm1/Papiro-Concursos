@@ -22,7 +22,14 @@
       "a_partir_de": "29,90",
       "url": "/ibge/",
       "imagem": "/img/ibge/elemento3d.webp",
-      "busca": "ibge recenseador censo agro agropecuário cesgranrio nacional brasil temporário"
+      "busca": "ibge recenseador censo agro agropecuário cesgranrio nacional brasil temporário",
+      "capa": "/img/ibge/capa.webp",
+      "questoes": 269,
+      "cats": [
+        "prova"
+      ],
+      "tag_cor": "",
+      "ordem": 1
     },
     {
       "id": "portugues",
@@ -40,7 +47,15 @@
       "a_partir_de": "39,90",
       "url": "/portugues/",
       "imagem": "/img/portugues/elemento3d.webp",
-      "busca": "português portugues gramática interpretação crase concordância regência todos os concursos nacional"
+      "busca": "português portugues gramática interpretação crase concordância regência todos os concursos nacional",
+      "capa": "/img/portugues/capa.webp",
+      "questoes": 78,
+      "cats": [
+        "disc"
+      ],
+      "tag": "Para todo concurso",
+      "tag_cor": "r",
+      "ordem": 3
     },
     {
       "id": "bnb",
@@ -59,7 +74,14 @@
       "a_partir_de": "34,90",
       "url": "/bnb/",
       "imagem": "/img/bnb/elemento3d.webp",
-      "busca": "banco do nordeste bnb analista bancário conhecimentos bancários cesgranrio fne pronaf crediamigo nordeste"
+      "busca": "banco do nordeste bnb bancario bancarios banco analista conhecimentos bancarios cesgranrio fne pronaf crediamigo nordeste",
+      "capa": "/img/bnb/capa.webp",
+      "questoes": 259,
+      "cats": [
+        "pre"
+      ],
+      "tag_cor": "y",
+      "ordem": 2
     },
     {
       "id": "extremoz",
@@ -67,7 +89,7 @@
       "destaque": true,
       "titulo": "Educação de Extremoz",
       "uf": "RN",
-      "orgao": "Secretaria Municipal de Educação",
+      "orgao": "Secretaria de Educação",
       "edital": "Edital 001/2026",
       "banca": "Instituto Seleção",
       "vagas": 552,
@@ -77,7 +99,14 @@
       "a_partir_de": "24,90",
       "url": "/extremoz/",
       "imagem": "/img/extremoz/brasao.webp",
-      "busca": "extremoz rn natal educação professor pedagogo aee libras psicólogo assistente social anos iniciais educação infantil português matemática história geografia ciências inglês artes educação física ensino religioso informática"
+      "busca": "extremoz rn natal educação professor pedagogo aee libras psicólogo assistente social anos iniciais educação infantil português matemática história geografia ciências inglês artes educação física ensino religioso informática prefeitura professor rn rio grande do norte",
+      "capa": "/img/extremoz/base_comum.jpg",
+      "cats": [
+        "prova"
+      ],
+      "tag": "16 cargos",
+      "tag_cor": "",
+      "ordem": 4
     },
     {
       "id": "policia-penal-rn",

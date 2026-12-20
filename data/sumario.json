@@ -1,0 +1,242 @@
+{
+ "ibge": [
+  {
+   "t": "Conhecimentos Técnicos",
+   "i": [
+    "O IBGE",
+    "O Censo Agropecuário, Florestal e Aquícola",
+    "O 12º Censo Agropecuário, Florestal e Aquícola",
+    "Estrutura Organizacional Censitária",
+    "Instrumentos de trabalho",
+    "Navegação em campo",
+    "Divisão político-administrativa do Brasil",
+    "Estruturas territoriais",
+    "Povos e Comunidades Tradicionais (PCTs)",
+    "Endereço",
+    "Coordenadas geográficas",
+    "Estabelecimento agropecuário",
+    "Produtores sem área",
+    "Situações especiais"
+   ]
+  },
+  {
+   "t": "Língua Portuguesa",
+   "i": [
+    "Compreensão de texto",
+    "Significação das palavras",
+    "Pontuação e organização de frases e parágrafos",
+    "Ortografia oficial e acentuação gráfica",
+    "Classes de palavras",
+    "Concordância nominal e verbal",
+    "Regência nominal e verbal",
+    "Verbos: emprego e vozes",
+    "Emprego dos pronomes"
+   ]
+  },
+  {
+   "t": "Matemática",
+   "i": [
+    "Números naturais: operações, múltiplos e divisores",
+    "Números inteiros e racionais",
+    "Razão, proporção, divisão proporcional, regra de três e porcentagem",
+    "Equações do 1º grau",
+    "Medidas e conversões",
+    "Áreas, perímetros e volumes",
+    "Tabelas, gráficos e quadros informativos",
+    "Mapas, croquis, esquemas e representações gráficas"
+   ]
+  },
+  {
+   "t": "Simulados finais",
+   "i": []
+  },
+  {
+   "t": "Cronograma e resumão de véspera",
+   "i": [
+    "Cronograma de estudos até a prova",
+    "Resumão de véspera"
+   ]
+  }
+ ],
+ "portugues": [
+  {
+   "t": "Como usar esta apostila",
+   "i": [
+    "O perfil das principais bancas",
+    "Como estudar cada capítulo"
+   ]
+  },
+  {
+   "t": "PARTE 1 · Leitura e texto",
+   "i": [
+    "Compreensão e interpretação de texto",
+    "Tipologia e gêneros textuais",
+    "Coesão e coerência"
+   ]
+  },
+  {
+   "t": "PARTE 2 · Classes de palavras",
+   "i": [
+    "Substantivo, adjetivo, artigo e numeral",
+    "Pronomes",
+    "Verbos",
+    "Advérbio, preposição, conjunção e interjeição"
+   ]
+  },
+  {
+   "t": "PARTE 3 · Norma-padrão: o que mais cai",
+   "i": [
+    "Ortografia e acentuação",
+    "Crase",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Colocação pronominal",
+    "Vozes verbais e sintaxe essencial",
+    "Semântica"
+   ]
+  },
+  {
+   "t": "Simulado final",
+   "i": []
+  }
+ ],
+ "bnb": [
+  {
+   "t": "Como é a prova do BNB",
+   "i": [
+    "O que se sabe do próximo concurso",
+    "A estrutura da prova (edital de 2024)",
+    "Como esta apostila está organizada",
+    "Quanto tempo dedicar a cada parte"
+   ]
+  },
+  {
+   "t": "Sistema Financeiro Nacional",
+   "i": [
+    "O que é o Sistema Financeiro Nacional",
+    "Conselho Monetário Nacional (CMN)",
+    "Banco Central do Brasil (BCB)",
+    "Comissão de Valores Mobiliários (CVM)",
+    "Susep e Previc",
+    "Os operadores: tipos de instituições",
+    "Instituições financeiras oficiais federais"
+   ]
+  },
+  {
+   "t": "Operações de Crédito Bancário",
+   "i": [
+    "Cadastro de pessoas físicas",
+    "Cadastro de pessoas jurídicas",
+    "Fundamentos do crédito",
+    "Riscos da atividade bancária",
+    "Variáveis relacionadas ao risco de crédito",
+    "Tipos de operações de crédito bancário",
+    "Operações de crédito geral",
+    "Operações de crédito especializado",
+    "Recursos utilizados na contratação de financiamentos",
+    "Microfinanças"
+   ]
+  },
+  {
+   "t": "Serviços bancários e financeiros",
+   "i": [
+    "Conta corrente",
+    "Depósitos à vista",
+    "Depósitos a prazo: CDB e RDB",
+    "Fundos de investimento",
+    "Caderneta de poupança",
+    "Títulos de capitalização",
+    "Planos de aposentadoria e previdência privada",
+    "Seguros",
+    "Convênios de arrecadação e pagamentos",
+    "Serviço de compensação de cheques e outros papéis",
+    "Cobrança",
+    "Sistema de Pagamentos Brasileiro (SPB)"
+   ]
+  },
+  {
+   "t": "Aspectos jurídicos das operações de crédito",
+   "i": [
+    "Sujeito e objeto do direito",
+    "Fato e ato jurídico",
+    "Contratos",
+    "Instrumentos de formalização das operações de crédito",
+    "Garantias",
+    "Títulos de crédito"
+   ]
+  },
+  {
+   "t": "O Banco do Nordeste, ética, PRSAC e ASG",
+   "i": [
+    "O Banco do Nordeste do Brasil S.A.",
+    "Ética aplicada",
+    "Código de Conduta Ética e Integridade do Banco do Nordeste",
+    "Política de Responsabilidade Social, Ambiental e Climática (PRSAC)",
+    "Estratégia ASG (Ambiental, Social e Governança)"
+   ]
+  },
+  {
+   "t": "Atualidades do mercado financeiro",
+   "i": [
+    "Os bancos na era digital: atualidade, tendências e desafios",
+    "Internet banking e mobile banking",
+    "Open banking (Open Finance)",
+    "Novos modelos de negócios",
+    "Fintechs, startups e big techs",
+    "Sistema de bancos sombra (shadow banking)",
+    "Funções da moeda",
+    "O dinheiro na era digital: blockchain, bitcoin e criptomoedas",
+    "Marketplace",
+    "Correspondentes bancários",
+    "Arranjos de pagamentos",
+    "Sistema de pagamentos instantâneos (Pix)",
+    "Segmentação e interações digitais",
+    "Transformação digital no sistema financeiro",
+    "Lei Geral de Proteção de Dados (LGPD) – Lei nº 13.709/2018",
+    "Legislação anticorrupção: Lei nº 12.846/2013 e Decreto nº 11.129/2022",
+    "Segurança cibernética: Resolução CMN nº 4.893/2021"
+   ]
+  },
+  {
+   "t": "Matemática e Matemática Financeira",
+   "i": [
+    "Números reais e operações",
+    "Proporcionalidade",
+    "Funções, equações e inequações",
+    "Sistemas lineares",
+    "Análise combinatória e probabilidade",
+    "Matemática financeira"
+   ]
+  },
+  {
+   "t": "Língua Portuguesa",
+   "i": [
+    "Compreensão e interpretação de texto",
+    "Tipologia e gêneros textuais",
+    "Coesão e coerência",
+    "Substantivo, adjetivo, artigo e numeral",
+    "Pronomes",
+    "Verbos",
+    "Advérbio, preposição, conjunção e interjeição",
+    "Ortografia e acentuação",
+    "Crase",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Colocação pronominal",
+    "Vozes verbais e sintaxe essencial",
+    "Semântica",
+    "Como a banca cobra reescrita",
+    "Checklist da reescrita",
+    "Significação das palavras e substituição",
+    "Reorganização de orações e períodos",
+    "Níveis de formalidade e gêneros"
+   ]
+  },
+  {
+   "t": "Simulado completo · BNB",
+   "i": []
+  }
+ ]
+}

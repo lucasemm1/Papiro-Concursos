@@ -1,0 +1,48 @@
+:root{--bg:#06101D;--bg2:#0A1729;--s1:#0E1F36;--s2:#13294A;--tx:#F5F0E6;--cr:#F1E6CC;--mu:#93A5BF;--gr:#2FD39A;--gr2:#1FA97A;--su:#F6C24C;--su2:#E0A22A;--rd:#EF6A4C;--ln:rgba(245,240,230,.09);--ln2:rgba(245,240,230,.16);--r:18px;--sh:0 30px 80px -30px rgba(0,0,0,.75)}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:15px;border-radius:14px;padding:15px 24px;transition:transform .15s,filter .15s,background .15s,border-color .15s;white-space:nowrap}
+.b-y{background:linear-gradient(180deg,#FFD46A,var(--su));color:#0A1525;box-shadow:0 14px 34px -12px rgba(246,194,76,.6),inset 0 -2px 0 rgba(0,0,0,.14)}
+.b-y:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.b-o{border:1.5px solid var(--ln2);color:var(--tx)}
+.b-o:hover{border-color:var(--su);color:var(--su)}
+.b-w{background:var(--tx);color:#0A1525}
+.b-w:hover{background:#fff}
+.b-lg{padding:18px 30px;font-size:16px}
+.b-full{width:100%}
+.tb{background:linear-gradient(90deg,#0D3A31,#112F52 60%,#0D3A31);font-size:13px;font-weight:600;color:var(--cr);text-align:center;padding:9px 14px}
+.tb b{color:var(--su)}
+.tb a{text-decoration:underline;text-underline-offset:3px;margin-left:6px}
+.hd{position:sticky;top:0;z-index:50;background:rgba(6,16,29,.82);backdrop-filter:saturate(1.5) blur(16px);border-bottom:1px solid var(--ln)}
+.hd .w{display:flex;align-items:center;gap:26px;height:74px}
+.lg{display:flex;align-items:center;gap:11px;flex:none}
+.lg i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(150deg,#FFD46A,var(--su2));color:#0A1525;font:800 22px Fraunces;font-style:normal;box-shadow:0 6px 18px -6px rgba(246,194,76,.6)}
+.lg span{font-weight:800;font-size:14px;letter-spacing:.2em;line-height:1.05}
+.lg span small{display:block;font-size:10px;letter-spacing:.26em;color:var(--mu);font-weight:700;margin-top:3px}
+.hs{flex:1;max-width:420px;position:relative}
+.hs input{width:100%;background:var(--s1);border:1px solid var(--ln2);border-radius:12px;padding:12px 14px 12px 42px;color:var(--tx);font:500 14px inherit;font-family:inherit;outline:0}
+.hs input::placeholder{color:var(--mu)}
+.hs input:focus{border-color:var(--gr);box-shadow:0 0 0 4px rgba(47,211,154,.14)}
+.hs svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:17px;color:var(--mu)}
+.nv{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nv>a,.nv>div>button{font-size:14px;font-weight:700;color:var(--mu);padding:10px 12px;border-radius:10px;background:none;border:0}
+.nv>a:hover,.nv>div:hover>button{color:var(--tx);background:rgba(255,255,255,.04)}
+.dd{position:relative}
+.dd>button:after{content:" ▾";font-size:11px}
+.ddm{position:absolute;top:100%;left:-10px;width:380px;padding:10px;background:var(--s1);border:1px solid var(--ln2);border-radius:16px;box-shadow:var(--sh);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+.dd:hover .ddm,.dd:focus-within .ddm{opacity:1;visibility:visible;transform:none}
+.ddm a{display:flex;gap:12px;align-items:center;padding:10px;border-radius:12px}
+.ddm a:hover{background:rgba(255,255,255,.05)}
+.ddm img{width:38px;height:52px;object-fit:cover;border-radius:5px;flex:none;background:var(--s2)}
+.ddm b{display:block;font-size:14px}
+.ddm small{color:var(--mu);font-size:12.5px}
+.hd .b{padding:11px 18px;font-size:14px}
+.mb{display:none}
+.fo{background:#040B15;border-top:1px solid var(--ln);margin-top:40px}
+.fo .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;padding:64px 0 40px}
+.fo h4{font:800 12px inherit;font-family:inherit;letter-spacing:.16em;text-transform:uppercase;color:var(--cr);margin-bottom:16px}
+.fo .cols a{display:block;color:var(--mu);font-size:14px;margin-bottom:10px}
+.fo .cols a:hover{color:var(--tx)}
+.fo p{color:var(--mu);font-size:14px;max-width:320px;margin-top:16px}
+.fo .lg{display:flex}
+.fo .lgl{border-top:1px solid var(--ln);padding:22px 0 30px;font-size:12.5px;color:var(--mu);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.tb,.hd,.fo{font-family:"Plus Jakarta Sans",Inter,sans-serif}.hd .b-y,.hd .b-y:hover{color:#0A1525!important}.fo{margin-top:0}.fo .cols a.lg{display:flex}
+@media(max-width:1060px){.hs{display:none}}@media(max-width:900px){.nv{display:none}.hd .w{height:64px}.fo .cols{grid-template-columns:1fr 1fr}}.w{max-width:1200px;margin:0 auto;padding:0 24px}
