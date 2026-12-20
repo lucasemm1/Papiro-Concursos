@@ -25,6 +25,24 @@
       "busca": "ibge recenseador censo agro agropecuário cesgranrio nacional brasil temporário"
     },
     {
+      "id": "portugues",
+      "status": "aberto",
+      "destaque": false,
+      "titulo": "Português para Concursos",
+      "uf": "Todo o Brasil",
+      "orgao": "Para qualquer concurso",
+      "edital": "Teoria + 78 questões",
+      "banca": "Cesgranrio, FGV, Cebraspe, Vunesp",
+      "vagas": 0,
+      "cargos": 1,
+      "inscricoes_ate": "",
+      "prova": "",
+      "a_partir_de": "39,90",
+      "url": "/portugues/",
+      "imagem": "/img/portugues/elemento3d.webp",
+      "busca": "português portugues gramática interpretação crase concordância regência todos os concursos nacional"
+    },
+    {
       "id": "extremoz",
       "status": "aberto",
       "destaque": true,
