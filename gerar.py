@@ -150,7 +150,7 @@ def home():
 <p>Todo o conteúdo do último edital do BNB, com Conhecimentos Bancários completo (peso 2 na prova), Matemática Financeira e Português.</p>
 <ul><li>259 questões comentadas</li><li>Simulado de 60 questões</li><li>FNE, Pronaf e Crediamigo</li><li>LGPD, compliance e ASG</li></ul>
 <div class="pr"><div><small>pagamento único</small><b>R$ {e(bnb['preco'])}</b></div><a class="b b-lg" style="background:#0A1729;color:#F1E6CC" href="/bnb/">Ver a apostila →</a></div></div>
-<div class="art"><img class="cv" src="/img/bnb/capa.webp" alt="Capa da apostila Banco do Nordeste" loading="lazy"><img class="e3" src="/img/bnb/elemento3d.webp" alt="" loading="lazy"></div></div></div></section>
+<div class="art"><img class="ft" src="/img/bnb/foto.webp" alt="Analista bancário atendendo clientes em uma agência" loading="lazy"><img class="cv" src="/img/bnb/capa.webp" alt="Capa da apostila Banco do Nordeste" loading="lazy"></div></div></div></section>
 
 <section class="sec"><div class="w"><span class="k">Por dentro</span><h2 class="h2">Diagramação de editora, conteúdo de professor</h2><p class="lead">Páginas reais das nossas apostilas: tabelas para revisar rápido, quadros de atenção, exemplos resolvidos e questões com gabarito comentado.</p></div>
 <div class="mq"><div class="tr">{mq}</div></div></section>

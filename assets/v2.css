@@ -205,3 +205,6 @@ body{padding-bottom:84px}}
 @media(max-width:520px){.pg.rel{grid-template-columns:1fr}}
 .tn{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.tn::-webkit-scrollbar{display:none}
 .bx .pr{flex-wrap:wrap}.bx .pr b{white-space:nowrap}
+.bn .art .ft{width:340px;height:420px;object-fit:cover;left:0;top:0;border-radius:24px;box-shadow:0 40px 70px -24px rgba(10,23,41,.55)}
+.bn .art .cv{width:240px;right:0;top:110px;transform:rotate(4deg)}
+@media(max-width:900px){.bn .art .ft{width:220px;height:290px}.bn .art .cv{width:170px;top:80px}}
