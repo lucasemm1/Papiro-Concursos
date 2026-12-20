@@ -43,6 +43,25 @@
       "busca": "português portugues gramática interpretação crase concordância regência todos os concursos nacional"
     },
     {
+      "id": "bnb",
+      "status": "aberto",
+      "destaque": false,
+      "tag": "Pré-edital",
+      "titulo": "Banco do Nordeste",
+      "uf": "Nordeste + MG/ES",
+      "orgao": "Analista Bancário 1",
+      "edital": "Base edital 2024 · 259 questões",
+      "banca": "Cesgranrio",
+      "vagas": 0,
+      "cargos": 1,
+      "inscricoes_ate": "",
+      "prova": "",
+      "a_partir_de": "34,90",
+      "url": "/bnb/",
+      "imagem": "/img/bnb/elemento3d.webp",
+      "busca": "banco do nordeste bnb analista bancário conhecimentos bancários cesgranrio fne pronaf crediamigo nordeste"
+    },
+    {
       "id": "extremoz",
       "status": "aberto",
       "destaque": true,
