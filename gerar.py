@@ -81,9 +81,11 @@ pagina = f"""<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/premium.css">
 {PIXEL}
 <script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script><script defer src="/_vercel/insights/script.js"></script>
 </head><body>
+<div class="topbar"><b>Novo:</b> apostila pré-edital do Banco do Nordeste · <a href="/bnb/">conferir</a></div>
 <header><div class="wrap"><a class="lg" href="/"><i>P</i>PAPIRO CONCURSOS</a>
 <nav><a href="#concursos">Concursos</a><a href="#gratis">Grátis</a><a href="#duvidas">Dúvidas</a></nav></div></header>
 
@@ -92,10 +94,18 @@ pagina = f"""<!DOCTYPE html>
 <h1>A apostila do <em>seu</em> concurso, montada a partir do edital</h1>
 <p>Escolha o seu concurso e estude pelo material feito <b>em cima do edital</b>: teoria explicada do zero, questões comentadas no estilo da banca e simulados.</p>
 <div class="facts"><div><b>PDF</b>na hora</div><div><b>Pix</b>ou cartão</div><div><b>7 dias</b>de garantia</div></div>
-<a class="btn" href="#concursos">Ver concursos abertos</a>
+<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn buy" href="#concursos">Ver concursos abertos <em>→</em></a><a class="btn ghost" href="#gratis">Estudar de graça</a></div>
 </div>{hero_dest}</div></div>
 
+<div class="trust"><div class="wrap">
+<div><b>600+</b><span>questões comentadas</span></div>
+<div><b>100%</b><span>na ordem do edital</span></div>
+<div><b>7 dias</b><span>de garantia total</span></div>
+<div><b>Na hora</b><span>PDF liberado após o Pix</span></div>
+</div></div>
+
 <section id="concursos"><div class="wrap"><div class="eb">Provas chegando</div><h2 class="st">Concursos com apostila</h2>
+<div class="chips"><a href="#" data-q="">Todos</a><a href="#" data-q="ibge">IBGE</a><a href="#" data-q="banco">Bancários</a><a href="#" data-q="portugues">Português</a><a href="#" data-q="professor">Professor</a><a href="#" data-q="rn">Rio Grande do Norte</a></div>
 <div class="filters"><input id="q" type="search" placeholder="Buscar por cidade ou cargo… ex: professor, Extremoz"></div>
 <div class="grid" id="grid">
 {cards}
@@ -114,6 +124,10 @@ pagina = f"""<!DOCTYPE html>
 <li><b>Discursiva.</b> Temas prováveis e guia de como montar a resposta.</li>
 <li><b>Simulados.</b> Provas completas no formato oficial, com gabarito comentado.</li></ul></div></div></section>
 
+<section style="padding-top:0"><div class="wrap"><div class="guar"><div class="seal"><div><b>7</b>DIAS</div></div>
+<div><h3>Garantia incondicional de 7 dias</h3><p>Baixou, estudou e não gostou? Peça o reembolso pela Kiwify em até 7 dias e recebe 100% do valor, sem perguntas.</p></div>
+<div class="pay"><span>PIX</span><span>CARTÃO</span><span>BOLETO</span></div></div></div></section>
+
 <section id="gratis" style="padding-top:0"><div class="wrap"><div class="eb">De graça</div><h2 class="st">Comece a estudar agora</h2>
 <div class="free">{yt_card}
 <a class="fr" href="{e(site['instagram'])}" target="_blank" rel="noopener"><b>✦</b><h3>Dicas no Instagram</h3><p>Miniaulas em carrossel, novidades dos editais e avisos de novas apostilas.</p></a>
@@ -126,7 +140,11 @@ pagina = f"""<!DOCTYPE html>
 <details><summary>Posso pagar com Pix? Tem garantia?</summary><p>Sim, Pix ou cartão, pela Kiwify, com garantia de 7 dias.</p></details>
 </div></section>
 
-<footer><div class="wrap">© {date.today().year} Papiro Concursos · Material de estudo independente, sem vínculo com bancas ou órgãos públicos. · <a href="{e(site['instagram'])}" target="_blank" rel="noopener">@papiroconcursosofc</a></div></footer>
+<footer><div class="wrap"><div class="fcols">
+<div><a class="lg" href="/" style="margin:0"><i>P</i>PAPIRO CONCURSOS</a><p>Apostilas em PDF feitas em cima do edital, com teoria do zero, questões comentadas e simulados.</p></div>
+<div><h4>Apostilas</h4>{''.join('<a href="'+e(c['url'])+'">'+e(c['titulo'])+'</a>' for c in abertos)}</div>
+<div><h4>Papiro</h4>{('<a href="'+e(yt)+'" target="_blank" rel="noopener">YouTube</a>') if yt else ''}<a href="{e(site['instagram'])}" target="_blank" rel="noopener">Instagram @papiroconcursosofc</a><a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Pedir um concurso</a><a href="#duvidas">Dúvidas</a></div>
+</div><div class="fleg">© {date.today().year} Papiro Concursos · Material de estudo independente, sem vínculo com bancas ou órgãos públicos. Pagamentos processados pela Kiwify.</div></div></footer>
 {'<div class="mbar"><div><span>'+e(dest['titulo'])+'</span><b>a partir de R$ '+e(dest['a_partir_de'])+'</b></div><a class="btn" href="'+e(dest['url'])+'">Ver apostilas</a></div>' if dest and dest.get('a_partir_de') else ''}
 <script src="/assets/site.js" defer></script>
 </body></html>

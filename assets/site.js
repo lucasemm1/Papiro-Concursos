@@ -22,3 +22,4 @@
     vazio.style.display = n ? 'none' : 'block';
   };
 })();
+(function(){var q=document.getElementById('q');document.querySelectorAll('.chips a').forEach(function(a){a.onclick=function(ev){ev.preventDefault();if(!q)return;q.value=a.dataset.q;q.oninput&&q.oninput();document.querySelectorAll('.chips a').forEach(function(b){b.style.borderColor='';b.style.color=''});a.style.borderColor='var(--sun)';a.style.color='var(--sun)'}})})();
