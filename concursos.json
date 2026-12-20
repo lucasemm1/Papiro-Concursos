@@ -55,7 +55,7 @@
       ],
       "tag": "Para todo concurso",
       "tag_cor": "r",
-      "ordem": 4
+      "ordem": 5
     },
     {
       "id": "bnb",
@@ -81,7 +81,7 @@
         "pre"
       ],
       "tag_cor": "y",
-      "ordem": 3
+      "ordem": 4
     },
     {
       "id": "extremoz",
@@ -106,7 +106,7 @@
       ],
       "tag": "16 cargos",
       "tag_cor": "",
-      "ordem": 5
+      "ordem": 6
     },
     {
       "id": "policia-penal-rn",
@@ -143,12 +143,36 @@
       "cats": [
         "pre"
       ],
-      "ordem": 2,
+      "ordem": 3,
       "a_partir_de": "39,90",
       "url": "/inss/",
       "capa": "/img/inss/capa.webp",
       "imagem": "/img/inss/capa.webp",
       "busca": "inss tecnico do seguro social previdencia cebraspe nacional nivel medio federal"
+    },
+    {
+      "id": "bb",
+      "status": "aberto",
+      "destaque": false,
+      "tag": "Pré-edital",
+      "tag_cor": "y",
+      "titulo": "Banco do Brasil",
+      "uf": "Nacional",
+      "orgao": "Escriturário – Agente Comercial",
+      "edital": "Base edital 2022 · Cesgranrio",
+      "banca": "Cesgranrio",
+      "vagas": 0,
+      "cargos": 1,
+      "questoes": 329,
+      "cats": [
+        "pre"
+      ],
+      "ordem": 2,
+      "a_partir_de": "39,90",
+      "url": "/bb/",
+      "capa": "/img/bb/capa.webp",
+      "imagem": "/img/bb/capa.webp",
+      "busca": "banco do brasil bb escriturario agente comercial bancario bancarios banco cesgranrio vendas negociacao informatica nacional nivel medio federal"
     }
   ]
 }

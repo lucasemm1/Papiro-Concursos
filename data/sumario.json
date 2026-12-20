@@ -400,5 +400,226 @@
    "t": "SIMULADO FINAL · 120 itens no formato Cebraspe",
    "i": []
   }
+ ],
+ "bb": [
+  {
+   "t": "Comece por aqui",
+   "i": [
+    "O que se sabe do próximo concurso",
+    "A estrutura da prova (edital de 2022)",
+    "Como esta apostila está organizada",
+    "Quanto tempo dedicar a cada parte"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Sistema Financeiro Nacional",
+   "i": [
+    "O que é o Sistema Financeiro Nacional",
+    "Conselho Monetário Nacional (CMN)",
+    "Banco Central do Brasil (BCB)",
+    "Comissão de Valores Mobiliários (CVM)",
+    "Susep e Previc",
+    "Os operadores: tipos de instituições",
+    "Instituições financeiras oficiais federais"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Mercados, política monetária, dívida pública e câmbio",
+   "i": [
+    "Os quatro mercados financeiros",
+    "Noções de mercado de capitais",
+    "Moeda e política monetária",
+    "Orçamento público, títulos do Tesouro e dívida pública",
+    "Mercado de câmbio",
+    "Mercado interbancário, tesouraria, varejo e recuperação de crédito",
+    "Juros de curto prazo, curva de juros e juros reais"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · Produtos bancários: crédito, cartões, crédito rural e consórcio",
+   "i": [
+    "Fundamentos do crédito",
+    "Principais modalidades de crédito",
+    "Cartões de crédito e de débito",
+    "Crédito rural",
+    "Consórcio (Lei 11.795/2008)"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Serviços bancários e financeiros",
+   "i": [
+    "Conta corrente",
+    "Depósitos à vista",
+    "Depósitos a prazo: CDB e RDB",
+    "Fundos de investimento",
+    "Caderneta de poupança",
+    "Títulos de capitalização",
+    "Planos de aposentadoria e previdência privada",
+    "Seguros",
+    "Convênios de arrecadação e pagamentos",
+    "Serviço de compensação de cheques e outros papéis",
+    "Cobrança",
+    "Sistema de Pagamentos Brasileiro (SPB)"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Aspectos jurídicos das operações de crédito",
+   "i": [
+    "Sujeito e objeto do direito",
+    "Fato e ato jurídico",
+    "Contratos",
+    "Instrumentos de formalização das operações de crédito",
+    "Garantias",
+    "Títulos de crédito"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Lavagem de dinheiro, autorregulação, sigilo, ética do BB, PRSAC e ASG",
+   "i": [
+    "Lavagem de dinheiro",
+    "Autorregulação bancária (SARB)",
+    "Sigilo bancário (LC 105/2001)",
+    "Ética aplicada e Código de Ética do Banco do Brasil",
+    "Política de Responsabilidade Social, Ambiental e Climática do BB (PRSAC)",
+    "ASG (ambiental, social e governança)"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · Atualidades do mercado financeiro",
+   "i": [
+    "Os bancos na era digital: atualidade, tendências e desafios",
+    "Internet banking e mobile banking",
+    "Open banking (Open Finance)",
+    "Novos modelos de negócios",
+    "Fintechs, startups e big techs",
+    "Sistema de bancos sombra (shadow banking)",
+    "Funções da moeda",
+    "O dinheiro na era digital: blockchain, bitcoin e criptomoedas",
+    "Marketplace",
+    "Correspondentes bancários",
+    "Arranjos de pagamentos",
+    "Sistema de pagamentos instantâneos (Pix)",
+    "Segmentação e interações digitais",
+    "Transformação digital no sistema financeiro",
+    "Lei Geral de Proteção de Dados (LGPD) – Lei nº 13.709/2018",
+    "Legislação anticorrupção: Lei nº 12.846/2013 e Decreto nº 11.129/2022",
+    "Segurança cibernética: Resolução CMN nº 4.893/2021"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Matemática, Raciocínio Lógico-Quantitativo e Matemática Financeira",
+   "i": [
+    "Números reais e operações",
+    "Proporcionalidade",
+    "Funções, equações e inequações",
+    "Sistemas lineares",
+    "Análise combinatória e probabilidade",
+    "Matemática financeira"
+   ]
+  },
+  {
+   "t": "MÓDULO 9 · Matemática: medidas, lógica, conjuntos, matrizes, determinantes e progressões",
+   "i": [
+    "Sistema legal de medidas (Sistema Internacional)",
+    "Lógica proposicional",
+    "Conjuntos",
+    "Matrizes",
+    "Determinantes",
+    "Sequências e progressões"
+   ]
+  },
+  {
+   "t": "MÓDULO 10 · Conhecimentos de Informática",
+   "i": [
+    "Windows 10",
+    "Linux",
+    "Microsoft Office",
+    "Segurança da informação e proteção de estações de trabalho",
+    "Organização de arquivos, pastas e programas",
+    "Redes, internet e intranet",
+    "Navegadores e busca na web",
+    "Correio eletrônico, grupos, fóruns e wikis",
+    "Redes sociais",
+    "Sistemas de apoio à decisão e inteligência de negócio (BI)",
+    "Fundamentos de análise de dados",
+    "Educação a distância",
+    "Tecnologias multimídia",
+    "Ferramentas de produtividade e trabalho remoto"
+   ]
+  },
+  {
+   "t": "MÓDULO 11 · Vendas e Negociação",
+   "i": [
+    "Estratégia empresarial",
+    "Níveis de serviço, segmentação, valor percebido e experiência",
+    "Aprendizagem e sustentabilidade organizacional",
+    "Características dos serviços",
+    "Qualidade em serviços e gestão da experiência",
+    "Técnicas de vendas: da pré-abordagem ao pós-venda",
+    "Marketing digital",
+    "Ética e conduta profissional em vendas",
+    "Padrões de qualidade no atendimento",
+    "Canais remotos para vendas",
+    "Comportamento do consumidor",
+    "Resolução CMN 4.949/2021 (relacionamento com clientes e usuários)",
+    "Resolução CMN 4.860/2020 (ouvidoria)",
+    "Lei 13.146/2015 (Estatuto da Pessoa com Deficiência)",
+    "Código de Defesa do Consumidor (Lei 8.078/1990)"
+   ]
+  },
+  {
+   "t": "MÓDULO 12 · Língua Portuguesa",
+   "i": [
+    "Compreensão e interpretação de texto",
+    "Tipologia e gêneros textuais",
+    "Coesão e coerência",
+    "Substantivo, adjetivo, artigo e numeral",
+    "Pronomes",
+    "Verbos",
+    "Advérbio, preposição, conjunção e interjeição",
+    "Ortografia e acentuação",
+    "Crase",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Colocação pronominal",
+    "Vozes verbais e sintaxe essencial",
+    "Semântica",
+    "Como a banca cobra reescrita",
+    "Checklist da reescrita",
+    "Significação das palavras e substituição",
+    "Reorganização de orações e períodos",
+    "Níveis de formalidade e gêneros"
+   ]
+  },
+  {
+   "t": "MÓDULO 13 · Língua Inglesa",
+   "i": [
+    "Estratégias de leitura",
+    "Falsos cognatos (false friends)",
+    "Vocabulário de economia, bancos e tecnologia",
+    "Gramática para leitura",
+    "Texto comentado"
+   ]
+  },
+  {
+   "t": "MÓDULO 14 · Redação: texto dissertativo-argumentativo",
+   "i": [
+    "O que a banca quer",
+    "Estrutura em quatro parágrafos",
+    "Temas prováveis para o BB",
+    "Repertório útil",
+    "Conectivos para costurar o texto",
+    "Erros que derrubam a nota",
+    "Modelo comentado",
+    "Roteiro de treino"
+   ]
+  },
+  {
+   "t": "SIMULADO FINAL · 70 questões no formato Cesgranrio",
+   "i": [
+    "70 questões inéditas com gabarito comentado"
+   ]
+  }
  ]
 }
