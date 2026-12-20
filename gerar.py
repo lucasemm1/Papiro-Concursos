@@ -26,8 +26,8 @@ def br(d):
 
 def card(c):
     fatos = []
-    if c.get("vagas"): fatos.append(f"<div><b>{c['vagas']}</b>vagas</div>")
-    if c.get("cargos"): fatos.append(f"<div><b>{c['cargos']}</b>cargos</div>")
+    if c.get("vagas"): fatos.append(f"<div><b>{c['vagas']:,}</b>vagas</div>".replace(',', '.'))
+    if c.get("cargos", 0) > 1: fatos.append(f"<div><b>{c['cargos']}</b>cargos</div>")
     if c.get("prova"): fatos.append(f"<div><b>{br(c['prova'])[:6]}</b>prova</div>")
     meta = " · ".join(x for x in [c.get("edital"), c.get("banca")] if x)
     insc = f'<p class="dl">Inscrições até <b>{br(c["inscricoes_ate"])}</b></p>' if c.get("inscricoes_ate") else ""
@@ -47,7 +47,7 @@ yt_card = f'<a class="fr" href="{e(yt)}" target="_blank" rel="noopener"><b>▶</
 
 hero_dest = ""
 if dest:
-    hero_dest = f"""<a class="hd" href="{e(dest['url'])}"><span class="tag">Inscrições abertas</span>{'<img src="'+e(dest['imagem'])+'" alt="">' if dest.get('imagem') else ''}
+    hero_dest = f"""<a class="hd" href="{e(dest['url'])}"><span class="tag">{e(dest.get("tag","Inscrições abertas"))}</span>{'<img src="'+e(dest['imagem'])+'" alt="">' if dest.get('imagem') else ''}
 <div class="eb">{e(dest['uf'])} · {e(dest.get('banca',''))}</div><h3>{e(dest['titulo'])}</h3>
 <p class="cd big" data-prova="{e(dest.get('prova',''))}"></p><span class="btn buy">Ver apostilas <em>→</em></span></a>"""
 
@@ -75,7 +75,7 @@ pagina = f"""<!DOCTYPE html>
 <title>Papiro Concursos — Apostilas focadas no edital para concursos abertos</title>
 <meta name="description" content="Apostilas em PDF montadas a partir do edital de cada concurso: Base Comum + a específica do seu cargo, com questões comentadas e discursiva. Acesso imediato.">
 <meta property="og:title" content="Papiro Concursos — Apostilas focadas no edital">
-<meta property="og:description" content="Escolha seu concurso, escolha seu cargo e pague só pelo que vai estudar.">
+<meta property="og:description" content="Apostilas em PDF montadas a partir do edital: teoria explicada, questões comentadas e simulados.">
 <meta property="og:image" content="https://papiroconcursos.com.br/img/extremoz/base_comum.jpg">
 <link rel="icon" type="image/svg+xml" href="/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,12 +90,12 @@ pagina = f"""<!DOCTYPE html>
 <div class="hero"><div class="wrap hg"><div>
 <div class="eb">Apostilas em PDF · acesso imediato</div>
 <h1>A apostila do <em>seu</em> concurso, montada a partir do edital</h1>
-<p>Escolha o concurso, escolha o cargo e <b>pague só pelo que vai estudar</b>: a Base Comum com o que cai para todos + a Específica do seu cargo.</p>
+<p>Escolha o seu concurso e estude pelo material feito <b>em cima do edital</b>: teoria explicada do zero, questões comentadas no estilo da banca e simulados.</p>
 <div class="facts"><div><b>PDF</b>na hora</div><div><b>Pix</b>ou cartão</div><div><b>7 dias</b>de garantia</div></div>
 <a class="btn" href="#concursos">Ver concursos abertos</a>
 </div>{hero_dest}</div></div>
 
-<section id="concursos"><div class="wrap"><div class="eb">Inscrições abertas</div><h2 class="st">Concursos com apostila</h2>
+<section id="concursos"><div class="wrap"><div class="eb">Provas chegando</div><h2 class="st">Concursos com apostila</h2>
 <div class="filters"><input id="q" type="search" placeholder="Buscar por cidade ou cargo… ex: professor, Extremoz"></div>
 <div class="grid" id="grid">
 {cards}
@@ -104,7 +104,7 @@ pagina = f"""<!DOCTYPE html>
 
 <section><div class="wrap"><div class="eb">Como funciona</div><h2 class="st">Três passos até a prova</h2>
 <div class="how"><div><b>1</b><h3>Escolha o concurso</h3><p>Cada concurso tem a sua página, com vagas, datas e todas as apostilas por cargo.</p></div>
-<div><b>2</b><h3>Monte sua apostila</h3><p>A Específica do seu cargo + a Base Comum com desconto no checkout. Nada de pagar por cargo que você não vai fazer.</p></div>
+<div><b>2</b><h3>Monte sua apostila</h3><p>Leve a apostila do seu concurso. Quando há vários cargos, você paga só pelo seu.</p></div>
 <div><b>3</b><h3>Estude na hora</h3><p>Pagamento aprovado, a página de acesso abre com os seus PDFs. Pix ou cartão, pela Kiwify.</p></div></div></div></section>
 
 <section style="padding-top:0"><div class="wrap"><div class="why">
@@ -112,7 +112,7 @@ pagina = f"""<!DOCTYPE html>
 <ul><li><b>Na ordem do edital.</b> Os conteúdos seguem o anexo de cada cargo, sem enrolação.</li>
 <li><b>Questões comentadas.</b> Cada apostila traz questões no estilo da banca, com explicação.</li>
 <li><b>Discursiva.</b> Temas prováveis e guia de como montar a resposta.</li>
-<li><b>Modular.</b> Base Comum + Específica: você paga só pelo seu cargo.</li></ul></div></div></section>
+<li><b>Simulados.</b> Provas completas no formato oficial, com gabarito comentado.</li></ul></div></div></section>
 
 <section id="gratis" style="padding-top:0"><div class="wrap"><div class="eb">De graça</div><h2 class="st">Comece a estudar agora</h2>
 <div class="free">{yt_card}
