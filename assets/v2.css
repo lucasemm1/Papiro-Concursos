@@ -208,3 +208,23 @@ body{padding-bottom:84px}}
 .bn .art .ft{width:340px;height:420px;object-fit:cover;left:0;top:0;border-radius:24px;box-shadow:0 40px 70px -24px rgba(10,23,41,.55)}
 .bn .art .cv{width:240px;right:0;top:110px;transform:rotate(4deg)}
 @media(max-width:900px){.bn .art .ft{width:220px;height:290px}.bn .art .cv{width:170px;top:80px}}
+/* artigos */
+.ar{padding:28px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}
+.ar>.crumb,.ar>.k,.ar>h1,.ar>.al{grid-column:1/-1}
+.ar h1{font-size:clamp(32px,4.4vw,52px);margin:14px 0 16px;line-height:1.08}
+.ar article .lead{font-size:18px;margin-bottom:28px}
+.arb{font-size:17px;line-height:1.75;color:var(--tx2,#C9D3E0)}
+.arb h2{font-size:28px;margin:40px 0 14px;color:var(--tx,#fff)}
+.arb p,.arb ul,.arb ol{margin:0 0 16px}.arb li{margin:6px 0}.arb ul,.arb ol{padding-left:22px}
+.arb strong{color:var(--tx,#fff)}
+.arb table{width:100%;border-collapse:collapse;margin:18px 0 26px;font-size:15px}
+.arb th,.arb td{border-bottom:1px solid rgba(255,255,255,.1);padding:10px 12px;text-align:left}
+.arb th{color:var(--gr);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.acta{display:flex;gap:24px;align-items:center;margin-top:44px;padding:26px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.acta img{width:120px;border-radius:8px;flex:none}.acta h3{font-size:22px;margin:8px 0}.acta p{color:var(--tx2,#C9D3E0);margin:0 0 14px}
+.aro{position:sticky;top:96px;display:flex;flex-direction:column;gap:12px}.aro h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gr)}
+.aro a{color:var(--tx,#fff);text-decoration:none;font-weight:600;line-height:1.4;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.al{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:20px}
+.ai{display:block;padding:24px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);text-decoration:none;color:inherit}
+.ai h3{font-size:21px;margin:10px 0;color:var(--tx,#fff)}.ai p{color:var(--tx2,#C9D3E0);font-size:15px;margin:0}
+@media(max-width:900px){.ar{grid-template-columns:minmax(0,1fr);gap:30px}.aro{position:static}.acta{flex-direction:column;align-items:flex-start}.arb table{display:block;overflow-x:auto}}

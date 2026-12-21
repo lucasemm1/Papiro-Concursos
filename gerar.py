@@ -47,10 +47,16 @@ def ic(n, extra=""):
 
 FONTES = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">'
 
-def head(titulo, desc, extra=""):
+DOM = "https://papiroconcursos.com.br"
+GSV = (RAIZ / "data" / "google_verificacao.txt").read_text(encoding="utf-8").strip() if (RAIZ / "data" / "google_verificacao.txt").exists() else ""
+def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + '</script>'
+def head(titulo, desc, extra="", path="/", img="/img/receita-federal/capa.webp", tipo="website"):
+    gsv = f'<meta name="google-site-verification" content="{e(GSV)}">' if GSV else ""
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(titulo)}</title><meta name="description" content="{e(desc)}">
+<title>{e(titulo)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{DOM}{path}">{gsv}
+<meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="{tipo}"><meta property="og:site_name" content="Papiro Concursos"><meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="{DOM}{path}"><meta property="og:image" content="{DOM}{img}"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta name="theme-color" content="#06101D">
 <link rel="icon" type="image/svg+xml" href="/logo.svg">{FONTES}<link rel="stylesheet" href="/assets/v2.css">
 {PIXEL}{extra}
@@ -75,7 +81,7 @@ def footer():
     return f"""<footer class="fo"><div class="w"><div class="cols">
 <div><a class="lg" href="/"><i>P</i><span>PAPIRO<small>CONCURSOS</small></span></a><p>Apostilas em PDF montadas em cima do edital: teoria do zero, questões comentadas no estilo da banca e simulados.</p></div>
 <div><h4>Apostilas</h4>{ap}</div>
-<div><h4>Papiro</h4><a href="/#como">Como funciona</a><a href="/#garantia">Garantia de 7 dias</a><a href="/#duvidas">Dúvidas frequentes</a></div>
+<div><h4>Papiro</h4><a href="/artigos/">Artigos e notícias</a><a href="/#como">Como funciona</a><a href="/#garantia">Garantia de 7 dias</a><a href="/#duvidas">Dúvidas frequentes</a></div>
 <div><h4>Fale com a gente</h4><a href="{e(site['instagram'])}" target="_blank" rel="noopener">Instagram @papiroconcursosofc</a><a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Atendimento pela DM</a>{yt}<a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">Pedir apostila de um concurso</a></div>
 </div><div class="lgl"><span>© {date.today().year} Papiro Concursos · Material de estudo independente, sem vínculo com bancas ou órgãos públicos.</span><span>Pagamentos processados com segurança pela Kiwify</span></div></div></footer>"""
 
@@ -125,7 +131,8 @@ def home():
            ("Meu concurso não está aqui. E agora?", "Mande o nome dele na DM do Instagram. Os concursos mais pedidos ganham apostila primeiro.")]
     faqh = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in faq)
     return head("Papiro Concursos — apostilas em PDF feitas em cima do edital",
-                "Apostilas para concursos em PDF: IBGE Recenseador, Banco do Nordeste, Português para Concursos e mais. Teoria do zero, questões comentadas e simulados. Acesso imediato e 7 dias de garantia.") + f"""<body>
+                "Apostilas em PDF para concursos: Receita Federal Analista-Tributário, Banco do Brasil, INSS, IBGE Recenseador, Banco do Nordeste e Português. Teoria do zero, questões comentadas e simulados. Acesso imediato e 7 dias de garantia.",
+                ld({"@context":"https://schema.org","@type":"Organization","name":"Papiro Concursos","url":DOM + "/","logo":DOM + "/logo.svg","sameAs":[site["instagram"]]}) + ld({"@context":"https://schema.org","@type":"WebSite","name":"Papiro Concursos","url":DOM + "/","potentialAction":{"@type":"SearchAction","target":DOM + "/?q={search_term_string}","query-input":"required name=search_term_string"}})) + f"""<body>
 {header()}
 <section class="hero"><div class="w"><div>
 <span class="k">Apostilas em PDF · acesso imediato</span>
@@ -195,7 +202,11 @@ def produto(p):
 <div class="pr"><b>R$ {e(p['preco'])}</b><span>pagamento único</span></div><p class="nt">PDF com acesso imediato · Pix, cartão ou boleto</p>
 <a class="b b-y b-lg b-full" href="{ck}">Quero a apostila →</a><ul>{rec}</ul>
 <div class="sf">{ic('escudo')}<span><b style="color:var(--tx)">Garantia de 7 dias.</b> Não gostou, recebe o valor de volta. Compra segura pela Kiwify.</span></div></div>"""
-    return head(p["seo_titulo"], p["seo_desc"]) + f"""<body>
+    prod_ld = ld({"@context":"https://schema.org","@type":"Product","name":"Apostila " + p["titulo"],"description":p["seo_desc"],"image":DOM + f"/img/{p['img']}/capa.webp","brand":{"@type":"Brand","name":"Papiro Concursos"},
+        "offers":{"@type":"Offer","price":p["preco"].replace(",", "."),"priceCurrency":"BRL","availability":"https://schema.org/InStock","url":DOM + f"/{p['pasta']}/"}})
+    faq_ld = ld({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in p["faq"]]})
+    bc_ld = ld({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":DOM + "/"},{"@type":"ListItem","position":2,"name":"Apostila " + p["titulo"],"item":DOM + f"/{p['pasta']}/"}]})
+    return head(p["seo_titulo"], p["seo_desc"], prod_ld + faq_ld + bc_ld, f"/{p['pasta']}/", f"/img/{p['img']}/capa.webp", "product") + f"""<body>
 {header()}
 <div class="w pl"><main>
 <div class="crumb"><a href="/">Início</a><span>/</span><a href="/#vitrine">Apostilas</a><span>/</span>{e(p['titulo'])}</div>
@@ -230,4 +241,39 @@ for f in ["extremoz/index.html"]:
     if "/assets/shell.css" not in s:
         s = s.replace("</head>", '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/shell.css"></head>', 1)
     (RAIZ / f).write_text(s, encoding="utf-8")
+
+# ---------- artigos ----------
+import markdown as _md
+from artigos import ARTIGOS
+por_id_c = {c["id"]: c for c in dados["concursos"]}
+def pagina_artigo(a):
+    c = por_id_c.get(a["produto"], {})
+    corpo = _md.markdown(a["corpo"], extensions=["tables"])
+    cta = f"""<div class="acta"><img src="{e(capa(c))}" alt=""><div><span class="k">Apostila Papiro</span><h3>{e(c.get('titulo',''))} · {e(c.get('orgao',''))}</h3><p>Teoria do zero, questões comentadas no estilo da banca e simulado completo. R$ {e(c.get('a_partir_de',''))}, acesso imediato e 7 dias de garantia.</p><a class="b b-y" href="{e(c.get('url','/'))}?utm_source=blog&utm_medium=artigo&utm_campaign={a['slug']}">Conhecer a apostila →</a></div></div>""" if c else ""
+    outros = "".join(f'<a href="/artigos/{x["slug"]}/">{e(x["titulo"])}</a>' for x in ARTIGOS if x["slug"] != a["slug"])
+    art_ld = ld({"@context":"https://schema.org","@type":"Article","headline":a["titulo"],"description":a["desc"],"datePublished":a["data"],"dateModified":a["data"],"author":{"@type":"Organization","name":"Papiro Concursos"},"publisher":{"@type":"Organization","name":"Papiro Concursos","logo":{"@type":"ImageObject","url":DOM + "/logo.svg"}},"image":DOM + capa(c),"mainEntityOfPage":DOM + f"/artigos/{a['slug']}/"})
+    return head(a["titulo"] + " | Papiro Concursos", a["desc"], art_ld, f"/artigos/{a['slug']}/", capa(c) or "/logo.svg", "article") + f"""<body>
+{header()}
+<div class="w ar"><div class="crumb"><a href="/">Início</a><span>/</span><a href="/artigos/">Artigos</a><span>/</span>{e(a['tag'])}</div>
+<article><span class="k">{e(a['tag'])} · {br(a['data'])}</span><h1>{e(a['titulo'])}</h1><p class="lead">{e(a['desc'])}</p>
+<div class="arb">{corpo}</div>{cta}</article>
+<aside class="aro"><h4>Leia também</h4>{outros}</aside></div>
+{footer()}
+<script src="/assets/v2.js" defer></script></body></html>"""
+def indice_artigos():
+    itens = "".join(f'<a class="ai" href="/artigos/{a["slug"]}/"><span class="k">{e(a["tag"])}</span><h3>{e(a["titulo"])}</h3><p>{e(a["desc"])}</p></a>' for a in ARTIGOS)
+    return head("Artigos e notícias de concursos | Papiro Concursos", "Editais, provas, o que estudar e resumos para concursos como Receita Federal, Banco do Brasil, INSS, IBGE e Banco do Nordeste.", "", "/artigos/") + f"""<body>
+{header()}
+<div class="w ar"><div class="crumb"><a href="/">Início</a><span>/</span>Artigos</div><span class="k">Blog da Papiro</span><h1>Artigos e notícias de concursos</h1><div class="al">{itens}</div></div>
+{footer()}<script src="/assets/v2.js" defer></script></body></html>"""
+(RAIZ / "artigos").mkdir(exist_ok=True)
+(RAIZ / "artigos" / "index.html").write_text(indice_artigos(), encoding="utf-8")
+for a in ARTIGOS:
+    (RAIZ / "artigos" / a["slug"]).mkdir(exist_ok=True)
+    (RAIZ / "artigos" / a["slug"] / "index.html").write_text(pagina_artigo(a), encoding="utf-8")
+# ---------- sitemap e robots ----------
+hoje = date.today().isoformat()
+urls = [("/", "1.0")] + [(f"/{p['pasta']}/", "0.9") for p in PRODUTOS.values()] + [("/extremoz/", "0.6"), ("/artigos/", "0.7")] + [(f"/artigos/{a['slug']}/", "0.7") for a in ARTIGOS]
+(RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{DOM}{u}</loc><lastmod>{hoje}</lastmod><priority>{pr}</priority></url>" for u, pr in urls) + "</urlset>\n", encoding="utf-8")
+(RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /obrigado/\nSitemap: {DOM}/sitemap.xml\n", encoding="utf-8")
 print(f"home + {len(PRODUTOS)} páginas de produto geradas ({len(abertos)} no catálogo).")

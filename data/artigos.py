@@ -1,0 +1,212 @@
+# Artigos do blog da Papiro (SEO de cauda longa). Corpo em Markdown.
+ARTIGOS = [
+dict(
+slug="concurso-receita-federal-2027-analista-tributario-o-que-cai",
+titulo="Concurso Receita Federal 2027: o que cai na prova de Analista-Tributário",
+desc="Edital nº 1/2026 da Receita Federal (FGV): 116 vagas de Analista-Tributário, prova em 21/03/2027. Veja as disciplinas, o número de questões, os pesos e como estudar.",
+data="2026-12-20", produto="receita-federal", tag="Receita Federal",
+corpo="""
+O **Edital nº 1/2026** da Receita Federal foi publicado no Diário Oficial da União em **18 de dezembro de 2026**, com organização da **Fundação Getulio Vargas (FGV)**. São **146 vagas** na Carreira Tributária e Aduaneira: **116 para Analista-Tributário** e 30 para Auditor-Fiscal. O cargo de Analista exige **nível superior em qualquer área** e paga **R$ 12.735,99** de remuneração inicial.
+
+## Datas principais
+
+| Etapa | Data |
+|---|---|
+| Inscrições | 21/12/2026 a 04/02/2027, no site da FGV Conhecimento |
+| Taxa (Analista-Tributário) | R$ 130,00 |
+| Provas objetiva e discursiva | 21/03/2027, em todas as capitais e no DF |
+
+## Como é a prova de Analista-Tributário
+
+A objetiva tem **140 questões** de múltipla escolha, com cinco alternativas. São **60 questões de Conhecimentos Básicos, com peso 1**, e **80 de Conhecimentos Específicos, com peso 2**, totalizando **220 pontos**.
+
+| Disciplina | Questões | Peso |
+|---|---|---|
+| Língua Portuguesa | 10 | 1 |
+| Língua Inglesa | 8 | 1 |
+| Raciocínio Lógico-Matemático e Estatística | 8 | 1 |
+| Direito Constitucional | 8 | 1 |
+| Direito Administrativo | 8 | 1 |
+| Administração Geral e Pública e Finanças Públicas | 8 | 1 |
+| Fluência em Dados | 10 | 1 |
+| Contabilidade Geral | 16 | 2 |
+| Direito Tributário e Previdenciário | 20 | 2 |
+| Legislação Tributária | 22 | 2 |
+| Legislação Aduaneira | 22 | 2 |
+
+Há ainda uma **discursiva** de **Direito Tributário e Previdenciário**, com resposta de **20 a 30 linhas**, valendo **30 pontos**.
+
+Para ser aprovado na objetiva, é preciso acertar **pelo menos 50% dos Conhecimentos Básicos e 50% dos Específicos**, sem zerar nenhuma disciplina. Na discursiva, é eliminado quem faz menos de **15 dos 30 pontos**.
+
+## Onde está a vaga
+
+Os Conhecimentos Específicos valem **160 dos 220 pontos**. Só Legislação Tributária e Legislação Aduaneira somam **88 pontos**, mais do que todo o bloco de Básicos. E Direito Tributário e Previdenciário pesa duas vezes: 40 pontos na objetiva e a discursiva inteira.
+
+## O que mudou no conteúdo
+
+- **Reforma tributária:** a Legislação Tributária cobra a **CBS** e o **Imposto Seletivo** (LC 214/2025), que entram em cobrança plena em 2027, além de IR, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis e Simples Nacional.
+- **Código de Defesa do Contribuinte (LC 225/2026):** novidade em Direito Tributário, com direitos e deveres do contribuinte e o regime do devedor contumaz.
+- **Fluência em Dados:** disciplina nova, com SQL, Python, R, governança e qualidade de dados, Big Data, nuvem, inteligência artificial generativa e a Política de IA da Receita (Portaria RFB nº 647/2026).
+
+## Como estudar em 90 dias
+
+1. **Semanas 1 a 4:** Direito Tributário (CTN), Legislação Tributária e Contabilidade, alternando com Português.
+2. **Semanas 5 a 8:** Legislação Aduaneira (Regulamento Aduaneiro) e Direito Previdenciário (custeio), mais Fluência em Dados e Estatística.
+3. **Semanas 9 a 11:** Constitucional, Administrativo, AGP e Inglês, com uma discursiva por semana.
+4. **Semana 12:** revisão, simulado completo cronometrado e lei seca.
+"""),
+dict(
+slug="reforma-tributaria-concursos-cbs-ibs-imposto-seletivo",
+titulo="Reforma tributária para concursos: CBS, IBS e Imposto Seletivo em 10 minutos",
+desc="Resumo da reforma tributária (EC 132/2023 e LC 214/2025) para concurseiros: CBS, IBS, Imposto Seletivo, cronograma de 2026 a 2033, split payment, cashback e regimes diferenciados.",
+data="2026-12-20", produto="receita-federal", tag="Direito Tributário",
+corpo="""
+A reforma tributária do consumo, aprovada pela **Emenda Constitucional 132/2023** e regulamentada pela **Lei Complementar 214/2025**, já aparece nos editais de 2026 e 2027, como o da Receita Federal. Veja o essencial.
+
+## O IVA dual
+
+O Brasil adotou um **IVA dual**, com dois tributos que seguem as mesmas regras:
+
+| Novo tributo | Competência | Substitui |
+|---|---|---|
+| **CBS** (Contribuição sobre Bens e Serviços) | União | PIS e Cofins |
+| **IBS** (Imposto sobre Bens e Serviços) | Estados, DF e Municípios, com gestão pelo Comitê Gestor | ICMS e ISS |
+
+Junto deles vem o **Imposto Seletivo (IS)**, federal, sobre bens e serviços **prejudiciais à saúde ou ao meio ambiente**.
+
+## Cronograma
+
+- **2026:** ano de teste, com CBS de 0,9% e IBS de 0,1%, compensáveis.
+- **2027:** **CBS plena**, **extinção do PIS e da Cofins**, **IPI com alíquota zero** (exceto para produtos com industrialização incentivada na Zona Franca de Manaus) e início do **Imposto Seletivo**.
+- **2029 a 2032:** transição gradual do ICMS e do ISS para o IBS.
+- **2033:** modelo completo.
+
+## Características que mais caem
+
+- **Não cumulatividade plena:** crédito sobre praticamente todas as aquisições, exceto as de **uso ou consumo pessoal**.
+- **Cobrança "por fora":** a CBS e o IBS não integram a própria base de cálculo.
+- **Princípio do destino:** o tributo fica com o local do consumo.
+- **Split payment:** o valor do tributo pode ser **segregado no momento do pagamento** (cartão, Pix, boleto).
+- **Cashback:** devolução de parte da CBS e do IBS a famílias de baixa renda do CadÚnico.
+- **Cesta Básica Nacional:** alíquota zero.
+- **Regimes diferenciados:** redução de **60%** (por exemplo, educação, saúde, medicamentos, alimentos) e de **30%** (profissões intelectuais regulamentadas), além de regimes específicos (combustíveis, serviços financeiros, imóveis, bares e restaurantes, entre outros).
+
+## Imposto Seletivo
+
+Incide **uma única vez** sobre veículos, embarcações e aeronaves, produtos fumígenos, bebidas alcoólicas e açucaradas, bens minerais e apostas (concursos de prognósticos e *fantasy sport*). **Não incide** sobre exportações (com exceção da extração mineral), nem sobre energia elétrica e telecomunicações.
+
+## Como a banca cobra
+
+As questões costumam testar **quem substitui o quê**, o **cronograma**, a **não cumulatividade** e as **exceções**. Faça uma tabela própria com esses quatro pontos e revise na véspera.
+"""),
+dict(
+slug="concurso-banco-do-brasil-2027-escriturario-o-que-estudar",
+titulo="Concurso Banco do Brasil 2027: o que estudar para Escriturário – Agente Comercial",
+desc="Como foi o último edital do Banco do Brasil (Cesgranrio) para Escriturário – Agente Comercial, as 70 questões por disciplina e o que estudar antes do novo edital.",
+data="2026-12-20", produto="bb", tag="Banco do Brasil",
+corpo="""
+O último concurso do Banco do Brasil para nível médio foi o **Edital nº 01 – 2022/001 BB**, organizado pela **Fundação Cesgranrio**, com **6 mil vagas** de Escriturário divididas entre **Agente Comercial** e Agente de Tecnologia. Os aprovados de Agente Comercial já foram convocados, e a expectativa é de um novo edital. Quem começa antes chega com a base pronta.
+
+## Como foi a prova de Agente Comercial
+
+| Bloco | Disciplina | Questões |
+|---|---|---|
+| Básicos | Língua Portuguesa | 10 |
+| Básicos | Língua Inglesa | 5 |
+| Básicos | Matemática | 5 |
+| Básicos | Atualidades do Mercado Financeiro | 5 |
+| Específicos | Matemática Financeira | 5 |
+| Específicos | Conhecimentos Bancários | 10 |
+| Específicos | Conhecimentos de Informática | 15 |
+| Específicos | Vendas e Negociação | 15 |
+
+Foram **70 questões** objetivas e uma **redação**. Zerar qualquer disciplina elimina.
+
+## As duas matérias que decidem
+
+**Informática** e **Vendas e Negociação** somam **30 das 70 questões**. Muita gente concentra o estudo em Conhecimentos Bancários e perde pontos justamente nelas.
+
+- **Vendas e Negociação:** estratégia e forças competitivas, segmentação, valor percebido, características dos serviços, qualidade em serviços (SERVQUAL), técnicas de vendas, marketing digital, Código de Defesa do Consumidor, Estatuto da Pessoa com Deficiência e as Resoluções CMN 4.949/2021 (relacionamento com clientes) e 4.860/2020 (ouvidoria).
+- **Informática:** Windows 10 e Linux, Microsoft Office, segurança da informação, redes e internet, BI e análise de dados, educação a distância e ferramentas de trabalho remoto.
+
+## Conhecimentos Bancários e Atualidades
+
+Sistema Financeiro Nacional, mercados e política monetária, produtos bancários, crédito rural, consórcio, garantias, lavagem de dinheiro, sigilo bancário, Código de Ética do BB, PRSAC e ASG, além de Open Finance, Pix, fintechs, LGPD e segurança cibernética.
+
+## Redação
+
+Texto dissertativo-argumentativo com nota mínima. Temas prováveis: educação financeira, inclusão digital, transformação dos bancos, golpes e segurança de dados, sustentabilidade.
+"""),
+dict(
+slug="concurso-inss-2027-tecnico-do-seguro-social-o-que-se-sabe",
+titulo="Concurso INSS 2027: o que se sabe sobre a prova de Técnico do Seguro Social",
+desc="O INSS pediu 10 mil vagas para 2027, sendo 8.501 para Técnico do Seguro Social. Veja como foi o último edital (Cebraspe, 2022) e o que estudar desde já.",
+data="2026-12-20", produto="inss", tag="INSS",
+corpo="""
+O INSS pediu ao governo federal **10 mil vagas** para 2027, sendo **8.501 para Técnico do Seguro Social** e 1.499 para Analista. Enquanto o edital não sai, o melhor guia é o último concurso, de **2022**, organizado pelo **Cebraspe**.
+
+## Como foi a última prova de Técnico
+
+- **120 itens** de **Certo ou Errado**: 50 de Conhecimentos Básicos e 70 de Conhecimentos Específicos.
+- No Cebraspe, **cada erro anula um acerto**. Por isso, saber quando deixar em branco faz diferença.
+- Para não ser eliminado, era preciso fazer pelo menos **10 pontos nos Básicos**, **21 nos Específicos** e **36 no total**.
+
+## O que estudar
+
+**Conhecimentos Específicos (os 70 itens que decidem):** Seguridade Social, legislação previdenciária, segurados e filiação, custeio, benefícios do RGPS (aposentadorias, auxílios, pensão por morte, salário-maternidade), qualidade de segurado e carência, LOAS e BPC, regimes próprios, EC 103/2019 e a IN PRES/INSS 128/2022.
+
+**Conhecimentos Básicos:** Português, Ética no serviço público, Direito Constitucional, Direito Administrativo, Informática e Raciocínio Lógico.
+
+## Dica para o formato Certo/Errado
+
+Treine com itens, e não só com múltipla escolha. A banca troca uma palavra ("sempre", "somente", "independentemente") e o item muda de certo para errado. Ao errar, anote a pegadinha.
+"""),
+dict(
+slug="ibge-recenseador-2027-como-e-a-prova",
+titulo="IBGE Recenseador 2027: como é a prova do 12º Censo Agropecuário",
+desc="Prova do IBGE Recenseador em 31/01/2027 (Cesgranrio): 27.279 vagas, 60 questões. Veja o conteúdo de Conhecimentos Técnicos, Português e Matemática e como estudar até a prova.",
+data="2026-12-20", produto="ibge-recenseador", tag="IBGE",
+corpo="""
+O **IBGE** abriu **27.279 vagas** temporárias de **Recenseador** para o **12º Censo Agropecuário**, pelo **Edital nº 03/2026**, com organização da **Fundação Cesgranrio**. A prova está marcada para **31 de janeiro de 2027**.
+
+## Como é a prova
+
+- **60 questões** objetivas, com Língua Portuguesa, Matemática e **Conhecimentos Técnicos**, a parte com mais peso no estudo.
+- Os Conhecimentos Técnicos são cobrados a partir do **material oficial** do IBGE sobre o Censo Agropecuário: conceitos de estabelecimento agropecuário, produtor, condição legal das terras, uso das terras, efetivos de animais, lavouras, a rotina do recenseador e a coleta de dados.
+
+## Como estudar até 31 de janeiro
+
+1. **Primeiro, os Conhecimentos Técnicos:** é onde quem leu o material com atenção ganha da maioria.
+2. **Português:** interpretação de texto, ortografia, pontuação e concordância.
+3. **Matemática:** porcentagem, frações, razões e proporções, regra de três e problemas do dia a dia.
+4. **Simulados cronometrados** nas duas últimas semanas.
+
+Com cerca de seis semanas até a prova, dá para cobrir todo o edital estudando de uma a duas horas por dia, desde que o foco esteja nos Conhecimentos Técnicos.
+"""),
+dict(
+slug="concurso-banco-do-nordeste-2027-analista-bancario",
+titulo="Concurso Banco do Nordeste: como foi o último edital de Analista Bancário",
+desc="Último concurso do Banco do Nordeste (Cesgranrio, 2024): 710 vagas de Analista Bancário 1, 60 questões e Conhecimentos Bancários com 80% da nota. Veja o que estudar.",
+data="2026-12-20", produto="bnb", tag="Banco do Nordeste",
+corpo="""
+O último concurso do **Banco do Nordeste (BNB)** foi o **Edital nº 1 – BNB, de 26/01/2024**, organizado pela **Fundação Cesgranrio**. Foram **710 vagas** (410 imediatas e 300 de cadastro de reserva) para **Analista Bancário 1**, de **nível médio**, com remuneração inicial de **R$ 3.788,16** na época. A prova foi aplicada em 28/04/2024.
+
+## Como foi a prova
+
+| Parte | Disciplina | Questões | Peso |
+|---|---|---|---|
+| Básicos | Língua Portuguesa | 10 | 1 |
+| Básicos | Matemática | 10 | 1 |
+| Específicos | Conhecimentos Bancários | 40 | 2 |
+
+**Conhecimentos Bancários valeram 80% da nota.** Era preciso fazer pelo menos 50% do total, 50% nos Básicos e 50% em Bancários, sem zerar disciplina.
+
+## O que estudar em Conhecimentos Bancários
+
+Sistema Financeiro Nacional, operações de crédito, serviços bancários, aspectos jurídicos e garantias, o próprio Banco do Nordeste (FNE, Crediamigo, Agroamigo, Pronaf), ética e responsabilidade socioambiental e atualidades do mercado financeiro.
+
+## Vale começar antes do edital?
+
+Vale. Bancos públicos costumam repetir a estrutura de um concurso para o outro, e Conhecimentos Bancários é uma matéria grande. Quem chega ao edital com a base pronta usa o período de inscrição só para revisar.
+"""),
+]
