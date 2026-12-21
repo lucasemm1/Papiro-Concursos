@@ -250,7 +250,8 @@ def pagina_artigo(a):
     c = por_id_c.get(a["produto"], {})
     corpo = _md.markdown(a["corpo"], extensions=["tables"])
     cta = f"""<div class="acta"><img src="{e(capa(c))}" alt=""><div><span class="k">Apostila Papiro</span><h3>{e(c.get('titulo',''))} · {e(c.get('orgao',''))}</h3><p>Teoria do zero, questões comentadas no estilo da banca e simulado completo. R$ {e(c.get('a_partir_de',''))}, acesso imediato e 7 dias de garantia.</p><a class="b b-y" href="{e(c.get('url','/'))}?utm_source=blog&utm_medium=artigo&utm_campaign={a['slug']}">Conhecer a apostila →</a></div></div>""" if c else ""
-    outros = "".join(f'<a href="/artigos/{x["slug"]}/">{e(x["titulo"])}</a>' for x in ARTIGOS if x["slug"] != a["slug"])
+    rel = sorted([x for x in ARTIGOS if x["slug"] != a["slug"]], key=lambda x: x["produto"] != a["produto"])[:6]
+    outros = "".join(f'<a href="/artigos/{x["slug"]}/">{e(x["titulo"])}</a>' for x in rel)
     art_ld = ld({"@context":"https://schema.org","@type":"Article","headline":a["titulo"],"description":a["desc"],"datePublished":a["data"],"dateModified":a["data"],"author":{"@type":"Organization","name":"Papiro Concursos"},"publisher":{"@type":"Organization","name":"Papiro Concursos","logo":{"@type":"ImageObject","url":DOM + "/logo.svg"}},"image":DOM + capa(c),"mainEntityOfPage":DOM + f"/artigos/{a['slug']}/"})
     return head(a["titulo"] + " | Papiro Concursos", a["desc"], art_ld, f"/artigos/{a['slug']}/", capa(c) or "/logo.svg", "article") + f"""<body>
 {header()}

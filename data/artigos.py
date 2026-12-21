@@ -210,3 +210,6 @@ Sistema Financeiro Nacional, operações de crédito, serviços bancários, aspe
 Vale. Bancos públicos costumam repetir a estrutura de um concurso para o outro, e Conhecimentos Bancários é uma matéria grande. Quem chega ao edital com a base pronta usa o período de inscrição só para revisar.
 """),
 ]
+
+from artigos2 import ARTIGOS2
+ARTIGOS = ARTIGOS2 + ARTIGOS
