@@ -621,5 +621,246 @@
     "70 questões inéditas com gabarito comentado"
    ]
   }
+ ],
+ "receita-federal": [
+  {
+   "t": "Comece por aqui",
+   "i": [
+    "O concurso",
+    "A estrutura da prova",
+    "Como esta apostila está organizada",
+    "Plano de estudo até 21 de março"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa",
+   "i": [
+    "Compreensão e interpretação de texto",
+    "Tipologia e gêneros textuais",
+    "Coesão e coerência",
+    "Substantivo, adjetivo, artigo e numeral",
+    "Pronomes",
+    "Verbos",
+    "Advérbio, preposição, conjunção e interjeição",
+    "Ortografia e acentuação",
+    "Crase",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Colocação pronominal",
+    "Vozes verbais e sintaxe essencial",
+    "Semântica",
+    "Como a banca cobra reescrita",
+    "Checklist da reescrita",
+    "Significação das palavras e substituição",
+    "Reorganização de orações e períodos",
+    "Níveis de formalidade e gêneros"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Língua Inglesa",
+   "i": [
+    "Estratégias de leitura",
+    "Falsos cognatos (false friends)",
+    "Vocabulário de economia, bancos e tecnologia",
+    "Gramática para leitura",
+    "Texto comentado"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · Raciocínio Lógico-Matemático e Estatística",
+   "i": [
+    "Proposições",
+    "Conectivos e tabela-verdade",
+    "Equivalências e negações",
+    "Tautologia, contradição e contingência",
+    "Conjuntos",
+    "Porcentagem",
+    "Sistema legal de medidas (Sistema Internacional)",
+    "Matrizes",
+    "Determinantes",
+    "Sequências e progressões",
+    "Proporcionalidade e juros",
+    "Estruturas lógicas e raciocínio",
+    "Contagem e probabilidade",
+    "Geometria básica",
+    "Estatística descritiva",
+    "Distribuições de probabilidade",
+    "Inferência estatística",
+    "Correlação e regressão"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Direito Constitucional",
+   "i": [
+    "Teoria dos direitos fundamentais",
+    "Direitos e deveres individuais e coletivos (art. 5º)",
+    "Direitos sociais (arts. 6º a 11)",
+    "Nacionalidade (arts. 12 e 13)",
+    "Direitos políticos (arts. 14 a 16)",
+    "Administração Pública (arts. 37 a 41)",
+    "Teoria do Estado, Constituição e controle de constitucionalidade",
+    "Organização do Estado e dos Poderes",
+    "Tributação, orçamento e ordem econômica e social"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Direito Administrativo",
+   "i": [
+    "Estado, governo e administração pública",
+    "Direito administrativo: conceito, fontes e princípios",
+    "Organização administrativa da União",
+    "Agentes públicos",
+    "Lei 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União)",
+    "Poderes administrativos",
+    "Ato administrativo",
+    "Serviços públicos",
+    "Controle da administração e responsabilidade civil do Estado",
+    "Lei 9.784/1999 (processo administrativo federal)",
+    "Consórcios públicos, improbidade, licitações, bens, intervenção na propriedade, terceiro setor, LGPD e LAI"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Administração Geral e Pública e Finanças Públicas",
+   "i": [
+    "Abordagens da administração",
+    "Funções administrativas e planejamento",
+    "Comportamento organizacional e gestão de pessoas",
+    "Gestão organizacional",
+    "Administração pública e governança",
+    "Finanças públicas"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · Fluência em Dados",
+   "i": [
+    "Dados, informação e análise",
+    "Visualização de dados",
+    "Governança e qualidade de dados",
+    "Versionamento de código (Git)",
+    "Linguagens de programação",
+    "Bancos de dados",
+    "Big Data e computação em nuvem",
+    "Ciência de dados",
+    "Inteligência artificial e aprendizado de máquina",
+    "IA generativa",
+    "Ética, riscos e governança da IA",
+    "Processamento de linguagem natural (PLN)",
+    "Segurança da informação"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Contabilidade Geral",
+   "i": [
+    "Estrutura conceitual e patrimônio",
+    "Fatos contábeis e variações patrimoniais",
+    "Sistema de contas e plano de contas",
+    "Escrituração",
+    "Balancete de verificação",
+    "Provisões, passivos e ativos contingentes (NBC TG 25 / CPC 25)",
+    "Depreciação, amortização e exaustão (NBC TG 27 / CPC 27)",
+    "Operações financeiras, juros, variações monetárias e ajuste a valor presente",
+    "Despesas e receitas antecipadas",
+    "Folha de pagamento e encargos",
+    "Estoques e custo das mercadorias e dos serviços vendidos (NBC TG 16 / CPC 16)",
+    "Ativo intangível (NBC TG 04 / CPC 04)",
+    "Apuração do resultado e destinação (Lei 6.404/1976)",
+    "Demonstrações contábeis (Lei 6.404/1976, art. 176)"
+   ]
+  },
+  {
+   "t": "MÓDULO 9 · Direito Tributário",
+   "i": [
+    "Sistema Tributário Nacional e competência tributária",
+    "Limitações constitucionais ao poder de tributar",
+    "Tributo: conceito, espécies e classificação",
+    "Tributos de cada ente",
+    "Legislação tributária: fontes, vigência, aplicação, interpretação e integração",
+    "Obrigação tributária e fato gerador",
+    "Sujeição ativa e passiva, solidariedade, capacidade e domicílio",
+    "Responsabilidade tributária",
+    "Crédito tributário",
+    "Pagamento indevido, repetição do indébito e compensação",
+    "Garantias e privilégios do crédito tributário",
+    "Administração tributária",
+    "Código de Defesa do Contribuinte (LC 225/2026)",
+    "Processo administrativo fiscal (Decreto 70.235/1972)"
+   ]
+  },
+  {
+   "t": "MÓDULO 10 · Direito Previdenciário",
+   "i": [
+    "Conceito de Seguridade Social",
+    "Origem e evolução legislativa no Brasil",
+    "Organização da Seguridade Social",
+    "Princípios constitucionais da Seguridade Social",
+    "Legislação previdenciária",
+    "Os regimes previdenciários brasileiros",
+    "Segurados obrigatórios",
+    "Segurado facultativo",
+    "Filiação e inscrição",
+    "Trabalhadores excluídos do RGPS",
+    "Empresa e empregador doméstico",
+    "Fontes de financiamento (art. 195 da CF)",
+    "Contribuição dos segurados",
+    "Contribuição das empresas e equiparados",
+    "Salário de contribuição",
+    "Arrecadação e recolhimento",
+    "Decadência e prescrição",
+    "Crimes contra a seguridade social",
+    "Recursos das decisões administrativas",
+    "Beneficiários, carência e qualidade de segurado",
+    "Responsabilidade solidária, isenções, parcelamentos e ilícitos previdenciários"
+   ]
+  },
+  {
+   "t": "MÓDULO 11 · Legislação Tributária",
+   "i": [
+    "Imposto de Renda: regras constitucionais",
+    "Imposto de Renda da Pessoa Física (IRPF)",
+    "Imposto de Renda da Pessoa Jurídica (IRPJ)",
+    "Contribuição Social sobre o Lucro Líquido (CSLL)",
+    "PIS/Pasep e Cofins",
+    "Imposto sobre Produtos Industrializados (IPI)",
+    "IOF",
+    "ITR (Lei 9.393/1996)",
+    "Cide-Combustíveis (Lei 10.336/2001)",
+    "CBS: Contribuição sobre Bens e Serviços (LC 214/2025)",
+    "Imposto Seletivo (IS)",
+    "Simples Nacional (LC 123/2006)"
+   ]
+  },
+  {
+   "t": "MÓDULO 12 · Legislação Aduaneira",
+   "i": [
+    "Jurisdição aduaneira",
+    "Controle aduaneiro de veículos",
+    "Controle aduaneiro de mercadorias",
+    "Regimes aduaneiros especiais e aplicados em áreas especiais",
+    "Tributos sobre mercadorias no comércio exterior",
+    "Infrações e penalidades aduaneiras",
+    "Processos administrativos aduaneiros",
+    "Atividades relacionadas aos serviços aduaneiros",
+    "Facilitação do comércio",
+    "Programas de conformidade"
+   ]
+  },
+  {
+   "t": "MÓDULO 13 · Prova discursiva: Direito Tributário e Previdenciário",
+   "i": [
+    "Como a FGV corrige",
+    "Roteiro de resposta (método IRAC)",
+    "Temas com maior chance de cair",
+    "Proposta comentada 1",
+    "Proposta comentada 2",
+    "Treino"
+   ]
+  },
+  {
+   "t": "SIMULADO FINAL · 140 questões no formato FGV",
+   "i": [
+    "140 questões inéditas com gabarito comentado"
+   ]
+  }
  ]
 }

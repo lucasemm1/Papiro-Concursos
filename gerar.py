@@ -61,7 +61,7 @@ def capa(c): return c.get("capa") or c.get("imagem", "")
 
 def header():
     itens = "".join(f'<a href="{e(c["url"])}"><img src="{e(capa(c))}" alt="" loading="lazy"><div><b>{e(c["titulo"])}</b><small>{e(c.get("orgao",""))} · R$ {e(c["a_partir_de"])}</small></div></a>' for c in abertos)
-    return f"""<div class="tb"><b>Novo:</b> apostila pré-edital do Banco do Brasil Escriturário, com Vendas, Informática e Redação<a href="/bb/">Conhecer</a></div>
+    return f"""<div class="tb"><b>Edital aberto:</b> Receita Federal Analista-Tributário, prova em 21/03. Apostila completa já disponível<a href="/receita-federal/">Conhecer</a></div>
 <header class="hd"><div class="w">
 <a class="lg" href="/" aria-label="Papiro Concursos"><i>P</i><span>PAPIRO<small>CONCURSOS</small></span></a>
 <form class="hs" action="/" role="search">{ic('busca')}<input name="q" type="search" placeholder="Busque concurso, cargo ou matéria" aria-label="Buscar"></form>
@@ -96,7 +96,7 @@ def card(c):
 def home():
     cards = "\n".join(card(c) for c in abertos)
     por_id = {c["id"]: c for c in abertos}
-    stk = [por_id[i] for i in ("bb", "inss", "ibge-recenseador") if i in por_id]  # o último fica no meio, por cima
+    stk = [por_id[i] for i in ("bb", "ibge-recenseador", "receita-federal") if i in por_id]  # o último fica no meio, por cima
     pilha = "".join(f'<a href="{e(c["url"])}"><img src="{e(capa(c))}" alt="Capa {e(c["titulo"])}"></a>' for c in stk)
     total_q = sum(c.get("questoes", 0) for c in abertos)
     paginas = []
@@ -106,7 +106,7 @@ def home():
     bnb = PRODUTOS["bnb"]
     objetivos = [
         ("banco", "#F6C24C", "Carreira bancária", "Banco do Brasil e Banco do Nordeste, com Conhecimentos Bancários completo.", "banco"),
-        ("mapa", "#2FD39A", "Concursos federais", "INSS Técnico do Seguro Social e IBGE Recenseador, de nível médio.", "federal"),
+        ("mapa", "#2FD39A", "Concursos federais", "Receita Federal, INSS e IBGE, de nível médio e superior.", "federal"),
         ("escola", "#7DA8FF", "Prefeituras e Educação", "Professores e equipe multiprofissional de prefeituras.", "prefeitura"),
         ("livro", "#EF6A4C", "Disciplinas para todos", "Português do zero ao avançado, para qualquer concurso.", "portugues"),
     ]
@@ -132,9 +132,9 @@ def home():
 <h1>Estude pelo material que <span class="hl">segue o edital</span>, item por item</h1>
 <p class="lead">Teoria explicada do zero, questões comentadas no estilo da banca e simulados no formato oficial. Escolha o seu concurso e comece hoje.</p>
 <form class="bs" action="/" onsubmit="return papiroBusca(this.q.value)"><input name="q" id="q" type="search" placeholder="Qual é o seu concurso? Ex.: IBGE, banco, professor" autocomplete="off"><button class="b b-y" type="submit">Buscar apostila</button></form>
-<div class="qk">Mais buscados: <a href="#vitrine" data-q="banco do brasil">Banco do Brasil</a><a href="#vitrine" data-q="inss">INSS</a><a href="#vitrine" data-q="ibge">IBGE Recenseador</a><a href="#vitrine" data-q="nordeste">Banco do Nordeste</a><a href="#vitrine" data-q="portugues">Português</a><a href="#vitrine" data-q="professor">Professor</a></div>
+<div class="qk">Mais buscados: <a href="#vitrine" data-q="receita">Receita Federal</a><a href="#vitrine" data-q="banco do brasil">Banco do Brasil</a><a href="#vitrine" data-q="inss">INSS</a><a href="#vitrine" data-q="ibge">IBGE Recenseador</a><a href="#vitrine" data-q="nordeste">Banco do Nordeste</a><a href="#vitrine" data-q="portugues">Português</a><a href="#vitrine" data-q="professor">Professor</a></div>
 <div class="ck"><div>{ic('raio')}PDF liberado na hora</div><div>{ic('escudo')}7 dias de garantia</div><div>{ic('cadeado')}Pix, cartão ou boleto</div></div>
-</div><div class="stk">{pilha}<div class="fl a"><b>{total_q}+</b>questões comentadas</div><div class="fl c"><b>3 simulados</b>no formato do IBGE</div></div></div></section>
+</div><div class="stk">{pilha}<div class="fl a"><b>{total_q}+</b>questões comentadas</div><div class="fl c"><b>Edital aberto</b>Receita Federal, prova em 21/03</div></div></div></section>
 
 <div class="bk"><div class="w"><p>Questões no estilo de</p><span>Cesgranrio</span><span>FGV</span><span>Cebraspe</span><span>Vunesp</span><span>Instituto Seleção</span></div></div>
 
