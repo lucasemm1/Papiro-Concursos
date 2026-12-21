@@ -101,6 +101,7 @@ def card(c):
 
 def home():
     cards = "\n".join(card(c) for c in abertos)
+    aba_pol = '<button data-f="policial">Policiais</button>' if any('policial' in (c.get('cats') or []) for c in dados['concursos']) else ''
     por_id = {c["id"]: c for c in abertos}
     stk = [por_id[i] for i in ("bb", "ibge-recenseador", "receita-federal") if i in por_id]  # o último fica no meio, por cima
     pilha = "".join(f'<a href="{e(c["url"])}"><img src="{e(capa(c))}" alt="Capa {e(c["titulo"])}"></a>' for c in stk)
@@ -149,7 +150,7 @@ def home():
 <div class="obj">{obj}</div></div></section>
 
 <section class="sec t0" id="vitrine"><div class="w"><div class="vt"><div><span class="k">Vitrine</span><h2 class="h2">Apostilas disponíveis</h2></div>
-<div class="tabs" role="tablist"><button class="on" data-f="">Todas</button><button data-f="prova">Prova marcada</button><button data-f="pre">Pré-edital</button><button data-f="disc">Disciplinas</button></div></div>
+<div class="tabs" role="tablist"><button class="on" data-f="">Todas</button><button data-f="prova">Prova marcada</button><button data-f="pre">Pré-edital</button>{aba_pol}<button data-f="disc">Disciplinas</button></div></div>
 <div class="pg" id="grid">{cards}</div>
 <p class="emp" id="empty">Não achamos esse concurso. <a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener" class="hl">Peça a sua apostila no Instagram →</a></p></div></section>
 
