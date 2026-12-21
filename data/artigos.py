@@ -212,4 +212,5 @@ Vale. Bancos públicos costumam repetir a estrutura de um concurso para o outro,
 ]
 
 from artigos2 import ARTIGOS2
-ARTIGOS = ARTIGOS2 + ARTIGOS
+from artigos3 import ARTIGOS3
+ARTIGOS = ARTIGOS3 + ARTIGOS2 + ARTIGOS
