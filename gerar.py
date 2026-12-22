@@ -24,6 +24,7 @@ def br(d):
     a, m, di = map(int, d.split("-")); return f"{di:02d}/{MESES[m-1]}"
 
 I = {  # ícones (traço 2px, 24x24)
+    "escudo": '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
  "busca": '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
  "check": '<path d="M20 6 9 17l-5-5"/>',
  "escudo": '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
@@ -110,11 +111,33 @@ def home():
     for p in PRODUTOS.values():
         paginas += [f"/img/{p['img']}/pagina-{n}.webp" for n in p["paginas"]]
     mq = "".join(f'<img src="{x}" alt="Página de apostila Papiro" loading="lazy">' for x in paginas) * 2
-    bnb = PRODUTOS["bnb"]
+
+    # Destaques (carrossel): apostilas com foto, policiais primeiro, depois pela prova mais próxima
+    import re as _re
+    def _slide(p, c):
+        prova = c.get("prova")
+        gancho = f"prova em {br(prova)}" if prova and c.get("status") == "aberto" else "comece antes do edital"
+        k = " · ".join(t for _, t in p["chips"][:3:2]) or "Apostila"
+        lead = _re.sub("<[^>]+>", "", p["lead"]).split(". ")[0].rstrip(".") + "."
+        lis = "".join(f"<li>{e(x)}</li>" for x in p["recebe"][:4])
+        return (f'<div class="bn"><div><span class="k">{e(k)}</span><h2>{e(c["titulo"])}: {e(gancho)}</h2><p>{e(lead)}</p><ul>{lis}</ul>'
+                f'<div class="pr"><div><small>pagamento único</small><b>R$ {e(p["preco"])}</b></div><a class="b b-lg" style="background:#0A1729;color:#F1E6CC" href="{e(c["url"])}">Ver a apostila →</a></div></div>'
+                f'<div class="art"><img class="ft" src="/img/{p["img"]}/foto.webp" alt="{e(c["titulo"])}" loading="lazy"><img class="cv" src="{e(capa(c))}" alt="Capa da apostila {e(c["titulo"])}" loading="lazy"></div></div>')
+    cand = []
+    for p in PRODUTOS.values():
+        c = por_id.get(p["catalogo"])
+        if c and (RAIZ / "img" / p["img"] / "foto.webp").exists():
+            cand.append((("policial" not in (c.get("cats") or [])), c.get("prova") or "9999", p, c))
+    cand.sort(key=lambda x: (x[0], x[1]))
+    sl = [_slide(p, c) for _, _, p, c in cand[:6]]
+    dots = "".join(f'<button aria-label="Destaque {i+1}"{" class=on" if i == 0 else ""}></button>' for i in range(len(sl))) if len(sl) > 1 else ""
+    destaques = (f'<section class="sec t0"><div class="w"><div class="dq" id="dq"><div class="dqt">{"".join(sl)}</div>'
+                 f'<div class="dqd">{dots}</div></div></div></section>') if sl else ""
     objetivos = [
         ("banco", "#F6C24C", "Carreira bancária", "Banco do Brasil e Banco do Nordeste, com Conhecimentos Bancários completo.", "banco"),
         ("mapa", "#2FD39A", "Concursos federais", "Receita Federal, INSS e IBGE, de nível médio e superior.", "federal"),
-        ("escola", "#7DA8FF", "Prefeituras e Educação", "Professores e equipe multiprofissional de prefeituras.", "prefeitura"),
+        ("escudo", "#7DA8FF", "Carreiras policiais", "PM e Polícia Civil: editais abertos e pré-editais, com TAF e legislação.", "policia"),
+        ("escola", "#B9A7FF", "Prefeituras e Educação", "Professores e equipe multiprofissional de prefeituras.", "prefeitura"),
         ("livro", "#EF6A4C", "Disciplinas para todos", "Português do zero ao avançado, para qualquer concurso.", "portugues"),
     ]
     obj = "".join(f'<a class="ob" href="#vitrine" data-q="{q}" style="--c:{c}"><div class="ic">{ic(i)}</div><h3>{t}</h3><p>{d}</p><em>Ver apostilas →</em></a>' for i, c, t, d, q in objetivos)
@@ -154,11 +177,7 @@ def home():
 <div class="pg" id="grid">{cards}</div>
 <p class="emp" id="empty">Não achamos esse concurso. <a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener" class="hl">Peça a sua apostila no Instagram →</a></p></div></section>
 
-<section class="sec t0"><div class="w"><div class="bn"><div><span class="k">Pré-edital · Cesgranrio</span><h2>Banco do Nordeste: comece antes do edital</h2>
-<p>Todo o conteúdo do último edital do BNB, com Conhecimentos Bancários completo (peso 2 na prova), Matemática Financeira e Português.</p>
-<ul><li>259 questões comentadas</li><li>Simulado de 60 questões</li><li>FNE, Pronaf e Crediamigo</li><li>LGPD, compliance e ASG</li></ul>
-<div class="pr"><div><small>pagamento único</small><b>R$ {e(bnb['preco'])}</b></div><a class="b b-lg" style="background:#0A1729;color:#F1E6CC" href="/bnb/">Ver a apostila →</a></div></div>
-<div class="art"><img class="ft" src="/img/bnb/foto.webp" alt="Analista bancário atendendo clientes em uma agência" loading="lazy"><img class="cv" src="/img/bnb/capa.webp" alt="Capa da apostila Banco do Nordeste" loading="lazy"></div></div></div></section>
+{destaques}
 
 <section class="sec"><div class="w"><span class="k">Por dentro</span><h2 class="h2">Diagramação de editora, conteúdo de professor</h2><p class="lead">Páginas reais das nossas apostilas: tabelas para revisar rápido, quadros de atenção, exemplos resolvidos e questões com gabarito comentado.</p></div>
 <div class="mq"><div class="tr">{mq}</div></div></section>

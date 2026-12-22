@@ -50,3 +50,7 @@
     Object.keys(mapa).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
   }
 })();
+(function(){var d=document.getElementById('dq');if(!d)return;var s=d.querySelectorAll('.dqt>.bn'),b=d.querySelectorAll('.dqd button'),i=0,t;if(!s.length)return;
+function go(n){s[i].classList.remove('on');if(b[i])b[i].classList.remove('on');i=(n+s.length)%s.length;s[i].classList.add('on');if(b[i])b[i].classList.add('on');}
+s[0].classList.add('on');function run(){clearInterval(t);if(s.length>1)t=setInterval(function(){go(i+1)},6500);}
+b.forEach(function(x,n){x.onclick=function(){go(n);run();};});d.addEventListener('mouseenter',function(){clearInterval(t)});d.addEventListener('mouseleave',run);run();})();
