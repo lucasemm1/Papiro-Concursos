@@ -15,11 +15,11 @@ O **concurso PM SP** para **Aluno-Soldado PM** está com edital publicado: é o 
 | Vagas | 2.000 |
 | Remuneração inicial | R$ 5.482,51 |
 | Escolaridade | Ensino médio completo |
-| Inscrições | de 09/11/2026 (10h) a 22/12/2026 (23h59), em vunesp.com.br |
+| Inscrições | de 09/11/2026 (10h) a 07/01/2027 (23h59), em vunesp.com.br (prazo prorrogado) |
 | Taxa | R$ 110,00, paga até o 1º dia útil após o fim das inscrições |
 | Prova objetiva e redação | 28/02/2027, à tarde, com 5 horas de duração |
 
-**Atenção:** as inscrições terminam em **22 de dezembro de 2026, às 23h59**. Depois de se inscrever, não deixe de pagar o boleto no prazo, porque a inscrição só vale com o pagamento confirmado. O horário exato e o local da prova saem no edital de convocação, publicado mais perto da data.
+**Atenção:** as inscrições foram **prorrogadas até 7 de janeiro de 2027, às 23h59**, e a taxa pode ser paga até 8 de janeiro. A mesma retificação reservou 100 das 2.000 vagas para pessoas com deficiência. Depois de se inscrever, não deixe de pagar o boleto no prazo, porque a inscrição só vale com o pagamento confirmado. O horário exato e o local da prova saem no edital de convocação, publicado mais perto da data.
 
 ## Requisitos para ser Soldado PM SP
 
@@ -75,7 +75,7 @@ O edital informa remuneração básica inicial de **R$ 5.482,51** para o Aluno-S
 ## Resumo final
 
 - 2.000 vagas, Vunesp, salário inicial de R$ 5.482,51.
-- Inscrições até 22/12/2026; taxa de R$ 110,00.
+- Inscrições prorrogadas até 07/01/2027; taxa de R$ 110,00 (pagamento até 08/01/2027).
 - Prova em 28/02/2027: 60 questões + redação de 40 pontos.
 - Mínimo de 30 pontos na objetiva e 20 na redação; 12.000 vão para o TAF.
 
