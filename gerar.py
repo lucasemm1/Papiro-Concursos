@@ -131,8 +131,10 @@ def home():
     cand.sort(key=lambda x: (x[0], x[1]))
     sl = [_slide(p, c) for _, _, p, c in cand[:6]]
     dots = "".join(f'<button aria-label="Destaque {i+1}"{" class=on" if i == 0 else ""}></button>' for i in range(len(sl))) if len(sl) > 1 else ""
+    setas = ('<button class="dqa dqp" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>'
+             '<button class="dqa dqn" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>') if len(sl) > 1 else ""
     destaques = (f'<section class="sec t0"><div class="w"><div class="dq" id="dq"><div class="dqt">{"".join(sl)}</div>'
-                 f'<div class="dqd">{dots}</div></div></div></section>') if sl else ""
+                 f'{setas}<div class="dqd">{dots}</div></div></div></section>') if sl else ""
     objetivos = [
         ("banco", "#F6C24C", "Carreira bancária", "Banco do Brasil e Banco do Nordeste, com Conhecimentos Bancários completo.", "banco"),
         ("mapa", "#2FD39A", "Concursos federais", "Receita Federal, INSS e IBGE, de nível médio e superior.", "federal"),
