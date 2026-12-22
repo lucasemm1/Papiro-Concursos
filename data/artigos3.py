@@ -1,5 +1,1072 @@
 # Lote 3 de artigos do blog (cauda longa), cada um ligado a uma apostila.
 ARTIGOS3 = [
+dict(slug="concurso-pm-sp-2027-soldado-edital-vagas-salario",
+titulo="Concurso PM SP 2027: edital de Soldado, vagas, salário, requisitos e datas",
+desc="Concurso PM SP 2027 para Soldado: 2.000 vagas, salário de R$ 5.482,51, requisitos, taxa, etapas e prova em 28/02/2027. Tudo do edital DP-4/321/26.",
+data="2026-12-22", produto="pm-sp-soldado", tag="PM SP", corpo="""
+O **concurso PM SP** para **Aluno-Soldado PM** está com edital publicado: é o **Edital DP-4/321/26**, organizado pela **Fundação Vunesp**, com **2.000 vagas** e prova marcada para **28 de fevereiro de 2027**. Se você vai prestar, este resumo junta o que mais se pergunta sobre o edital: salário, requisitos, datas e como funciona cada etapa.
+
+## Resumo do edital
+
+| Item | O que diz o edital |
+|---|---|
+| Cargo | Aluno-Soldado PM (Quadro de Praças) |
+| Banca | Fundação Vunesp |
+| Vagas | 2.000 |
+| Remuneração inicial | R$ 5.482,51 |
+| Escolaridade | Ensino médio completo |
+| Inscrições | de 09/11/2026 (10h) a 22/12/2026 (23h59), em vunesp.com.br |
+| Taxa | R$ 110,00, paga até o 1º dia útil após o fim das inscrições |
+| Prova objetiva e redação | 28/02/2027, à tarde, com 5 horas de duração |
+
+**Atenção:** as inscrições terminam em **22 de dezembro de 2026, às 23h59**. Depois de se inscrever, não deixe de pagar o boleto no prazo, porque a inscrição só vale com o pagamento confirmado. O horário exato e o local da prova saem no edital de convocação, publicado mais perto da data.
+
+## Requisitos para ser Soldado PM SP
+
+O Capítulo II do edital lista os requisitos. Os principais são:
+
+- ser **brasileiro**;
+- ter de **17 a 30 anos**, verificados no período de inscrição;
+- **altura mínima** de **1,60 m para homens** e **1,55 m para mulheres**, medida descalço;
+- **ensino médio completo** ou equivalente;
+- **CNH** nas categorias **B a E**;
+- não ter tatuagens que se enquadrem nas restrições do edital (tatuagem, em regra, é permitida; o edital proíbe apenas certos conteúdos).
+
+A altura é conferida no começo do TAF. Por isso, quem não tem a altura mínima é eliminado já naquela etapa, mesmo tendo ido bem na prova escrita.
+
+## Etapas do concurso
+
+O edital prevê seis etapas, todas eliminatórias:
+
+1. **Exames de Conhecimentos**: prova objetiva e prova dissertativa (redação), no mesmo dia;
+2. **Exames de Aptidão Física** (TAF);
+3. **Exames de Saúde**;
+4. **Exames Psicológicos**;
+5. **Avaliação da Conduta Social, da Reputação e da Idoneidade** (investigação social);
+6. **Análise de Documentos**.
+
+Para o TAF, são convocados os **12.000 candidatos mais bem classificados** nos Exames de Conhecimentos, além dos empatados na nota de corte. Ou seja, passar na prova não basta: é preciso ficar dentro desse grupo.
+
+## Como é a prova
+
+A prova objetiva tem **60 questões** de múltipla escolha, com cinco alternativas, e cada questão vale 1 ponto:
+
+| Disciplina | Questões |
+|---|---|
+| Língua Portuguesa e Interpretação de Texto | 20 |
+| Matemática | 15 |
+| Conhecimentos Gerais | 15 |
+| Noções Básicas de Informática | 5 |
+| Noções de Administração Pública | 5 |
+
+Para ser aprovado na objetiva, é preciso fazer **pelo menos 30 pontos**. A **redação** vale de **0 a 40 pontos** e exige nota mínima de **20**. Somando, a parte escrita chega a 100 pontos, e a redação sozinha representa 40% disso.
+
+## Quanto ganha um Soldado PM SP
+
+O edital informa remuneração básica inicial de **R$ 5.482,51** para o Aluno-Soldado. Esse é o valor de entrada, durante o curso de formação. Valores de promoções e adicionais dependem da legislação estadual e não estão no edital, então desconfie de números muito diferentes divulgados sem fonte.
+
+## Pegadinhas e erros comuns
+
+- **Achar que a idade é verificada no dia da posse.** O edital verifica a idade de 17 a 30 anos **no período de inscrição**.
+- **Esquecer a CNH.** Ela é requisito; confira no edital em que momento o documento é exigido.
+- **Estudar Direito Penal no lugar do que cai.** O edital de Soldado não cobra Direito Penal. Administração Pública cobra Constituição Federal, Constituição Paulista e Lei de Acesso à Informação.
+- **Deixar a redação para depois.** Ela vale 40 pontos e quem não fizer 30 na objetiva nem tem a redação corrigida, mas quem vai mal na redação também é eliminado.
+
+## Resumo final
+
+- 2.000 vagas, Vunesp, salário inicial de R$ 5.482,51.
+- Inscrições até 22/12/2026; taxa de R$ 110,00.
+- Prova em 28/02/2027: 60 questões + redação de 40 pontos.
+- Mínimo de 30 pontos na objetiva e 20 na redação; 12.000 vão para o TAF.
+
+Sempre confira as informações no edital oficial e nos comunicados da Vunesp, que podem trazer retificações.
+"""),
+dict(slug="taf-pm-sp-soldado-2027-indices-do-edital",
+titulo="TAF PM SP Soldado 2027: índices do edital e como é cada teste",
+desc="TAF PM SP 2027: índices mínimos do edital para homens e mulheres na barra, abdominal remador, 50 m e 2.400 m, com regras de repetição e dicas de treino.",
+data="2026-12-22", produto="pm-sp-soldado", tag="PM SP", corpo="""
+O **TAF da PM SP** (Exames de Aptidão Física) é a segunda etapa do concurso de **Aluno-Soldado**, Edital DP-4/321/26. Ele é **eliminatório**: não dá pontos, mas quem não atinge o índice mínimo em qualquer teste está fora. São convocados os **12.000 candidatos** mais bem classificados na prova escrita.
+
+Abaixo estão os índices que constam no **Anexo D do edital**, chamado de Índice de Suficiência Física (ISF).
+
+## Índices mínimos do TAF PM SP
+
+| Teste | Homens | Mulheres |
+|---|---|---|
+| Barra fixa | 3 repetições (flexão dinâmica) | 7 segundos (isometria) |
+| Abdominal remador | 36 repetições em 60 s | 32 repetições em 60 s |
+| Corrida de 50 metros | até 8,25 s | até 9,50 s |
+| Corrida de 2.400 metros | até 13 min | até 15 min |
+
+O ISF é o mesmo para todas as idades: o edital não traz tabela por faixa etária.
+
+Antes dos testes, é feita a **medição da altura**: mínimo de **1,60 m para homens** e **1,55 m para mulheres**, descalço.
+
+## Como é cada teste
+
+### Barra fixa
+
+- **Homens:** flexão dinâmica, sem limite de tempo. Conta só a repetição correta, com o **queixo acima da barra** e **sem balanço** do corpo. Repetição feita de forma errada não é contada.
+- **Mulheres:** isometria. A candidata fica suspensa pelos braços por pelo menos **7 segundos**, sem movimentar quadril ou pernas.
+
+### Abdominal remador
+
+O candidato faz o maior número de repetições corretas em **60 segundos**. O movimento do remador junta tronco e pernas, e o avaliador só conta as execuções completas.
+
+### Corrida de 50 metros
+
+Velocidade pura. A largada é **em pé, sem bloco**, e o tempo é medido em centésimos de segundo.
+
+### Corrida de 2.400 metros
+
+É preciso completar a distância **dentro do tempo limite**. **Parar ou desistir** leva à inaptidão.
+
+## Posso repetir um teste?
+
+Sim, com limite. Pelo edital, quem não atinge o ISF pode **repetir o teste uma única vez, no mesmo dia**, depois de um intervalo de pelo menos **5 minutos**. A exceção é a **corrida de 2.400 metros**, que **não tem repetição**.
+
+Na prática, isso muda a estratégia: na barra, no abdominal e nos 50 m você tem uma segunda chance; na corrida longa, não. Chegue descansado e com ritmo treinado.
+
+## Como treinar para cada índice
+
+- **2.400 m em 13 min (homens):** dá uma média de cerca de **5 min 25 s por quilômetro**. Para mulheres, 15 min equivalem a cerca de **6 min 15 s por quilômetro**. Treine primeiro a distância, depois o ritmo.
+- **Barra:** se você não faz nenhuma, comece com negativas (descer devagar) e isometria no alto. Para as mulheres, treine suspensão com tempo acima do exigido, como 15 a 20 segundos, para ter margem no dia.
+- **Abdominal remador:** 36 em 60 s é uma repetição a cada 1,7 segundo. Treine com cronômetro.
+- **50 m:** saída em pé e aceleração curta. Faça tiros de 30 a 50 metros com descanso completo.
+
+Procure um médico antes de começar a treinar forte e, se puder, um profissional de educação física.
+
+## Pegadinhas do TAF
+
+- **"Há índice diferente por idade."** Não neste edital: o ISF é único para cada sexo.
+- **"Dá para repetir qualquer teste."** Não: a corrida de 2.400 m não tem repetição.
+- **"Repetição incompleta conta."** Não: só contam os movimentos executados conforme o edital.
+- **"O TAF soma pontos."** Não: é eliminatório, apto ou inapto.
+
+## Resumo final
+
+- Barra: 3 flexões (H) ou 7 s de isometria (M).
+- Abdominal remador: 36 (H) ou 32 (M) em 1 minuto.
+- 50 m: 8,25 s (H) ou 9,50 s (M).
+- 2.400 m: 13 min (H) ou 15 min (M), sem repetição.
+- Altura mínima: 1,60 m (H) e 1,55 m (M).
+
+Confira sempre o edital e o edital de convocação para o TAF, que trazem local, horário e eventuais retificações.
+"""),
+dict(slug="o-que-cai-na-prova-da-pm-sp-soldado-vunesp",
+titulo="O que cai na prova da PM SP Soldado: conteúdo do edital e peso de cada matéria",
+desc="O que cai na prova da PM SP Soldado (Vunesp): as 60 questões por disciplina, os temas de cada matéria no edital e como dividir o estudo até 28/02.",
+data="2026-12-22", produto="pm-sp-soldado", tag="PM SP", corpo="""
+Quem pesquisa **o que cai na prova da PM SP** quer saber duas coisas: quais matérias e quanto cada uma pesa. O edital de **Aluno-Soldado (DP-4/321/26, Vunesp)** responde as duas. A prova é no dia **28 de fevereiro de 2027**, com **60 questões objetivas** e uma **redação** que vale **40 pontos**.
+
+## Distribuição das questões
+
+| Disciplina | Questões | Peso na objetiva |
+|---|---|---|
+| Língua Portuguesa e Interpretação de Texto | 20 | 33% |
+| Matemática | 15 | 25% |
+| Conhecimentos Gerais | 15 | 25% |
+| Noções Básicas de Informática | 5 | 8% |
+| Noções de Administração Pública | 5 | 8% |
+
+Cada questão vale 1 ponto. É preciso **30 pontos** na objetiva para ter a redação corrigida, e **20 dos 40 pontos** na redação para continuar.
+
+Repare que **Português e Matemática juntos são 35 das 60 questões**. Somando a redação, que também é Português, a língua portuguesa responde por mais da metade da nota escrita.
+
+## O que cai em cada matéria
+
+### Língua Portuguesa
+
+Interpretação de texto, tipologia e gêneros, coesão e coerência, classes de palavras, ortografia e acentuação, **crase**, **pontuação**, **concordância**, **regência**, **colocação pronominal**, vozes verbais, semântica, sinônimos e antônimos, sentido próprio e figurado. A Vunesp costuma partir de um texto e fazer perguntas de gramática em cima dele.
+
+### Matemática
+
+Pelo Anexo B do edital: números inteiros e racionais, **MMC**, razão e proporção, **porcentagem**, **regra de três simples**, média aritmética simples, **equação e sistema do 1º grau**, sistema métrico (tempo, comprimento, superfície e capacidade), **tabelas e gráficos**, geometria básica (perímetro, área, volume e Pitágoras), raciocínio lógico e situações-problema.
+
+### Conhecimentos Gerais
+
+- **História Geral:** Primeira Guerra, nazifascismo, Segunda Guerra, Guerra Fria, globalização e neoliberalismo.
+- **História do Brasil:** Revolução de 1930 e Era Vargas, constituições republicanas, período militar e redemocratização.
+- **Geografia:** nova ordem mundial, globalização, problemas ambientais e Brasil (natureza, população, economia e impactos ambientais).
+- **Atualidades:** fatos políticos, econômicos, sociais e culturais dos **6 meses anteriores à publicação do edital**.
+
+### Noções Básicas de Informática
+
+Windows 10, Word, Excel e PowerPoint 2016, correio eletrônico, internet e navegação, e noções de Google Workspace e Microsoft Teams. São só 5 questões, mas costumam ser diretas.
+
+### Noções de Administração Pública
+
+- **Constituição Federal:** direitos e garantias fundamentais, direitos políticos, administração pública, militares dos estados e **segurança pública (art. 144)**.
+- **Constituição Paulista:** Poder Executivo, Judiciário com a Justiça Militar, administração pública, servidores civis e militares, segurança pública e Polícia Militar.
+- **Lei de Acesso à Informação (Lei 12.527/2011)** e **Decreto estadual 68.155/2023**.
+
+## O que NÃO cai
+
+O edital de Soldado **não cobra Direito Penal, Processo Penal nem legislação especial**. Muita gente perde tempo estudando esses temas por causa de editais de outros estados. Foque no que está no Anexo B.
+
+## Como dividir o estudo até a prova
+
+Uma divisão proporcional ao peso funciona bem:
+
+- **35%** do tempo em Português (incluindo leitura e interpretação);
+- **25%** em Matemática, sempre resolvendo exercícios;
+- **20%** em Conhecimentos Gerais;
+- **10%** em Administração Pública e Informática;
+- **10%** em redação: uma por semana, no mínimo, cronometrada.
+
+E não esqueça o TAF: comece o treino físico agora, para chegar preparado quando sair a convocação.
+
+## Pegadinhas sobre o conteúdo
+
+- **"Atualidades é qualquer notícia do ano."** O edital limita aos 6 meses antes da publicação.
+- **"Informática cobra a versão mais nova do Office."** O edital fala em Office **2016** e Windows **10**.
+- **"Administração Pública é Direito Administrativo."** Aqui o foco é Constituição Federal, Constituição Paulista e LAI.
+
+## Resumo final
+
+- 60 questões: 20 de Português, 15 de Matemática, 15 de Conhecimentos Gerais, 5 de Informática e 5 de Administração Pública.
+- Redação de 40 pontos, com mínimo de 20.
+- Mínimo de 30 pontos na objetiva.
+- Sem Direito Penal no edital de Soldado.
+
+## Perguntas frequentes
+
+**Qual matéria dá mais retorno?** Português, porque soma 20 questões e ainda é a base da redação, que vale 40 pontos.
+
+**Preciso estudar a Constituição inteira?** Não. O edital pede pontos específicos: direitos e garantias fundamentais, direitos políticos, administração pública, militares dos estados e segurança pública.
+
+**A Constituição Paulista cai muito?** Ela divide as 5 questões de Administração Pública com a Constituição Federal e a LAI, então estude os capítulos citados no edital, sem tentar decorar o texto todo.
+"""),
+dict(slug="redacao-pm-sp-vunesp-como-e-corrigida",
+titulo="Redação PM SP Vunesp: como é corrigida, nota mínima e o que zera",
+desc="Redação PM SP (Vunesp): critérios de correção do edital, nota mínima de 20 em 40, limite de linhas, o que zera a redação e um roteiro de estrutura.",
+data="2026-12-22", produto="pm-sp-soldado", tag="PM SP", corpo="""
+A **redação da PM SP** é a parte que mais decide o concurso de **Aluno-Soldado**. No Edital DP-4/321/26 ela vale **40 pontos**, enquanto as 60 questões objetivas valem 60. Abaixo está como a Vunesp corrige, o que elimina e um roteiro para montar o texto.
+
+## Regras da redação no edital
+
+| Regra | O que o edital diz |
+|---|---|
+| Tipo de texto | Dissertativo-argumentativo (prova dissertativa) |
+| Nota | De 0 a 40 pontos |
+| Nota mínima | 20 pontos |
+| Limite | Até 30 linhas |
+| Quando é corrigida | Só para quem fizer pelo menos 30 pontos na objetiva |
+| Mesmo dia | Objetiva e redação são feitas em 28/02/2027, em 5 horas no total |
+
+Como as duas provas dividem as 5 horas, reserve pelo menos **1h30** para a redação: planejamento, rascunho e passagem a limpo.
+
+## Os critérios de correção
+
+O edital avalia a redação em quatro aspectos:
+
+1. **Tema:** se você desenvolveu o tema proposto, sem fugir dele nem tangenciá-lo.
+2. **Estrutura:** se o texto respeita o gênero e o tipo dissertativo-argumentativo e se é coerente (as ideias se ligam e a tese é defendida).
+3. **Língua:** domínio da modalidade escrita e do registro adequado (gramática, ortografia, pontuação, vocabulário).
+4. **Coesão:** uso correto de conectivos e referências que ligam frases e parágrafos.
+
+## O que zera a redação
+
+Entre as situações que levam a nota zero, o edital cita a redação com **7 linhas ou menos** e a que tem **menos de 8 linhas de texto próprio** (as linhas copiadas dos textos de apoio não contam). Há outras hipóteses de nota zero no Capítulo VIII do edital; leia a lista completa antes da prova.
+
+Outra regra importante: redações com **20 linhas ou menos** não podem receber nota máxima em **Língua** e **Coesão**. Ou seja, mire em **25 a 30 linhas**.
+
+## Roteiro de estrutura em 4 parágrafos
+
+- **Introdução (5 a 6 linhas):** apresente o tema e deixe clara a sua **tese**, isto é, sua opinião sobre o assunto.
+- **Desenvolvimento 1 (7 a 8 linhas):** primeiro argumento, com explicação e exemplo concreto (dado, fato, situação).
+- **Desenvolvimento 2 (7 a 8 linhas):** segundo argumento, também explicado e exemplificado.
+- **Conclusão (5 a 6 linhas):** retome a tese e, se fizer sentido, aponte um caminho ou proposta.
+
+Conectivos úteis: *em primeiro lugar*, *além disso*, *por outro lado*, *nesse sentido*, *dessa forma*, *portanto*. Use-os com o sentido certo; conectivo errado conta contra você em Coesão.
+
+## Erros que mais tiram ponto
+
+- **Copiar a coletânea.** Os textos de apoio servem para dar ideias. Copiá-los reduz as suas linhas autorais e pode zerar a redação.
+- **Não ter tese.** Texto que só descreve o problema, sem defender uma posição, perde em Estrutura.
+- **Parágrafo de uma frase só.** Mostra pouco desenvolvimento.
+- **Linguagem informal**, gírias e abreviações ("vc", "pq").
+- **Letra ilegível** e rasuras na folha definitiva.
+
+## Como treinar até fevereiro
+
+1. Faça **uma redação por semana**, cronometrada em 1h30.
+2. Use temas de interesse social e de segurança pública, que combinam com o concurso.
+3. Corrija com uma lista: tema, tese, dois argumentos com exemplo, conclusão, conectivos, ortografia.
+4. Reescreva a pior parte de cada redação. Reescrever ensina mais que escrever outra.
+
+## Resumo final
+
+- 0 a 40 pontos; mínimo de 20; até 30 linhas.
+- Critérios: Tema, Estrutura, Língua e Coesão.
+- Zera com 7 linhas ou menos, ou com menos de 8 linhas autorais.
+- Até 20 linhas não tira nota máxima em Língua e Coesão: escreva de 25 a 30.
+- Só é corrigida para quem fizer 30 pontos na objetiva.
+
+## Perguntas frequentes
+
+**Posso usar o rascunho?** Pode e deve. Mas só a folha definitiva é corrigida, então reserve tempo para passar a limpo com letra legível.
+
+**Preciso dar título à redação?** Siga o que a própria folha de prova e as instruções da Vunesp indicarem no dia. Se não houver pedido de título, concentre-se no texto.
+
+**Quantos argumentos devo usar?** Dois argumentos bem desenvolvidos valem mais que quatro jogados em uma linha cada.
+"""),
+dict(slug="lei-de-acesso-a-informacao-resumo-lei-12527",
+titulo="Lei de Acesso à Informação (Lei 12.527/2011): resumo com prazos e sigilo",
+desc="Lei de Acesso à Informação resumida: prazos de 20 + 10 dias, recurso, graus de sigilo (25, 15 e 5 anos), informação pessoal e pegadinhas de prova.",
+data="2026-12-22", produto="pm-sp-soldado", tag="Legislação", corpo="""
+A **Lei de Acesso à Informação (LAI), Lei nº 12.527/2011**, aparece em muitos editais, inclusive no de **Soldado da PM SP**, que cobra a lei federal e o Decreto estadual 68.155/2023. As questões quase sempre giram em torno de prazos, graus de sigilo e regras do pedido. Este resumo vai direto nesses pontos.
+
+## Quem deve cumprir a LAI
+
+Pelo art. 1º, ficam sujeitos à lei a **União, os Estados, o DF e os Municípios**, com os órgãos da administração direta dos **três Poderes** (incluindo os Tribunais de Contas), o **Ministério Público**, e também **autarquias, fundações, empresas públicas, sociedades de economia mista** e demais entidades controladas pelo poder público. Entidades privadas sem fins lucrativos que recebem recursos públicos também se sujeitam, quanto a esses recursos.
+
+## Diretrizes (art. 3º)
+
+- **Publicidade como regra** e **sigilo como exceção**;
+- divulgação de informações de interesse público **independentemente de pedido**;
+- uso da tecnologia da informação;
+- cultura de transparência;
+- controle social da administração.
+
+## Transparência ativa e passiva
+
+- **Transparência ativa (art. 8º):** o órgão divulga por conta própria, em sites oficiais, informações como competências, repasses, despesas, licitações e contratos. **Municípios de até 10.000 habitantes** ficam dispensados da divulgação obrigatória na internet, mas continuam obrigados a divulgar em tempo real a execução orçamentária e financeira.
+- **Transparência passiva:** o cidadão pede, e o órgão responde.
+
+## O pedido de acesso (arts. 10 a 12)
+
+- **Qualquer interessado** pode pedir, por qualquer meio legítimo, identificando-se e especificando a informação.
+- A identificação não pode trazer exigências que inviabilizem o pedido.
+- É **proibido exigir os motivos** do pedido de informação de interesse público (art. 10, § 3º).
+- O serviço de busca e fornecimento é **gratuito**. Pode-se cobrar apenas o **custo de reprodução**, e fica isento quem declarar que não pode pagar sem prejuízo do sustento próprio ou da família (Lei 7.115/1983).
+
+## Prazos que mais caem
+
+| Situação | Prazo |
+|---|---|
+| Informação disponível | Acesso imediato |
+| Resposta quando não há acesso imediato | Até **20 dias** |
+| Prorrogação | Mais **10 dias**, com justificativa |
+| Recurso contra negativa | **10 dias** da ciência |
+| Decisão da autoridade superior | **5 dias** |
+| Recurso à CGU (Executivo federal) | Decisão em **5 dias** |
+
+O recurso à CGU só cabe depois de pelo menos uma autoridade superior ter analisado o caso.
+
+## Graus de sigilo (art. 24)
+
+| Grau | Prazo máximo de restrição |
+|---|---|
+| Ultrassecreta | 25 anos |
+| Secreta | 15 anos |
+| Reservada | 5 anos |
+
+Os prazos contam **da data de produção** da informação. A lei manda usar o **critério menos restritivo possível**.
+
+**Quem classifica (art. 27), no Executivo federal:** ultrassecreta, por Presidente, Vice-Presidente, Ministros e equivalentes, Comandantes das Forças Armadas e chefes de missões diplomáticas permanentes; secreta, pelas autoridades anteriores e dirigentes de autarquias, fundações, empresas públicas e sociedades de economia mista; reservada, pelas anteriores e ocupantes de cargos de direção de nível DAS 101.5 ou superior.
+
+## Informações pessoais (art. 31)
+
+Informações sobre **intimidade, vida privada, honra e imagem** têm acesso restrito por até **100 anos** a contar da produção, **independentemente de classificação de sigilo**. Terceiros só podem acessá-las com previsão legal ou consentimento expresso da pessoa.
+
+## Responsabilidades (arts. 32 e 33)
+
+São condutas ilícitas do agente público, entre outras: recusar, retardar ou fornecer de propósito informação incorreta; destruir ou ocultar informação; divulgar indevidamente informação sigilosa ou pessoal; e impor sigilo para proveito próprio ou para esconder ato ilegal. Entidades privadas com vínculo com o poder público podem sofrer advertência, multa, rescisão do vínculo, suspensão de licitar por até **2 anos** e declaração de inidoneidade.
+
+## Pegadinhas de prova
+
+1. "O pedido deve ser justificado." **Errado:** é vedado exigir motivos.
+2. "A resposta deve sair em 30 dias." **Errado:** 20 dias, prorrogáveis por 10.
+3. "A informação secreta fica restrita por 25 anos." **Errado:** secreta é 15; ultrassecreta é 25.
+4. "Informação pessoal precisa ser classificada para ter sigilo." **Errado:** a restrição de até 100 anos independe de classificação.
+5. "Todo município deve manter site com transparência ativa." **Errado:** os de até 10 mil habitantes estão dispensados da internet, mas não da execução orçamentária em tempo real.
+
+## Resumo final
+
+- Publicidade é regra; sigilo é exceção.
+- Pedido sem motivo; serviço gratuito, salvo reprodução.
+- 20 + 10 dias para responder; recurso em 10; decisão em 5.
+- Sigilo: 25, 15 e 5 anos. Pessoais: até 100 anos.
+"""),
+dict(slug="ec-142-2026-pec-da-seguranca-publica-art-144-o-que-mudou",
+titulo="EC 142/2026 (PEC da Segurança Pública): o que mudou no art. 144 da Constituição",
+desc="EC 142/2026, a PEC da Segurança Pública: polícias municipais, PRF em ferrovias e hidrovias, Susp no art. 144-A e fundos. Resumo para concursos policiais.",
+data="2026-12-22", produto="pm-sp-soldado", tag="Direito Constitucional", corpo="""
+A **Emenda Constitucional nº 142, de 3 de dezembro de 2026**, é a chamada **PEC da Segurança Pública**. Ela foi promulgada em sessão solene do Congresso e entrou em vigor na data da publicação. Como mexe diretamente no **art. 144 da Constituição**, que cai em praticamente todo concurso policial, vale estudar o novo texto com atenção.
+
+## Visão geral
+
+A EC 142 alterou os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição, mudou o art. 76 do ADCT, **criou os arts. 144-A e 144-B** e acrescentou os arts. 139 e 140 ao ADCT. Para concursos policiais, o foco está no art. 144 e nos dois artigos novos.
+
+## Os órgãos do art. 144 depois da emenda
+
+| Inciso | Órgão | Situação |
+|---|---|---|
+| I | Polícia Federal | Mantido, com atribuição ampliada |
+| II | Polícia Rodoviária Federal | Mantido, com atuação ampliada |
+| III | Polícia Ferroviária Federal | **Revogado** |
+| IV | Polícias civis | Mantido |
+| V | Polícias militares e corpos de bombeiros militares | Mantido |
+| VI | Polícias penais federal, estaduais e distrital | Mantido |
+| VII | **Polícias municipais** | **Novo** |
+
+O caput também mudou: a segurança pública passa a ser exercida em **regime de cooperação federativa**, com atuação **integrada e descentralizada** dos órgãos.
+
+## Principais mudanças, órgão por órgão
+
+### Polícia Federal (§ 1º)
+
+A PF passa a ter previsão expressa para apurar infrações de **repercussão interestadual ou internacional**, como as praticadas por **organizações criminosas e milícias privadas**.
+
+### Polícia Rodoviária Federal (§§ 2º e 2º-A)
+
+A PRF continua órgão permanente da União, estruturado em carreira, mas agora faz o **policiamento ostensivo das rodovias, ferrovias e hidrovias federais**, ressalvadas as competências das Forças Armadas. O novo § 2º-A permite que a União determine o emprego da PRF para **proteger bens federais**, **auxiliar polícias estaduais e distrital** a pedido dos governadores e atuar em **calamidades e desastres**.
+
+Como o inciso III foi revogado, a antiga **Polícia Ferroviária Federal deixa de existir na lista** e o § 3º, que tratava dela, também foi revogado. A emenda prevê que profissionais de segurança ferroviária listados em portaria possam ser transferidos para a PRF, com direito de opção.
+
+### Polícias penais (§ 5º-A)
+
+As polícias penais federal, estaduais e distrital são órgãos de **natureza civil**, estruturados em carreiras, vinculados ao órgão que administra o sistema penal do ente. Cabe a elas a **custódia, a ordem, a disciplina e a segurança dos estabelecimentos penais**. O novo **art. 144-B** cria o **Sistema de Políticas Penais**.
+
+### Polícias municipais (§§ 8º-A e 8º-B)
+
+É a maior novidade. Os municípios podem criar **polícias municipais**, de **natureza civil** e em carreira, para **policiamento ostensivo e comunitário**. Para isso, entre outros requisitos, precisam de **acreditação periódica** pelo conselho estadual de segurança pública, segundo padrão nacional definido em lei federal, de **capacidade financeira com receita própria** e de formação dos agentes conforme parâmetros nacionais. Não pode haver, no mesmo município, outro órgão municipal de segurança com atribuições sobrepostas.
+
+Guardas e polícias municipais ficam sujeitas ao **controle externo do Ministério Público**. Os cargos das polícias municipais serão preenchidos por **concurso** e pela **transformação de cargos de guardas municipais** que já cumpram os requisitos.
+
+### Controle e competências comuns (§§ 13 a 15)
+
+- **Corregedorias** com autonomia para apurar a responsabilidade funcional;
+- **Ouvidorias autônomas** na União, nos estados, no DF e nos municípios com guarda ou polícia municipal;
+- competências comuns a todos os órgãos, como registrar infrações de menor potencial ofensivo e enviar o registro ao Judiciário e conduzir presos em flagrante ou por mandado à autoridade de polícia judiciária.
+
+## Susp na Constituição (art. 144-A)
+
+O **Sistema Único de Segurança Pública (Susp)**, que existia em lei, passa a estar na Constituição, com diretrizes de **forças-tarefa**, **interoperabilidade** de sistemas e **compartilhamento de informações** entre os entes. Governadores e prefeitos continuam no comando de suas forças.
+
+## Fundos
+
+Os §§ 11 e 12 tratam do **Fundo Nacional de Segurança Pública** e do **Fundo Penitenciário Nacional**, com transferência obrigatória de **50%** aos estados. A emenda também veda limitar a execução de fundos vinculados à segurança.
+
+## Como isso pode cair
+
+1. "A Polícia Ferroviária Federal integra o rol do art. 144." **Errado** após a EC 142: o inciso foi revogado.
+2. "A PRF faz o patrulhamento ostensivo apenas das rodovias federais." **Errado:** agora também ferrovias e hidrovias federais.
+3. "As polícias municipais têm natureza militar." **Errado:** natureza civil.
+4. "Guardas municipais não se sujeitam a controle externo do MP." **Errado:** o § 8º-B prevê esse controle.
+
+**Atenção:** editais publicados antes de dezembro de 2026 podem ter sido feitos com base no texto antigo. Confira o que o seu edital pede e se a banca anunciou o uso da redação atualizada.
+
+## Resumo final
+
+- EC 142, de 3/12/2026, em vigor desde a publicação.
+- Inciso III (Polícia Ferroviária Federal) revogado; inciso VII (polícias municipais) criado.
+- PRF: rodovias, ferrovias e hidrovias federais.
+- PF: crimes interestaduais e internacionais de facções e milícias.
+- Novos arts. 144-A (Susp) e 144-B (Sistema de Políticas Penais).
+"""),
+dict(slug="lei-antifaccao-lei-15358-2026-resumo-concursos",
+titulo="Lei Antifacção (Lei 15.358/2026): resumo para concursos policiais",
+desc="Lei Antifacção, Lei 15.358/2026: o crime de domínio social estruturado (20 a 40 anos), regras de pena, bens e audiência de custódia. Resumo para provas.",
+data="2026-12-22", produto="portugues", tag="Legislação Penal", corpo="""
+A **Lei nº 15.358, de 24 de março de 2026**, conhecida como **Lei Antifacção** e batizada de **Lei Raul Jungmann**, é a principal novidade de legislação penal do ano. Ela nasceu do **PL 5.582/2025**, enviado pelo governo ao Congresso em novembro de 2025, e entrou em vigor na data da publicação. Para concursos de **Polícia Civil, Polícia Penal e PM** com legislação especial no edital, é tema quase certo nas provas de 2027.
+
+Este resumo traz os pontos principais. Como a lei é longa, use-o como mapa e leia os dispositivos no texto oficial do Planalto.
+
+## O crime de domínio social estruturado
+
+A lei criou o tipo penal de **domínio social estruturado**, voltado às condutas graves de **organizações ultraviolentas, grupos paramilitares e milícias privadas** que controlam territórios por meio de violência, intimidação ou interferência em serviços públicos essenciais.
+
+| Ponto | O que prevê |
+|---|---|
+| Pena das condutas de domínio social estruturado | Reclusão de **20 a 40 anos** |
+| Líderes de facções | Também sujeitos a **20 a 40 anos** |
+| Benefícios | Vedação de **anistia, indulto, fiança e livramento condicional** |
+| Local de cumprimento para líderes | Presídios de **segurança máxima** |
+
+Segundo o TJSC, homicídios ligados ao domínio social estruturado passam a ser julgados por **varas criminais colegiadas**, e não pelo tribunal do júri. Esse é um ponto polêmico e com grande chance de virar questão; confira a redação exata na lei.
+
+## Execução da pena mais rígida
+
+A **progressão de regime** ficou mais restrita para esses crimes: em alguns casos, a lei passa a exigir o cumprimento de até **85% da pena** em regime fechado antes da progressão. Também há regras de monitoramento de comunicações e visitas e de transferência de líderes para presídios federais de segurança máxima.
+
+## Bens e patrimônio das facções
+
+A lei amplia as ferramentas para atingir o dinheiro do crime:
+
+- **bloqueio e apreensão** de dinheiro, imóveis, participações em empresas e **ativos digitais**, como criptomoedas;
+- compartilhamento de informações para localizar bens;
+- em certos casos, **perda patrimonial sem condenação criminal**;
+- venda antecipada de bens apreendidos e uso provisório pelo poder público.
+
+## Audiência de custódia
+
+A audiência de custódia continua com prazo de **24 horas** após a prisão em flagrante, mas passa a ser feita **preferencialmente por videoconferência**, com salas próprias nos presídios. Antes da audiência, o preso tem direito a **entrevista prévia e reservada** com o defensor. O art. 310 do Código de Processo Penal recebeu nova redação para tratar disso.
+
+## Integração e dados
+
+A lei instituiu o **Banco Nacional de Dados de Organizações Criminosas** e formalizou as **Forças Integradas de Combate ao Crime Organizado (FICCOs)**.
+
+## Vetos
+
+O presidente vetou dois trechos: um que permitiria enquadrar pessoas sem ligação comprovada com organizações criminosas, por inconstitucionalidade, e outro que destinava bens apreendidos a fundos estaduais e distrital. Quem estuda deve conferir no Planalto se houve derrubada de veto, porque isso muda o texto em vigor.
+
+## Lei Antifacção e EC 142
+
+Em dezembro de 2026, a **EC 142/2026** (PEC da Segurança Pública) também passou a tratar, no art. 5º da Constituição, de sanções mais severas para organizações criminosas de alta periculosidade. Em prova, a banca pode juntar os dois temas: a lei cria os tipos e as regras de pena; a emenda dá base constitucional ao endurecimento.
+
+## Pegadinhas prováveis
+
+1. "A Lei Antifacção revogou a Lei de Organizações Criminosas (Lei 12.850/2013)." **Cuidado:** o novo regime **se integra** às regras já existentes sobre organizações criminosas; não trate como revogação total.
+2. "Líderes de facção podem receber indulto." **Errado:** a lei veda.
+3. "A audiência de custódia passou a ser obrigatoriamente virtual." **Errado:** é **preferencialmente** por videoconferência.
+4. "A pena do domínio social estruturado é de 12 a 20 anos." **Errado:** é de **20 a 40 anos**.
+
+## Resumo final
+
+- Lei 15.358, de 24/3/2026, Lei Antifacção ou Lei Raul Jungmann.
+- Domínio social estruturado: 20 a 40 anos de reclusão.
+- Sem anistia, indulto, fiança e livramento condicional para líderes.
+- Progressão mais dura (até 85% em alguns casos).
+- Custódia em 24 horas, preferencialmente por videoconferência.
+- Bloqueio de bens, inclusive criptoativos.
+"""),
+dict(slug="peculato-concussao-corrupcao-passiva-prevaricacao-diferencas",
+titulo="Peculato, concussão, corrupção passiva e prevaricação: diferenças e penas",
+desc="Peculato, concussão, corrupção passiva e prevaricação: verbo de cada crime, penas do Código Penal e um quadro para não confundir na prova policial.",
+data="2026-12-22", produto="portugues", tag="Direito Penal", corpo="""
+Os **crimes praticados por funcionário público contra a administração** (arts. 312 a 327 do Código Penal) estão entre os temas mais cobrados em concursos de **Polícia Civil, Polícia Penal e PM** com Direito Penal no edital. A forma mais segura de não confundir **peculato, concussão, corrupção passiva e prevaricação** é olhar o **verbo** de cada tipo.
+
+## Quadro comparativo
+
+| Crime | Artigo | Verbo central | Pena |
+|---|---|---|---|
+| Peculato | 312, caput | **Apropriar-se** ou **desviar** | Reclusão de 2 a 12 anos e multa |
+| Peculato-furto | 312, § 1º | **Subtrair** ou concorrer para a subtração | Reclusão de 2 a 12 anos e multa |
+| Peculato culposo | 312, § 2º | Concorrer **culposamente** | Detenção de 3 meses a 1 ano |
+| Peculato mediante erro de outrem | 313 | Apropriar-se do que recebeu **por erro** | Reclusão de 1 a 4 anos e multa |
+| Concussão | 316, caput | **Exigir** | Reclusão de 2 a 12 anos e multa |
+| Excesso de exação | 316, § 1º | Exigir tributo indevido ou cobrar de forma vexatória | Reclusão de 3 a 8 anos e multa |
+| Corrupção passiva | 317, caput | **Solicitar, receber** ou **aceitar promessa** | Reclusão de 2 a 12 anos e multa |
+| Corrupção passiva privilegiada | 317, § 2º | Ceder a **pedido ou influência** de outrem | Detenção de 3 meses a 1 ano, ou multa |
+| Prevaricação | 319 | Retardar ou deixar de praticar ato **por interesse ou sentimento pessoal** | Detenção de 3 meses a 1 ano e multa |
+| Condescendência criminosa | 320 | Deixar de responsabilizar subordinado **por indulgência** | Detenção de 15 dias a 1 mês, ou multa |
+| Advocacia administrativa | 321 | **Patrocinar** interesse privado | Detenção de 1 a 3 meses, ou multa |
+
+A concussão teve a pena alterada pelo Pacote Anticrime (Lei 13.964/2019): passou de 2 a 8 anos para **2 a 12 anos**, igualando-se a peculato e corrupção passiva.
+
+## Peculato
+
+O funcionário tem a **posse** do bem **em razão do cargo** e se apropria dele ou o desvia. Exemplo: o servidor que leva para casa um notebook que estava sob sua guarda na repartição.
+
+No **peculato-furto** (§ 1º), ele **não tem a posse**, mas usa a facilidade do cargo para subtrair o bem. No **peculato culposo** (§ 2º), ele não quer o resultado, mas, por negligência, permite que outra pessoa cometa o crime.
+
+**Regra de ouro do § 3º:** no peculato culposo, a **reparação do dano antes da sentença irrecorrível extingue a punibilidade**; se for depois, **reduz a pena pela metade**. Isso vale só para o culposo.
+
+## Concussão x corrupção passiva
+
+É a dupla que mais confunde:
+
+- **Concussão:** o funcionário **exige**. Há imposição, quase uma ameaça implícita ligada ao cargo. Exemplo: o fiscal que diz que só libera o alvará se receber dinheiro.
+- **Corrupção passiva:** o funcionário **solicita, recebe ou aceita promessa**. Não há imposição. Exemplo: o servidor que pede uma "ajuda" para agilizar um processo.
+
+Na corrupção passiva, a pena é **aumentada de um terço** se, por causa da vantagem, o funcionário retarda ou deixa de praticar ato de ofício, ou o pratica infringindo dever funcional (§ 1º).
+
+Do outro lado está a **corrupção ativa** (art. 333), praticada pelo particular que **oferece ou promete** vantagem indevida ao funcionário. Pena: reclusão de 2 a 12 anos e multa. Atenção: se o funcionário **exigiu** e o particular pagou, há concussão do funcionário, e o particular, em regra, não comete corrupção ativa.
+
+## Prevaricação x corrupção passiva privilegiada
+
+As duas falam em retardar ou deixar de praticar ato de ofício. A diferença está no motivo:
+
+- **Prevaricação:** age para satisfazer **interesse ou sentimento pessoal** (amizade, raiva, preguiça).
+- **Corrupção passiva privilegiada:** cede a **pedido ou influência de outra pessoa**.
+
+Se houver vantagem indevida envolvida, a conversa já é de corrupção passiva comum.
+
+## Quem é funcionário público (art. 327)
+
+Para o Direito Penal, é funcionário público quem **exerce cargo, emprego ou função pública**, ainda que **transitoriamente ou sem remuneração**. Por isso, um mesário ou um jurado pode responder por esses crimes. O § 2º **aumenta a pena em um terço** quando o autor ocupa cargo em comissão ou função de direção ou assessoramento.
+
+## Pegadinhas de prova
+
+1. "Na concussão, o funcionário solicita a vantagem." **Errado:** solicita é corrupção passiva; concussão é **exigir**.
+2. "A reparação do dano extingue a punibilidade de qualquer peculato." **Errado:** só do **culposo**, e se for antes da sentença irrecorrível.
+3. "Quem trabalha sem remuneração não é funcionário público para fins penais." **Errado:** o art. 327 abrange quem atua transitoriamente ou sem remuneração.
+4. "A pena da concussão é de 2 a 8 anos." **Desatualizado:** desde 2019 é de 2 a 12 anos.
+
+## Resumo final
+
+- Peculato: apropriar-se ou desviar.
+- Concussão: exigir.
+- Corrupção passiva: solicitar, receber ou aceitar promessa.
+- Corrupção ativa: oferecer ou prometer (particular).
+- Prevaricação: interesse ou sentimento pessoal.
+- Peculato culposo: reparação antes da sentença extingue a punibilidade.
+"""),
+dict(slug="prisao-em-flagrante-especies-e-prazos-cpp",
+titulo="Prisão em flagrante: espécies, prazos e audiência de custódia (CPP)",
+desc="Prisão em flagrante resumida: flagrante próprio, impróprio e presumido (art. 302 do CPP), prazos de 24 horas, nota de culpa e audiência de custódia.",
+data="2026-12-22", produto="portugues", tag="Processo Penal", corpo="""
+A **prisão em flagrante** é um dos assuntos mais cobrados de **Processo Penal** em concursos de **Polícia Civil, Polícia Penal e PM**. As bancas gostam de trocar os nomes das espécies, mudar prazos e perguntar quem pode prender. Este resumo segue os **arts. 301 a 310 do Código de Processo Penal**.
+
+## Quem pode prender em flagrante (art. 301)
+
+- **Qualquer do povo pode** prender quem esteja em flagrante: é o **flagrante facultativo**.
+- **As autoridades policiais e seus agentes devem** prender: é o **flagrante obrigatório**.
+
+## As espécies do art. 302
+
+| Inciso | Situação | Nome usado na doutrina |
+|---|---|---|
+| I | Está cometendo a infração | Flagrante **próprio** (real) |
+| II | Acabou de cometê-la | Flagrante **próprio** |
+| III | É **perseguido, logo após**, em situação que faça presumir ser o autor | Flagrante **impróprio** (quase flagrante) |
+| IV | É **encontrado, logo depois**, com instrumentos, armas, objetos ou papéis que façam presumir a autoria | Flagrante **presumido** (ficto) |
+
+Repare na diferença de palavras: no **impróprio**, há **perseguição logo após**; no **presumido**, a pessoa é **encontrada logo depois** com objetos do crime, sem necessariamente ter havido perseguição.
+
+Nas **infrações permanentes**, como o sequestro, o agente fica em flagrante **enquanto durar a permanência** (art. 303).
+
+## Outras classificações que caem
+
+- **Flagrante preparado (provocado):** alguém induz a pessoa a cometer o crime e, ao mesmo tempo, impede que ele se consume. A Súmula 145 do STF diz que **não há crime** quando a preparação do flagrante pela polícia torna impossível a consumação.
+- **Flagrante esperado:** a polícia apenas aguarda o crime acontecer, sem provocar. É **válido**.
+- **Flagrante forjado:** provas são plantadas para incriminar um inocente. É **ilegal**, e quem forja comete crime.
+- **Flagrante diferido (ação controlada):** a polícia retarda a intervenção para colher mais provas, nos casos previstos em lei, como na Lei de Organizações Criminosas.
+
+## O auto de prisão em flagrante (art. 304)
+
+Apresentado o preso, a autoridade:
+
+1. ouve o **condutor** e colhe sua assinatura, entregando cópia do termo e recibo de entrega do preso;
+2. ouve as **testemunhas**;
+3. **interroga** o preso;
+4. lavra o **auto**.
+
+Se não houver testemunhas da infração, o auto é assinado por pelo menos **duas pessoas** que tenham testemunhado a apresentação do preso. Se o preso não quiser ou não puder assinar, assinam **duas testemunhas** que ouviram a leitura.
+
+## Prazos de 24 horas
+
+| O quê | Prazo | Base |
+|---|---|---|
+| Comunicar a prisão ao juiz, ao MP e à família ou pessoa indicada | **Imediatamente** | art. 306, caput |
+| Enviar o auto ao juiz (e cópia à Defensoria, se não houver advogado) | **Até 24 horas** | art. 306, § 1º |
+| Entregar a **nota de culpa** ao preso | **24 horas** | art. 306, § 2º |
+| Audiência de custódia | **Até 24 horas** após a prisão | art. 310 |
+
+## Audiência de custódia (art. 310)
+
+Na audiência, com o preso, a defesa e o Ministério Público, o juiz deve, de forma fundamentada:
+
+- **relaxar** a prisão ilegal; ou
+- **converter** o flagrante em **preventiva**, se presentes os requisitos do art. 312 e se as outras medidas cautelares forem insuficientes; ou
+- conceder **liberdade provisória**, com ou sem fiança.
+
+Com a **Lei 15.358/2026** (Lei Antifacção), a audiência passou a ser feita **preferencialmente por videoconferência**, mantido o prazo de 24 horas. Pelo § 2º (incluído pela Lei 13.964/2019), a liberdade provisória deve ser negada ao **reincidente**, a quem **integra organização criminosa armada ou milícia** ou a quem **porta arma de fogo de uso restrito**. Se o juiz verificar que o agente agiu em legítima defesa, estado de necessidade ou outra excludente do art. 23 do Código Penal, pode conceder liberdade provisória mediante termo de comparecimento (§ 1º).
+
+## Pegadinhas de prova
+
+1. "O cidadão comum tem o dever de prender quem está em flagrante." **Errado:** ele **pode**; o dever é da polícia.
+2. "Flagrante impróprio é quando o agente é encontrado logo depois com a arma." **Errado:** isso é **presumido**; impróprio é **perseguição logo após**.
+3. "O flagrante esperado é nulo." **Errado:** é válido; nulo é o preparado (Súmula 145 do STF).
+4. "A nota de culpa é entregue em 48 horas." **Errado:** 24 horas.
+5. "A audiência de custódia passou a ser obrigatoriamente virtual." **Errado:** preferencialmente.
+
+## Resumo final
+
+- Qualquer do povo pode; polícia deve.
+- Próprio (I e II), impróprio (III, perseguição), presumido (IV, encontrado com objetos).
+- Permanente: flagrante enquanto durar.
+- 24 horas: auto ao juiz, nota de culpa e audiência de custódia.
+- Na custódia: relaxar, converter em preventiva ou conceder liberdade provisória.
+"""),
+dict(slug="uso-da-virgula-regras-concursos",
+titulo="Uso da vírgula: regras que mais caem em concursos, com exemplos",
+desc="Uso da vírgula em concursos: quando é obrigatória, quando é proibida (sujeito e verbo) e quando é opcional, com exemplos e as pegadinhas mais comuns.",
+data="2026-12-22", produto="portugues", tag="Português", corpo="""
+A **vírgula** aparece em quase toda prova de Português, da Vunesp à FGV, da Cesgranrio ao Cebraspe. A boa notícia é que a maior parte das questões cobra poucas regras. Se você dominar **as proibições** e os **casos obrigatórios**, já acerta a maioria.
+
+## A regra que mais elimina candidato: o que não se separa
+
+Na **ordem direta** (sujeito + verbo + complemento), **não se usa vírgula** entre:
+
+- **sujeito e verbo**: ~~Os candidatos aprovados, farão o TAF.~~ → *Os candidatos aprovados farão o TAF.*
+- **verbo e complemento** (objeto direto ou indireto): ~~O edital prevê, duas mil vagas.~~ → *O edital prevê duas mil vagas.*
+- **nome e seu complemento ou adjunto**: ~~A prova de, Matemática~~.
+
+Cuidado com **sujeitos longos**. Quanto maior o sujeito, maior a tentação de pôr vírgula antes do verbo, e é exatamente isso que a banca testa:
+
+*Todos os candidatos que fizerem pelo menos 30 pontos na prova objetiva **terão** a redação corrigida.* (sem vírgula antes de "terão")
+
+## Quando a vírgula é obrigatória
+
+| Caso | Exemplo |
+|---|---|
+| Separar itens de uma enumeração | *Estude Português, Matemática, Informática e Atualidades.* |
+| Isolar o **vocativo** | *Candidato, confira o edital.* |
+| Isolar o **aposto explicativo** | *A Vunesp, banca do concurso, divulgou o local.* |
+| Isolar expressões explicativas | *isto é*, *ou seja*, *por exemplo*: *A prova é longa, ou seja, treine o tempo.* |
+| Marcar a **elipse** (omissão) do verbo | *Ele estudou Português; ela, Matemática.* |
+| Isolar **oração adjetiva explicativa** | *Os policiais, que juram defender a sociedade, passam por formação.* |
+| Separar conjunções adversativas no meio da frase | *Estudou bastante, porém não revisou.* |
+| Separar orações coordenadas com sujeitos diferentes ligadas por "e" | *O candidato correu, e o avaliador marcou o tempo.* |
+
+## Restritiva x explicativa: a pegadinha clássica
+
+A vírgula muda o sentido da oração adjetiva:
+
+- *Os candidatos **que estudaram** passaram.* → **restritiva**: só os que estudaram passaram.
+- *Os candidatos, **que estudaram**, passaram.* → **explicativa**: todos estudaram e todos passaram.
+
+Por isso, uma questão que pergunta se "a retirada das vírgulas mantém o sentido" quase sempre tem resposta **não** quando se trata de oração adjetiva.
+
+## Adjunto adverbial: quando é opcional
+
+O **adjunto adverbial deslocado** (fora do fim da frase) pode vir com ou sem vírgula, se for **curto**:
+
+- *Amanhã sai o resultado.* / *Amanhã, sai o resultado.* → as duas estão corretas.
+
+Se for **longo**, a vírgula é **recomendada**:
+
+- *No dia seguinte à divulgação do gabarito preliminar, os recursos podem ser enviados.*
+
+No fim da frase, em ordem direta, o adjunto normalmente não leva vírgula: *Os recursos podem ser enviados no dia seguinte.*
+
+## Conjunções e vírgula
+
+- **"E"**: em regra, sem vírgula quando liga termos ou orações com o mesmo sujeito. Leva vírgula quando os sujeitos são diferentes, quando o "e" tem valor adversativo (*Estudou muito, e não passou*) ou quando se repete (*e corre, e pula, e grita*).
+- **"Mas"**: vírgula **antes**. *Estudou, mas não revisou.*
+- **"Porém", "contudo", "entretanto", "no entanto", "todavia"**: podem vir no início da oração ou deslocados; deslocados, ficam **entre vírgulas**: *Estudou; não revisou, porém, os resumos.*
+- **"Portanto"** com sentido conclusivo, deslocado, também fica entre vírgulas.
+
+## Pegadinhas mais comuns
+
+1. **Vírgula entre sujeito e verbo** depois de sujeito longo. Sempre errado.
+2. **Tirar a vírgula do aposto**: muda a estrutura e pode virar erro.
+3. **Retirar vírgulas da oração explicativa**: muda o sentido para restritivo.
+4. **Vírgula antes de "que" integrante**: ~~Ele disse, que viria.~~ → *Ele disse que viria.*
+5. **Achar que todo "e" dispensa vírgula**: com sujeitos diferentes, a vírgula é aceita e costuma ser cobrada como correta.
+
+## Como treinar
+
+Pegue uma frase longa e faça três perguntas: qual é o sujeito? qual é o verbo? qual é o complemento? Se a vírgula estiver no meio de qualquer um desses pares, está errada. Depois, procure aposto, vocativo, adjunto deslocado e orações explicativas: são os lugares onde a vírgula entra.
+
+## Resumo final
+
+- Nunca entre sujeito e verbo, nem entre verbo e complemento.
+- Obrigatória: enumeração, vocativo, aposto, explicativa, elipse.
+- Opcional: adjunto adverbial curto deslocado.
+- Explicativa (com vírgula) x restritiva (sem vírgula) mudam o sentido.
+- "Mas" leva vírgula antes; "porém" deslocado fica entre vírgulas.
+"""),
+dict(slug="aposentadoria-programada-regras-ec-103-inss",
+titulo="Aposentadoria programada: regras da EC 103/2019 e transições para o INSS",
+desc="Aposentadoria programada pela EC 103/2019: idade, tempo de contribuição, cálculo de 60% + 2% e as regras de transição (pontos, idade, pedágios) para o INSS.",
+data="2026-12-22", produto="inss", tag="Direito Previdenciário", corpo="""
+A **aposentadoria programada** é o nome que a **Reforma da Previdência (EC 103/2019)** deu à aposentadoria comum do RGPS, que junta idade mínima e tempo de contribuição. Para quem estuda para **Técnico do Seguro Social**, esse é um tema certo: a banca cobra a regra permanente, as transições e o cálculo do valor.
+
+## Regra para quem se filiou depois da reforma (art. 19)
+
+| Requisito | Mulher | Homem |
+|---|---|---|
+| Idade mínima | **62 anos** | **65 anos** |
+| Tempo de contribuição | **15 anos** | **20 anos** |
+
+Essa regra vale **até que lei** disponha sobre o tempo de contribuição previsto no art. 201, § 7º, I, da Constituição. A Constituição fixa a idade (62 e 65 anos), e a EC 103 fixou provisoriamente o tempo.
+
+## Como se calcula o valor (art. 26)
+
+1. Calcula-se a **média aritmética simples de 100% dos salários de contribuição** desde **julho de 1994** (ou desde o início das contribuições, se posterior), atualizados e limitados ao teto do RGPS.
+2. O benefício é de **60% da média**, com **acréscimo de 2 pontos percentuais por ano** de contribuição que passar de:
+   - **20 anos para os homens**;
+   - **15 anos para as mulheres** (§ 5º).
+
+**Exemplo:** homem com 30 anos de contribuição → 60% + (10 × 2%) = **80% da média**. Mulher com 30 anos → 60% + (15 × 2%) = **90% da média**.
+
+Para chegar a 100% da média, o homem precisa de **40 anos** de contribuição e a mulher, de **35 anos**. O valor nunca é menor que um salário mínimo.
+
+## Regras de transição (para quem já era filiado em 13/11/2019)
+
+### 1. Pontos (art. 15)
+
+- **30 anos** de contribuição (mulher) ou **35** (homem);
+- soma de **idade + tempo de contribuição** de **86 pontos** (mulher) ou **96** (homem), com **acréscimo de 1 ponto por ano** a partir de 1º/1/2020, até **100** (mulher) e **105** (homem).
+
+### 2. Idade mínima progressiva (art. 16)
+
+- **30 anos** de contribuição (mulher) ou **35** (homem);
+- idade de **56 anos** (mulher) ou **61** (homem), subindo **6 meses por ano** a partir de 2020, até **62** e **65**.
+
+### 3. Pedágio de 50% (art. 17)
+
+- Para quem, na data da reforma, faltava **menos de 2 anos** para completar o tempo: mais de **28 anos** de contribuição (mulher) ou **33** (homem);
+- precisa cumprir 30/35 anos **mais 50%** do tempo que faltava;
+- **sem idade mínima**, mas o valor tem **fator previdenciário**.
+
+### 4. Pedágio de 100% (art. 20)
+
+- Idade mínima de **57 anos** (mulher) ou **60** (homem);
+- 30/35 anos de contribuição **mais um período igual ao que faltava** na data da reforma;
+- valor de **100% da média**.
+
+### 5. Aposentadoria por idade de transição (art. 18)
+
+- Idade de **60 anos** (mulher), subindo 6 meses por ano a partir de 2020 até **62**, ou **65** (homem);
+- **15 anos** de contribuição para **ambos**.
+
+Note a diferença: pela transição do art. 18, o **homem já filiado** antes da reforma se aposenta com **15 anos** de contribuição; pela regra permanente, o homem que se filiou depois precisa de **20**.
+
+## Pegadinhas de prova
+
+1. "O homem filiado após a reforma se aposenta com 65 anos e 15 anos de contribuição." **Errado:** são **20 anos** (art. 19).
+2. "O acréscimo de 2% começa após 15 anos de contribuição para todos." **Errado:** para homens, após **20 anos**; para mulheres, após **15**.
+3. "O pedágio de 50% exige idade mínima." **Errado:** não exige, mas aplica o fator previdenciário.
+4. "O pedágio de 100% usa fator previdenciário." **Errado:** o valor é de 100% da média.
+5. "A média usa os 80% maiores salários." **Desatualizado:** desde a reforma, usa **100%** dos salários desde julho de 1994.
+
+## Resumo final
+
+- Regra permanente: 62/65 anos e 15/20 anos de contribuição.
+- Valor: 60% da média + 2% por ano acima de 15 (mulher) ou 20 (homem).
+- Transições: pontos (86/96 até 100/105), idade progressiva (56/61 até 62/65), pedágio de 50% (com fator), pedágio de 100% (57/60 anos, 100% da média) e idade (60 a 62 / 65, com 15 anos).
+"""),
+dict(slug="desconto-simples-racional-e-comercial-concursos",
+titulo="Desconto simples racional e comercial: fórmulas e exemplos resolvidos",
+desc="Desconto simples racional (por dentro) e comercial (por fora): fórmulas, diferença entre eles, exemplos resolvidos e taxa efetiva para provas bancárias.",
+data="2026-12-22", produto="bb", tag="Matemática Financeira", corpo="""
+**Desconto simples** é tema frequente de **Matemática Financeira** nas provas de banco, como **Banco do Brasil** e **Banco do Nordeste**. A banca costuma perguntar qual o valor atual de um título pago antes do vencimento, ou comparar o **desconto comercial** com o **racional**. Com duas fórmulas e um pouco de atenção, dá para resolver qualquer questão.
+
+## Os termos
+
+- **N (valor nominal ou de face):** quanto o título vale no **vencimento**.
+- **A (valor atual):** quanto se paga **hoje**, antes do vencimento.
+- **D (desconto):** a diferença, **D = N − A**.
+- **i:** taxa de desconto por período.
+- **n:** número de períodos de antecipação.
+
+Taxa e prazo precisam estar **na mesma unidade** (mês com mês, ano com ano).
+
+## Desconto comercial simples (por fora)
+
+É o mais usado pelos bancos. A taxa incide sobre o **valor nominal**:
+
+- **D = N · i · n**
+- **A = N · (1 − i · n)**
+
+**Exemplo:** um título de **R$ 10.000** é descontado **3 meses** antes do vencimento, a **2% ao mês**, por fora.
+
+- D = 10.000 × 0,02 × 3 = **R$ 600**
+- A = 10.000 − 600 = **R$ 9.400**
+
+## Desconto racional simples (por dentro)
+
+A taxa incide sobre o **valor atual**. Funciona como juros simples ao contrário:
+
+- **N = A · (1 + i · n)**
+- **A = N / (1 + i · n)**
+- **D = A · i · n**
+
+**Mesmo exemplo**, agora por dentro:
+
+- A = 10.000 / (1 + 0,02 × 3) = 10.000 / 1,06 ≈ **R$ 9.433,96**
+- D = 10.000 − 9.433,96 ≈ **R$ 566,04**
+
+## Comparação
+
+| | Comercial (por fora) | Racional (por dentro) |
+|---|---|---|
+| Base da taxa | Valor nominal (N) | Valor atual (A) |
+| Fórmula do desconto | D = N·i·n | D = A·i·n |
+| Valor atual | A = N(1 − in) | A = N/(1 + in) |
+| No exemplo | R$ 600 | R$ 566,04 |
+
+Para a mesma taxa e o mesmo prazo, o **desconto comercial é sempre maior** que o racional, porque incide sobre um valor maior.
+
+## Relação entre os dois
+
+Existe uma relação útil para questões que dão um desconto e pedem o outro:
+
+**Dc = Dr · (1 + i · n)**
+
+No exemplo: 566,04 × 1,06 ≈ 600. Confere.
+
+## Taxa efetiva do desconto comercial
+
+No desconto por fora, quem desconta o título paga, na prática, juros **maiores** que a taxa anunciada, porque recebe A e devolve N. A **taxa efetiva** (juros simples sobre o que foi recebido) é:
+
+**i_ef = i / (1 − i · n)** (por período)
+
+No exemplo: quem recebeu R$ 9.400 e paga R$ 10.000 em 3 meses pagou juros de 600 / 9.400 ≈ **6,38% em 3 meses**, ou cerca de **2,13% ao mês** em juros simples, acima dos 2% anunciados. Pela fórmula: 0,02 / (1 − 0,06) ≈ 0,0213.
+
+## Roteiro para resolver qualquer questão
+
+1. Identifique se é **por fora** (comercial, bancário) ou **por dentro** (racional).
+2. Ajuste **taxa e prazo** para a mesma unidade. Dias? Em geral, use o ano comercial de 360 dias, salvo indicação diferente no enunciado.
+3. Aplique a fórmula do tipo certo.
+4. Confira: o valor atual tem que ser **menor** que o nominal.
+
+## Pegadinhas
+
+1. **Não converter o prazo.** Taxa de 24% ao ano e prazo de 45 dias: use 0,24 × 45/360 = 0,03.
+2. **Usar a fórmula do comercial quando o enunciado diz "racional" ou "por dentro".**
+3. **Achar que o racional dá desconto maior.** É o contrário.
+4. **Confundir a taxa de desconto com a taxa efetiva.** No comercial, a efetiva é maior.
+
+## Resumo final
+
+- Comercial: D = N·i·n; A = N(1 − in).
+- Racional: A = N/(1 + in); D = A·i·n.
+- Dc = Dr(1 + in); o comercial é sempre maior.
+- Taxa efetiva do comercial: i/(1 − in).
+
+## Questão para treinar
+
+Um título de R$ 5.000 foi descontado 2 meses antes do vencimento, a 3% ao mês. Qual o valor atual no desconto comercial e no racional?
+
+- **Comercial:** A = 5.000 × (1 − 0,03 × 2) = 5.000 × 0,94 = **R$ 4.700**.
+- **Racional:** A = 5.000 / 1,06 ≈ **R$ 4.716,98**.
+
+Confira pela relação: o desconto comercial (R$ 300) é igual ao racional (≈ R$ 283,02) multiplicado por 1,06.
+"""),
+dict(slug="aval-e-fianca-diferencas-concursos-bancarios",
+titulo="Aval e fiança: diferenças que caem em concursos bancários",
+desc="Aval e fiança: garantia cambial x contratual, benefício de ordem, outorga do cônjuge, solidariedade e as pegadinhas que mais caem em provas de banco.",
+data="2026-12-22", produto="bnb", tag="Conhecimentos Bancários", corpo="""
+**Aval** e **fiança** são as duas **garantias pessoais** (ou fidejussórias) mais cobradas em **Conhecimentos Bancários**, em provas como as do **Banco do Nordeste** e do **Banco do Brasil**. Nas duas, uma pessoa garante a dívida de outra com o seu próprio patrimônio. Mas a natureza jurídica e as regras são diferentes, e é aí que a banca pega o candidato.
+
+## O que é cada uma
+
+- **Aval:** garantia própria dos **títulos de crédito** (nota promissória, letra de câmbio, cheque, duplicata, cédula de crédito bancário). O avalista se obriga pelo pagamento do título. É uma obrigação **cambial**.
+- **Fiança:** **contrato** pelo qual o fiador garante satisfazer ao credor uma obrigação assumida pelo devedor, caso este não a cumpra (art. 818 do Código Civil). É uma obrigação **contratual** e **acessória**.
+
+## Quadro de diferenças
+
+| Ponto | Aval | Fiança |
+|---|---|---|
+| Onde aparece | Título de crédito | Contrato (inclusive de financiamento ou aluguel) |
+| Forma | Assinatura no próprio título (no verso ou anverso) | Por escrito; não admite interpretação extensiva (art. 819 do CC) |
+| Natureza | Obrigação **autônoma** em relação à do avalizado | Obrigação **acessória**: segue o contrato principal |
+| Benefício de ordem | **Não existe**: o avalista responde solidariamente | **Existe**, salvo renúncia: o fiador pode exigir que primeiro se cobrem os bens do devedor (art. 827 do CC) |
+| Aval/fiança parcial | No Código Civil, o aval parcial é vedado (art. 897, parágrafo único), mas leis especiais de títulos podem admitir | A fiança pode ser parcial, por parte da dívida |
+| Outorga do cônjuge | Necessária, salvo no regime de separação absoluta (art. 1.647, III, do CC) | Necessária, salvo no regime de separação absoluta (art. 1.647, III, do CC) |
+
+## Benefício de ordem: o ponto mais cobrado
+
+O **benefício de ordem** (ou de excussão) permite ao **fiador** exigir que o credor execute **primeiro os bens do devedor principal** (art. 827 do CC). Para usá-lo, o fiador precisa nomear bens do devedor, livres e desembaraçados, suficientes para pagar a dívida.
+
+O fiador **não pode** usar o benefício de ordem quando (art. 828 do CC):
+
+- **renunciou** a ele expressamente;
+- se obrigou como **principal pagador** ou **devedor solidário**;
+- o devedor for **insolvente ou falido**.
+
+Na prática bancária, os contratos costumam trazer a renúncia ao benefício de ordem e a cláusula de **devedor solidário**. Por isso, em muitos contratos de banco, o fiador acaba respondendo junto com o devedor.
+
+No **aval**, a pergunta nem se coloca: o avalista é **devedor solidário** do título e pode ser cobrado diretamente.
+
+## Autonomia do aval
+
+Como o aval é obrigação **autônoma**, ele subsiste mesmo que a obrigação do avalizado seja nula por um motivo que não seja vício de forma (art. 899, § 2º, do CC). Já a fiança, por ser **acessória**, em regra cai junto com a obrigação principal nula.
+
+## Outorga do cônjuge
+
+Pelo **art. 1.647, III, do Código Civil**, nenhum dos cônjuges pode, **sem autorização do outro**, prestar **fiança ou aval**, **exceto no regime de separação absoluta de bens**. Essa regra vale para as duas garantias e costuma aparecer em itens de "certo ou errado".
+
+## Exemplo para fixar
+
+João pega um empréstimo no banco e assina uma **nota promissória**; seu irmão assina no título como **avalista**. Ao mesmo tempo, no **contrato de empréstimo**, a mãe de João assina como **fiadora**, sem renunciar ao benefício de ordem.
+
+- Se João não pagar, o banco pode cobrar o **irmão diretamente**, com base na nota promissória.
+- Se o banco cobrar a **mãe**, ela pode indicar bens de João para serem executados primeiro.
+
+## Pegadinhas de prova
+
+1. "O avalista pode invocar o benefício de ordem." **Errado:** o benefício de ordem é da **fiança**.
+2. "A fiança é obrigação autônoma." **Errado:** é **acessória**; autônomo é o aval.
+3. "A outorga do cônjuge só é exigida para a fiança." **Errado:** o art. 1.647, III, exige para **aval e fiança**, salvo separação absoluta.
+4. "O fiador que se declarou devedor solidário mantém o benefício de ordem." **Errado:** perde (art. 828, II).
+
+## Resumo final
+
+- Aval: título de crédito, autônomo, solidário, sem benefício de ordem.
+- Fiança: contrato, acessória, com benefício de ordem (se não houver renúncia).
+- Ambos exigem outorga do cônjuge, salvo separação absoluta.
+"""),
+dict(slug="regime-de-competencia-e-regime-de-caixa-diferenca",
+titulo="Regime de competência e regime de caixa: diferença com exemplos de prova",
+desc="Regime de competência x regime de caixa: o que muda no reconhecimento de receitas e despesas, exemplos com lançamentos e como a banca cobra em Contabilidade.",
+data="2026-12-22", produto="receita-federal", tag="Contabilidade", corpo="""
+A diferença entre **regime de competência** e **regime de caixa** é um dos primeiros temas de **Contabilidade Geral** e continua aparecendo em provas avançadas, como a de **Analista-Tributário da Receita Federal**. A banca costuma dar uma lista de operações e pedir o resultado do período em cada regime.
+
+## A ideia central
+
+- **Regime de caixa:** a receita e a despesa entram no resultado **quando o dinheiro entra ou sai**.
+- **Regime de competência:** a receita entra quando é **ganha** (o bem é entregue ou o serviço prestado) e a despesa quando é **incorrida** (o recurso é consumido), **independentemente do pagamento ou recebimento**.
+
+A contabilidade societária no Brasil usa o **regime de competência**. A Estrutura Conceitual (CPC 00) adota a contabilidade por competência como base para as demonstrações, com exceção da Demonstração dos Fluxos de Caixa, que por natureza mostra entradas e saídas de caixa.
+
+## Exemplo resolvido
+
+Uma empresa teve, em **dezembro**:
+
+1. Venda de mercadorias por R$ 20.000, com recebimento em **janeiro**.
+2. Recebimento de R$ 5.000 por um serviço que só será prestado em **fevereiro**.
+3. Pagamento de R$ 3.000 de aluguel de **novembro**, que estava atrasado.
+4. Salários de dezembro de R$ 8.000, pagos em **janeiro**.
+5. Pagamento de R$ 12.000 de seguro para os próximos **12 meses**, começando em dezembro.
+
+### Resultado de dezembro em cada regime
+
+| Operação | Competência | Caixa |
+|---|---|---|
+| 1. Venda a prazo | + 20.000 | 0 |
+| 2. Serviço recebido antecipado | 0 | + 5.000 |
+| 3. Aluguel de novembro pago | 0 | − 3.000 |
+| 4. Salários de dezembro a pagar | − 8.000 | 0 |
+| 5. Seguro de 12 meses | − 1.000 (1/12) | − 12.000 |
+| **Resultado** | **+ 11.000** | **− 10.000** |
+
+A diferença é grande, e é por isso que a competência dá a visão econômica correta do período.
+
+## Como fica cada operação no balanço (competência)
+
+- **Venda a prazo:** receita de R$ 20.000 em dezembro e **clientes (duplicatas a receber)** no ativo.
+- **Recebimento antecipado:** entra no caixa, mas vira **receita antecipada** (passivo, um adiantamento de cliente) até fevereiro.
+- **Aluguel de novembro:** já tinha sido despesa em novembro; em dezembro, só baixa o **aluguel a pagar**.
+- **Salários de dezembro:** despesa de dezembro com **salários a pagar** no passivo.
+- **Seguro:** sai do caixa R$ 12.000 e entra como **despesa antecipada** (seguros a apropriar) no ativo; a cada mês, R$ 1.000 vira despesa.
+
+## Termos que a banca usa
+
+| Termo | Significa |
+|---|---|
+| Receita antecipada | Recebi, mas ainda não ganhei (passivo) |
+| Receita a receber | Ganhei, mas ainda não recebi (ativo) |
+| Despesa antecipada | Paguei, mas ainda não consumi (ativo) |
+| Despesa a pagar | Consumi, mas ainda não paguei (passivo) |
+
+Uma forma de fixar: **competência olha o fato gerador econômico**; caixa olha o **dinheiro**.
+
+## Onde o regime de caixa aparece
+
+- Na **Demonstração dos Fluxos de Caixa**.
+- Em algumas regras **tributárias**, que permitem ou exigem reconhecer receitas pelo recebimento em certas situações (por exemplo, opções do Lucro Presumido e do Simples Nacional). Esse é um ponto em que Contabilidade e Legislação Tributária se encontram, e vale estudar com cuidado no seu edital.
+
+## Pegadinhas
+
+1. "Pelo regime de competência, a receita só é reconhecida quando recebida." **Errado:** é quando ganha.
+2. "O adiantamento de cliente é receita do período em que foi recebido." **Errado** na competência: é passivo até a entrega.
+3. "O seguro pago antecipadamente é despesa integral no mês do pagamento." **Errado** na competência: vai para o ativo e é apropriado mês a mês.
+4. "A DFC segue o regime de competência." **Errado:** mostra entradas e saídas de caixa.
+
+## Resumo final
+
+- Caixa: entrou ou saiu dinheiro.
+- Competência: ganhou ou consumiu, pagando ou não.
+- Recebido antes = receita antecipada (passivo); pago antes = despesa antecipada (ativo).
+- Contabilidade societária usa competência; DFC mostra caixa.
+"""),
 dict(slug="lc-236-2026-o-que-mudou-no-ctn-concursos",
 titulo="LC 236/2026: o que mudou no CTN e como isso pode cair na prova",
 desc="LC 236/2026 alterou o CTN: arbitragem, mediação, limite de multas, denúncia espontânea e novo processo administrativo fiscal. Resumo para concursos.",
