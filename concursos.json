@@ -29,7 +29,7 @@
         "prova"
       ],
       "tag_cor": "",
-      "ordem": 2
+      "ordem": 3
     },
     {
       "id": "portugues",
@@ -55,7 +55,7 @@
       ],
       "tag": "Para todo concurso",
       "tag_cor": "r",
-      "ordem": 6
+      "ordem": 7
     },
     {
       "id": "bnb",
@@ -81,7 +81,7 @@
         "pre"
       ],
       "tag_cor": "y",
-      "ordem": 5
+      "ordem": 6
     },
     {
       "id": "extremoz",
@@ -106,7 +106,7 @@
       ],
       "tag": "16 cargos",
       "tag_cor": "",
-      "ordem": 7
+      "ordem": 8
     },
     {
       "id": "policia-penal-rn",
@@ -143,7 +143,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 4,
+      "ordem": 5,
       "a_partir_de": "39,90",
       "url": "/inss/",
       "capa": "/img/inss/capa.webp",
@@ -167,7 +167,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 3,
+      "ordem": 4,
       "a_partir_de": "39,90",
       "url": "/bb/",
       "capa": "/img/bb/capa.webp",
@@ -193,12 +193,39 @@
       "cats": [
         "prova"
       ],
-      "ordem": 1,
+      "ordem": 2,
       "a_partir_de": "49,90",
       "url": "/receita-federal/",
       "capa": "/img/receita-federal/capa.webp",
       "imagem": "/img/receita-federal/capa.webp",
       "busca": "receita federal rfb analista tributario auditor fiscal fgv tributario aduaneira contabilidade federal nivel superior"
+    },
+    {
+      "id": "pm-sp-soldado",
+      "status": "aberto",
+      "destaque": true,
+      "tag": "Prova em 28/02",
+      "tag_cor": "g",
+      "titulo": "PM SP Soldado",
+      "uf": "SP",
+      "orgao": "Polícia Militar de São Paulo",
+      "edital": "Edital DP-4/321/26 · Vunesp",
+      "banca": "Vunesp",
+      "vagas": 2000,
+      "cargos": 1,
+      "inscricoes_ate": "2026-12-22",
+      "prova": "2027-02-28",
+      "questoes": 211,
+      "cats": [
+        "prova",
+        "policial"
+      ],
+      "ordem": 1,
+      "a_partir_de": "39,90",
+      "url": "/pm-sp-soldado/",
+      "capa": "/img/pm-sp-soldado/capa.webp",
+      "imagem": "/img/pm-sp-soldado/capa.webp",
+      "busca": "pm sp policia militar sao paulo soldado aluno-soldado vunesp policial pmesp nivel medio estadual"
     }
   ]
 }

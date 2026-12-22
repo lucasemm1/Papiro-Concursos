@@ -862,5 +862,145 @@
     "140 questões inéditas com gabarito comentado"
    ]
   }
+ ],
+ "pm-sp-soldado": [
+  {
+   "t": "Comece por aqui",
+   "i": [
+    "O concurso",
+    "Requisitos",
+    "A estrutura da prova",
+    "As etapas do concurso",
+    "Como esta apostila está organizada",
+    "Plano de estudo até 28 de fevereiro"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa",
+   "i": [
+    "Compreensão e interpretação de texto",
+    "Tipologia e gêneros textuais",
+    "Coesão e coerência",
+    "Substantivo, adjetivo, artigo e numeral",
+    "Pronomes",
+    "Verbos",
+    "Advérbio, preposição, conjunção e interjeição",
+    "Ortografia e acentuação",
+    "Crase",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Colocação pronominal",
+    "Vozes verbais e sintaxe essencial",
+    "Semântica",
+    "Sinônimos e antônimos no contexto",
+    "Sentido próprio e sentido figurado",
+    "Como a Vunesp monta a prova de Português"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Matemática",
+   "i": [
+    "Números inteiros",
+    "Números racionais: frações e decimais",
+    "Mínimo múltiplo comum (MMC) e máximo divisor comum (MDC)",
+    "Razão e proporção",
+    "Porcentagem",
+    "Regra de três simples",
+    "Média aritmética simples",
+    "Equação do 1º grau",
+    "Sistema de equações do 1º grau",
+    "Sistema métrico decimal e medidas de tempo",
+    "Tabelas e gráficos",
+    "Noções de geometria",
+    "Raciocínio lógico",
+    "Situações-problema: o roteiro da Papiro"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · Conhecimentos Gerais",
+   "i": [
+    "Primeira Guerra Mundial (1914–1918)",
+    "Período entreguerras e nazifascismo",
+    "Segunda Guerra Mundial (1939–1945)",
+    "Guerra Fria (1947–1991)",
+    "Globalização e políticas neoliberais",
+    "Revolução de 1930 e Era Vargas (1930–1945)",
+    "As Constituições republicanas",
+    "O período militar (1964–1985)",
+    "Abertura política e redemocratização",
+    "A nova ordem mundial",
+    "Globalização e espaço geográfico",
+    "Principais problemas ambientais globais",
+    "Brasil: natureza",
+    "Brasil: população",
+    "Brasil: atividades econômicas",
+    "Impactos ambientais no Brasil",
+    "Atualidades: o que estudar"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Noções Básicas de Informática",
+   "i": [
+    "Windows 10",
+    "Microsoft Word 2016",
+    "Microsoft Excel 2016",
+    "Microsoft PowerPoint 2016",
+    "Correio eletrônico (e-mail)",
+    "Internet: navegação, URL, links, busca e impressão",
+    "Google Workspace (noções básicas)",
+    "Microsoft Teams (noções básicas)"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Noções de Administração Pública",
+   "i": [
+    "Teoria dos direitos fundamentais",
+    "Direitos e deveres individuais e coletivos (art. 5º)",
+    "Direitos políticos (arts. 14 a 16)",
+    "Administração Pública (arts. 37 e 38)",
+    "Militares dos Estados, do DF e dos Territórios (art. 42)",
+    "Segurança pública (art. 144)",
+    "Do Poder Executivo (arts. 37 a 53)",
+    "Da Justiça Militar do Estado (arts. 79-A a 82)",
+    "Da Administração Pública (arts. 111 a 116)",
+    "Dos Servidores Públicos do Estado (arts. 124 a 138)",
+    "Da Segurança Pública (arts. 139 a 142)",
+    "Lei nº 12.527/2011: abrangência e diretrizes",
+    "Transparência ativa e transparência passiva",
+    "O pedido de acesso (arts. 10 a 14)",
+    "Restrições de acesso: informações sigilosas",
+    "Responsabilidades (arts. 32 a 34)",
+    "O Decreto estadual nº 68.155/2023 (São Paulo)"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Redação",
+   "i": [
+    "O que a Vunesp avalia",
+    "A estrutura que funciona (4 ou 5 parágrafos, 25 a 30 linhas)",
+    "Os 10 erros que mais tiram pontos",
+    "Temas prováveis",
+    "Redações-modelo",
+    "Proposta para treinar agora"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · As etapas do concurso",
+   "i": [
+    "Exames de Aptidão Física (TAF)",
+    "Exames de saúde",
+    "Exame psicológico",
+    "Avaliação da conduta social, da reputação e da idoneidade (investigação social)",
+    "Análise de documentos",
+    "Depois da aprovação"
+   ]
+  },
+  {
+   "t": "Simulado completo · Soldado PM SP",
+   "i": [
+    "Redação do simulado"
+   ]
+  }
  ]
 }
