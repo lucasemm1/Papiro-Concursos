@@ -2217,4 +2217,754 @@ Negue: "Ana é auditora e Bruno não é analista."
 - **Todo** vira **algum... não**; **algum** vira **nenhum**; **nenhum** vira **algum**.
 - Contrapositiva (~q → ~p) é equivalência, não negação.
 """),
+dict(slug="lei-15397-2026-furto-roubo-receptacao-novas-penas",
+titulo="Lei 15.397/2026: novas penas de furto, roubo, receptação e estelionato (resumo)",
+desc="Lei 15.397/2026 resumida: novas penas de furto, roubo, latrocínio, receptação e estelionato, com tabela antes e depois e as pegadinhas para concursos policiais.",
+data="2026-12-23", produto="portugues", tag="Direito Penal", corpo="""
+A **Lei nº 15.397, de 30 de abril de 2026**, mexeu em vários crimes contra o patrimônio do Código Penal. Ela foi publicada no Diário Oficial da União em **4 de maio de 2026** e entrou em vigor na data da publicação, sem prazo de adaptação. Para quem estuda para **PM, Polícia Civil ou Polícia Penal**, é um tema quase certo nas próximas provas: as bancas adoram cobrar lei nova, e as penas antigas ainda aparecem em muito material desatualizado.
+
+Este resumo junta o que mudou, com a pena antiga ao lado da atual, conferida no texto compilado do Código Penal no site do Planalto.
+
+## Tabela: o que mudou nas penas
+
+| Crime (Código Penal) | Pena antes | Pena agora |
+|---|---|---|
+| Furto simples (art. 155, caput) | reclusão de 1 a 4 anos e multa | reclusão de **1 a 6 anos** e multa |
+| Furto no repouso noturno (art. 155, §1º) | aumento de 1/3 | aumento de **metade** |
+| Furto mediante fraude por dispositivo eletrônico ou informático (art. 155, §4º-B) | 4 a 8 anos | **4 a 10 anos** |
+| Furto de veículo levado para outro estado ou para o exterior (art. 155, §5º) | 3 a 8 anos | **4 a 10 anos** |
+| Roubo simples (art. 157, caput) | reclusão de 4 a 10 anos e multa | reclusão de **6 a 10 anos** e multa |
+| Roubo com resultado morte – latrocínio (art. 157, §3º, II) | 20 a 30 anos | **24 a 30 anos** |
+| Receptação (art. 180, caput) | 1 a 4 anos | **2 a 6 anos** |
+| Receptação de animal de produção (art. 180-A) | 2 a 5 anos | **3 a 8 anos** |
+| Interrupção de serviço telegráfico, telefônico, informático etc. (art. 266) | detenção de 1 a 3 anos | **reclusão de 2 a 4 anos** |
+
+O furto qualificado comum do §4º (rompimento de obstáculo, abuso de confiança, escalada, chave falsa, concurso de pessoas) continua com **2 a 8 anos**. Já o furto de **celulares, computadores e outros dispositivos eletrônicos**, de **animais** e de **armas de fogo** passou a ter pena de **4 a 10 anos**, nos parágrafos específicos do art. 155.
+
+## Roubo: o que mudou além da pena-base
+
+- **Pena mínima maior:** o roubo simples começa agora em **6 anos**. Isso muda o regime inicial em muitos casos, porque uma condenação no mínimo já fica acima de 4 anos.
+- **Causas de aumento:** o §2º continua prevendo aumento de **1/3 até metade**. A lei incluiu hipóteses ligadas a dispositivos eletrônicos, como celulares e computadores, entre os casos que agravam o roubo.
+- **Arma de fogo:** no §2º-A, o aumento continua sendo de **2/3**. Se a arma for de **uso restrito ou proibido**, a pena do caput é aplicada **em dobro** (§2º-B).
+- **Lesão grave:** o aumento previsto para o roubo com lesão corporal grave foi **vetado**. A pena segue **7 a 18 anos**.
+- **Latrocínio:** a pena mínima subiu para **24 anos**; a máxima continua em 30.
+
+## Estelionato: conta laranja e ação penal
+
+A lei criou uma nova figura no art. 171, §2º, VII: pune quem **cede conta bancária**, de graça ou não, para movimentar recursos de atividade criminosa. A pena é de **reclusão de 1 a 5 anos e multa**, a mesma do estelionato.
+
+Outra mudança importante: o **§5º do art. 171 foi revogado**. Esse parágrafo exigia, como regra, **representação da vítima** para o estelionato. Com a revogação, o crime voltou a ser de **ação penal pública incondicionada**. Por se tratar de norma mais grave, análises de órgãos policiais apontam que os fatos praticados antes da lei continuam dependendo de representação.
+
+## Efeitos práticos que caem em prova
+
+Algumas consequências processuais aparecem bem em questões de concurso:
+
+1. **Prisão preventiva:** o art. 313, I, do CPP admite preventiva em crime doloso com pena máxima **superior a 4 anos**. Como o furto simples agora vai até 6 anos, a preventiva passa a ser possível mesmo para o réu primário, se presentes os demais requisitos.
+2. **Fiança pelo delegado:** o art. 322 do CPP só permite que a autoridade policial arbitre fiança quando a pena máxima não passa de 4 anos. No furto simples consumado, isso deixa de ser possível; a fiança fica com o juiz.
+3. **Acordo de não persecução penal (ANPP):** o art. 28-A do CPP exige crime sem violência ou grave ameaça e com **pena mínima inferior a 4 anos**. Os furtos que passaram a ter mínimo de 4 anos deixam de admitir o acordo.
+4. **Irretroatividade:** as penas maiores valem só para fatos praticados a partir da vigência. A lei penal mais grave não retroage (art. 5º, XL, da Constituição).
+
+## Exemplo de questão
+
+**Afirmação:** "Após a Lei 15.397/2026, o roubo simples passou a ter pena de reclusão de 4 a 10 anos."
+
+**Errado.** Era 4 a 10 antes da lei. Agora é **6 a 10 anos**, e multa.
+
+**Afirmação:** "O latrocínio tem pena de 24 a 30 anos de reclusão."
+
+**Certo**, para fatos praticados a partir de maio de 2026.
+
+## Pegadinhas mais comuns
+
+- **Confundir furto noturno:** o aumento agora é de **metade**, não mais de um terço.
+- **Achar que o roubo com lesão grave mudou:** esse ponto foi **vetado**; continua 7 a 18 anos.
+- **Esquecer a receptação:** a pena do caput dobrou no mínimo (de 1 para **2 anos**) e subiu no máximo (de 4 para **6 anos**).
+- **Estelionato e representação:** a regra da representação do §5º caiu; a ação voltou a ser **pública incondicionada**.
+- **Usar material antigo:** apostila e resumo feitos antes de maio de 2026 trazem as penas antigas. Sempre confira a data da sua fonte.
+
+## Resumo final
+
+A Lei 15.397/2026 endureceu o tratamento do furto (simples, noturno, eletrônico e de veículos), do roubo e do latrocínio, da receptação e da interrupção de serviços de comunicação. Também criou o crime de ceder conta laranja e tornou o estelionato, de novo, crime de ação pública incondicionada. Para a prova, memorize a tabela e os reflexos no CPP: preventiva, fiança e ANPP.
+"""),
+dict(slug="lei-maria-da-penha-2026-o-que-mudou-resumo",
+titulo="Lei Maria da Penha 2026: o que mudou e resumo para concursos policiais",
+desc="Lei Maria da Penha 2026: violência vicária, monitoração eletrônica, afastamento do lar e pena do art. 24-A, com tabelas para concursos policiais.",
+data="2026-12-23", produto="portugues", tag="Legislação Penal", corpo="""
+A **Lei Maria da Penha (Lei nº 11.340/2006)** é presença garantida em concursos de **Polícia Civil, PM e Polícia Penal**. E em 2026 ela recebeu várias mudanças: uma nova forma de violência, a **violência vicária**, regras novas sobre monitoração eletrônica do agressor, sobre a audiência de retratação e sobre o afastamento do lar. Este resumo traz a lei como está hoje, conferida no texto compilado do Planalto.
+
+## Onde a lei se aplica (art. 5º)
+
+Violência doméstica e familiar contra a mulher é qualquer ação ou omissão **baseada no gênero** que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial. Ela pode ocorrer em três âmbitos:
+
+| Âmbito | Exemplo |
+|---|---|
+| **Unidade doméstica** | convívio permanente, inclusive de pessoas sem vínculo familiar e agregadas esporadicamente |
+| **Família** | pessoas que são ou se consideram aparentadas, por laços naturais, afinidade ou vontade |
+| **Relação íntima de afeto** | namoro, casamento ou união, atual ou passada, **com ou sem coabitação** |
+
+O parágrafo único deixa claro que essas relações independem de **orientação sexual**.
+
+## Formas de violência (art. 7º)
+
+| Inciso | Forma | Ideia central |
+|---|---|---|
+| I | Física | ofende a integridade ou a saúde corporal |
+| II | Psicológica | causa dano emocional, como ameaça, humilhação, isolamento, perseguição, violação da intimidade |
+| III | Sexual | constrange a presenciar, manter ou participar de relação sexual não desejada, impede o uso de contraceptivo, entre outras condutas |
+| IV | Patrimonial | retém, subtrai ou destrói bens, documentos, instrumentos de trabalho ou recursos |
+| V | Moral | calúnia, difamação ou injúria |
+| VI | **Vicária** (nova, Lei 15.384/2026) | violência contra descendente, ascendente, dependente, enteado, parente ou pessoa sob guarda da mulher, ou de sua rede de apoio, **com o fim de atingi-la** |
+
+A violência vicária é o ponto mais novo e mais provável de cair. O alvo direto é outra pessoa, como um filho, mas a finalidade é ferir a mulher.
+
+## Medidas protetivas: o que está valendo
+
+- **Prazo do juiz:** recebido o pedido, o juiz tem **48 horas** para decidir sobre as medidas protetivas (art. 18).
+- **Sem audiência prévia:** as medidas podem ser concedidas de imediato, comunicando-se o Ministério Público (art. 19, §1º).
+- **Independem de processo:** valem independentemente de tipificação penal, de ação penal, de inquérito ou de boletim de ocorrência (art. 19, §5º).
+- **Duração:** vigoram **enquanto persistir o risco** (art. 19, §6º).
+
+As medidas que obrigam o agressor estão no art. 22. As principais são suspensão ou restrição do porte de armas, afastamento do lar, proibição de aproximação e de contato, restrição de visitas a dependentes menores, alimentos, programas de reeducação e acompanhamento psicossocial. Em 2026 foi incluída a **monitoração eletrônica** (inciso VIII, Lei 15.383/2026), com dispositivo de segurança para a vítima que avisa se o agressor se aproximar.
+
+## Afastamento do lar pelo delegado ou pelo policial (art. 12-C)
+
+Com risco atual ou iminente à vida ou à integridade da mulher **ou de seus dependentes**, o agressor é afastado imediatamente do lar. A ordem de quem pode determinar é cobrada com frequência:
+
+1. a **autoridade judicial**;
+2. o **delegado de polícia**, quando o município **não for sede de comarca**;
+3. o **policial**, quando o município não for sede de comarca e **não houver delegado disponível** no momento.
+
+Nos casos 2 e 3, o juiz deve ser comunicado em **24 horas** e decide se mantém ou revoga a medida.
+
+## Crime de descumprimento de medida protetiva (art. 24-A)
+
+- **Pena:** reclusão de **2 a 5 anos** e multa (redação da Lei 14.994/2024). A pena antiga, de 3 meses a 2 anos de detenção, não vale mais.
+- O crime existe **qualquer que seja o juiz** que deferiu a medida, cível ou criminal.
+- Na prisão em flagrante, **só o juiz** pode conceder fiança.
+- **Aumento de 1/3 até metade** (§4º, incluído em 2026) se o descumprimento envolver áreas de exclusão monitoradas ou se o agressor remover ou alterar a tornozeleira sem autorização judicial.
+
+## Renúncia à representação (art. 16)
+
+Nos crimes de ação pública condicionada, a renúncia só pode ocorrer **perante o juiz**, em audiência marcada para isso, **antes do recebimento da denúncia** e ouvido o Ministério Público. A novidade de 2026 (Lei 15.380/2026): essa audiência só é marcada se a **própria vítima** manifestar, por escrito ou oralmente, o desejo de se retratar. O juiz não pode marcá-la de ofício para "confirmar" a representação.
+
+## Pegadinhas que mais aparecem
+
+- **Lei 9.099/1995:** não se aplica aos crimes com violência doméstica contra a mulher, **qualquer que seja a pena** (art. 41). Ou seja, não há transação penal nem suspensão condicional do processo.
+- **Cesta básica:** é proibido aplicar pena de cesta básica, outras prestações pecuniárias ou substituir a pena por **multa isolada** (art. 17).
+- **Coabitação:** não é requisito. Namoro, mesmo já terminado, pode atrair a lei.
+- **Delegado x policial:** o policial só afasta o agressor quando **não há delegado disponível** e o município não é sede de comarca.
+- **Pena do 24-A:** muita questão ainda traz a pena antiga de detenção; hoje é **reclusão de 2 a 5 anos**.
+
+## Resumo final
+
+Para a prova, guarde: três âmbitos (doméstico, familiar e relação íntima), **seis formas de violência** com a nova violência vicária, medidas protetivas decididas em 48 horas e válidas enquanto houver risco, afastamento do lar com a ordem juiz, delegado e policial, e descumprimento de medida punido com reclusão de 2 a 5 anos.
+"""),
+dict(slug="inquerito-policial-caracteristicas-prazos-arquivamento",
+titulo="Inquérito policial: características, prazos e arquivamento (resumo do CPP)",
+desc="Inquérito policial resumido: características, prazos de 10 e 30 dias, quem pode arquivar, sigilo e ANPP. Tabela e pegadinhas para concursos de Polícia Civil e PM.",
+data="2026-12-23", produto="portugues", tag="Processo Penal", corpo="""
+O **inquérito policial** é o assunto de Processo Penal que mais aparece nos concursos de **Polícia Civil** (agente, escrivão, investigador e delegado) e também cai em PM e Polícia Penal. As questões giram quase sempre em torno de três pontos: as **características** do inquérito, os **prazos** e o **arquivamento**. Este resumo segue o Código de Processo Penal (CPP) na versão compilada do Planalto.
+
+## O que é e quem preside
+
+O inquérito é um procedimento administrativo, conduzido pela **polícia judiciária**, para apurar as infrações penais e a sua autoria (art. 4º do CPP). Quem preside é a **autoridade policial**, o delegado de polícia. Seu objetivo é reunir elementos para que o titular da ação penal decida se oferece denúncia ou queixa.
+
+## Como o inquérito começa (art. 5º)
+
+Nos crimes de **ação penal pública**, o inquérito pode ser iniciado:
+
+- **de ofício**, pela própria autoridade policial;
+- por **requisição** do juiz ou do Ministério Público;
+- por **requerimento** do ofendido ou de quem tenha qualidade para representá-lo.
+
+Além disso, **qualquer pessoa** que souber de um crime de ação pública pode comunicá-lo à polícia (art. 5º, §3º). Verificada a procedência, a autoridade manda instaurar o inquérito.
+
+## Características que caem em prova
+
+| Característica | O que significa | Base |
+|---|---|---|
+| **Escrito** | todas as peças são reunidas em um só processado, por escrito | art. 9º |
+| **Sigiloso** | a autoridade assegura o sigilo necessário à apuração | art. 20 |
+| **Inquisitivo** | não há contraditório pleno; o delegado conduz as diligências | doutrina |
+| **Oficioso** | nos crimes de ação pública incondicionada, deve ser instaurado de ofício | art. 5º, I |
+| **Discricionário** | o delegado decide quais diligências pedidas pelas partes realiza | art. 14 |
+| **Indisponível** | a autoridade policial **não pode mandar arquivar** o inquérito | art. 17 |
+| **Dispensável** | a denúncia pode ser feita sem inquérito, se houver outros elementos | doutrina e jurisprudência |
+
+**Atenção ao sigilo:** ele não vale contra o advogado do investigado em relação ao que já foi documentado. A **Súmula Vinculante 14** do STF garante ao defensor acesso amplo aos elementos de prova já documentados que digam respeito ao direito de defesa. Diligências em andamento, como uma interceptação ainda em curso, podem ficar fora desse acesso.
+
+## Prazos do inquérito
+
+| Situação | Prazo |
+|---|---|
+| Indiciado **preso** (flagrante ou preventiva) | **10 dias**, contados da execução da prisão |
+| Indiciado **solto** (com ou sem fiança) | **30 dias** |
+| Caso de difícil elucidação, com indiciado solto | o delegado pode pedir ao juiz a devolução dos autos para novas diligências, no prazo que o juiz fixar (art. 10, §3º) |
+
+Esses são os prazos da regra geral do CPP (art. 10). Leis especiais têm prazos próprios. O mais cobrado é o da **Lei de Drogas (Lei 11.343/2006, art. 51)**: **30 dias** com o indiciado preso e **90 dias** solto, prazos que podem ser duplicados pelo juiz.
+
+Ao terminar, o delegado faz um **relatório minucioso** e envia os autos ao juiz competente (art. 10, §1º). No relatório, ele pode indicar testemunhas que não foram ouvidas.
+
+## Incomunicabilidade
+
+O art. 21 do CPP fala em incomunicabilidade do indiciado por até três dias. A maior parte da doutrina entende que esse dispositivo **não foi recepcionado** pela Constituição de 1988, que proíbe a incomunicabilidade do preso até no estado de defesa (art. 136, §3º, IV). Nas provas, a afirmação de que o preso pode ser mantido incomunicável costuma ser considerada errada.
+
+## Arquivamento: quem decide
+
+Aqui está a pegadinha mais frequente:
+
+- O **delegado nunca arquiva** inquérito (art. 17).
+- O pedido de arquivamento parte do **Ministério Público**.
+- Pela redação do art. 28 dada pela Lei 13.964/2019 (Pacote Anticrime), o MP comunica a vítima, o investigado e a autoridade policial e encaminha os autos à instância de revisão do próprio MP.
+- O **STF**, ao julgar as ADIs 6.298, 6.299, 6.300 e 6.305, manteve o **controle judicial**: o MP deve submeter o arquivamento ao juiz, que pode provocar a revisão dentro do MP se vir ilegalidade.
+
+Depois do arquivamento por falta de base para a denúncia, a polícia pode fazer **novas pesquisas** se tiver notícia de outras provas (art. 18).
+
+## Acordo de não persecução penal (art. 28-A)
+
+Se não for caso de arquivamento, o MP pode propor o **ANPP** quando o investigado **confessar formal e circunstancialmente** um crime **sem violência ou grave ameaça** e com **pena mínima inferior a 4 anos**. O acordo precisa ser necessário e suficiente para reprovar e prevenir o crime.
+
+## Pegadinhas mais comuns
+
+- "O delegado pode arquivar o inquérito quando não houver indícios de autoria." **Errado.** Ele nunca arquiva.
+- "O prazo do inquérito com indiciado preso é de 30 dias." **Errado** na regra do CPP: são **10 dias**. Os 30 dias são para o indiciado solto.
+- "O inquérito é indispensável para a ação penal." **Errado.** Ele é dispensável.
+- "O sigilo do inquérito impede o acesso do advogado a qualquer peça." **Errado**, pela Súmula Vinculante 14.
+- "O MP pode pedir a devolução do inquérito à polícia para qualquer diligência." **Errado**: só para diligências **imprescindíveis** ao oferecimento da denúncia (art. 16).
+
+## Resumo final
+
+O inquérito é **escrito, sigiloso, inquisitivo, oficioso, discricionário, indisponível e dispensável**. O prazo da regra geral é de **10 dias (preso)** e **30 dias (solto)**. O delegado não arquiva; o MP promove o arquivamento, com controle do juiz. E o ANPP cabe para crimes sem violência ou grave ameaça com pena mínima inferior a 4 anos, com confissão.
+"""),
+dict(slug="excludentes-de-ilicitude-legitima-defesa-estado-de-necessidade",
+titulo="Excludentes de ilicitude: legítima defesa, estado de necessidade e outras (art. 23 do CP)",
+desc="Excludentes de ilicitude do art. 23 do CP: legítima defesa, estado de necessidade, dever legal e exercício de direito, com tabela e pegadinhas.",
+data="2026-12-23", produto="portugues", tag="Direito Penal", corpo="""
+As **excludentes de ilicitude** estão entre os temas de Direito Penal mais cobrados em concursos policiais, porque fazem parte do dia a dia de quem trabalha na rua. A pergunta da prova costuma ser simples na aparência ("houve crime?"), mas a resposta depende de detalhes de cada requisito. Este resumo segue os arts. 23 a 25 do Código Penal, conferidos no texto compilado do Planalto.
+
+## O que diz o art. 23
+
+**Não há crime** quando o agente pratica o fato:
+
+1. em **estado de necessidade**;
+2. em **legítima defesa**;
+3. em **estrito cumprimento de dever legal**;
+4. no **exercício regular de direito**.
+
+O fato continua sendo típico (está descrito na lei como crime), mas deixa de ser **ilícito**. Por isso essas hipóteses também são chamadas de **causas de justificação** ou **descriminantes**.
+
+O parágrafo único traz a regra do **excesso**: em qualquer das quatro hipóteses, o agente **responde pelo excesso doloso ou culposo**. Quem começa amparado pela excludente, mas vai além do necessário, responde pelo que fez a mais.
+
+## Estado de necessidade (art. 24)
+
+Age em estado de necessidade quem pratica o fato para salvar de **perigo atual**, que **não provocou por sua vontade** nem podia de outro modo evitar, **direito próprio ou alheio**, cujo sacrifício não era razoável exigir.
+
+Pontos que caem:
+
+- **Perigo atual**: o texto fala em perigo atual, não em perigo iminente.
+- **Não provocado por vontade do agente**: quem criou o perigo de propósito não pode alegar a excludente.
+- **Dever legal de enfrentar o perigo (§1º)**: quem tem esse dever, como o bombeiro em serviço, não pode alegar estado de necessidade para fugir do risco.
+- **Redução de pena (§2º)**: se era razoável exigir o sacrifício do direito ameaçado, não há excludente, mas a pena pode ser reduzida de **um a dois terços**.
+
+**Exemplo clássico:** o náufrago que toma a boia de outro para sobreviver. Não há agressão humana injusta; há um perigo, e um bem é sacrificado para salvar outro.
+
+## Legítima defesa (art. 25)
+
+Entende-se em legítima defesa quem, usando **moderadamente** dos **meios necessários**, repele **injusta agressão**, **atual ou iminente**, a **direito seu ou de outrem**.
+
+Requisitos, um por um:
+
+| Requisito | O que significa |
+|---|---|
+| Agressão injusta | conduta humana contrária ao direito; não precisa ser crime |
+| Atual ou iminente | acontecendo ou prestes a acontecer; agressão passada não autoriza reação (seria vingança) |
+| Direito próprio ou de terceiro | vale para defender qualquer bem jurídico, seu ou alheio |
+| Meios necessários | os menos lesivos que estavam disponíveis e eram eficazes |
+| Uso moderado | sem excesso na intensidade da reação |
+
+**Agente de segurança pública (parágrafo único):** incluído pela Lei 13.964/2019 (Pacote Anticrime). Observados os requisitos do caput, também está em legítima defesa o agente de segurança pública que **repele agressão ou risco de agressão a vítima mantida refém** durante a prática de crimes. É o caso do policial que neutraliza o sequestrador que mantém um refém sob a mira de arma.
+
+## Estrito cumprimento do dever legal e exercício regular de direito
+
+O Código não define essas duas excludentes; o conteúdo vem da doutrina.
+
+- **Estrito cumprimento do dever legal:** o agente cumpre um dever imposto pela lei, dentro dos limites dela. Exemplo: o policial que cumpre um mandado de prisão e, para isso, restringe a liberdade do preso. Se usar força além do necessário, sai do "estrito" e responde pelo excesso.
+- **Exercício regular de direito:** a conduta está autorizada pelo ordenamento. Exemplos: a prisão em flagrante feita por um particular (o CPP permite que qualquer pessoa prenda quem esteja em flagrante) e a lesão dentro das regras de um esporte de luta.
+
+## Legítima defesa x estado de necessidade
+
+| Ponto | Legítima defesa | Estado de necessidade |
+|---|---|---|
+| Origem do risco | agressão humana injusta | perigo de qualquer origem (natureza, animal, situação) |
+| Momento | atual ou **iminente** | **atual** |
+| Contra quem se age | contra o agressor | pode atingir um terceiro inocente |
+| Exemplo | reagir a um assalto | arrombar uma casa para fugir de um incêndio |
+
+**Ataque de animal:** se o cão ataca sozinho, a reação é **estado de necessidade**. Se o dono atiça o cão contra a vítima, o animal é um instrumento da agressão humana, e a reação é **legítima defesa**.
+
+## Descriminantes putativas
+
+Quando o agente **imagina** uma situação que, se existisse, tornaria a ação legítima, fala-se em descriminante putativa. Exemplo: alguém vê o vizinho pegar um objeto escuro no bolso, acha que é uma arma e reage, mas era um celular. Pelo art. 20, §1º, do Código Penal, fica isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que tornaria a ação legítima. Se o erro deriva de culpa, ele responde por crime culposo, se houver essa previsão.
+
+## Pegadinhas mais comuns
+
+- "Cabe legítima defesa contra agressão passada." **Errado.** A agressão precisa ser atual ou iminente.
+- "O estado de necessidade exige perigo atual ou iminente." **Errado** pelo texto da lei, que fala só em **perigo atual**.
+- "Quem age amparado por excludente nunca responde por nada." **Errado.** Responde pelo **excesso**, doloso ou culposo.
+- "O bombeiro pode alegar estado de necessidade para não entrar no incêndio." **Errado**, porque tem o dever legal de enfrentar o perigo.
+- "A legítima defesa só protege a vida." **Errado.** Protege qualquer direito, próprio ou de terceiro.
+
+## Resumo final
+
+São quatro excludentes no art. 23: estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. Em todas, há responsabilidade pelo excesso. Legítima defesa responde a **agressão humana injusta, atual ou iminente**, com meios necessários e moderados. Estado de necessidade enfrenta um **perigo atual** não provocado por vontade do agente. E o parágrafo único do art. 25 protege o agente de segurança que defende vítima mantida refém.
+"""),
+dict(slug="lei-de-abuso-de-autoridade-13869-resumo-concursos",
+titulo="Lei de Abuso de Autoridade (Lei 13.869/2019): resumo para concursos policiais",
+desc="Lei de Abuso de Autoridade resumida: dolo específico, quem responde, ação penal, efeitos da condenação e os crimes mais cobrados, com penas e pegadinhas.",
+data="2026-12-23", produto="portugues", tag="Legislação Penal", corpo="""
+A **Lei nº 13.869/2019**, a nova **Lei de Abuso de Autoridade**, substituiu a antiga Lei 4.898/1965 e virou leitura obrigatória para quem presta concurso de **Polícia Civil, PM, Polícia Penal e PRF**. Ela atinge diretamente a rotina policial: prisão, condução coercitiva, busca domiciliar, interrogatório, uso de algemas e divulgação de imagens. Este resumo segue o texto compilado no site do Planalto.
+
+## O ponto mais cobrado: o dolo específico (art. 1º)
+
+Não basta praticar a conduta descrita na lei. Para haver crime de abuso de autoridade, o agente precisa agir com **finalidade específica** de:
+
+- **prejudicar outra pessoa**;
+- **beneficiar a si mesmo ou a terceiro**; ou
+- por **mero capricho ou satisfação pessoal**.
+
+Além disso, o §2º do art. 1º diz que **a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade**. É o chamado "crime de hermenêutica" que a lei afasta: um juiz que decide de forma diferente da maioria não comete crime só por isso.
+
+## Quem pode cometer (art. 2º)
+
+O sujeito ativo é **qualquer agente público, servidor ou não**, da administração direta, indireta ou fundacional de qualquer dos Poderes, da União, dos Estados, do DF, dos Municípios e dos Territórios. A lei cita expressamente servidores públicos e **militares**, membros do Legislativo, do Executivo, do Judiciário, do Ministério Público e dos tribunais ou conselhos de contas.
+
+Também é agente público, para a lei, quem exerce mandato, cargo, emprego ou função **ainda que transitoriamente ou sem remuneração**.
+
+## Ação penal (art. 3º)
+
+Os crimes da lei são de **ação penal pública incondicionada**. Se o Ministério Público não oferecer denúncia no prazo legal, cabe **ação penal privada subsidiária da pública**, que deve ser proposta em até **6 meses**, contados do dia em que se esgotar o prazo do MP.
+
+## Efeitos da condenação e penas restritivas (arts. 4º e 5º)
+
+| Efeito | Regra |
+|---|---|
+| Obrigação de indenizar o dano | o juiz fixa um valor mínimo, considerando os prejuízos da vítima |
+| Inabilitação para cargo, mandato ou função | por **1 a 5 anos** |
+| Perda do cargo, mandato ou função | possível |
+
+A inabilitação e a perda do cargo **não são automáticas**: dependem de **reincidência em crime de abuso de autoridade** e precisam ser declaradas, de forma motivada, na sentença.
+
+As penas restritivas de direitos que podem substituir a prisão são a **prestação de serviços à comunidade** e a **suspensão do exercício do cargo, função ou mandato por 1 a 6 meses**, com perda dos vencimentos. Podem ser aplicadas de forma isolada ou cumulativa.
+
+## Crimes que mais aparecem em prova policial
+
+| Artigo | Conduta (resumida) | Pena |
+|---|---|---|
+| 9º | decretar prisão em manifesta desconformidade com a lei | detenção de 1 a 4 anos e multa |
+| 10 | decretar condução coercitiva de testemunha ou investigado manifestamente descabida ou sem prévia intimação | 1 a 4 anos e multa |
+| 12 | deixar injustificadamente de comunicar prisão em flagrante ao juiz no prazo legal | 6 meses a 2 anos e multa |
+| 13 | constranger o preso, com violência ou grave ameaça, a se exibir à curiosidade pública ou a situação vexatória | 1 a 4 anos e multa, sem prejuízo da pena da violência |
+| 15-A | submeter vítima ou testemunha de crime violento a procedimentos desnecessários que a levem a reviver a violência (revitimização) | 3 meses a 1 ano e multa |
+| 16 | deixar de se identificar ou identificar-se falsamente ao preso | 6 meses a 2 anos e multa |
+| 18 | submeter o preso a interrogatório policial durante o repouso noturno, salvo flagrante ou se ele, assistido, consentir | 6 meses a 2 anos e multa |
+| 20 | impedir, sem justa causa, a entrevista reservada do preso com seu advogado | 6 meses a 2 anos e multa |
+| 21 | manter presos de ambos os sexos na mesma cela | 1 a 4 anos e multa |
+| 22 | invadir ou permanecer em imóvel alheio sem determinação judicial ou fora das condições da lei | 1 a 4 anos e multa |
+| 25 | proceder à obtenção de prova por meio manifestamente ilícito | 1 a 4 anos e multa |
+| 27 | instaurar procedimento investigatório sem qualquer indício da prática de crime | 6 meses a 2 anos e multa |
+| 38 | antecipar, por meio de comunicação ou rede social, a atribuição de culpa antes de concluída a apuração e formalizada a acusação | 6 meses a 2 anos e multa |
+
+O art. 22 também pune quem **cumpre mandado de busca e apreensão domiciliar após as 21h ou antes das 5h**. Esse horário é muito cobrado.
+
+O art. 15-A foi incluído pela **Lei 14.321/2022**. A pena aumenta de **2/3** se o agente permitir que terceiro intimide a vítima, e é aplicada **em dobro** se o próprio agente a intimidar.
+
+## Artigos vetados
+
+Alguns dispositivos foram vetados e o veto foi mantido, entre eles os **arts. 11, 14, 17, 26, 34 e 35**. O art. 17, por exemplo, tratava do uso de algemas, e o art. 14 de fotografar ou filmar preso. Por isso, uma questão que cite "o crime do art. 17 da Lei 13.869" sobre algemas está errada: esse artigo não está em vigor. Outros artigos vetados, como os arts. 9º, 13, 16, 20, 30, 32 e 38, tiveram o veto **derrubado** pelo Congresso e estão valendo.
+
+## Pegadinhas mais comuns
+
+- "Basta a conduta para haver abuso de autoridade." **Errado.** Exige **dolo específico**.
+- "Divergência na interpretação da lei configura abuso." **Errado** (art. 1º, §2º).
+- "A ação penal depende de representação da vítima." **Errado.** É **pública incondicionada**.
+- "A perda do cargo é efeito automático da condenação." **Errado.** Exige **reincidência** e declaração motivada.
+- "Só servidor concursado pode cometer o crime." **Errado.** Vale para qualquer agente público, até sem remuneração.
+
+## Resumo final
+
+Guarde a estrutura: **dolo específico** (prejudicar, beneficiar ou capricho), sujeito ativo amplo, **ação pública incondicionada** com subsidiária em 6 meses, inabilitação de 1 a 5 anos e perda do cargo só com **reincidência**. Nos crimes, foque nos que tocam a rotina policial: prisão, flagrante, condução coercitiva, busca domiciliar entre 21h e 5h, interrogatório noturno, identificação ao preso e exposição na mídia.
+"""),
+dict(slug="concordancia-nominal-casos-que-mais-caem-concursos",
+titulo="Concordância nominal: os casos que mais caem em concursos (anexo, meio, bastante, menos)",
+desc="Concordância nominal sem decoreba: anexo, obrigado, meio, bastante, menos, é proibido, só e adjetivo com vários substantivos. Exemplos e pegadinhas de prova.",
+data="2026-12-23", produto="portugues", tag="Português", corpo="""
+A **concordância nominal** é a relação entre o substantivo e as palavras que o acompanham: artigo, adjetivo, pronome, numeral e particípio. A regra geral é fácil: essas palavras **concordam em gênero e número** com o substantivo a que se referem ("as **provas difíceis**"). As questões de concurso, porém, quase nunca cobram a regra geral. Cobram os **casos especiais**, e são eles que este resumo organiza.
+
+## 1. Palavras que variam: anexo, incluso, obrigado, mesmo, próprio, quite
+
+São adjetivos (ou funcionam como tal) e concordam com o termo a que se referem.
+
+- Seguem **anexas** as certidões. / Segue **anexo** o relatório.
+- As fotos estão **inclusas** no processo.
+- "Muito **obrigada**", disse a candidata. / "Muito **obrigados**", disseram os alunos.
+- Elas **mesmas** fizeram a inscrição.
+- Os **próprios** candidatos conferiram o gabarito.
+- Estamos **quites** com a taxa. / Estou **quite** com a taxa.
+
+**Atenção:** a expressão **em anexo** é invariável: "Seguem **em anexo** as certidões".
+
+## 2. Meio: advérbio ou numeral?
+
+- Quando significa **"um pouco, mais ou menos"**, é advérbio e **não varia**: "A candidata ficou **meio** nervosa." / "As portas estavam **meio** abertas."
+- Quando significa **"metade"**, é numeral e **concorda**: "Estudei por **meia** hora." / "Comprei **meia** dúzia de canetas." / "É meio-dia e **meia**" (meia hora).
+
+## 3. Bastante: adjetivo ou advérbio?
+
+- Quando acompanha **substantivo**, significa "muitos" e **varia**: "Há **bastantes** questões de crase na prova."
+- Quando acompanha **adjetivo, verbo ou advérbio**, significa "muito" e **não varia**: "As questões estavam **bastante** difíceis." / "Eles estudaram **bastante**."
+
+**Dica:** troque por "muitos" ou "muito". Se o certo for "muitas questões", use **bastantes**. Se for "muito difíceis", use **bastante**.
+
+## 4. Palavras que nunca variam: menos, alerta, pseudo
+
+- **Menos** é sempre invariável: "Havia **menos** pessoas na sala." ("Menas" não existe na norma-padrão.)
+- **Alerta**, como advérbio, não varia: "Os policiais ficaram **alerta**." Algumas gramáticas já aceitam "alertas" como adjetivo, mas a forma invariável é a mais segura em prova.
+- **Pseudo** é prefixo: "Os **pseudo**-especialistas".
+
+## 5. É proibido, é necessário, é bom
+
+Essas expressões dependem do **artigo** (ou de outro determinante):
+
+| Sem determinante | Com determinante |
+|---|---|
+| **É proibido** entrada de pessoas estranhas. | **É proibida a** entrada de pessoas estranhas. |
+| **É necessário** paciência. | **É necessária a** paciência. |
+| Água **é bom** para a saúde. | **A** água **é boa** para a saúde. |
+
+Sem determinante, o adjetivo fica no **masculino singular**. Com determinante, ele **concorda** com o substantivo.
+
+## 6. Só e a sós
+
+- **Só** no sentido de **"sozinho"** é adjetivo e **varia**: "Os candidatos ficaram **sós** na sala."
+- **Só** no sentido de **"somente"** é advérbio e **não varia**: "**Só** os aprovados serão convocados."
+- **A sós** é locução invariável: "Ficamos **a sós**."
+
+## 7. Um adjetivo e vários substantivos
+
+Este é o caso mais cobrado em bancas como FGV, Cesgranrio e Vunesp.
+
+**Adjetivo depois dos substantivos** (posposto): pode concordar com o **mais próximo** ou ir para o **plural**. Se os gêneros forem diferentes, o plural fica no **masculino**.
+
+- Estudei língua e literatura **portuguesa**. (com o mais próximo)
+- Estudei língua e literatura **portuguesas**. (plural)
+- Comprei um caderno e uma caneta **novos**. (plural masculino)
+- Comprei um caderno e uma caneta **nova**. (com o mais próximo)
+
+**Adjetivo antes dos substantivos** (anteposto): concorda, em regra, com o **mais próximo**.
+
+- Encontrei **velhas** fotos e cadernos.
+- Encontrei **velhos** cadernos e fotos.
+
+Exceção: se o adjetivo se refere a **nomes próprios ou de parentesco**, vai para o plural: "As **simpáticas** Ana e Clara."
+
+## 8. Vários adjetivos e um substantivo
+
+As duas formas são aceitas:
+
+- Estudo as línguas **inglesa e espanhola**.
+- Estudo a língua **inglesa e a espanhola**.
+
+## 9. Cores
+
+- Cor expressa por **adjetivo**: concorda. "Camisas **amarelas**."
+- Cor expressa por **substantivo** (o nome de uma coisa): fica invariável. "Camisas **vinho**", "Blusas **cinza**", "Sapatos **laranja**".
+- Adjetivo composto de cor: em regra, varia só o último elemento. "Uniformes **verde-escuros**." Se o último elemento for substantivo, nada varia: "Uniformes **verde-musgo**".
+
+## Questões comentadas
+
+**1.** "Seguem anexo os documentos solicitados."
+**Errado.** O correto é **anexos** (concorda com "documentos") ou **em anexo**.
+
+**2.** "A candidata estava meia cansada após a prova."
+**Errado.** É **meio cansada**: aqui "meio" significa "um pouco".
+
+**3.** "É proibida entrada de celulares na sala."
+**Errado.** Sem artigo, fica **é proibido entrada**. Com artigo: **é proibida a entrada**.
+
+**4.** "Havia bastante candidatos no local de prova."
+**Errado.** Acompanhando substantivo, é **bastantes candidatos**.
+
+## Resumo final
+
+- **Variam:** anexo, incluso, obrigado, mesmo, próprio, quite, só (= sozinho), meio (= metade), bastante (= muitos).
+- **Não variam:** menos, em anexo, a sós, meio (= um pouco), bastante (= muito), alerta (como advérbio), cor-substantivo.
+- **É proibido / é necessário / é bom:** variam só **com determinante**.
+- **Adjetivo posposto a vários substantivos:** mais próximo ou plural (masculino se houver gêneros diferentes). **Anteposto:** mais próximo.
+"""),
+dict(slug="sistema-sac-e-tabela-price-diferenca-exemplo-resolvido",
+titulo="Sistema SAC e Tabela Price: diferença com exemplo resolvido para concursos de banco",
+desc="SAC e Tabela Price explicados com exemplo resolvido passo a passo: parcela, juros, amortização e saldo devedor. Tabela comparativa e pegadinhas para BB, Caixa e BNB.",
+data="2026-12-23", produto="bb", tag="Matemática Financeira", corpo="""
+**SAC e Tabela Price** são os dois sistemas de amortização que mais aparecem em **Matemática Financeira** nos concursos de banco, como **Banco do Brasil, Caixa e Banco do Nordeste**. A banca costuma pedir o valor de uma parcela, os juros de um mês específico, o saldo devedor depois de alguns pagamentos ou a comparação entre os dois sistemas. Entendendo a lógica de cada um, você resolve quase todas sem decorar fórmula complicada.
+
+## Conceitos básicos
+
+Em todo sistema de amortização, cada parcela tem duas partes:
+
+**Parcela = Juros + Amortização**
+
+- **Juros** do mês = taxa × saldo devedor do mês anterior.
+- **Amortização** = a parte da parcela que reduz a dívida.
+- **Saldo devedor** novo = saldo anterior − amortização.
+
+O que muda entre SAC e Price é **qual dessas partes fica constante**.
+
+## Sistema SAC (Sistema de Amortização Constante)
+
+No SAC, a **amortização é constante**. Ela é calculada assim:
+
+**Amortização = Valor financiado ÷ número de parcelas**
+
+Como o saldo cai sempre o mesmo valor, os juros caem a cada mês e, por isso, **as parcelas diminuem**.
+
+### Exemplo resolvido (SAC)
+
+Financiamento de **R$ 10.000,00**, em **5 parcelas mensais**, taxa de **2% ao mês**.
+
+Amortização = 10.000 ÷ 5 = **R$ 2.000,00** por mês.
+
+| Mês | Juros (2% do saldo anterior) | Amortização | Parcela | Saldo devedor |
+|---|---|---|---|---|
+| 0 | – | – | – | 10.000,00 |
+| 1 | 200,00 | 2.000,00 | 2.200,00 | 8.000,00 |
+| 2 | 160,00 | 2.000,00 | 2.160,00 | 6.000,00 |
+| 3 | 120,00 | 2.000,00 | 2.120,00 | 4.000,00 |
+| 4 | 80,00 | 2.000,00 | 2.080,00 | 2.000,00 |
+| 5 | 40,00 | 2.000,00 | 2.040,00 | 0,00 |
+
+**Total de juros: R$ 600,00.**
+
+Repare que as parcelas caem sempre **R$ 40,00**, que é a taxa vezes a amortização (2% × 2.000). Ou seja, no SAC as parcelas formam uma **progressão aritmética decrescente**. Esse atalho resolve muita questão: se a banca pede a 4ª parcela, basta calcular a 1ª e subtrair 3 vezes a razão.
+
+## Tabela Price (Sistema Francês)
+
+Na Tabela Price, a **parcela é constante**. No começo, a maior parte dela é juros; com o tempo, os juros caem e a amortização cresce.
+
+A parcela é calculada pela fórmula:
+
+**PMT = PV × i ÷ [1 − (1 + i)^(−n)]**
+
+Em prova, a banca normalmente fornece o fator ou o valor de (1 + i)^n, porque o cálculo à mão é trabalhoso.
+
+### Exemplo resolvido (Price)
+
+Mesmo financiamento: **R$ 10.000,00**, **5 parcelas**, **2% ao mês**.
+
+PMT = 10.000 × 0,02 ÷ [1 − 1,02^(−5)] ≈ **R$ 2.121,58**.
+
+| Mês | Juros (2% do saldo anterior) | Amortização | Parcela | Saldo devedor |
+|---|---|---|---|---|
+| 0 | – | – | – | 10.000,00 |
+| 1 | 200,00 | 1.921,58 | 2.121,58 | 8.078,42 |
+| 2 | 161,57 | 1.960,02 | 2.121,58 | 6.118,40 |
+| 3 | 122,37 | 1.999,22 | 2.121,58 | 4.119,18 |
+| 4 | 82,38 | 2.039,20 | 2.121,58 | 2.079,98 |
+| 5 | 41,60 | 2.079,98 | 2.121,58 | 0,00 |
+
+Valores arredondados para centavos; a última amortização absorve a diferença de arredondamento.
+
+**Total de juros: cerca de R$ 607,92.**
+
+## SAC x Price: a comparação que cai
+
+| Ponto | SAC | Price |
+|---|---|---|
+| Amortização | constante | crescente |
+| Parcela | decrescente | constante |
+| Juros | decrescentes | decrescentes |
+| 1ª parcela | **maior** que a da Price | menor que a do SAC |
+| Última parcela | menor que a da Price | maior que a do SAC |
+| Total de juros pagos | **menor** | maior |
+| Saldo devedor | cai mais rápido | cai mais devagar no início |
+
+O SAC paga menos juros porque amortiza mais no começo, e os juros incidem sobre um saldo que diminui mais rápido. No exemplo, a diferença foi de cerca de R$ 7,92; em financiamentos longos, como o imobiliário, ela é bem maior.
+
+## Como resolver rápido na prova
+
+1. **Primeiro juros do mês 1 é igual nos dois sistemas**: taxa × valor financiado (no exemplo, R$ 200,00).
+2. **SAC:** amortização = PV ÷ n; juros do mês k = i × saldo após (k − 1) amortizações.
+3. **Price:** amortização do mês 1 = parcela − juros do mês 1; as amortizações seguintes crescem na razão (1 + i). No exemplo, 1.921,58 × 1,02 ≈ 1.960.
+4. **Saldo devedor no SAC** depois de k parcelas = PV − k × amortização. No exemplo, depois de 3 parcelas: 10.000 − 3 × 2.000 = R$ 4.000,00.
+
+## Pegadinhas mais comuns
+
+- "No SAC, as parcelas são constantes." **Errado.** Constante é a **amortização**.
+- "Na Price, os juros são constantes." **Errado.** Constante é a **parcela**; os juros caem.
+- "A Price amortiza mais no início." **Errado.** No início, a maior parte da parcela é juros.
+- "O total de juros é o mesmo nos dois sistemas." **Errado.** Com a mesma taxa e prazo, o **SAC paga menos juros**.
+- "A 1ª parcela do SAC é menor que a da Price." **Errado.** É **maior**.
+
+## Resumo final
+
+No **SAC**, a amortização é fixa, a parcela cai em progressão aritmética e o total de juros é menor. Na **Price**, a parcela é fixa, a amortização cresce e os juros totais são maiores. Monte a tabela juros, amortização, parcela e saldo, e quase toda questão de sistema de amortização sai em poucas linhas.
+"""),
+dict(slug="auxilio-por-incapacidade-temporaria-requisitos-carencia-inss",
+titulo="Auxílio por incapacidade temporária (auxílio-doença): requisitos, carência e valor",
+desc="Auxílio por incapacidade temporária para o concurso do INSS: requisitos, carência de 12 meses, dispensas, 91% do salário de benefício, 16º dia e prazo de 120 dias.",
+data="2026-12-23", produto="inss", tag="Direito Previdenciário", corpo="""
+O **auxílio por incapacidade temporária**, nome atual do antigo **auxílio-doença**, é um dos benefícios mais cobrados na prova de **Técnico do Seguro Social do INSS**. A Emenda Constitucional 103/2019 passou a falar em "incapacidade temporária", e o INSS adotou esse nome, mas a Lei 8.213/1991 ainda usa "auxílio-doença" em vários artigos. Na prova, trate os dois nomes como o mesmo benefício. Este resumo segue o texto compilado da Lei 8.213 no Planalto.
+
+## Quem tem direito (art. 59)
+
+O benefício é devido ao segurado que, **cumprida a carência quando exigida**, ficar **incapacitado para o seu trabalho ou para a sua atividade habitual por mais de 15 dias consecutivos**.
+
+São três requisitos:
+
+1. **qualidade de segurado** na data do início da incapacidade;
+2. **carência**, quando exigida;
+3. **incapacidade** para o trabalho ou a atividade habitual por **mais de 15 dias consecutivos**.
+
+## Carência: 12 contribuições e as dispensas
+
+| Situação | Carência |
+|---|---|
+| Regra geral (art. 25, I) | **12 contribuições mensais** |
+| Acidente de qualquer natureza ou causa (art. 26, II) | **dispensada** |
+| Doença profissional ou do trabalho (art. 26, II) | **dispensada** |
+| Doenças e afecções da lista elaborada pelos Ministérios da Saúde e da Previdência (art. 26, II) | **dispensada** |
+| Segurado que perdeu a qualidade e voltou a contribuir (art. 27-A) | **metade** da carência: **6 contribuições** |
+
+O art. 27-A é muito cobrado: quem perde a qualidade de segurado não precisa cumprir as 12 contribuições de novo; a partir da nova filiação, precisa de **metade**.
+
+## Doença preexistente (art. 59, §1º)
+
+Não tem direito ao benefício quem se filiou ao RGPS **já portador da doença ou da lesão** que causa a incapacidade. A exceção é quando a incapacidade surge por **progressão ou agravamento** dessa doença ou lesão.
+
+**Exemplo:** a pessoa já tinha um problema na coluna ao começar a contribuir. Anos depois, a doença se agrava e a incapacita. Nesse caso, o benefício pode ser concedido.
+
+## A partir de quando é pago (art. 60)
+
+| Segurado | Início do benefício |
+|---|---|
+| **Empregado** | a partir do **16º dia** do afastamento |
+| **Demais segurados** (contribuinte individual, doméstico, avulso, especial, facultativo) | a partir da **data do início da incapacidade** |
+
+Nos **primeiros 15 dias consecutivos** de afastamento do empregado, quem paga o **salário integral** é a **empresa** (art. 60, §3º).
+
+**Pegadinha frequente:** para o empregado doméstico, não há esses 15 dias pagos pelo empregador. O benefício é devido desde o início da incapacidade, como para os demais segurados.
+
+## Valor do benefício (art. 61)
+
+A renda mensal do auxílio por incapacidade temporária é de **91% do salário de benefício**. Isso vale tanto para o benefício comum quanto para o decorrente de acidente do trabalho.
+
+Não confunda com a aposentadoria por incapacidade permanente, cuja regra de cálculo foi alterada pela EC 103/2019.
+
+## Duração e a "alta programada" (art. 60, §§8º e 9º)
+
+- Sempre que possível, o ato que concede ou reativa o benefício deve **fixar o prazo estimado** de duração.
+- Se não houver prazo fixado, o benefício **cessa após 120 dias**, contados da concessão ou da reativação, a menos que o segurado peça a **prorrogação**.
+- O segurado pode ser **convocado a qualquer momento** para avaliar se a incapacidade continua.
+- Pela regra mais recente da lei, o benefício concedido por **análise documental**, sem perícia, tem duração máxima de **30 dias**. Para prazos maiores, é necessária perícia presencial ou por telemedicina.
+
+## Reabilitação profissional (art. 62)
+
+Se o segurado não puder voltar à sua atividade habitual, ele deve passar por **reabilitação profissional** para outra atividade. O benefício continua sendo pago até que ele esteja **reabilitado** ou, se for considerado não recuperável, até que seja aposentado por incapacidade permanente.
+
+## Empregado em benefício (art. 63)
+
+O empregado que recebe o auxílio é considerado **licenciado** pela empresa. Se a empresa garantir licença remunerada, ela paga apenas a **diferença** entre o valor do benefício e o da remuneração.
+
+## Segurado preso
+
+Não é devido o benefício ao segurado **recluso em regime fechado**. Já o recluso em regime **aberto ou semiaberto** pode recebê-lo.
+
+## Pegadinhas mais comuns
+
+- "O auxílio é devido para incapacidade de 15 dias." **Errado.** É para incapacidade **por mais de 15 dias consecutivos**.
+- "A carência do auxílio é de 10 contribuições." **Errado.** São **12** (10 é a do salário-maternidade da contribuinte individual, facultativa e segurada especial).
+- "O valor é 100% do salário de benefício." **Errado.** É **91%**.
+- "Todo segurado recebe a partir do 16º dia." **Errado.** Só o **empregado**; os demais, desde o início da incapacidade.
+- "Doença preexistente impede sempre o benefício." **Errado.** Há a exceção da **progressão ou agravamento**.
+- "Acidente fora do trabalho exige carência." **Errado.** **Acidente de qualquer natureza** dispensa carência.
+
+## Resumo final
+
+Benefício para incapacidade temporária **por mais de 15 dias consecutivos**, com carência de **12 contribuições** (dispensada em acidente de qualquer natureza, doença profissional ou do trabalho e doenças da lista oficial). Paga **91% do salário de benefício**, a partir do **16º dia** para o empregado e desde o início da incapacidade para os demais. Sem prazo fixado, cessa em **120 dias**, salvo pedido de prorrogação.
+"""),
+dict(slug="competencia-tributaria-e-capacidade-tributaria-ativa-diferenca",
+titulo="Competência tributária e capacidade tributária ativa: diferença e características",
+desc="Competência tributária x capacidade tributária ativa: o que pode ser delegado, características dos arts. 6º a 8º do CTN e exemplos de prova.",
+data="2026-12-23", produto="receita-federal", tag="Direito Tributário", corpo="""
+A diferença entre **competência tributária** e **capacidade tributária ativa** é um clássico de **Direito Tributário** em concursos fiscais, como o de **Analista-Tributário da Receita Federal**. A banca costuma misturar os dois conceitos para ver se o candidato sabe o que pode e o que não pode ser delegado. O tema está nos **arts. 6º a 8º do CTN**, conferidos no texto compilado do Planalto, e nos artigos da Constituição que distribuem os tributos.
+
+## Competência tributária: o poder de criar o tributo
+
+**Competência tributária** é o poder, dado pela **Constituição**, de **instituir tributos por meio de lei**. Só as pessoas políticas têm competência tributária: **União, Estados, Distrito Federal e Municípios**.
+
+O art. 6º do CTN diz que essa atribuição compreende a **competência legislativa plena**, com as limitações da Constituição. Exemplo: a Constituição dá à União a competência do Imposto de Renda; só uma lei federal pode criá-lo e definir seus elementos.
+
+O parágrafo único do art. 6º traz um detalhe muito cobrado: os tributos cuja receita é **repartida**, no todo ou em parte, com outras pessoas pertencem à competência de quem os **instituiu**. O IPI, por exemplo, tem parte da receita repartida com Estados e Municípios, mas continua sendo de competência da **União**.
+
+## Capacidade tributária ativa: arrecadar e fiscalizar
+
+**Capacidade tributária ativa** é a aptidão para **arrecadar, fiscalizar e cobrar** o tributo, ou seja, ocupar o polo ativo da relação tributária. Diferentemente da competência, ela **pode ser delegada**.
+
+O art. 7º do CTN diz que a competência tributária é **indelegável**, **salvo** a atribuição das **funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas** em matéria tributária, conferida por uma pessoa jurídica de direito público a outra.
+
+Regras dessa delegação:
+
+| Regra | Base |
+|---|---|
+| Só pode ser feita **a outra pessoa jurídica de direito público** | art. 7º, caput |
+| Inclui as **garantias e privilégios processuais** de quem delegou | art. 7º, §1º |
+| Pode ser **revogada a qualquer tempo**, por ato unilateral de quem delegou | art. 7º, §2º |
+| Passar a particulares, como bancos, a função de **arrecadar** (receber o pagamento) **não é delegação** de competência | art. 7º, §3º |
+
+**Exemplo da Constituição:** o **ITR** é de competência da União, mas pode ser **fiscalizado e cobrado pelos Municípios que optarem**, na forma da lei, desde que isso não implique redução do imposto ou outra forma de renúncia fiscal (art. 153, §4º, III). A competência continua da União; o Município recebe só a capacidade tributária ativa.
+
+**Parafiscalidade:** quando a capacidade de arrecadar é atribuída a uma entidade que fica com o produto da arrecadação para suas finalidades, a doutrina fala em **parafiscalidade**. É o caso das anuidades cobradas por conselhos de fiscalização profissional, que são autarquias.
+
+## Características da competência tributária
+
+| Característica | Significado |
+|---|---|
+| **Indelegável** | não pode ser transferida a outro ente (art. 7º) |
+| **Incaducável** | não se perde por falta de uso, por mais tempo que passe |
+| **Intransferível pelo não exercício** | se o ente não institui o tributo, ele **não passa** a outro ente (art. 8º) |
+| **Facultativa** | o ente não é obrigado a instituir todos os tributos de sua competência |
+| **Irrenunciável** | o ente não pode abrir mão dela |
+| **Inalterável por lei** | só a Constituição muda a repartição de competências |
+
+**Exemplo de prova:** a União nunca instituiu o **Imposto sobre Grandes Fortunas**, previsto no art. 153, VII, da Constituição. Isso não faz a competência caducar, e nenhum Estado pode instituí-lo no lugar da União (art. 8º do CTN).
+
+## Tipos de competência
+
+- **Privativa:** a Constituição indica o ente e o tributo. Exemplo: o ICMS é dos Estados e do DF; o ISS é dos Municípios e do DF.
+- **Comum:** taxas e contribuições de melhoria podem ser instituídas por qualquer ente, conforme o serviço prestado ou a obra feita.
+- **Residual:** a União pode instituir, mediante **lei complementar**, impostos não previstos na Constituição, desde que sejam **não cumulativos** e não tenham fato gerador ou base de cálculo próprios dos impostos já discriminados (art. 154, I).
+- **Extraordinária:** em caso de guerra externa ou sua iminência, a União pode criar impostos extraordinários, compreendidos ou não em sua competência (art. 154, II).
+
+**Na reforma tributária:** a EC 132/2023 criou o **IBS**, com competência **compartilhada** entre Estados, DF e Municípios (art. 156-A da Constituição), e um **Comitê Gestor** para exercer de forma integrada as competências administrativas do imposto, como arrecadar e distribuir o produto. Isso mostra bem a diferença: o poder de instituir e o de arrecadar podem estar em lugares diferentes.
+
+## Competência x capacidade: quadro final
+
+| Ponto | Competência tributária | Capacidade tributária ativa |
+|---|---|---|
+| O que é | poder de **instituir** o tributo por lei | aptidão para **arrecadar, fiscalizar e cobrar** |
+| Fonte | Constituição | lei |
+| Quem tem | só União, Estados, DF e Municípios | pessoas jurídicas de direito público (por delegação) |
+| Delegável? | **não** | **sim**, e revogável a qualquer tempo |
+
+## Pegadinhas mais comuns
+
+- "A competência tributária pode ser delegada a autarquia." **Errado.** O que se delega é a **capacidade tributária ativa**.
+- "O banco que recebe tributos exerce competência delegada." **Errado.** É simples função de arrecadar (art. 7º, §3º).
+- "Se a União não institui o IGF, os Estados podem fazê-lo." **Errado.** O não exercício não transfere a competência (art. 8º).
+- "A delegação da capacidade é irrevogável." **Errado.** Pode ser revogada a qualquer tempo, de forma unilateral.
+- "Quem recebe parte da receita do IPI tem competência sobre ele." **Errado** (art. 6º, parágrafo único).
+
+## Resumo final
+
+**Competência** é o poder de criar o tributo por lei: vem da Constituição, é indelegável, incaducável e facultativa, e o não exercício não a transfere. **Capacidade tributária ativa** é o poder de arrecadar, fiscalizar e cobrar: pode ser delegada a outra pessoa jurídica de direito público, leva junto as garantias processuais e pode ser revogada a qualquer tempo.
+"""),
 ]
