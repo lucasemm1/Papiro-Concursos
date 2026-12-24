@@ -1002,5 +1002,334 @@
     "Redação do simulado"
    ]
   }
+ ],
+ "pm-al-soldado": [
+  {
+   "t": "Apresentação: o concurso da PM AL e como usar esta apostila",
+   "i": [
+    "O concurso em uma página",
+    "Etapas do concurso",
+    "Como o Cebraspe pontua (o que muda a sua estratégia)",
+    "O que cai e onde está nesta apostila",
+    "Plano de estudo até 17 de janeiro"
+   ]
+  },
+  {
+   "t": "Etapas do concurso: TAF, avaliação médica, psicológica, investigação social e toxicológico",
+   "i": [
+    "Teste de aptidão física (TAF)",
+    "Avaliação médica das condições de saúde física e mental",
+    "Avaliação psicológica",
+    "Comprovação documental e investigação social",
+    "Exame toxicológico",
+    "Nota final e desempate"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa I: Compreensão, Tipos e Gêneros, Coesão",
+   "i": [
+    "Compreensão e interpretação de textos de gêneros variados",
+    "Reconhecimento de tipos e gêneros textuais",
+    "Mecanismos de coesão textual (item 4.1)",
+    "Emprego de tempos e modos verbais (item 4.2)"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Língua Portuguesa II: Classes de Palavras, Coordenação e Subordinação, Pontuação",
+   "i": [
+    "Emprego das classes de palavras (item 5.1)",
+    "Termos da oração e relações de coordenação (item 5.2)",
+    "Relações de subordinação (item 5.3)",
+    "Emprego dos sinais de pontuação (item 5.4)"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · Língua Portuguesa III: Ortografia, Concordância, Regência, Crase e Colocação Pronominal",
+   "i": [
+    "Ortografia oficial (item 3)",
+    "Concordância verbal e nominal (item 5.5)",
+    "Regência verbal e nominal (item 5.6)",
+    "Emprego do sinal indicativo de crase (item 5.7)",
+    "Colocação dos pronomes átonos (item 5.8)"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Língua Portuguesa IV: Significação e Reescrita",
+   "i": [
+    "Reescrita de frases e parágrafos: como a banca cobra",
+    "Significação das palavras (item 6.1)",
+    "Substituição de palavras ou de trechos de texto (item 6.2)",
+    "Reorganização da estrutura de orações e de períodos (item 6.3)",
+    "Reescrita de textos de diferentes gêneros e níveis de formalidade (item 6.4)"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Matemática",
+   "i": [
+    "Conjunto numérico: operações com inteiros, frações e decimais",
+    "Proporções e divisão proporcional",
+    "Regras de três simples e composta",
+    "Porcentagem",
+    "Juros simples e compostos; capitalização e descontos",
+    "Taxas de juros: nominal, efetiva, equivalentes, proporcionais, real e aparente"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Noções de Informática",
+   "i": [
+    "Noções de sistema operacional (ambiente Windows)",
+    "Edição de textos, planilhas e apresentações: recursos comuns do Microsoft Office",
+    "Edição de textos: Microsoft Word",
+    "Planilhas: Microsoft Excel",
+    "Apresentações: Microsoft PowerPoint",
+    "Redes de computadores: conceitos, Internet e intranet",
+    "Programas de navegação (Microsoft Edge, Mozilla Firefox e Google Chrome)",
+    "Correio eletrônico e Microsoft Outlook",
+    "Sítios de busca e pesquisa na Internet",
+    "Grupos de discussão, redes sociais e computação na nuvem",
+    "Organização e gerenciamento de informações, arquivos, pastas e programas",
+    "Segurança da informação",
+    "Procedimentos de backup e armazenamento de dados na nuvem"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · Conhecimentos do Estado de Alagoas",
+   "i": [
+    "Formação histórica de Alagoas",
+    "Quilombo dos Palmares",
+    "Aspectos geográficos",
+    "Organização político-administrativa",
+    "Economia estadual",
+    "Cultura e patrimônio"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Estatuto dos Policiais Militares de Alagoas (Lei nº 5.346/1992)",
+   "i": [
+    "Visão geral e generalidades (Título I, arts. 1º a 6º)",
+    "Ingresso na Polícia Militar (Título II, Capítulo I, arts. 7º e 8º)",
+    "Hierarquia e disciplina (Título II, Capítulo II, arts. 9º a 14)",
+    "Cargo, função, comando e subordinação (Título III, arts. 15 a 29)",
+    "Direitos e prerrogativas (Título IV, Capítulo I, art. 30)",
+    "Deveres, compromisso, violação e conselhos (arts. 31 a 38)",
+    "Ética policial militar (Título IV, Capítulo IV, art. 39)",
+    "Ausente, desertor, desaparecido e extraviado (Título V, arts. 40 a 46)",
+    "Exclusão do serviço ativo (arts. 47 a 74)",
+    "Remuneração, promoção e uniformes (Título VII, arts. 75 a 79)",
+    "Agregação, reversão e excedente (Título VIII, arts. 80 a 88)",
+    "Afastamentos temporários (Título IX, Capítulo I, arts. 89 a 96)",
+    "Licenças (Título IX, Capítulo II, arts. 97 a 104)",
+    "Recompensas e dispensas (Título IX, Capítulo III, arts. 105 e 106)",
+    "Tempo de serviço (Título X, arts. 107 a 115)",
+    "Disposições diversas e finais (Título XI, arts. 116 a 135)",
+    "Atualizações posteriores a 2014 e a Lei nº 14.751/2023"
+   ]
+  },
+  {
+   "t": "MÓDULO 9 · Regulamento Disciplinar da PM de Alagoas (Decreto nº 37.042/1996)",
+   "i": [
+    "Visão geral",
+    "Hierarquia, disciplina e ética (arts. 5º a 8º)",
+    "Esfera de ação e competência (arts. 9º a 14)",
+    "Parte e Comunicação disciplinar (arts. 15 a 25)",
+    "Transgressões disciplinares: conceito e classificação (arts. 26 a 33)",
+    "Relação das transgressões (arts. 30 a 32)",
+    "Julgamento: justificação, atenuantes, agravantes e isenção (arts. 34 a 38)",
+    "Punições disciplinares (arts. 39 a 49)",
+    "Regras de aplicação das punições (arts. 50 a 66)",
+    "Modificação na aplicação das punições (arts. 67 a 74)",
+    "Comportamento policial militar das praças (arts. 75 a 77)",
+    "Direito de defesa (arts. 78 a 81)",
+    "Recursos disciplinares (arts. 82 a 94)",
+    "Cancelamento de punição (arts. 95 a 97)",
+    "Recompensas (arts. 98 a 105)",
+    "Disposições finais (arts. 106 e 107)"
+   ]
+  },
+  {
+   "t": "MÓDULO 10 · Lei Orgânica Nacional das Polícias Militares (Lei nº 14.751/2023)",
+   "i": [
+    "Visão geral da Lei",
+    "Natureza, princípios e diretrizes (arts. 2º a 4º)",
+    "Competências (arts. 5º e 6º)",
+    "Organização e efetivos (arts. 9º a 11)",
+    "Hierarquia, ingresso, promoção, quadros e ensino (arts. 12 a 16)",
+    "Material de segurança pública (art. 17)",
+    "Garantias (art. 18)",
+    "Vedações, elegibilidade e precedência (arts. 19 a 23)",
+    "Convocação, mobilização e emprego (arts. 24 a 28)",
+    "Disposições finais (arts. 29 a 44)",
+    "Quadro-síntese: números da Lei nº 14.751/2023"
+   ]
+  },
+  {
+   "t": "MÓDULO 11 · Direito Penal: Parte Geral do Código Penal (Títulos I a III)",
+   "i": [
+    "Princípios do Direito Penal e o art. 1º do CP",
+    "Lei penal no tempo (arts. 2º a 4º)",
+    "Lei penal no espaço (arts. 5º a 9º)",
+    "Contagem de prazo, frações e legislação especial (arts. 10 a 12)",
+    "Fato típico: relação de causalidade e omissão (art. 13)",
+    "Consumação, tentativa e institutos afins (arts. 14 a 17)",
+    "Dolo, culpa e agravação pelo resultado (arts. 18 e 19)",
+    "Erro de tipo, descriminantes putativas e erro sobre a pessoa (art. 20)",
+    "Erro sobre a ilicitude, coação irresistível e obediência hierárquica (arts. 21 e 22)",
+    "Exclusão de ilicitude (arts. 23 a 25)",
+    "Imputabilidade penal (arts. 26 a 28)"
+   ]
+  },
+  {
+   "t": "MÓDULO 12 · Legislação Penal Especial I: Hediondos, Racismo, Tortura, Abuso de Autoridade e Organizações Criminosas",
+   "i": [
+    "Crimes hediondos (Lei nº 8.072/1990 e Lei nº 8.930/1994)",
+    "Crimes resultantes de preconceito de raça ou de cor (Lei nº 7.716/1989)",
+    "Crimes de tortura (Lei nº 9.455/1997)",
+    "Crimes de abuso de autoridade (Lei nº 13.869/2019)",
+    "Organizações criminosas (Lei nº 12.850/2013)"
+   ]
+  },
+  {
+   "t": "MÓDULO 13 · Legislação Penal Especial II: Drogas, Estatuto do Desarmamento, Crimes Ambientais e Maria da Penha",
+   "i": [
+    "Lei de Drogas (Lei nº 11.343/2006)",
+    "Estatuto do Desarmamento (Lei nº 10.826/2003)",
+    "Crimes ambientais (Lei nº 9.605/1998)",
+    "Lei Maria da Penha (Lei nº 11.340/2006)"
+   ]
+  },
+  {
+   "t": "MÓDULO 14 · Código de Trânsito Brasileiro (Lei nº 9.503/1997) e Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+   "i": [
+    "CTB: Sistema Nacional de Trânsito e competência dos órgãos",
+    "CTB: normas gerais de circulação e conduta",
+    "CTB: habilitação e Permissão para Dirigir",
+    "CTB: infrações, penalidades e pontuação",
+    "CTB: medidas administrativas e fiscalização",
+    "CTB: embriaguez ao volante (arts. 165, 165-A, 276, 277 e 306)",
+    "CTB: crimes de trânsito (arts. 291 a 312-B)",
+    "ECA: disposições preliminares e direitos fundamentais",
+    "ECA: prevenção (arts. 70 a 85)",
+    "ECA: medidas de proteção (arts. 98 a 102)",
+    "ECA: ato infracional",
+    "ECA: direitos individuais e garantias processuais do adolescente (arts. 106 a 111)",
+    "ECA: apreensão do adolescente e atuação policial (arts. 171 a 178)",
+    "ECA: medidas socioeducativas e remissão",
+    "ECA: Conselho Tutelar (arts. 131 a 140)",
+    "ECA: crimes (arts. 225 a 244-C)",
+    "ECA: infrações administrativas (arts. 245 a 258-C)"
+   ]
+  },
+  {
+   "t": "MÓDULO 15 · Prisão Temporária e Juizados Especiais (Leis nº 7.960/1989, 9.099/1995 e 10.259/2001)",
+   "i": [
+    "Prisão temporária (Lei nº 7.960/1989)",
+    "Juizados Especiais Criminais (Lei nº 9.099/1995)",
+    "Juizados Especiais Cíveis (Lei nº 9.099/1995): noções",
+    "Juizados Especiais Federais (Lei nº 10.259/2001)"
+   ]
+  },
+  {
+   "t": "MÓDULO 16 · Noções de Direito Administrativo",
+   "i": [
+    "Princípios da administração pública",
+    "Regime jurídico-administrativo",
+    "Poderes da administração pública",
+    "Serviços públicos",
+    "Ato administrativo",
+    "Licitações e contratos administrativos (Lei 14.133/2021)",
+    "Bens públicos",
+    "Administração direta e indireta (organização administrativa)",
+    "Controle da administração pública",
+    "Responsabilidades do Estado (responsabilidade civil extracontratual)"
+   ]
+  },
+  {
+   "t": "MÓDULO 17 · Noções de Direito Constitucional",
+   "i": [
+    "Direitos e garantias fundamentais",
+    "Estrutura e organização do Estado brasileiro",
+    "Defesa do Estado e das instituições democráticas (arts. 136 a 144)"
+   ]
+  },
+  {
+   "t": "MÓDULO 18 · Noções de Direito Processual Penal: Inquérito Policial e Ação Penal",
+   "i": [
+    "Inquérito policial: o que o policial militar precisa saber",
+    "Ação penal: conceito e condições",
+    "Ação penal pública",
+    "Ação penal privada",
+    "Denúncia, queixa e aditamento",
+    "Extinção da punibilidade ligada à ação penal: renúncia, perdão, perempção e decadência",
+    "Acordo de não persecução penal (art. 28-A)",
+    "Ação civil *ex delicto* (noções)"
+   ]
+  },
+  {
+   "t": "MÓDULO 19 · Noções de Direito Penal Militar",
+   "i": [
+    "Aplicação da lei penal militar",
+    "Crime",
+    "Imputabilidade penal",
+    "Concurso de agentes",
+    "Penas",
+    "Efeitos da condenação",
+    "Medidas de segurança",
+    "Ação penal",
+    "Extinção da punibilidade",
+    "Crimes militares em tempo de paz",
+    "Crimes propriamente militares",
+    "Crimes impropriamente militares",
+    "Crimes militares por extensão"
+   ]
+  },
+  {
+   "t": "MÓDULO 20 · Noções de Direito Processual Penal Militar",
+   "i": [
+    "Processo Penal Militar e sua aplicação",
+    "Polícia judiciária militar",
+    "Inquérito policial militar (IPM)",
+    "Ação penal militar e seu exercício",
+    "Prisão em flagrante",
+    "Prisão preventiva",
+    "Menagem",
+    "Liberdade provisória e aplicação provisória de medidas de segurança",
+    "Processos especiais: deserção e insubmissão",
+    "Conselho Permanente de Justiça e Conselho Especial de Justiça"
+   ]
+  },
+  {
+   "t": "MÓDULO 21 · Noções de Direitos Humanos",
+   "i": [
+    "Conceito de direitos humanos",
+    "Evolução histórica",
+    "Abrangência dos direitos humanos",
+    "Sistemas de proteção",
+    "Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica)",
+    "Os órgãos da Convenção: Comissão e Corte Interamericanas",
+    "Direitos humanos e atividade policial"
+   ]
+  },
+  {
+   "t": "MÓDULO 22 · Prova Discursiva: Redação sobre Atualidades",
+   "i": [
+    "O que o edital da PM AL diz sobre a discursiva",
+    "Como o Cebraspe corrige: conteúdo x erros",
+    "Estrutura do texto dissertativo-argumentativo",
+    "Conectivos e expressões de coesão",
+    "Banco de repertório por área (conferido)",
+    "Como transformar qualquer tema em texto de 30 linhas",
+    "Erros que mais tiram ponto",
+    "Oito propostas de tema no formato Cebraspe",
+    "Redações-modelo comentadas",
+    "Gestão do tempo no dia da prova",
+    "Checklist final"
+   ]
+  },
+  {
+   "t": "SIMULADO FINAL · PM AL Soldado (formato Cebraspe)",
+   "i": [
+    "Proposta de redação"
+   ]
+  }
  ]
 }

@@ -6,6 +6,32 @@
   },
   "concursos": [
     {
+      "id": "pm-al-soldado",
+      "status": "aberto",
+      "destaque": true,
+      "tag": "Prova em 17/01",
+      "tag_cor": "g",
+      "titulo": "PM AL Soldado",
+      "uf": "AL",
+      "orgao": "Polícia Militar de Alagoas",
+      "edital": "Edital nº 1 – PMAL/2026 · Cebraspe",
+      "banca": "Cebraspe",
+      "vagas": 1000,
+      "cargos": 1,
+      "prova": "2027-01-17",
+      "questoes": 1344,
+      "cats": [
+        "prova",
+        "policial"
+      ],
+      "ordem": 1,
+      "a_partir_de": "39,90",
+      "url": "/pm-al-soldado/",
+      "capa": "/img/pm-al-soldado/capa.webp",
+      "imagem": "/img/pm-al-soldado/capa.webp",
+      "busca": "pm al pmal policia militar alagoas soldado praças cfp cebraspe policial maceio arapiraca nivel medio estadual"
+    },
+    {
       "id": "ibge-recenseador",
       "status": "aberto",
       "destaque": true,
@@ -29,7 +55,7 @@
         "prova"
       ],
       "tag_cor": "",
-      "ordem": 3
+      "ordem": 4
     },
     {
       "id": "portugues",
@@ -55,7 +81,7 @@
       ],
       "tag": "Para todo concurso",
       "tag_cor": "r",
-      "ordem": 7
+      "ordem": 8
     },
     {
       "id": "bnb",
@@ -81,7 +107,7 @@
         "pre"
       ],
       "tag_cor": "y",
-      "ordem": 6
+      "ordem": 7
     },
     {
       "id": "extremoz",
@@ -106,7 +132,7 @@
       ],
       "tag": "16 cargos",
       "tag_cor": "",
-      "ordem": 8
+      "ordem": 9
     },
     {
       "id": "policia-penal-rn",
@@ -143,7 +169,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 5,
+      "ordem": 6,
       "a_partir_de": "39,90",
       "url": "/inss/",
       "capa": "/img/inss/capa.webp",
@@ -167,7 +193,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 4,
+      "ordem": 5,
       "a_partir_de": "39,90",
       "url": "/bb/",
       "capa": "/img/bb/capa.webp",
@@ -193,7 +219,7 @@
       "cats": [
         "prova"
       ],
-      "ordem": 2,
+      "ordem": 3,
       "a_partir_de": "49,90",
       "url": "/receita-federal/",
       "capa": "/img/receita-federal/capa.webp",
@@ -220,7 +246,7 @@
         "prova",
         "policial"
       ],
-      "ordem": 1,
+      "ordem": 2,
       "a_partir_de": "39,90",
       "url": "/pm-sp-soldado/",
       "capa": "/img/pm-sp-soldado/capa.webp",
