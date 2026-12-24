@@ -2967,4 +2967,1056 @@ Regras dessa delegação:
 
 **Competência** é o poder de criar o tributo por lei: vem da Constituição, é indelegável, incaducável e facultativa, e o não exercício não a transfere. **Capacidade tributária ativa** é o poder de arrecadar, fiscalizar e cobrar: pode ser delegada a outra pessoa jurídica de direito público, leva junto as garantias processuais e pode ser revogada a qualquer tempo.
 """),
+dict(slug="concurso-pm-al-soldado-edital-vagas-salario-requisitos",
+titulo="Concurso PM AL Soldado: edital, vagas, salário, requisitos e data da prova",
+desc="Concurso PM AL Soldado: 1.000 vagas, R$ 6.067,51 após o curso, requisitos, etapas e prova Cebraspe em 17/01/2027. O resumo do Edital nº 1 – PMAL.",
+data="2026-12-24", produto="pm-al-soldado", tag="PM AL", corpo="""
+O **concurso PM AL** para **Soldado** está na reta final: as provas objetivas e a discursiva estão marcadas para **17 de janeiro de 2027**, aplicadas pelo **Cebraspe** em **Maceió e Arapiraca**. O certame é regido pelo **Edital nº 1 – PMAL, de 19 de março de 2026**, que já recebeu várias retificações (entre elas a que incluiu vagas para pessoas com deficiência e reabriu as inscrições). Este resumo junta o que mais se pergunta sobre o edital.
+
+## Resumo do edital de Soldado
+
+| Item | O que diz o edital |
+|---|---|
+| Cargo | Soldado do Quadro de Praças da Polícia Militar de Alagoas |
+| Banca | Cebraspe |
+| Vagas | 1.000 (500 imediatas e 500 de cadastro de reserva) |
+| Vagas imediatas por grupo | 375 ampla concorrência, 25 PcD e 100 pessoas pretas, pardas, indígenas e quilombolas |
+| Remuneração | R$ 2.354,67 como Soldado-Aluno no curso de formação e R$ 6.067,51 após o CFP |
+| Escolaridade | ensino médio completo |
+| Provas objetivas e discursiva | 17/01/2027, à tarde, com 4h30 de duração |
+| Locais de prova | Maceió e Arapiraca |
+
+As inscrições já terminaram (o prazo reaberto foi de 14/09 a 16/10/2026). Quem se inscreveu deve acompanhar no site do Cebraspe a convocação com o local de prova, que sai perto da data.
+
+## Requisitos para ser Soldado PM AL
+
+Os requisitos são comprovados ao longo do concurso e na matrícula no curso de formação. Os principais:
+
+- **ensino médio completo**, com diploma registrado;
+- **idade:** 18 anos completos na matrícula e no máximo 30 anos na data limite das inscrições;
+- **altura mínima:** 1,60 m para homens e 1,55 m para mulheres;
+- **CNH** de no mínimo **categoria B**;
+- aprovação em todas as etapas, incluindo investigação social e exame toxicológico.
+
+## Como é a prova objetiva
+
+A prova é toda no estilo **Certo ou Errado**, a marca do Cebraspe. São **120 itens** em duas partes:
+
+| Prova | Conteúdo | Itens |
+|---|---|---|
+| P1 – Conhecimentos básicos | Língua Portuguesa, Matemática, Noções de Informática e Conhecimentos do Estado de Alagoas | 50 |
+| P2 – Conhecimentos específicos | Estatuto e Regulamento Disciplinar da PM AL, Lei 14.751/2023, Código Penal e leis especiais, Direito Administrativo, Constitucional, Processual Penal, Penal Militar, Processual Penal Militar e Direitos Humanos | 70 |
+| P3 – Discursiva | texto dissertativo de até 30 linhas sobre Atualidades | 30 pontos |
+
+O detalhe que muda tudo: no Cebraspe, **cada item errado anula um item certo**. Item em branco vale zero. Por isso, chutar sem critério pode tirar pontos que você já tinha.
+
+Sem anulação de itens, as notas mínimas ficam em **10 pontos na P1**, **21 na P2** e **36 no total**. Além de passar dessas notas, é preciso ficar dentro do número de classificados para ter a redação corrigida: **1.500 na ampla concorrência**, 100 PcD e 400 no grupo PPIQ. Na discursiva, a nota mínima é **15 dos 30 pontos**.
+
+## Etapas do concurso
+
+Depois das provas escritas, vêm as fases que também eliminam:
+
+1. **Teste de aptidão física (TAF)**, feito em três dias em Maceió: abdominal, barra fixa (homens) ou isometria (mulheres), shuttle run, corrida e natação;
+2. **avaliação médica** das condições de saúde física e mental;
+3. **avaliação psicológica**;
+4. **comprovação documental e investigação social**;
+5. **exame toxicológico**.
+
+Quem passa em tudo é convocado para o **Curso de Formação de Praças (CFP)**, período em que recebe a remuneração de Soldado-Aluno.
+
+## Datas que você precisa marcar
+
+| Evento | Data |
+|---|---|
+| Provas objetivas e discursiva | 17/01/2027 |
+| Gabaritos preliminares (consulta) | 19 a 26/01/2027 |
+| Divulgação dos gabaritos | 27/01/2027 |
+| Resultado final das objetivas e provisório da discursiva | 19/02/2027 |
+
+As datas do TAF e das demais fases serão divulgadas em editais posteriores.
+
+## Como desempata
+
+Se dois candidatos empatam na nota final, o edital usa esta ordem: idade de 60 anos ou mais, **maior nota na P2**, maior número de acertos na P2, maior nota na discursiva, mais acertos na P1, maior idade e, por fim, ter sido jurado. Repare que os **conhecimentos específicos** aparecem logo no início: são 70 dos 120 itens e ainda decidem o desempate.
+
+## O que priorizar no estudo até a prova
+
+Faltando poucas semanas, a estratégia que mais rende é:
+
+- **legislação da PM AL** (Estatuto, Lei 5.346/1992, e Regulamento Disciplinar, Decreto 37.042/1996): é assunto que só quem se prepara para este concurso estuda, e costuma separar candidatos;
+- **Código Penal e leis especiais** (drogas, desarmamento, tortura, abuso de autoridade, Maria da Penha);
+- **Penal Militar**, que é novidade para muita gente;
+- **Português**, que tem o maior peso da P1;
+- **treino de questões Certo/Errado**, para calibrar quando marcar e quando deixar em branco.
+
+## Resumo final
+
+- 1.000 vagas para Soldado, com R$ 6.067,51 após o curso de formação.
+- Prova em **17/01/2027**, à tarde, em Maceió e Arapiraca, com 120 itens Certo/Errado e uma redação de 30 pontos.
+- Um erro anula um acerto; mínimos de 10 (P1), 21 (P2) e 36 no total, sem anulações.
+- Depois vêm TAF, médica, psicológica, investigação social e toxicológico, todos eliminatórios.
+- A P2, com 70 itens, pesa mais e decide o desempate: comece por ela.
+"""),
+
+dict(slug="taf-pm-al-soldado-indices-edital-cebraspe",
+titulo="TAF PM AL Soldado: índices do edital e como é cada teste",
+desc="TAF PM AL Soldado: índices mínimos de barra, isometria, abdominal, shuttle run, corrida e natação, como cada teste é executado e o que elimina.",
+data="2026-12-24", produto="pm-al-soldado", tag="PM AL", corpo="""
+O **TAF da PM AL** é a primeira etapa depois das provas escritas e elimina quem não atingir o índice mínimo em **qualquer** um dos testes. Não há nota para quem vai além do mínimo: o teste é de apto ou inapto. Por isso, a pergunta certa não é "quanto eu faço", e sim "eu chego no índice com folga, mesmo nervoso e no dia que a banca escolher?". Abaixo estão os índices e as regras do Edital nº 1 – PMAL (Cebraspe).
+
+## Índices mínimos do TAF PM AL
+
+| Teste | Masculino | Feminino |
+|---|---|---|
+| Abdominal supra (em 1 minuto) | 40 repetições | 30 repetições |
+| Barra fixa (homens) / isometria (mulheres) | 4 repetições | 10 segundos |
+| Corrida de ir e vir (shuttle run) | até 11 segundos | até 13 segundos |
+| Corrida | 2.000 m em até 11 minutos | 1.800 m em até 13 minutos |
+| Natação (50 m em piscina) | até 1min05 | até 1min05 |
+
+## Como os testes são distribuídos
+
+O TAF acontece em **Maceió**, em **três dias**, com **24 horas de descanso** entre um dia e outro:
+
+- **1º dia:** abdominal, barra fixa ou isometria e shuttle run (a ordem dos exercícios nesse dia é livre);
+- **2º dia:** corrida;
+- **3º dia:** natação.
+
+O candidato deve ir com **roupa de educação física**, **documento de identidade original** e o **laudo do cardiologista** exigido pelo edital. Os testes são **filmados**.
+
+## Barra fixa (masculino): 4 repetições
+
+A pegada pode ser **pronada ou supinada**. O candidato começa pendurado com o corpo totalmente estendido, sem ajuda. Conta uma repetição quando o **queixo passa do nível da barra** e o candidato **volta à posição inicial**, com os braços estendidos.
+
+Não conta a repetição feita com **impulso de quadril ou pernas**. Pode haver pausa, mas sem soltar as mãos e sem tocar o chão ou qualquer apoio. É **uma tentativa**.
+
+**Dica prática:** quatro repetições parecem pouco, mas a exigência de descer até o fim elimina muita gente que treina "meia barra". Treine sempre com extensão completa.
+
+## Isometria na barra (feminino): 10 segundos
+
+A candidata segura a barra com as duas mãos, **queixo acima da barra** e cotovelos flexionados, com ajuda para chegar à posição. Quando o examinador retira o apoio, o cronômetro começa. O tempo vale enquanto ela se mantém sem apoio, até os cotovelos chegarem a 90°. Uma tentativa.
+
+## Abdominal supra: 40 (H) e 30 (M) em 1 minuto
+
+Deitado de costas, joelhos flexionados em cerca de 45°, **pés seguros por um colaborador** e **antebraços cruzados sobre o peito**. A repetição conta quando os **cotovelos tocam os quadríceps** (coxas) e o candidato volta à posição inicial. São 60 segundos, entre o "atenção, já" e o "pare". Pausas são permitidas. Uma tentativa.
+
+## Shuttle run: 11 s (H) e 13 s (M)
+
+A área tem **9,14 m** entre as linhas, com **dois blocos de madeira** na linha oposta. O candidato corre, cruza a linha com pelo menos um pé, pega um bloco, volta e **coloca o bloco no chão** na linha de partida (jogar não vale). Repete com o segundo bloco. O tempo para quando o segundo bloco é colocado e o candidato cruza a linha.
+
+É o único teste com **duas tentativas**. Ainda assim, o erro mais comum é técnico: arremessar o bloco ou não cruzar a linha com o pé.
+
+## Corrida: 2.000 m (H) e 1.800 m (M)
+
+Em terreno plano, com **uma tentativa**. O homem precisa fechar 2.000 m em até 11 minutos, ritmo médio de **5min30 por km**. A mulher precisa fechar 1.800 m em até 13 minutos, ritmo de cerca de **7min13 por km**.
+
+Treine sabendo o seu ritmo: quem sai rápido demais por ansiedade costuma "quebrar" na segunda metade.
+
+## Natação: 50 m em até 1min05
+
+**Qualquer estilo** é permitido. Depois da largada, é proibido **pisar no fundo da piscina** e usar qualquer coisa que ajude a flutuar ou nadar; só são aceitos touca e óculos. A prova termina ao tocar a borda oposta. Uma tentativa.
+
+Para quem não nada bem, este é o teste mais perigoso, porque não dá para aprender em poucas semanas. Se você está nessa situação, comece as aulas já.
+
+## O que elimina no TAF
+
+- não atingir o índice em **qualquer** teste;
+- não comparecer no dia e horário marcados;
+- não apresentar o laudo médico exigido;
+- execução fora das regras (as repetições irregulares simplesmente não contam).
+
+## Plano básico de treino
+
+- **3 a 4 vezes por semana** de corrida, alternando treino contínuo e tiros curtos;
+- **barra ou isometria** em dias alternados, sempre com execução completa;
+- **abdominal** em séries cronometradas de 1 minuto;
+- **simulados do TAF** a cada duas semanas, com os índices do edital, para treinar também o nervosismo.
+
+Se você tem algum problema de saúde, passe por avaliação médica antes de intensificar os treinos.
+
+## Resumo final
+
+- 5 testes em 3 dias: abdominal, barra/isometria e shuttle run no 1º; corrida no 2º; natação no 3º.
+- Índices masculinos: 40 abdominais, 4 barras, 11 s no shuttle run, 2.000 m em 11 min e 50 m de natação em 1min05.
+- Índices femininos: 30 abdominais, 10 s de isometria, 13 s no shuttle run, 1.800 m em 13 min e 50 m em 1min05.
+- Só o shuttle run tem duas tentativas; o resto é tentativa única.
+- É apto ou inapto: o objetivo é passar com folga, sem surpresas técnicas.
+"""),
+
+dict(slug="prova-cebraspe-certo-ou-errado-como-funciona-um-erro-anula-um-acerto",
+titulo="Prova Cebraspe Certo ou Errado: como funciona a nota e quando deixar em branco",
+desc="Prova Cebraspe Certo ou Errado: por que um erro anula um acerto, como calcular a nota líquida e quando vale chutar ou deixar o item em branco.",
+data="2026-12-24", produto="pm-al-soldado", tag="Estratégia", corpo="""
+Quem vai fazer prova do **Cebraspe** pela primeira vez (como os candidatos da **PM AL** em 17 de janeiro) costuma ouvir duas frases: "um errado anula um certo" e "na dúvida, deixa em branco". As duas são verdade, mas a segunda precisa de ajuste. Entender como a nota é calculada muda a forma de fazer a prova e pode render vários pontos sem estudar nem um tópico a mais.
+
+## Como é o item Certo ou Errado
+
+Em vez de cinco alternativas, a banca traz uma afirmação, e você marca **C** (certo) ou **E** (errado). Também pode **não marcar**. Um texto ou situação costuma gerar vários itens seguidos.
+
+A nota de cada item funciona assim:
+
+| Situação | Pontuação |
+|---|---|
+| Marcou e acertou | +1 ponto |
+| Marcou e errou | −1 ponto |
+| Deixou em branco (ou marcou as duas) | 0 |
+
+No edital da PM AL, o cálculo é exatamente esse: o acerto soma o mesmo valor que o erro desconta, e o branco vale zero. Se a banca anular itens, o valor de cada um é recalculado para manter a nota máxima, mas a lógica continua igual.
+
+## A nota líquida: um exemplo
+
+Imagine uma prova de 70 itens.
+
+- Candidato A marcou todos os 70: acertou 50 e errou 20. Nota: 50 − 20 = **30**.
+- Candidato B marcou só 55: acertou 45 e errou 10, deixando 15 em branco. Nota: 45 − 10 = **35**.
+
+O candidato B acertou **menos** itens e ficou **na frente**. É por isso que o Cebraspe premia quem sabe o que sabe.
+
+## O chute aleatório vale zero, em média
+
+Se você não tem ideia nenhuma, a chance de acertar é 50%. Em média, para cada acerto vem um erro, e o saldo é **zero**, com risco de ficar negativo. Já o branco garante zero sem risco. Então, para o item em que você realmente não sabe nada, **deixar em branco** é a opção segura.
+
+A conta muda quando você **tem alguma pista**. Se você acha que está certo e confia nisso em mais de 50% das vezes, marcar é vantajoso no longo prazo. Por exemplo: se nos itens em que você "acha" a resposta acerta 70% das vezes, a cada 10 desses itens marcados você ganha 7 e perde 3, saldo de **+4**. Deixando em branco, ganharia zero.
+
+A regra prática:
+
+- **certeza ou quase certeza:** marque;
+- **dúvida, mas com um palpite fundamentado:** marque se o seu histórico em treinos mostra que esses palpites acertam mais do que erram;
+- **sem nenhuma pista:** deixe em branco.
+
+## Descubra a sua taxa de acerto em "dúvida"
+
+A melhor forma de saber se você deve arriscar é medir. Nos simulados, marque com um sinal os itens que respondeu **na dúvida**. Depois da correção, conte quantos desses acertou.
+
+- Acertou bem mais da metade (65%, 70% ou mais)? Vale ser mais ousado no dia da prova.
+- Ficou perto de 50%? Seja conservador e deixe esses itens em branco.
+
+Isso transforma o "chute" numa decisão com base em dados seus.
+
+## Nota mínima: não basta não errar
+
+Deixar muita coisa em branco também tem preço. Editais do Cebraspe exigem nota mínima em cada parte e no total. Na PM AL, sem anulações, é preciso ter pelo menos **10 pontos líquidos na P1** (50 itens), **21 na P2** (70 itens) e **36 no total**. E, mais do que passar do mínimo, é preciso ficar entre os classificados para ter a redação corrigida.
+
+Quem deixa metade da prova em branco por medo dificilmente chega à classificação. O equilíbrio é responder com segurança tudo o que você estudou.
+
+## Como a banca constrói os itens
+
+Alguns padrões aparecem com frequência:
+
+- **troca de uma palavra**: "sempre" no lugar de "em regra", "deverá" no lugar de "poderá", "detenção" no lugar de "reclusão";
+- **lista incompleta apresentada como exaustiva**: "somente" ou "apenas" seguido de parte da lista;
+- **afirmação verdadeira com conclusão falsa**: o começo está certo, mas a justificativa depois do "porque" não está;
+- **item incompleto que continua certo**: para o Cebraspe, um item que traz só parte da regra, sem dizer que é a regra inteira, costuma ser considerado **certo**.
+
+Esse último ponto derruba muita gente. "A pena do tráfico de drogas é de reclusão" é certo, mesmo sem citar a multa e o tempo.
+
+## Gestão de tempo
+
+Na PM AL, são 120 itens e uma redação em **4h30**. Uma divisão possível:
+
+| Parte | Tempo sugerido |
+|---|---|
+| Redação (rascunho e passar a limpo) | 1h15 |
+| 120 itens objetivos | 2h45 |
+| Preencher a folha de respostas e revisar | 30 min |
+
+Não deixe o preenchimento da folha para os últimos minutos: item sem marcação na folha vale zero, mesmo que esteja certo no caderno.
+
+## Resumo final
+
+- No Cebraspe, acerto soma, erro desconta o mesmo valor e branco vale zero.
+- Chute sem nenhuma pista tem saldo médio zero: deixe em branco.
+- Palpite fundamentado vale a pena se, nos seus treinos, você acerta mais do que erra.
+- Atenção às notas mínimas: medo demais também reprova.
+- Item incompleto, em regra, é certo; palavras como "sempre", "somente" e "nunca" merecem desconfiança.
+"""),
+dict(slug="crimes-militares-proprios-improprios-art-9-codigo-penal-militar",
+titulo="Crimes militares próprios e impróprios: o art. 9º do Código Penal Militar explicado",
+desc="Crimes militares próprios e impróprios: o que diz o art. 9º do CPM, a mudança da Lei 13.491/2017, quando vai para o Júri e as pegadinhas de prova.",
+data="2026-12-24", produto="pm-al-soldado", tag="Penal Militar", corpo="""
+**Direito Penal Militar** entrou nos editais de várias polícias militares, como o da **PM AL**, e o ponto de partida de quase toda questão é o mesmo: saber **quando um crime é militar**. A resposta está no **art. 9º do Código Penal Militar (Decreto-Lei 1.001/1969)**, que foi bastante mexido pela **Lei 13.491/2017** e pela **Lei 14.688/2023**. Vamos por partes.
+
+## Crime propriamente militar x impropriamente militar
+
+A doutrina divide os crimes militares em dois grandes grupos:
+
+| Tipo | O que é | Exemplos no CPM |
+|---|---|---|
+| **Propriamente militar** | só existe no CPM e, em regra, só o militar pode cometer | deserção (art. 187), abandono de posto (art. 195), dormir em serviço (art. 203) |
+| **Impropriamente militar** | também existe na lei penal comum, mas vira militar pelas circunstâncias do art. 9º | homicídio, lesão corporal, furto, peculato praticados nas situações do art. 9º |
+
+A diferença tem consequência prática garantida pela Constituição: o **art. 5º, LXI**, permite prisão sem flagrante e sem ordem judicial nos casos de **transgressão militar** ou **crime propriamente militar**, definidos em lei.
+
+## O art. 9º em três partes
+
+O art. 9º define os **crimes militares em tempo de paz**. Ele tem três incisos.
+
+### Inciso I: crimes só do CPM
+
+São os crimes previstos no Código Penal Militar **definidos de modo diverso** na lei penal comum **ou nela não previstos**, qualquer que seja o agente. Aqui estão, por exemplo, a deserção e o dormir em serviço.
+
+### Inciso II: crimes do CPM e da legislação penal, praticados por militar
+
+Este é o inciso que mais cai. Desde a **Lei 13.491/2017**, ele alcança os crimes previstos no CPM **e os previstos na legislação penal** (Código Penal e leis especiais), quando praticados nas situações das alíneas:
+
+- **a)** por militar da ativa **contra militar na mesma situação**;
+- **b)** por militar da ativa, **em lugar sujeito à administração militar**, contra militar da reserva, reformado ou civil;
+- **c)** por militar **em serviço ou atuando em razão da função**, em comissão de natureza militar ou em formatura, ainda que fora de lugar sujeito à administração militar, contra militar da reserva, reformado ou civil;
+- **d)** por militar **durante manobras ou exercício**, contra militar da reserva, reformado ou civil;
+- **e)** por militar da ativa contra o **patrimônio sob administração militar** ou contra a **ordem administrativa militar**.
+
+A alínea "f" foi revogada.
+
+### Inciso III: crimes de civis e militares inativos contra instituições militares
+
+Trata dos crimes praticados por militar da reserva, reformado ou **civil** contra as **instituições militares**, como contra o patrimônio sob administração militar ou contra militar em serviço. Na Justiça Militar **estadual**, porém, o civil não é julgado: o art. 125, §4º, da Constituição só dá a ela competência para julgar **militares dos Estados**.
+
+## A grande mudança de 2017: crimes militares por extensão
+
+Antes da Lei 13.491/2017, só eram militares os crimes **previstos no CPM**. Um policial militar em serviço que cometesse, por exemplo, abuso de autoridade ou tortura respondia na Justiça comum, porque esses crimes estão em leis especiais.
+
+Com a nova redação, **crimes da legislação penal comum** também passam a ser militares quando praticados nas situações do inciso II. A doutrina chama esses casos de **crimes militares por extensão**. É assunto frequente em prova, justamente por ter mudado a regra antiga.
+
+## E o homicídio de civil? Vai para o Júri
+
+O **§1º do art. 9º** diz que os **crimes dolosos contra a vida** praticados por **militares contra civil** são da competência do **Tribunal do Júri**. Isso conversa com o **art. 125, §4º, da Constituição**, que ressalva a competência do júri quando a vítima for civil.
+
+Para os militares das **Forças Armadas**, o **§2º** traz exceções: em certos contextos (como o cumprimento de atribuições fixadas pelo Presidente da República ou pelo Ministro da Defesa, ações de segurança de instituição militar e operações de garantia da lei e da ordem), o caso fica na **Justiça Militar da União**. Essas exceções **não** se aplicam aos policiais militares estaduais.
+
+| Quem pratica | Crime doloso contra a vida de civil | Quem julga |
+|---|---|---|
+| Policial militar (estadual) | sim | Tribunal do Júri |
+| Militar das Forças Armadas nas hipóteses do §2º | sim | Justiça Militar da União |
+
+## Exemplos para fixar
+
+1. Um soldado da PM, de folga e em local sem relação com a corporação, furta o celular de um civil. **Não é crime militar**: ele não estava em serviço, não agiu em razão da função e não estava em lugar sujeito à administração militar.
+2. O mesmo soldado, **em serviço**, se apropria de dinheiro apreendido em ocorrência. Pode ser crime militar (alínea "c" ou "e", conforme o caso).
+3. Um policial militar em serviço comete homicídio doloso contra civil. É crime militar, mas o julgamento é do **Júri** (§1º).
+
+## Pegadinhas mais comuns
+
+- "Crime militar é só o que está no Código Penal Militar." **Errado** desde 2017: crimes da legislação penal também podem ser militares nas hipóteses do inciso II.
+- "O civil pode ser julgado pela Justiça Militar estadual." **Errado.** Ela só julga militares dos Estados.
+- "Homicídio doloso de civil praticado por PM em serviço é julgado pela Justiça Militar." **Errado.** É do Tribunal do Júri.
+- "Deserção é crime impropriamente militar." **Errado.** É exemplo clássico de crime propriamente militar.
+- "Prisão por crime propriamente militar exige ordem judicial." **Errado.** O art. 5º, LXI, da Constituição dispensa a ordem judicial nesses casos.
+
+## Resumo final
+
+- Propriamente militar: só existe no CPM (deserção, abandono de posto, dormir em serviço).
+- Impropriamente militar: existe também na lei comum e vira militar pelas situações do art. 9º.
+- Desde a Lei 13.491/2017, crimes de leis penais comuns podem ser militares (crimes militares por extensão).
+- Doloso contra a vida de civil por militar: Júri (§1º), com exceções do §2º só para as Forças Armadas.
+- Justiça Militar estadual julga apenas militares dos Estados.
+"""),
+
+dict(slug="lei-14751-2023-lei-organica-nacional-policias-militares-resumo",
+titulo="Lei 14.751/2023 (Lei Orgânica Nacional das PMs): resumo para concursos",
+desc="Lei 14.751/2023 resumida: natureza das PMs, princípios, competências, hierarquia, requisitos de ingresso, garantias e vedações, com pegadinhas de prova.",
+data="2026-12-24", produto="pm-al-soldado", tag="Legislação PM", corpo="""
+A **Lei 14.751, de 12 de dezembro de 2023**, é a **Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares** dos Estados, do DF e dos Territórios. Ela substituiu boa parte do antigo Decreto-Lei 667/1969 e virou conteúdo obrigatório em editais de PM, como o da **PM AL** (Cebraspe). É uma lei longa, mas a prova se concentra em poucos artigos. Este resumo segue a ordem da lei.
+
+## Natureza das PMs (art. 2º)
+
+As polícias militares e os corpos de bombeiros militares são **instituições militares permanentes, exclusivas e típicas de Estado**, **forças auxiliares e reserva do Exército**. São comandadas por **oficial da ativa do último posto** do Quadro de Oficiais de Estado-Maior (QOEM).
+
+## Princípios (art. 3º)
+
+São **12 princípios**:
+
+1. hierarquia;
+2. disciplina;
+3. respeito aos direitos humanos;
+4. legalidade;
+5. impessoalidade;
+6. publicidade e transparência;
+7. moralidade;
+8. eficiência;
+9. efetividade;
+10. razoabilidade e proporcionalidade;
+11. universalidade do serviço;
+12. participação comunitária.
+
+Dica: hierarquia e disciplina aparecem **primeiro** e são a base das instituições militares. Também caem "LIMPE" (legalidade, impessoalidade, moralidade, publicidade e eficiência), já conhecidos do art. 37 da Constituição.
+
+## Diretrizes (art. 4º)
+
+As diretrizes orientam a atuação: atendimento permanente ao cidadão, planejamento estratégico, integração com outros órgãos, distribuição do efetivo de acordo com a população, padronização de procedimentos, capacitação continuada, **uso racional da força**, bases de dados integradas, entre outras. A banca costuma cobrar a ideia geral, não a lista completa.
+
+## Competências das PMs (art. 5º)
+
+O artigo tem muitos incisos. Os mais cobrados:
+
+- planejar, coordenar e dirigir a **polícia ostensiva**, a **preservação da ordem pública** e a **polícia judiciária militar**;
+- prevenir e reprimir **ilícitos penais militares**;
+- exercer a **polícia ostensiva rodoviária e de trânsito**, nos termos da lei;
+- exercer a **polícia ambiental**;
+- realizar atividades de **inteligência e contrainteligência**;
+- **recrutar, selecionar e formar** seus membros;
+- fazer a **custódia de militares presos**;
+- desenvolver a **polícia comunitária**;
+- atuar de forma **integrada** com outros órgãos de segurança.
+
+Ligue isso ao **art. 144, §5º, da Constituição**: às polícias militares cabem a **polícia ostensiva e a preservação da ordem pública**.
+
+## Hierarquia (art. 12)
+
+| Círculo | Postos e graduações |
+|---|---|
+| Oficiais superiores | coronel, tenente-coronel e major |
+| Oficial intermediário | capitão |
+| Oficiais subalternos | primeiro-tenente e segundo-tenente |
+| Praças especiais | aspirante a oficial, cadete e aluno-oficial |
+| Praças | subtenente, sargentos, cabo, soldado e alunos dos cursos de formação |
+
+Lembre: **oficiais têm posto**, **praças têm graduação**. Os postos e graduações recebem a designação "PM" ou "BM".
+
+## Requisitos de ingresso (art. 13)
+
+Entre os requisitos gerais para entrar nas instituições estão:
+
+- ser **brasileiro**;
+- estar **quite** com as obrigações militares e eleitorais;
+- não ter **antecedentes criminais** por crime doloso incompatível com a função;
+- estar no gozo dos **direitos políticos**;
+- ser aprovado em **concurso público**;
+- ter **idoneidade moral** comprovada por investigação social;
+- ter **capacidade física e psicológica**;
+- passar em **exame de saúde** e **exame toxicológico de larga janela de detecção**;
+- não ter **tatuagens visíveis** com conteúdo proibido (como apologia à violência, às drogas, a ideologias terroristas, obscenidades ou discriminação);
+- comprovar **escolaridade de nível superior**, nos termos do art. 15 e da **lei de cada ente**.
+
+Atenção ao último ponto: a lei nacional manda observar a lei estadual. Por isso, o requisito de escolaridade de cada concurso é o que está **no edital**. No concurso de Soldado da PM AL, por exemplo, o edital exige **ensino médio**.
+
+Para o **QOEM**, o art. 15 exige **bacharelado em Direito** (com exceção para os bombeiros, que podem ter outra graduação prevista em lei estadual).
+
+## Garantias (art. 18)
+
+Algumas das garantias mais cobradas:
+
+- uso dos **títulos, uniformes e insígnias**, de forma privativa;
+- **identidade militar** com **porte de arma**;
+- **prisão** e cumprimento de pena em **unidade prisional militar**;
+- **assistência jurídica**;
+- assistência médica, psicológica, odontológica e social;
+- **perda do posto** do oficial só por decisão judicial;
+- **estabilidade após 3 anos** de efetivo serviço;
+- equipamentos de proteção individual;
+- regime disciplinar previsto em **código de ética**, com **devido processo legal**.
+
+## Vedações (art. 19)
+
+O art. 19 teve vários incisos **vetados**. Ficaram, entre outros:
+
+- a proibição de exercer **gerência ou administração de sociedade empresarial**, salvo como cotista, acionista ou comanditário (ou em licença para tratar de interesse particular);
+- a proibição de **divulgar imagens de pessoas sob custódia** sem prévia autorização judicial.
+
+## Comandante-geral (art. 29)
+
+O comandante-geral é **nomeado pelo governador**, entre **oficiais da ativa do último posto** do QOEM, e responde ao governador pela administração e emprego da instituição. Deve ter o **curso de comando e estado-maior** e apresentar **plano de comando** em até **60 dias** da posse. A lei **não fala em lista tríplice**.
+
+## Pegadinhas mais comuns
+
+- "As PMs são forças auxiliares e reserva das Forças Armadas." **Errado** no detalhe: são forças auxiliares e reserva **do Exército** (art. 2º e art. 144, §6º, da Constituição).
+- "O comandante-geral é escolhido em lista tríplice." **Errado.** A lei não prevê lista tríplice.
+- "Praças têm posto." **Errado.** Praças têm **graduação**; oficiais têm **posto**.
+- "A estabilidade é adquirida após 2 anos." **Errado.** São **3 anos** de efetivo serviço.
+- "O exame toxicológico não é requisito de ingresso." **Errado.** É requisito expresso do art. 13.
+
+## Resumo final
+
+- Lei 14.751/2023: lei orgânica nacional das PMs e bombeiros militares.
+- Instituições permanentes, exclusivas e típicas de Estado, forças auxiliares e reserva do Exército.
+- 12 princípios, com hierarquia e disciplina na frente.
+- Hierarquia: oficiais (posto) e praças (graduação).
+- Ingresso: concurso, investigação social, toxicológico e escolaridade conforme a lei de cada ente.
+- Garantias de destaque: porte de arma, estabilidade após 3 anos e perda do posto só por decisão judicial.
+"""),
+
+dict(slug="estatuto-do-desarmamento-posse-e-porte-ilegal-crimes-e-penas",
+titulo="Estatuto do Desarmamento: posse x porte ilegal de arma, crimes e penas (Lei 10.826/2003)",
+desc="Estatuto do Desarmamento para concursos policiais: diferença entre posse e porte ilegal, penas dos arts. 12 a 18, uso restrito x proibido e o que é hediondo.",
+data="2026-12-24", produto="pm-sp-soldado", tag="Legislação especial", corpo="""
+Os **crimes do Estatuto do Desarmamento (Lei 10.826/2003)** caem em praticamente todo edital de carreira policial, da PM à Polícia Civil. A maior parte das questões gira em torno de três perguntas: **é posse ou porte?**, **a arma é de uso permitido, restrito ou proibido?** e **qual é a pena?**. Este resumo responde às três.
+
+## Posse x porte: a diferença que mais cai
+
+| | Posse irregular (art. 12) | Porte ilegal (art. 14) |
+|---|---|---|
+| Onde está a arma | **dentro da residência** ou dependência dela, ou no **local de trabalho**, se o agente for o titular ou responsável pelo estabelecimento | **fora** desses locais (na rua, no carro, na mochila) |
+| Arma | de uso **permitido** | de uso **permitido** |
+| Pena | **detenção, de 1 a 3 anos, e multa** | **reclusão, de 2 a 4 anos, e multa** |
+
+Ou seja: **posse** é manter a arma **em casa ou no próprio trabalho** sem o registro em ordem; **porte** é levá-la **para fora** sem autorização. O porte é mais grave porque coloca mais gente em risco.
+
+**Atenção:** quando a arma é de **uso restrito**, a diferença entre posse e porte some: as duas condutas estão no **art. 16**, com a mesma pena.
+
+## Tabela dos crimes e penas
+
+| Artigo | Crime | Pena |
+|---|---|---|
+| 12 | Posse irregular de arma de fogo de uso permitido | detenção, 1 a 3 anos, e multa |
+| 13 | Omissão de cautela | detenção, 1 a 2 anos, e multa |
+| 14 | Porte ilegal de arma de fogo de uso permitido | reclusão, 2 a 4 anos, e multa |
+| 15 | Disparo de arma de fogo | reclusão, 2 a 4 anos, e multa |
+| 16, caput e §1º | Posse ou porte ilegal de arma de fogo de uso restrito (e condutas equiparadas) | reclusão, 3 a 6 anos, e multa |
+| 16, §2º | Quando a arma é de **uso proibido** | reclusão, 4 a 12 anos |
+| 17 | Comércio ilegal de arma de fogo | reclusão, 6 a 12 anos, e multa |
+| 18 | Tráfico internacional de arma de fogo | reclusão, 8 a 16 anos, e multa |
+
+Repare em dois detalhes que viram pegadinha:
+
+- os arts. **12 e 13** são os únicos com **detenção**; todos os demais são de **reclusão**;
+- o **art. 16, §2º** (uso proibido) foi incluído pelo **Pacote Anticrime (Lei 13.964/2019)** e não prevê multa.
+
+## Omissão de cautela (art. 13)
+
+Pune quem **deixa de tomar as cautelas necessárias** para impedir que **menor de 18 anos ou pessoa com deficiência mental** se apodere de arma que esteja sob sua posse ou propriedade. O parágrafo único traz outra conduta: o **proprietário ou diretor de empresa de segurança e transporte de valores** que não registra ocorrência policial e não comunica à Polícia Federal a perda, furto ou roubo de arma, nas **24 horas** depois do fato.
+
+## Disparo de arma de fogo (art. 15)
+
+É disparar arma ou acionar munição **em lugar habitado ou adjacências**, em via pública ou em direção a ela, **desde que a conduta não tenha como finalidade a prática de outro crime**. Se o disparo foi para matar alguém, por exemplo, o agente responde pelo crime mais grave, e não pelo art. 15.
+
+## O que mudou com a ADI 3.112
+
+O texto original dizia que o porte ilegal (art. 14) e o disparo (art. 15) eram **inafiançáveis**, e o art. 21 proibia **liberdade provisória** nos crimes dos arts. 16, 17 e 18. O **STF**, na **ADI 3.112**, declarou **inconstitucionais** essas regras. Na prova, cuidado com itens que copiam o texto antigo como se ainda valesse.
+
+## Aumento de pena (art. 20)
+
+Nos crimes dos **arts. 14, 15, 16, 17 e 18**, a pena é **aumentada da metade** se:
+
+- o crime for praticado por **integrante dos órgãos e empresas** autorizados a portar arma (arts. 6º, 7º e 8º, entre eles os policiais); ou
+- o agente for **reincidente específico** em crimes dessa natureza.
+
+## Quais crimes do Estatuto são hediondos?
+
+Pela **Lei 8.072/1990** (art. 1º, parágrafo único), com a redação do Pacote Anticrime, são hediondos:
+
+- a **posse ou porte ilegal de arma de fogo de uso proibido** (art. 16);
+- o **comércio ilegal de armas de fogo** (art. 17);
+- o **tráfico internacional de arma de fogo, acessório ou munição** (art. 18).
+
+A posse ou o porte de arma de uso **restrito**, sem ser proibido, **não** está na lista atual.
+
+## Exemplos para fixar
+
+1. João guarda um revólver de uso permitido, sem registro, no armário de casa. **Posse irregular** (art. 12).
+2. João leva o mesmo revólver no porta-luvas do carro. **Porte ilegal** (art. 14).
+3. Maria mantém em casa um fuzil de uso restrito. **Art. 16**, mesmo sendo dentro de casa.
+4. Pedro atira para o alto, na rua, para comemorar um gol. **Disparo** (art. 15).
+
+## Pegadinhas mais comuns
+
+- "Arma de uso restrito guardada em casa configura posse irregular do art. 12." **Errado.** É art. 16.
+- "Todos os crimes do Estatuto são punidos com reclusão." **Errado.** Os arts. 12 e 13 são de detenção.
+- "O porte ilegal de arma de uso permitido é inafiançável." **Errado.** O STF derrubou essa regra (ADI 3.112).
+- "Porte de arma de uso restrito é crime hediondo." **Errado** hoje: o hediondo é o de uso **proibido**.
+- "Policial que comete porte ilegal tem a pena aumentada de um terço." **Errado.** O aumento é **da metade**.
+
+## Resumo final
+
+- Posse: em casa ou no próprio trabalho; porte: fora deles.
+- Uso permitido: art. 12 (posse, detenção 1 a 3) e art. 14 (porte, reclusão 2 a 4).
+- Uso restrito: art. 16 (reclusão 3 a 6); uso proibido: art. 16, §2º (reclusão 4 a 12).
+- Comércio ilegal: 6 a 12; tráfico internacional: 8 a 16.
+- Hediondos: uso proibido, comércio ilegal e tráfico internacional.
+- Aumento da metade para policiais e reincidentes específicos (art. 20).
+"""),
+dict(slug="lei-de-drogas-usuario-x-traficante-art-28-e-art-33-resumo",
+titulo="Lei de Drogas: usuário x traficante (art. 28 x art. 33) e a decisão dos 40 gramas do STF",
+desc="Lei de Drogas para concursos policiais: diferença entre usuário (art. 28) e traficante (art. 33), penas, tráfico privilegiado e o que o STF decidiu sobre 40 g.",
+data="2026-12-24", produto="pm-sp-soldado", tag="Legislação especial", corpo="""
+A **Lei de Drogas (Lei 11.343/2006)** é uma das leis especiais mais cobradas em concursos de PM, Polícia Civil e Polícia Penal. E o ponto central é sempre o mesmo: **como diferenciar o usuário do traficante**. A resposta envolve o texto da lei, o tráfico privilegiado e a decisão do **STF no Tema 506**, que mudou o tratamento do porte de maconha para uso pessoal.
+
+## Usuário: art. 28
+
+O art. 28 pune quem **adquire, guarda, tem em depósito, transporta ou traz consigo**, para **consumo pessoal**, droga sem autorização. Também pune quem **semeia, cultiva ou colhe** plantas para consumo pessoal, em pequena quantidade (§1º).
+
+As penas **não incluem prisão**:
+
+| Pena do art. 28 | Duração máxima |
+|---|---|
+| I – advertência sobre os efeitos das drogas | — |
+| II – prestação de serviços à comunidade | 5 meses (10 meses na reincidência) |
+| III – comparecimento a programa ou curso educativo | 5 meses (10 meses na reincidência) |
+
+Outros pontos do usuário que caem:
+
+- **não se impõe prisão em flagrante** (art. 48, §2º): o autor é levado ao juiz ou assume o compromisso de comparecer, e lavra-se **termo circunstanciado**;
+- a **prescrição** é de **2 anos** (art. 30).
+
+## Como o juiz decide se é uso ou tráfico
+
+O **§2º do art. 28** manda o juiz considerar:
+
+- a **natureza e a quantidade** da substância;
+- o **local e as condições** em que se desenvolveu a ação;
+- as **circunstâncias sociais e pessoais**;
+- a **conduta e os antecedentes** do agente.
+
+Ou seja, a lei não traz uma quantidade fixa. É por isso que a decisão do STF ficou tão conhecida.
+
+## O que o STF decidiu (Tema 506, RE 635.659)
+
+Em **junho de 2024**, o STF julgou o Tema 506 e fixou, para a **maconha (cannabis sativa)**, que:
+
+- o porte para **consumo pessoal** **não é crime**: continua sendo **ilícito**, com as medidas do art. 28 (advertência e curso educativo) aplicadas em procedimento **não penal**;
+- presume-se **usuário** quem leva **até 40 gramas** de maconha ou **até seis plantas-fêmeas**;
+- a presunção é **relativa**: mesmo abaixo de 40 g, pode haver tráfico se houver indícios como **balança de precisão**, **registros de venda**, forma de **embalagem** ou outras circunstâncias;
+- a **droga continua sendo apreendida** pela polícia.
+
+Em 2025, o STF rejeitou embargos e manteve a tese. Na prova, guarde que a decisão vale **só para a maconha**: para as outras drogas, segue o texto do art. 28.
+
+## Traficante: art. 33
+
+O art. 33 lista **18 verbos** (importar, exportar, preparar, produzir, vender, expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, entregar a consumo, fornecer, ainda que gratuitamente, entre outros).
+
+Pena: **reclusão de 5 a 15 anos** e **500 a 1.500 dias-multa**.
+
+Repare que vários verbos são **iguais** aos do art. 28 (guardar, transportar, trazer consigo). O que separa um crime do outro é a **finalidade**: consumo pessoal ou entrega a terceiros.
+
+## Figuras do art. 33 que viram pegadinha
+
+| Dispositivo | Conduta | Pena |
+|---|---|---|
+| §2º | induzir, instigar ou auxiliar alguém ao uso | detenção, 1 a 3 anos, e 100 a 300 dias-multa |
+| §3º | oferecer droga, **eventualmente e sem lucro**, a pessoa do seu relacionamento, para **juntos** consumirem | detenção, 6 meses a 1 ano, e 700 a 1.500 dias-multa |
+| §4º | tráfico privilegiado | redução de 1/6 a 2/3 da pena |
+
+O **§3º** é o "uso compartilhado": se houver lucro ou se não for eventual, volta a ser tráfico.
+
+## Tráfico privilegiado (§4º)
+
+A pena do tráfico pode ser **reduzida de um sexto a dois terços** se o agente:
+
+1. for **primário**;
+2. tiver **bons antecedentes**;
+3. **não se dedicar** a atividades criminosas;
+4. **não integrar** organização criminosa.
+
+Os requisitos são **cumulativos**. E o tráfico privilegiado **não é equiparado a hediondo**: entendimento do STF que o Pacote Anticrime incorporou à Lei de Execução Penal (art. 112, §5º).
+
+## Associação para o tráfico (art. 35)
+
+Basta a associação de **duas ou mais pessoas** para praticar, reiteradamente ou não, os crimes dos arts. 33, caput e §1º, e 34. Pena: **reclusão de 3 a 10 anos** e 700 a 1.200 dias-multa. Não confunda com organização criminosa (Lei 12.850/2013), que exige **quatro ou mais** pessoas.
+
+## Regras mais duras para o tráfico
+
+- O art. 44 diz que os crimes dos arts. 33, caput e §1º, e 34 a 37 são **inafiançáveis** e insuscetíveis de **sursis, graça, indulto e anistia**. A vedação de **liberdade provisória** que estava no mesmo artigo foi afastada pelo STF.
+- **Livramento condicional** só após **dois terços** da pena, vedado ao reincidente específico.
+- As causas de aumento do **art. 40** vão de **um sexto a dois terços** (tráfico transnacional, entre estados, perto de escolas, com uso de arma, envolvendo criança ou adolescente, entre outras).
+
+## Exemplos para fixar
+
+1. Ana é abordada com 10 g de maconha, sem nenhum outro indício. Presume-se **uso pessoal**: não é crime, mas a droga é apreendida.
+2. Bruno é abordado com 15 g de maconha divididas em 30 papelotes e uma balança de precisão. Mesmo abaixo de 40 g, os indícios apontam **tráfico** (art. 33).
+3. Carla oferece cocaína a um amigo, numa festa, sem cobrar, para usarem juntos, uma única vez. **Art. 33, §3º**.
+
+## Resumo final
+
+- Art. 28 (usuário): advertência, serviços à comunidade ou curso educativo, sem prisão; prescreve em 2 anos.
+- STF, Tema 506: porte de maconha para uso pessoal não é crime; até 40 g ou 6 plantas-fêmeas presume uso, mas a presunção é relativa.
+- Art. 33 (tráfico): reclusão de 5 a 15 anos; a diferença para o art. 28 é a finalidade.
+- Tráfico privilegiado: redução de 1/6 a 2/3, requisitos cumulativos, não hediondo.
+- Associação para o tráfico: duas ou mais pessoas, reclusão de 3 a 10 anos.
+"""),
+
+dict(slug="pensao-por-morte-inss-regras-duracao-valor-concurso",
+titulo="Pensão por morte no INSS: dependentes, duração, valor e o que cai na prova",
+desc="Pensão por morte para o concurso do INSS: classes de dependentes, carência, tabela de duração para cônjuge, regra dos 4 meses e cálculo da EC 103/2019.",
+data="2026-12-24", produto="inss", tag="Previdenciário", corpo="""
+A **pensão por morte** é um dos benefícios mais cobrados no concurso do **INSS**, porque junta vários temas numa questão só: dependentes, qualidade de segurado, carência, data de início, duração e cálculo depois da **EC 103/2019**. Veja o que você precisa saber.
+
+## Quem tem direito: os dependentes
+
+O benefício é pago ao **conjunto de dependentes** do segurado que morreu, aposentado ou não. Os dependentes estão no **art. 16 da Lei 8.213/1991**, divididos em três classes:
+
+| Classe | Dependentes | Precisa provar dependência econômica? |
+|---|---|---|
+| I | cônjuge, companheiro(a) e filho não emancipado menor de 21 anos, ou inválido, ou com deficiência intelectual, mental ou grave | **não** (é presumida) |
+| II | pais | sim |
+| III | irmão não emancipado menor de 21 anos, ou inválido, ou com deficiência intelectual, mental ou grave | sim |
+
+A regra de ouro: **a existência de dependente de uma classe exclui as classes seguintes**. Se há esposa ou filho, os pais não recebem nada. O **enteado** e o **menor tutelado** se equiparam a filho, mediante declaração do segurado e prova de dependência econômica.
+
+## Precisa de carência?
+
+**Não.** A pensão por morte **independe de carência**. O que se exige é que o falecido tivesse **qualidade de segurado** na data do óbito (ou já tivesse direito a alguma aposentadoria).
+
+Mas o número de contribuições importa para a **duração** do benefício do cônjuge, como você verá abaixo.
+
+## Quando começa o pagamento (data de início)
+
+| Situação | Data de início |
+|---|---|
+| Requerida em até **180 dias** do óbito, por filhos menores de 16 anos | data do óbito |
+| Requerida em até **90 dias** do óbito, pelos demais dependentes | data do óbito |
+| Requerida depois desses prazos | data do requerimento |
+| Morte presumida | data da decisão judicial |
+
+## Duração para cônjuge ou companheiro
+
+Aqui está a parte que mais cai. Para óbitos a partir de **1º de janeiro de 2021**, vale a tabela atualizada pela **Portaria ME 424/2020**:
+
+| Idade do cônjuge na data do óbito | Duração da pensão |
+|---|---|
+| menos de 22 anos | 3 anos |
+| 22 a 27 anos | 6 anos |
+| 28 a 30 anos | 10 anos |
+| 31 a 41 anos | 15 anos |
+| 42 a 44 anos | 20 anos |
+| 45 anos ou mais | vitalícia |
+
+### A regra dos 4 meses
+
+A pensão do cônjuge dura só **4 meses** se, na data do óbito:
+
+- o segurado tinha **menos de 18 contribuições mensais**; **ou**
+- o casamento ou a união estável tinha **menos de 2 anos**.
+
+**Exceção:** se a morte decorrer de **acidente de qualquer natureza** ou de **doença profissional ou do trabalho**, não se aplica a regra dos 4 meses: vale direto a tabela por idade.
+
+Para o cônjuge **inválido ou com deficiência**, a pensão dura enquanto durar a condição, respeitados os prazos mínimos da tabela.
+
+## Duração para filhos e irmãos
+
+O filho e o irmão recebem até completar **21 anos**, salvo se forem **inválidos ou com deficiência**. A emancipação também faz cessar a cota. Cuidado: o fato de estar na faculdade **não** prorroga a pensão.
+
+## Como é calculado o valor (EC 103/2019)
+
+Para óbitos depois da reforma, o art. 23 da EC 103/2019 criou o sistema de **cotas**:
+
+- **cota familiar de 50%** do valor da aposentadoria que o segurado recebia (ou da aposentadoria por incapacidade permanente a que teria direito);
+- **mais 10 pontos percentuais por dependente**, até o máximo de **100%**.
+
+**Exemplo:** o segurado teria aposentadoria de R$ 3.000. Deixa esposa e dois filhos (3 dependentes). Pensão = 50% + 30% = **80%**, ou seja, **R$ 2.400**, divididos entre os três.
+
+As cotas **não se revertem** aos demais dependentes: quando um filho completa 21 anos, a cota dele de 10% acaba e o valor total diminui. Se houver dependente **inválido ou com deficiência**, a pensão é de **100%** da aposentadoria, até o teto do RGPS.
+
+Nenhuma pensão que substitua o rendimento do trabalho pode ser **menor que o salário mínimo**.
+
+## Pegadinhas mais comuns
+
+- "A pensão por morte exige 12 contribuições de carência." **Errado.** Independe de carência; as 18 contribuições só afetam a **duração** para o cônjuge.
+- "Os pais concorrem com os filhos do segurado." **Errado.** A classe I exclui as demais.
+- "A cota do filho que completa 21 anos passa para a mãe." **Errado.** Depois da EC 103, as cotas não se revertem.
+- "Pensão de cônjuge de 40 anos é vitalícia." **Errado.** Pela tabela, são **15 anos** (31 a 41 anos).
+- "Filho universitário recebe até os 24 anos." **Errado.** O limite é 21 anos, salvo invalidez ou deficiência.
+
+## Resumo final
+
+- Independe de carência; exige qualidade de segurado do falecido.
+- Classe I (cônjuge, companheiro e filhos) tem dependência presumida e exclui as demais.
+- Cônjuge: tabela por idade (vitalícia a partir dos 45 anos) ou só 4 meses com menos de 18 contribuições ou menos de 2 anos de união, salvo acidente ou doença do trabalho.
+- Valor: 50% + 10% por dependente, até 100%, sem reversão das cotas.
+"""),
+
+dict(slug="taxa-nominal-efetiva-e-equivalente-matematica-financeira-concurso",
+titulo="Taxa nominal, efetiva e equivalente: diferença e exemplos resolvidos para concursos",
+desc="Taxa nominal, efetiva e equivalente explicadas com fórmulas e exemplos resolvidos de matemática financeira, no estilo das provas de banco e do Cebraspe.",
+data="2026-12-24", produto="bb", tag="Matemática financeira", corpo="""
+Taxa **nominal**, **efetiva** e **equivalente** confundem muita gente porque as três aparecem juntas no mesmo enunciado: "taxa de 24% ao ano, capitalizada mensalmente...". Esse assunto cai em concursos de banco, como o do **Banco do Brasil**, e também em editais de nível médio, como o da PM AL. Depois de entender a lógica, as questões ficam quase mecânicas.
+
+## Taxa efetiva
+
+É a taxa em que o **período da taxa coincide com o período de capitalização**. Exemplos:
+
+- 2% ao mês, capitalizados mensalmente;
+- 10% ao ano, capitalizados anualmente.
+
+Quando a questão diz só "2% ao mês", em juros compostos, entende-se que a capitalização é mensal: a taxa é efetiva.
+
+## Taxa nominal
+
+É a taxa em que o **período da taxa é diferente do período de capitalização**. Exemplo clássico:
+
+- **24% ao ano, capitalizados mensalmente.**
+
+Essa taxa **não é** a que realmente rende no ano. Ela é só uma forma de informar a taxa efetiva do período de capitalização. Para usar, você **divide proporcionalmente**:
+
+> 24% ao ano ÷ 12 meses = **2% ao mês** (taxa efetiva mensal)
+
+**Regra:** taxa nominal sempre se converte **por divisão simples** para o período de capitalização. Só depois disso se faz qualquer conta de juros compostos.
+
+## Taxa proporcional x taxa equivalente
+
+| | Taxa proporcional | Taxa equivalente |
+|---|---|---|
+| Regime | juros **simples** | juros **compostos** |
+| Como calcular | divide ou multiplica | usa potência |
+| Exemplo | 2% a.m. → 24% a.a. | 2% a.m. → 26,82% a.a. |
+
+Duas taxas são **equivalentes** quando, aplicadas ao mesmo capital pelo mesmo prazo, geram o **mesmo montante** em juros compostos. A fórmula é:
+
+> (1 + i_maior) = (1 + i_menor)^n
+
+em que **n** é quantas vezes o período menor cabe no maior.
+
+## Exemplo 1: de nominal para efetiva anual
+
+**Questão:** uma aplicação rende 24% ao ano, capitalizados mensalmente. Qual a taxa efetiva anual?
+
+1. Converta a nominal: 24% ÷ 12 = **2% ao mês** (efetiva mensal).
+2. Leve para o ano com a equivalência: (1,02)^12.
+3. (1,02)^12 ≈ 1,2682.
+
+**Taxa efetiva anual ≈ 26,82%.** Repare que é **maior** que a nominal de 24%. Isso sempre acontece quando há mais de uma capitalização no período: a efetiva é maior que a nominal.
+
+## Exemplo 2: equivalente semestral
+
+**Questão:** qual a taxa semestral equivalente a 1% ao mês?
+
+(1 + i_s) = (1,01)^6 ≈ 1,0615 → **i_s ≈ 6,15% ao semestre.**
+
+Na proporcional (juros simples), seria 6%. A diferença parece pequena, mas é exatamente o que a banca explora nas alternativas.
+
+## Exemplo 3: do período maior para o menor
+
+**Questão:** qual a taxa trimestral equivalente a **21% ao semestre**?
+
+Um semestre tem 2 trimestres: (1 + i_t)^2 = 1,21 → 1 + i_t = √1,21 = 1,1 → **i_t = 10% ao trimestre.**
+
+As bancas escolhem números com raiz exata (1,21; 1,44; 1,331) justamente para dar para fazer à mão. Se a conta não fecha, confira se você não misturou nominal com efetiva.
+
+## Exemplo 4: comparar duas propostas
+
+**Questão:** o banco A cobra 3% ao mês; o banco B cobra 36% ao ano, capitalizados mensalmente. Qual é mais caro?
+
+- Banco B: 36% ÷ 12 = 3% ao mês efetivo.
+- As duas cobram a **mesma** taxa efetiva mensal. São equivalentes.
+
+Esse é um tipo de item Certo/Errado comum: "a proposta B é mais vantajosa porque 36% ao ano é menos que 3% ao mês". **Errado.**
+
+## Tabela de potências úteis
+
+| Expressão | Valor aproximado |
+|---|---|
+| (1,01)^12 | 1,1268 |
+| (1,02)^12 | 1,2682 |
+| (1,05)^2 | 1,1025 |
+| (1,1)^2 | 1,21 |
+| (1,1)^3 | 1,331 |
+| (1,2)^2 | 1,44 |
+
+Muitas provas trazem tabelas como essa no enunciado. Se não trouxerem, os números costumam ser escolhidos para dar conta exata.
+
+## Pegadinhas mais comuns
+
+- Usar a taxa nominal direto na fórmula de juros compostos. **Erro.** Primeiro divida pelo número de capitalizações.
+- Achar que 1% ao mês equivale a 12% ao ano em juros compostos. **Errado.** Equivale a cerca de 12,68%; 12% é a taxa **proporcional**.
+- Pensar que a efetiva anual é menor que a nominal. **Errado.** Com capitalização em períodos menores, a efetiva é **maior**.
+- Confundir "capitalizados mensalmente" com "pagos mensalmente". O que importa para a conversão é a **capitalização**.
+
+## Resumo final
+
+- **Efetiva:** período da taxa igual ao da capitalização.
+- **Nominal:** períodos diferentes; converta dividindo pelo número de capitalizações.
+- **Proporcional:** juros simples, regra de três.
+- **Equivalente:** juros compostos, (1 + i_maior) = (1 + i_menor)^n.
+- 24% a.a. capitalizados mensalmente = 2% a.m. = cerca de 26,82% a.a. efetivos.
+"""),
+dict(slug="balanco-patrimonial-grupos-de-contas-lei-6404-resumo",
+titulo="Balanço patrimonial: grupos de contas do ativo, passivo e PL (Lei 6.404/1976)",
+desc="Balanço patrimonial para concursos: grupos e subgrupos do ativo, passivo e patrimônio líquido pelos arts. 178 a 182 da Lei 6.404, com exemplos de classificação.",
+data="2026-12-24", produto="receita-federal", tag="Contabilidade", corpo="""
+Classificar contas no **balanço patrimonial** é o assunto mais básico de **Contabilidade Geral**, e por isso mesmo aparece em quase toda prova que cobra a disciplina, como a de **Analista-Tributário da Receita Federal**. As regras estão na **Lei 6.404/1976 (Lei das S.A.)**, arts. 178 a 182. Saber de cor a estrutura e o critério de cada grupo resolve boa parte das questões.
+
+## A estrutura do balanço (art. 178)
+
+As contas são classificadas segundo os elementos do patrimônio que registram e agrupadas de modo a facilitar a análise da situação financeira da companhia.
+
+| ATIVO | PASSIVO E PATRIMÔNIO LÍQUIDO |
+|---|---|
+| **Ativo circulante** | **Passivo circulante** |
+| **Ativo não circulante**: realizável a longo prazo, investimentos, imobilizado e intangível | **Passivo não circulante** |
+| | **Patrimônio líquido**: capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados |
+
+No **ativo**, as contas aparecem em **ordem decrescente de grau de liquidez** (§1º). Os saldos devedores e credores que a companhia não tiver direito de compensar devem ser classificados **separadamente** (§3º).
+
+## Ativo circulante (art. 179, I)
+
+Entram no ativo circulante:
+
+- as **disponibilidades** (caixa, bancos conta movimento, aplicações de liquidez imediata);
+- os **direitos realizáveis no curso do exercício social subsequente** (clientes, estoques, impostos a recuperar);
+- as **aplicações de recursos em despesas do exercício seguinte** (despesas antecipadas, como seguros pagos adiantado).
+
+## Ativo não circulante (art. 179, II a VI)
+
+| Subgrupo | O que entra | Exemplos |
+|---|---|---|
+| **Realizável a longo prazo** | direitos realizáveis **após o término do exercício seguinte** e certos créditos com partes relacionadas | clientes de longo prazo, depósitos judiciais, empréstimos a diretores |
+| **Investimentos** | participações permanentes em outras sociedades e direitos não destinados à atividade da empresa | ações de coligadas e controladas, terrenos para futura valorização, obras de arte |
+| **Imobilizado** | bens **corpóreos** destinados à manutenção das atividades | máquinas, veículos, imóveis de uso, computadores |
+| **Intangível** | bens **incorpóreos** destinados à manutenção da companhia | marcas, softwares, patentes, fundo de comércio adquirido |
+
+O antigo **ativo diferido** foi extinto: o inciso V do art. 179 está revogado. Questão que cita "diferido" como subgrupo atual está **errada**.
+
+### A regra das partes relacionadas
+
+Vai para o **realizável a longo prazo**, **mesmo que vença no curto prazo**, o direito derivado de **vendas, adiantamentos ou empréstimos** a **sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro**, quando **não constituírem negócios usuais** na exploração do objeto da companhia.
+
+**Exemplo:** a empresa empresta R$ 50 mil a um diretor, para receber em três meses. Apesar do prazo curto, a conta vai para o **realizável a longo prazo**. Essa é das pegadinhas preferidas das bancas.
+
+## Imobilizado x investimentos
+
+O critério é o **uso**:
+
+- um terreno onde a empresa construirá a fábrica: **imobilizado**;
+- um terreno comprado só para vender quando valorizar: **investimentos**;
+- um imóvel alugado a terceiros, sem uso na atividade: **investimentos**.
+
+## Passivo circulante e não circulante (art. 180)
+
+As obrigações da companhia, inclusive financiamentos para aquisição de direitos do ativo não circulante, são classificadas:
+
+- no **passivo circulante**, quando vencerem **no exercício seguinte**;
+- no **passivo não circulante**, se tiverem vencimento **em prazo maior**.
+
+Exemplos de passivo circulante: fornecedores, salários a pagar, impostos a recolher, parcelas de empréstimos que vencem nos próximos 12 meses.
+
+## E se o ciclo operacional for longo?
+
+O **parágrafo único do art. 179** traz uma exceção: na companhia em que o **ciclo operacional** tiver duração **maior que o exercício social**, a classificação no circulante ou no longo prazo segue o **prazo desse ciclo**. É o caso clássico de construtoras e estaleiros, que produzem por mais de um ano.
+
+## Patrimônio líquido (art. 182)
+
+| Conta do PL | O que registra |
+|---|---|
+| Capital social | o capital subscrito, deduzida a parcela ainda não realizada |
+| Reservas de capital | ágio na emissão de ações, produto da alienação de partes beneficiárias e de bônus de subscrição |
+| Ajustes de avaliação patrimonial | contrapartidas de aumentos ou diminuições de valor de ativos e passivos avaliados a **valor justo**, enquanto não computadas no resultado |
+| Reservas de lucros | contas constituídas pela **apropriação de lucros** (legal, estatutária, para contingências, retenção de lucros etc.) |
+| Ações em tesouraria | ações da própria companhia que ela recomprou, apresentadas como **dedução** do PL |
+| Prejuízos acumulados | prejuízos ainda não absorvidos |
+
+Repare na diferença de origem: **reservas de capital** não vêm do lucro (vêm, por exemplo, do ágio pago pelos acionistas); **reservas de lucros** vêm da destinação do lucro.
+
+## Exercício rápido de classificação
+
+| Conta | Grupo |
+|---|---|
+| Duplicatas a receber em 60 dias | ativo circulante |
+| Empréstimo a controlada, sem ser negócio usual, vence em 30 dias | realizável a longo prazo |
+| Marca adquirida | intangível |
+| Veículos de entrega | imobilizado |
+| Participação permanente em coligada | investimentos |
+| Seguro pago antecipadamente para os próximos 12 meses | ativo circulante |
+| Financiamento que vence em 3 anos | passivo não circulante |
+| Ágio na emissão de ações | reserva de capital (PL) |
+
+## Pegadinhas mais comuns
+
+- "O ativo é organizado em ordem crescente de liquidez." **Errado.** A ordem é **decrescente**.
+- "O diferido é subgrupo do ativo não circulante." **Errado.** Foi extinto.
+- "Empréstimo a diretor com vencimento em 90 dias fica no circulante." **Errado.** Vai para o realizável a longo prazo, se não for negócio usual.
+- "Reserva de capital é formada com parte do lucro." **Errado.** Isso é reserva de lucros.
+- "Ações em tesouraria aumentam o PL." **Errado.** São **dedução** do PL.
+
+## Resumo final
+
+- Ativo: circulante e não circulante (realizável a longo prazo, investimentos, imobilizado, intangível), em ordem decrescente de liquidez.
+- Passivo: circulante (vence no exercício seguinte) e não circulante (vence depois).
+- PL: capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados.
+- Créditos com partes relacionadas fora dos negócios usuais vão para o longo prazo.
+- Ciclo operacional maior que o exercício: a classificação segue o ciclo.
+"""),
+
+dict(slug="particula-se-apassivadora-ou-indice-de-indeterminacao-do-sujeito",
+titulo="Partícula SE: apassivadora ou índice de indeterminação do sujeito? Como diferenciar",
+desc="Partícula SE em concursos: como diferenciar pronome apassivador de índice de indeterminação do sujeito, a concordância correta e as outras funções do SE.",
+data="2026-12-24", produto="portugues", tag="Português", corpo="""
+"**Vendem-se** casas" ou "**vende-se** casas"? "**Precisa-se** de vendedores" ou "**precisam-se** de vendedores"? A dúvida sobre a **partícula SE** cai em quase toda prova de Português, de concursos policiais a bancários, normalmente misturada com **concordância verbal**. A boa notícia: dá para resolver quase todas as questões com um teste simples sobre o **verbo**.
+
+## O teste do verbo
+
+Olhe o verbo que acompanha o SE e pergunte: ele pede **objeto direto** (complemento **sem** preposição)?
+
+| Verbo | Função do SE | Concordância |
+|---|---|---|
+| **Transitivo direto** (VTD) ou direto e indireto (VTDI) | **pronome apassivador** (partícula apassivadora) | o verbo **concorda** com o sujeito |
+| **Transitivo indireto** (VTI), **intransitivo** (VI) ou **de ligação** (VL) | **índice de indeterminação do sujeito** | o verbo fica **no singular** |
+
+## SE apassivador: o verbo concorda
+
+Com verbo **transitivo direto**, a frase com SE está na **voz passiva sintética**. O termo que parece objeto é, na verdade, o **sujeito paciente**, e o verbo concorda com ele.
+
+- **Vendem-se** casas. (= Casas **são vendidas**.)
+- **Alugam-se** apartamentos.
+- **Consertam-se** relógios.
+- **Fizeram-se** todas as alterações pedidas.
+
+**Truque da transformação:** se dá para passar para a voz passiva analítica (com "ser" + particípio), o SE é apassivador.
+
+> Vendem-se casas → Casas **são vendidas**. ✔
+
+Por isso, "**vende-se casas**" está errado na norma-padrão: o sujeito "casas" está no plural, e o verbo tem de acompanhar.
+
+## SE índice de indeterminação: verbo no singular
+
+Com verbo **transitivo indireto**, **intransitivo** ou **de ligação**, o SE indica que o sujeito é **indeterminado**. Não existe sujeito na frase para o verbo concordar, então ele fica **sempre na 3ª pessoa do singular**.
+
+- **Precisa-se** de vendedores. (VTI: quem precisa, precisa **de** algo)
+- **Trata-se** de questões difíceis. (VTI)
+- **Confia-se** nos bons profissionais. (VTI)
+- **Vive-se** bem nesta cidade. (VI)
+- **É-se** mais feliz com estabilidade. (VL)
+
+A pista visual mais comum é a **preposição** logo depois do verbo: "de", "em", "a", "com". Se o complemento vem com preposição, ele **não pode ser sujeito**, e o verbo fica no singular. "**Precisam-se** de vendedores" está errado.
+
+## Comparando lado a lado
+
+| Frase | Verbo | Função do SE | Correto? |
+|---|---|---|---|
+| Vendem-se carros usados. | VTD | apassivador | ✔ |
+| Vende-se carros usados. | VTD | apassivador | ✘ (verbo deveria ir ao plural) |
+| Precisa-se de motoristas. | VTI | indeterminação | ✔ |
+| Precisam-se de motoristas. | VTI | indeterminação | ✘ |
+| Assiste-se a muitos filmes aqui. | VTI (assistir = ver) | indeterminação | ✔ |
+| Obedece-se às normas. | VTI | indeterminação | ✔ |
+
+## Locução verbal: atenção ao auxiliar
+
+Com locução verbal, quem concorda é o **verbo auxiliar**:
+
+- **Devem-se** fazer as correções. (= As correções **devem ser feitas**.)
+- **Podem-se** encontrar boas opções.
+
+Algumas gramáticas também aceitam "**Deve-se** fazer as correções", lendo o infinitivo como sujeito. Por isso, quando a questão envolver locução, veja se ela pede a análise pela voz passiva (auxiliar no plural).
+
+## As outras funções do SE
+
+O SE não é só apassivador ou índice de indeterminação. As principais funções são:
+
+| Função | Exemplo | Como reconhecer |
+|---|---|---|
+| **Pronome reflexivo** | O soldado **se** feriu com a faca. | a ação recai sobre o próprio sujeito (= feriu a si mesmo) |
+| **Pronome recíproco** | Os dois **se** abraçaram. | ação mútua (um ao outro) |
+| **Parte integrante do verbo** | Ele **se** arrependeu. / Ela **se** queixou. | verbo pronominal, não existe sem o pronome |
+| **Partícula expletiva (de realce)** | Foi-**se** embora. | pode ser retirada sem mudar o sentido |
+| **Conjunção condicional** | **Se** chover, a prova será adiada. | equivale a "caso" |
+| **Conjunção integrante** | Perguntei **se** havia vagas. | introduz oração substantiva |
+
+## Exemplos de prova
+
+1. "Ainda **se discutem** os critérios do concurso." O verbo "discutir" é transitivo direto: **certo**, o SE é apassivador e "os critérios" é o sujeito.
+2. "**Necessita-se** de mais policiais nas ruas." VTI com preposição "de": **certo**, verbo no singular.
+3. "**Analisaram-se** os recursos apresentados pelos candidatos." **Certo**: "os recursos foram analisados".
+4. "**Tratam-se** de medidas urgentes." **Errado**: "tratar de" é VTI, então "**Trata-se** de medidas urgentes".
+
+## Pegadinhas mais comuns
+
+- Achar que "casas", em "vendem-se casas", é objeto direto. **Errado.** É **sujeito** paciente.
+- Achar que todo SE com verbo no singular indica sujeito indeterminado. **Errado.** "Vende-se **uma** casa" tem SE apassivador com sujeito no singular.
+- Concordar o verbo com o termo preposicionado: "Precisam-se de...". **Errado.** Termo com preposição não é sujeito.
+- Confundir reflexivo com apassivador. Em "O candidato **se** inscreveu", o SE é parte da ação do próprio sujeito, não passiva.
+
+## Resumo final
+
+- Verbo **transitivo direto** + SE = **apassivador**: o verbo concorda com o sujeito (Vendem-se casas).
+- Verbo **transitivo indireto, intransitivo ou de ligação** + SE = **índice de indeterminação**: verbo no singular (Precisa-se de vendedores).
+- Teste rápido: dá para passar para "são vendidas"? Então é apassivador.
+- Preposição depois do verbo é sinal de índice de indeterminação.
+"""),
 ]
