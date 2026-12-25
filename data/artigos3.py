@@ -4019,4 +4019,911 @@ O SE não é só apassivador ou índice de indeterminação. As principais funç
 - Teste rápido: dá para passar para "são vendidas"? Então é apassivador.
 - Preposição depois do verbo é sinal de índice de indeterminação.
 """),
+dict(slug="concurso-pc-pe-2027-agente-escrivao-edital-vagas-salario-datas",
+titulo="Concurso PC PE 2027: edital de Agente e Escrivão, vagas, salário, requisitos e datas",
+desc="Concurso PC PE 2027: 1.270 vagas de Agente e Escrivão, salário de R$ 5.667,92, nível superior, prova Cebraspe em 07/03/2027. Veja datas, etapas e cidades.",
+data="2026-12-25", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+O **concurso da Polícia Civil de Pernambuco (PC PE)** está com edital publicado e prova marcada. O **Edital nº 1 – PCPE, de 2 de outubro de 2026**, organizado pelo **Cebraspe**, abriu vagas para **Agente de Polícia, Escrivão de Polícia e Delegado**. Este guia reúne o que interessa a quem vai disputar as carreiras de Agente e Escrivão, com base no edital atualizado até o **Edital nº 3, de 9 de novembro de 2026**.
+
+## Resumo do concurso PC PE
+
+| Item | Agente de Polícia | Escrivão de Polícia |
+|---|---|---|
+| Vagas | 1.200 | 70 |
+| Remuneração | R$ 5.667,92 | R$ 5.667,92 |
+| Escolaridade | Nível superior em qualquer área | Nível superior em qualquer área |
+| CNH | Categoria B, no mínimo | Categoria B, no mínimo |
+| Taxa | R$ 250,00 | R$ 250,00 |
+| Prova objetiva e discursiva | 07/03/2027, à tarde | 07/03/2027, de manhã |
+
+A remuneração é a prevista na **Lei Complementar estadual nº 551/2024**. A idade mínima é de **18 anos na data da posse**.
+
+## Como as vagas estão distribuídas
+
+O edital reserva vagas para pessoas com deficiência (PcD), pretos e pardos (PPP), indígenas (PI) e quilombolas (PQ):
+
+| Cargo | Ampla | PcD | PPP | PI | PQ | Total |
+|---|---|---|---|---|---|---|
+| Agente | 780 | 60 | 300 | 36 | 24 | 1.200 |
+| Escrivão | 45 | 4 | 18 | 2 | 1 | 70 |
+
+Repare na diferença de tamanho entre os cargos: Agente tem mais de 17 vezes as vagas de Escrivão.
+
+## Datas do cronograma
+
+As inscrições foram de **15/10 a 16/12/2026**, e o último dia para pagar a taxa foi **18/12/2026**. As próximas datas do Anexo I do edital são:
+
+| Evento | Data prevista |
+|---|---|
+| Relação provisória das inscrições deferidas | 18/01/2027 |
+| Relação final das inscrições deferidas | 12/02/2027 |
+| Edital de consulta aos locais de prova | 22/02/2027 |
+| **Provas objetiva e discursiva (Agente e Escrivão)** | **07/03/2027** |
+| Gabaritos preliminares (consulta individual) | a partir de 09/03/2027 |
+| Resultado final das objetivas e provisório da discursiva | 13/04/2027 |
+| Exames médicos (envio e exame clínico) | 19 a 30/05/2027 |
+| Prova de capacidade física (TAF) | 30/07 a 11/08/2027 |
+| Prova de digitação (só Escrivão) | 06/11/2027 |
+| Avaliação psicológica | 09/01/2028 |
+
+O próprio edital avisa que as datas podem mudar. Acompanhe sempre a página do concurso no site do Cebraspe.
+
+## Onde é a prova
+
+As provas objetivas e a discursiva são aplicadas em **quatro cidades de Pernambuco**: **Recife, Caruaru, Arcoverde e Petrolina**. Já os exames médicos, o TAF, a prova de digitação e o curso de formação acontecem em **Recife**.
+
+## Como é a prova
+
+São **60 questões de múltipla escolha**, com cinco alternativas (A a E), divididas em duas provas, mais uma redação:
+
+| Prova | Conteúdo | Questões |
+|---|---|---|
+| P1 – Noções de Direito | Legislação estadual, Constitucional, Administrativo, Penal e Processo Penal | 20 |
+| P2 – Conhecimentos Específicos | Português, Informática, Raciocínio Lógico e Estatística, mais Contabilidade (Agente) ou Arquivologia (Escrivão) | 40 |
+| P3 – Redação | Tema de segurança pública, até 30 linhas | 30 pontos |
+
+As objetivas valem **60 pontos**, e quem fizer **menos de 30** é eliminado. A redação só é corrigida para os mais bem classificados e exige **nota mínima de 15**. O tempo total é de **4 horas**. Detalhamos as regras de correção em um artigo próprio sobre a prova.
+
+**Atenção:** este concurso do Cebraspe usa questões de **múltipla escolha**, e não o formato "certo ou errado" que a banca costuma aplicar em concursos policiais. Treine com questões no formato A a E.
+
+## Etapas depois da prova
+
+- Provas objetivas e discursiva;
+- Exames médicos (eliminatórios);
+- Prova de capacidade física – TAF (eliminatória);
+- Investigação social (eliminatória);
+- Prova prática de digitação, **só para Escrivão** (eliminatória);
+- Avaliação psicológica (eliminatória);
+- Curso de formação profissional na ACADEPOL (eliminatório).
+
+## Desempate
+
+Em caso de empate na primeira etapa, o edital dá preferência, nesta ordem, a quem tiver **maior idade**, **maior nota nas objetivas**, **maior nota na discursiva** e a quem tiver exercido a **função de jurado**.
+
+## Pegadinhas e cuidados
+
+- **Não é concurso de nível médio:** os dois cargos pedem diploma de nível superior em qualquer área.
+- **CNH é requisito**, não etapa: confira se a sua está válida e na categoria B ou superior.
+- **Agente e Escrivão têm provas em turnos diferentes** (Escrivão de manhã, Agente à tarde).
+- A disciplina que muda entre os cargos é uma só: **Contabilidade Geral** para Agente e **Arquivologia** para Escrivão.
+
+## Resumo final
+
+PC PE 2027: 1.270 vagas (1.200 Agente e 70 Escrivão), R$ 5.667,92, nível superior e CNH B, prova Cebraspe em 07/03/2027 com 60 questões de A a E e redação de 30 pontos. Com pouco mais de dois meses até a prova, o melhor uso do tempo é fechar a teoria do edital e treinar muitas questões no formato da banca.
+"""),
+
+dict(slug="taf-pc-pe-agente-escrivao-indices-do-edital",
+titulo="TAF PC PE Agente e Escrivão: índices do edital e como é cada teste",
+desc="TAF PC PE: índices mínimos de barra, impulsão horizontal, natação de 50 m e corrida de 12 minutos para homens e mulheres, regras de execução e o que elimina.",
+data="2026-12-25", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+A **prova de capacidade física (TAF) da PC PE** é eliminatória: quem não atinge o mínimo em **qualquer** teste está fora, não importa a nota da prova objetiva. Pelo cronograma do Edital nº 1 – PCPE/2026 (Cebraspe), o TAF de Agente e Escrivão está previsto para **30 de julho a 11 de agosto de 2027**, em **Recife**. Parece longe, mas quem nada mal ou não faz barra precisa de meses de treino. Veja os índices e as regras.
+
+## Índices mínimos do TAF PC PE
+
+| Teste | Masculino | Feminino |
+|---|---|---|
+| Barra | Barra fixa dinâmica: 3 repetições | Barra estática: 15 segundos |
+| Impulsão horizontal | 1,65 m | 1,35 m |
+| Natação (50 m, nado livre) | até 70 segundos | até 80 segundos |
+| Corrida de 12 minutos | 2.200 m | 1.800 m |
+
+Os quatro testes são obrigatórios, feitos em sequência, com **intervalo mínimo de 5 minutos** entre eles. Só é considerado apto quem atinge o mínimo em **todos**.
+
+## Antes do teste: o atestado médico
+
+O candidato precisa levar **atestado médico** dizendo que está **apto, sem restrições**, para os testes. O documento deve ter sido emitido há **no máximo 15 dias**, ser original (ou cópia autenticada) e trazer data, assinatura, carimbo e número do CRM do médico. Atestado fora dessas regras impede a realização do teste.
+
+## Barra fixa dinâmica (homens): 3 repetições
+
+Cada repetição só conta se o candidato **estender totalmente os cotovelos** ao descer. O edital proíbe:
+
+- o "kipping" (balanço do corpo para ganhar impulso);
+- usar luvas;
+- apoiar o queixo na barra;
+- tocar o chão depois de começar.
+
+Se falhar, há uma **segunda tentativa após 5 minutos**. Três repetições parecem pouco, mas a exigência de extensão completa derruba quem treina "meia barra".
+
+## Barra estática (mulheres): 15 segundos
+
+A candidata fica suspensa com o **queixo acima da barra** e as **pernas estendidas**, em isometria, por 15 segundos. Não pode "pedalar", chutar nem flexionar pernas ou quadril. Também há segunda tentativa depois de 5 minutos.
+
+## Impulsão horizontal: 1,65 m (H) e 1,35 m (M)
+
+Pés paralelos, atrás da linha de partida, e salto para a frente com **os dois pés ao mesmo tempo**. Dois saltos inválidos eliminam, e há segunda tentativa após 5 minutos em caso de falha. A técnica conta muito: use o balanço dos braços no impulso e treine a aterrissagem para não perder equilíbrio.
+
+## Natação de 50 m: 70 s (H) e 80 s (M)
+
+O teste é em **nado livre**, em **piscina de 25 m**, **sem bloco de partida**. Regras principais:
+
+- é permitido tocar a borda e dar impulso na virada;
+- é proibido apoiar-se nas raias, na borda lateral ou no fundo;
+- só são permitidos touca e óculos;
+- o tempo é arredondado para baixo.
+
+Duas tentativas inválidas eliminam. Para quem não sabe nadar, este é o teste mais arriscado. Comece as aulas o quanto antes.
+
+## Corrida de 12 minutos: 2.200 m (H) e 1.800 m (M)
+
+É **tentativa única**. O candidato pode correr, caminhar ou parar, mas não pode receber ajuda física. A distância é medida por marcas a cada 10 m, e quem parar entre duas marcas recebe a marca **seguinte**.
+
+Em ritmo, isso significa:
+
+| Meta | Ritmo médio necessário |
+|---|---|
+| 2.200 m em 12 min | cerca de 5min27 por km |
+| 1.800 m em 12 min | cerca de 6min40 por km |
+
+Treine sabendo o seu ritmo. O erro mais comum é largar rápido demais e "quebrar" na metade.
+
+## O que elimina no TAF
+
+- não atingir o mínimo em qualquer um dos quatro testes;
+- não apresentar o atestado médico nas condições exigidas;
+- execução fora das regras (repetições e saltos irregulares não contam);
+- não comparecer no local, data e horário marcados.
+
+## Plano básico até o TAF
+
+- **Corrida:** 3 vezes por semana, alternando treino longo e tiros;
+- **Barra:** 3 vezes por semana, com execução completa (homens) ou isometria cronometrada (mulheres);
+- **Impulsão:** exercícios de potência de pernas, como saltos e agachamentos;
+- **Natação:** 2 a 3 vezes por semana, se você ainda não fecha os 50 m com folga;
+- **Simulado do TAF** a cada 15 dias, com os quatro testes na sequência.
+
+Antes de intensificar os treinos, faça uma avaliação médica.
+
+## Resumo final
+
+TAF PC PE: barra (3 repetições para homens, 15 s de isometria para mulheres), impulsão (1,65 m e 1,35 m), natação de 50 m (70 s e 80 s) e corrida de 12 minutos (2.200 m e 1.800 m). Previsto para 30/07 a 11/08/2027, em Recife, com atestado médico de até 15 dias.
+"""),
+
+dict(slug="prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao",
+titulo="Prova PC PE Agente e Escrivão: o que cai, nota mínima, redação e digitação",
+desc="Prova PC PE 2027 (Cebraspe): o que cai em P1 e P2, nota de corte de 30 pontos, como é corrigida a redação, a fórmula da digitação do Escrivão e como estudar.",
+data="2026-12-25", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+A prova da **Polícia Civil de Pernambuco** para Agente e Escrivão será aplicada pelo **Cebraspe em 7 de março de 2027**. Quem vai fazer precisa entender três coisas: o que cai em cada prova objetiva, como a redação é corrigida e, no caso do Escrivão, como funciona a prova de digitação. Tudo abaixo segue o **Edital nº 1 – PCPE/2026**, atualizado até o Edital nº 3.
+
+## Estrutura da prova
+
+| Prova | Tipo | Questões | Pontos |
+|---|---|---|---|
+| P1 – Noções de Direito | Objetiva (A a E) | 20 | 60 pontos nas duas objetivas |
+| P2 – Conhecimentos Específicos | Objetiva (A a E) | 40 | (somadas) |
+| P3 – Redação | Discursiva | 1 | 30 |
+
+O tempo é de **4 horas** para tudo: Escrivão faz a prova **de manhã** e Agente **à tarde**. Para não ser eliminado, é preciso fazer **pelo menos 30 dos 60 pontos** nas objetivas.
+
+## O que cai na P1 – Noções de Direito
+
+- **Legislação de Pernambuco:** segurança pública na Constituição Estadual e as leis da Polícia Civil e dos servidores estaduais;
+- **Direito Constitucional:** com atenção aos direitos e garantias fundamentais (art. 5º) e à segurança pública (art. 144);
+- **Direito Administrativo:** atos, poderes, organização administrativa, agentes públicos, licitações (Lei 14.133/2021);
+- **Direito Penal:** princípios, aplicação da lei penal, crimes contra a pessoa, o patrimônio, a dignidade sexual e a administração pública, além de leis especiais (hediondos, tortura, abuso de autoridade, drogas, Maria da Penha, organizações criminosas, ECA, Estatuto do Desarmamento, crimes de trânsito, crimes ambientais, racismo, Lei 14.344/2022 e Estatuto da Juventude);
+- **Direito Processual Penal:** inquérito policial, provas, prisões e liberdade provisória, medidas cautelares, prisão temporária (Lei 7.960/1989), juizados especiais criminais (Lei 9.099/1995) e investigação criminal pelo delegado (Lei 12.830/2013).
+
+São só 20 questões para muita matéria. A estratégia é estudar a **letra da lei** dos temas policiais clássicos, que são os mais cobrados.
+
+## O que cai na P2 – Conhecimentos Específicos
+
+| Disciplina | Agente | Escrivão |
+|---|---|---|
+| Língua Portuguesa | sim | sim |
+| Informática | sim | sim |
+| Raciocínio Lógico e Estatística | sim | sim |
+| Contabilidade Geral | sim | não |
+| Arquivologia | não | sim |
+
+Em **Contabilidade**, o edital pede patrimônio, atos e fatos administrativos, contas, escrituração, regimes de caixa e competência, balancete, balanço patrimonial e DRE. Em **Arquivologia**, princípios arquivísticos, gestão de documentos, protocolo, classificação, avaliação, arquivamento, preservação e documentos digitais.
+
+Como a P2 tem o dobro de questões da P1, ela pesa mais na sua nota. Português e Raciocínio Lógico costumam decidir a classificação.
+
+## Como a redação é corrigida
+
+A redação vale **30 pontos**, tem **até 30 linhas** e trata de **tema atual de segurança pública**. Ela só é corrigida para quem estiver dentro de um número de classificados nas objetivas: **7.200 candidatos para Agente** e **420 para Escrivão**, divididos entre as cotas e respeitados os empates na última posição.
+
+A nota segue a fórmula do Cebraspe:
+
+**Nota = NC − 6 × NE ÷ TL**
+
+- **NC** é a nota de conteúdo (até 30 pontos);
+- **NE** é o número de erros de língua;
+- **TL** é o total de linhas efetivamente escritas.
+
+Na prática, cada erro de português pesa mais em um texto curto. Com 25 linhas, por exemplo, cada erro tira 0,24 ponto; com 15 linhas, tira 0,40. Fugir do tema zera a redação, e texto escrito fora do espaço ou além do limite de linhas é desconsiderado. Para ser aprovado, é preciso **pelo menos 15 pontos**.
+
+**Dica:** escreva perto do limite de linhas, com estrutura clara (introdução, dois parágrafos de argumento com dados ou exemplos e conclusão com proposta) e revise ortografia e acentuação.
+
+## Prova de digitação (só Escrivão)
+
+O Escrivão faz uma **prova prática de digitação**, eliminatória, prevista para **6 de novembro de 2027**, em Recife. São **10 minutos** para copiar um texto de cerca de **2.000 caracteres**. A nota de toques líquidos é:
+
+**NTL = (toques brutos − 3 × erros) ÷ 10**
+
+Cada erro custa três toques. Contam como erro: letra, sinal ou acento a mais ou a menos, caractere trocado, espaço faltando ou sobrando, letra duplicada e maiúscula errada ou ausente.
+
+Quem não chega a **100 toques líquidos** tira zero e é eliminado. A nota final da digitação vai até 10, e é aprovado quem fizer **pelo menos 5**. Ela é eliminatória e não soma na classificação.
+
+Em termos práticos: sem erros, 100 toques líquidos equivalem a cerca de 1.000 toques em 10 minutos. Cada erro exige mais velocidade para compensar, então **precisão vale mais que pressa**.
+
+## Como estudar até 7 de março
+
+1. Faça um diagnóstico com uma prova anterior do Cebraspe em múltipla escolha;
+2. Priorize Português, Raciocínio Lógico e os temas policiais de Penal e Processo Penal;
+3. Leia a legislação de Pernambuco pelo menos duas vezes, porque é conteúdo exclusivo deste concurso;
+4. Escreva uma redação por semana, com tema de segurança pública;
+5. Se for fazer Escrivão, treine digitação desde já, medindo seus toques líquidos.
+
+## Pegadinhas do edital
+
+- O formato é **A a E**, sem desconto por erro. Não deixe questão em branco.
+- A nota mínima é sobre o **total das objetivas** (30 de 60), não por disciplina.
+- Passar na objetiva não garante correção da redação: é preciso estar dentro do número de classificados.
+
+## Resumo final
+
+PC PE: 20 questões de Direito, 40 de conhecimentos específicos, mínimo de 30 pontos nas objetivas, redação de 30 pontos com mínimo de 15 e, para Escrivão, digitação com pelo menos 100 toques líquidos. A P2 pesa o dobro da P1 em número de questões.
+"""),
+dict(slug="crimes-hediondos-lei-8072-rol-atualizado-resumo-concursos",
+titulo="Crimes hediondos (Lei 8.072/1990): rol atualizado, equiparados e o que cai na prova",
+desc="Crimes hediondos: lista atualizada do art. 1º da Lei 8.072/1990, crimes equiparados, vedações do art. 2º, prisão temporária de 30 dias e as pegadinhas de prova.",
+data="2026-12-25", produto="pc-pe-agente-escrivao", tag="Legislação Penal", corpo="""
+A **Lei dos Crimes Hediondos (Lei nº 8.072/1990)** aparece em praticamente todo edital policial, inclusive no da PC PE. A banca cobra principalmente duas coisas: **quais crimes estão no rol** (e quais não estão) e **quais consequências** a lei traz. Como o rol mudou várias vezes nos últimos anos, quem estuda por material antigo erra. Abaixo está o rol conforme o texto compilado do Planalto.
+
+## O que é crime hediondo
+
+O Brasil adota o **critério legal**: é hediondo o crime que a lei **lista** como tal. O juiz não pode declarar hediondo um crime que não está no rol, por mais grave que seja. E todos os crimes do rol são hediondos **consumados ou tentados**.
+
+## Rol do art. 1º (Código Penal)
+
+| Inciso | Crime |
+|---|---|
+| I | Homicídio em atividade típica de grupo de extermínio, ainda que cometido por um só agente, e homicídio qualificado (art. 121, § 2º) |
+| I-A | Lesão corporal gravíssima ou seguida de morte contra agentes de segurança pública, membros do Judiciário, do Ministério Público e da Defensoria, ou praticada nas dependências de instituição de ensino |
+| I-B | Feminicídio (art. 121-A) |
+| I-C | Vicaricídio (art. 121-B), incluído pela Lei 15.384/2026 |
+| II | Roubo com restrição de liberdade da vítima, com emprego de arma de fogo (ou de uso proibido ou restrito) ou qualificado por lesão grave ou morte (latrocínio) |
+| III | Extorsão qualificada pela restrição da liberdade, lesão grave ou morte (art. 158, § 3º) |
+| IV | Extorsão mediante sequestro e suas formas qualificadas (art. 159) |
+| V | Estupro (art. 213, caput e §§ 1º e 2º) |
+| VI | Estupro de vulnerável (art. 217-A) |
+| VII | Epidemia com resultado morte (art. 267, § 1º) |
+| VII-B | Falsificação ou adulteração de produto terapêutico ou medicinal (art. 273) |
+| VIII | Favorecimento da prostituição ou exploração sexual de criança, adolescente ou vulnerável (art. 218-B) |
+| IX | Furto qualificado pelo uso de explosivo que cause perigo comum (art. 155, § 4º-A) |
+| X | Induzimento, instigação ou auxílio a suicídio ou automutilação pela internet, rede social ou em tempo real (art. 122) |
+| XI | Sequestro e cárcere privado contra menor de 18 anos (art. 148, § 1º, IV) |
+| XII | Tráfico de pessoas contra criança ou adolescente (art. 149-A) |
+
+## Rol do parágrafo único (leis especiais)
+
+- **Genocídio** (Lei 2.889/1956);
+- **Posse ou porte ilegal de arma de fogo de uso proibido** (Estatuto do Desarmamento, art. 16);
+- **Comércio ilegal de armas** (art. 17) e **tráfico internacional de arma** (art. 18);
+- **Organização criminosa** voltada à prática de crime hediondo ou equiparado;
+- **Crimes do Código Penal Militar** idênticos aos do art. 1º;
+- **Crimes do ECA ligados à pornografia infantil** (arts. 240, 241, 241-A, 241-B, 241-D e 244-A), incluídos em 2026;
+- **Crimes de domínio social estruturado e de favorecimento** previstos na legislação sobre organizações criminosas, incluídos pela Lei Antifacção (Lei 15.358/2026).
+
+## Os equiparados: tortura, tráfico e terrorismo
+
+O art. 5º, XLIII, da Constituição trata de forma igual os hediondos e três crimes que **não estão no rol, mas recebem o mesmo tratamento**: **tortura, tráfico ilícito de drogas e terrorismo** (os "TTT"). Todos são **inafiançáveis** e **insuscetíveis de graça ou anistia**.
+
+**Pegadinha:** o **tráfico privilegiado** (art. 33, § 4º, da Lei de Drogas) **não** é equiparado a hediondo, segundo o STF.
+
+## Consequências do art. 2º
+
+| Consequência | Regra |
+|---|---|
+| Anistia, graça e indulto | Vedados |
+| Fiança | Vedada |
+| Liberdade provisória sem fiança | **Possível** (a vedação foi retirada em 2007) |
+| Regime inicial | O texto diz "inicialmente fechado", mas o STF declarou a obrigatoriedade inconstitucional |
+| Apelar em liberdade | O juiz decide fundamentadamente |
+| Prisão temporária | **30 dias**, prorrogável por mais 30 em caso de extrema e comprovada necessidade |
+
+Dois pontos merecem atenção:
+
+1. **Indulto:** a Constituição fala em graça e anistia; a vedação ao **indulto** vem da Lei 8.072.
+2. **Regime inicial fechado obrigatório:** o § 1º do art. 2º continua escrito na lei, mas o STF (HC 111.840) entendeu que fixar o regime fechado para todos fere a individualização da pena. Hoje, o juiz fixa o regime conforme as regras gerais do Código Penal. Se a questão pedir "segundo o STF", o regime fechado **não** é obrigatório.
+
+## Associação para crimes hediondos (art. 8º)
+
+A associação criminosa (art. 288 do CP) para praticar crimes hediondos, tortura, tráfico ou terrorismo tem pena de **3 a 6 anos de reclusão**, mais alta que a da associação comum.
+
+## Exemplos de cobrança
+
+- "O roubo simples é crime hediondo." **Errado.** Só as formas listadas no inciso II (restrição de liberdade, arma de fogo, lesão grave ou morte).
+- "O homicídio simples nunca é hediondo." **Errado.** É hediondo quando praticado em atividade típica de grupo de extermínio, ainda que por um só agente.
+- "O furto qualificado por explosivo é hediondo." **Certo** (art. 155, § 4º-A).
+- "A tentativa de estupro não é hediondo." **Errado.** A lei diz consumados ou tentados.
+- "Crimes hediondos admitem liberdade provisória." **Certo.** O que a lei veda é a fiança.
+
+## Resumo final
+
+- Critério legal: só é hediondo o que está no rol.
+- Rol atualizado inclui feminicídio, vicaricídio, crimes contra crianças pela internet e, desde 2026, crimes ligados à pornografia infantil e às facções.
+- Equiparados: tortura, tráfico e terrorismo.
+- Vedados: anistia, graça, indulto e fiança. Liberdade provisória sem fiança é possível.
+- Prisão temporária: 30 + 30 dias.
+- Regime fechado obrigatório: inconstitucional para o STF.
+"""),
+
+dict(slug="lei-de-tortura-9455-resumo-penas-omissao-concursos",
+titulo="Lei de Tortura (Lei 9.455/1997): resumo, penas, omissão e pegadinhas de prova",
+desc="Lei de Tortura resumida: tipos do art. 1º, penas, omissão, qualificadoras, aumentos, perda do cargo e extraterritorialidade, com as pegadinhas mais cobradas.",
+data="2026-12-25", produto="pm-al-soldado", tag="Legislação Penal", corpo="""
+A **Lei nº 9.455/1997** define os crimes de tortura e é tema certo em concursos de **PM, Polícia Civil e Polícia Penal**. É uma lei curta, com quatro artigos, mas cheia de detalhes que a banca adora trocar: penas, quem pode ser autor, o que acontece com o servidor condenado e quando a lei vale fora do Brasil.
+
+## As formas de tortura do art. 1º
+
+**Inciso I** – constranger alguém **com violência ou grave ameaça**, causando **sofrimento físico ou mental**:
+
+- **a)** para obter **informação, declaração ou confissão** da vítima ou de terceira pessoa (tortura-prova);
+- **b)** para provocar **ação ou omissão de natureza criminosa** (tortura para a prática de crime);
+- **c)** em razão de **discriminação racial ou religiosa** (tortura discriminatória).
+
+**Inciso II** – submeter alguém **sob sua guarda, poder ou autoridade**, com violência ou grave ameaça, a **intenso sofrimento** físico ou mental, como forma de **castigo pessoal ou medida de caráter preventivo** (tortura-castigo).
+
+**Inciso III** – incluído em 2026 pela **Lei 15.410**, prevê a tortura da mulher submetida, **de forma reiterada**, a intenso sofrimento no contexto de **violência doméstica e familiar**, sem prejuízo das penas dos outros crimes.
+
+**Pena:** reclusão de **2 a 8 anos**.
+
+## Quem pode praticar
+
+Na maior parte das formas, a tortura é **crime comum**: qualquer pessoa pode praticar, não só policiais ou servidores. Esse é um ponto em que a lei brasileira é mais ampla que a convenção da ONU. A exceção é a tortura-castigo do inciso II, que exige que a vítima esteja sob **guarda, poder ou autoridade** do autor (por exemplo, pais e filhos, cuidadores, carcereiros).
+
+Se o autor for **agente público**, a pena aumenta (veja abaixo).
+
+**Atenção à motivação:** o texto da alínea "c" fala em discriminação **racial ou religiosa**. Não invente outras motivações na hora da prova: a banca costuma trocar essas palavras.
+
+## Tortura do preso (§ 1º)
+
+Na mesma pena incorre quem submete **pessoa presa ou sujeita a medida de segurança** a sofrimento físico ou mental, por meio de **ato não previsto em lei** ou não resultante de medida legal.
+
+## Tortura por omissão (§ 2º)
+
+Quem **se omite** diante dessas condutas, quando tinha o **dever de evitá-las ou apurá-las**, responde com **detenção de 1 a 4 anos**.
+
+É a forma que mais cai. Pense no delegado que sabe que um preso está sendo torturado e nada faz. Note três diferenças em relação às demais formas:
+
+| Ponto | Tortura do caput | Omissão (§ 2º) |
+|---|---|---|
+| Pena | Reclusão de 2 a 8 anos | **Detenção** de 1 a 4 anos |
+| Regime inicial | Fechado (§ 7º) | **Não** segue a regra do fechado |
+
+## Qualificadoras pelo resultado (§ 3º)
+
+| Resultado | Pena |
+|---|---|
+| Lesão corporal grave ou gravíssima | Reclusão de 4 a 10 anos |
+| Morte | Reclusão de 8 a 16 anos |
+
+A tortura com resultado morte é **preterdolosa**: o agente quer torturar, e a morte vem por culpa. Se ele quis matar usando tortura, o crime é **homicídio qualificado pela tortura** (art. 121, § 2º, III, do CP), julgado pelo Tribunal do Júri.
+
+## Causas de aumento (§ 4º): de 1/6 a 1/3
+
+- crime cometido por **agente público**;
+- contra **criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos**;
+- mediante **sequestro**.
+
+## Efeitos da condenação (§ 5º)
+
+A condenação acarreta a **perda do cargo, função ou emprego público** e a **interdição para seu exercício pelo dobro do prazo da pena aplicada**. Segundo o STJ, esse efeito é **automático**: não precisa ser fundamentado na sentença, diferente da regra geral do art. 92 do Código Penal.
+
+Exemplo: condenado a 3 anos, o servidor perde o cargo e fica 6 anos impedido de exercer função pública.
+
+## Vedações e regime (§§ 6º e 7º)
+
+- A tortura é **inafiançável** e **insuscetível de graça ou anistia** (§ 6º). A Lei 9.455 não fala em indulto; a vedação ao indulto para a tortura vem da Lei dos Crimes Hediondos.
+- O condenado inicia a pena em **regime fechado**, **salvo** na hipótese de omissão do § 2º (§ 7º).
+
+## Extraterritorialidade (art. 2º)
+
+A lei se aplica mesmo quando o crime ocorre **fora do Brasil**, se:
+
+- a **vítima for brasileira**; ou
+- o agente estiver em **local sob jurisdição brasileira**.
+
+## Pegadinhas mais cobradas
+
+- "Só o funcionário público pode cometer tortura." **Errado.** É crime comum; ser agente público aumenta a pena.
+- "A omissão de quem tinha o dever de apurar tem a mesma pena da tortura." **Errado.** É detenção de 1 a 4 anos.
+- "A perda do cargo depende de fundamentação específica." **Errado**, segundo o STJ: é automática.
+- "A interdição dura o mesmo tempo da pena." **Errado.** Dura o **dobro**.
+- "A tortura com resultado morte é sempre julgada pelo Júri." **Errado.** Se a morte veio por culpa, é tortura qualificada (§ 3º), julgada pelo juiz singular; o Júri julga o homicídio qualificado pela tortura.
+
+## Resumo final
+
+Tortura: reclusão de 2 a 8 anos; omissão, detenção de 1 a 4 anos; lesão grave 4 a 10; morte 8 a 16; aumento de 1/6 a 1/3 para agente público, vítimas vulneráveis e sequestro; perda do cargo com interdição pelo dobro da pena; inafiançável, sem graça ou anistia; regime inicial fechado, salvo na omissão.
+"""),
+dict(slug="prisao-temporaria-lei-7960-prazos-cabimento-requisitos-stf",
+titulo="Prisão temporária (Lei 7.960/1989): cabimento, prazos e os requisitos do STF",
+desc="Prisão temporária resumida: quando cabe, prazo de 5 ou 30 dias, quem pede, prazo de 24 horas para o juiz, soltura automática e os 5 requisitos fixados pelo STF.",
+data="2026-12-25", produto="pc-pe-agente-escrivao", tag="Processo Penal", corpo="""
+A **prisão temporária** é a prisão cautelar típica da **fase de investigação**. Por isso aparece em quase todo edital de **Polícia Civil**, como o da PC PE, que cita expressamente a **Lei nº 7.960/1989**. As questões giram em torno de quatro pontos: **quando cabe**, **quem pede**, **quanto dura** e **o que o STF exigiu** em 2022.
+
+## Quando cabe (art. 1º)
+
+A lei lista três hipóteses:
+
+- **I** – quando for **imprescindível para as investigações do inquérito policial**;
+- **II** – quando o indiciado **não tiver residência fixa** ou **não fornecer dados** para esclarecer sua identidade;
+- **III** – quando houver **fundadas razões de autoria ou participação** do indiciado em um dos crimes da lista.
+
+**Crimes da lista do inciso III:** homicídio doloso; sequestro ou cárcere privado; roubo; extorsão; extorsão mediante sequestro; estupro; atentado violento ao pudor; rapto violento; epidemia com resultado morte; envenenamento de água ou de substância alimentícia ou medicinal qualificado pela morte; quadrilha ou bando; genocídio; tráfico de drogas; crimes contra o sistema financeiro; e crimes da **Lei de Terrorismo** (alínea incluída em 2016).
+
+Alguns nomes da lista estão desatualizados (o "atentado violento ao pudor" hoje está dentro do estupro, e "quadrilha ou bando" virou associação criminosa), mas a prova cobra a lista como está na lei.
+
+**Além da lista:** a Lei dos Crimes Hediondos permite a temporária para **todos os crimes hediondos e equiparados** (tortura, tráfico e terrorismo), com prazo maior.
+
+## Os requisitos fixados pelo STF
+
+Em **11/02/2022**, no julgamento das **ADIs 3.360 e 4.109**, o STF deu interpretação conforme à lei e fixou que a temporária só pode ser decretada quando, **ao mesmo tempo**:
+
+1. for **imprescindível para as investigações** do inquérito (inciso I);
+2. houver **fundadas razões de autoria ou participação** em crime da lista (inciso III);
+3. for justificada em **fatos novos ou contemporâneos**;
+4. for **adequada à gravidade concreta** do crime, às circunstâncias do fato e às condições pessoais do indiciado;
+5. **não bastarem medidas cautelares diversas** da prisão (art. 319 do CPP).
+
+Consequência prática: a falta de residência fixa (inciso II), **sozinha**, não justifica a temporária. Também não basta a gravidade abstrata do crime: a decisão precisa apontar fatos concretos do caso.
+
+## Quem pede e quem decreta (art. 2º)
+
+| Ponto | Regra |
+|---|---|
+| Quem decreta | Somente o **juiz** |
+| De ofício? | **Não.** Depende de representação ou requerimento |
+| Quem pede | **Autoridade policial** (representação) ou **Ministério Público** (requerimento) |
+| Pedido do delegado | O juiz **ouve o MP** antes de decidir |
+| Prazo para o juiz | **24 horas**, contadas do recebimento do pedido, em despacho fundamentado |
+
+**Pegadinha:** a vítima e o assistente de acusação **não** podem pedir prisão temporária. Também **não existe** temporária durante a ação penal, porque ela serve ao inquérito.
+
+## Prazos
+
+| Crime | Prazo | Prorrogação |
+|---|---|---|
+| Comum da lista | **5 dias** | mais 5, em caso de extrema e comprovada necessidade |
+| Hediondo ou equiparado | **30 dias** | mais 30, em caso de extrema e comprovada necessidade |
+
+O prazo é **máximo**: o juiz pode fixar menos. Se a investigação não precisar mais da prisão, o investigado deve ser solto antes.
+
+## Execução e soltura
+
+- O mandado é expedido em **duas vias**, e uma delas é entregue ao preso, servindo como **nota de culpa**.
+- O mandado deve trazer o **período de duração** da prisão e o **dia em que o preso será libertado** (incluído pela Lei de Abuso de Autoridade).
+- A prisão só é cumprida **depois de expedido o mandado**.
+- O **dia do cumprimento** do mandado **conta** no prazo.
+- Acabado o prazo, quem tem a custódia deve **soltar o preso imediatamente**, **sem precisar de nova ordem do juiz**, salvo se já tiver sido comunicado da prorrogação ou da decretação de preventiva.
+- O preso é informado dos seus direitos constitucionais, e os presos temporários ficam **separados** dos demais (art. 3º).
+
+Manter alguém preso depois de vencido o prazo, sem motivo legal, pode configurar crime da Lei de Abuso de Autoridade (Lei 13.869/2019).
+
+## Temporária x preventiva
+
+| | Temporária | Preventiva |
+|---|---|---|
+| Lei | 7.960/1989 | CPP, arts. 311 a 316 |
+| Quando | Só no inquérito | Inquérito ou processo |
+| Prazo | 5 + 5 ou 30 + 30 dias | Sem prazo fixo, revisada a cada 90 dias |
+| Crimes | Lista fechada e hediondos | Regra do art. 313 do CPP |
+| De ofício | Não | Não (desde o Pacote Anticrime) |
+
+## Exemplos de cobrança
+
+- "O juiz pode decretar a temporária de ofício." **Errado.**
+- "Representação do delegado: o juiz decide sem ouvir o MP." **Errado.** O MP é ouvido.
+- "Para crime hediondo, a temporária é de 30 dias, prorrogável por igual período." **Certo.**
+- "Vencido o prazo, o preso só é solto com alvará do juiz." **Errado.** A soltura é imediata, sem nova ordem.
+- "Não ter residência fixa basta para a temporária." **Errado**, segundo o STF.
+
+## Resumo final
+
+Temporária: só no inquérito, só por decisão do juiz, a pedido do delegado ou do MP, decidida em 24 horas; 5 + 5 dias, ou 30 + 30 para hediondos e equiparados; soltura automática ao fim do prazo; e, pelo STF, exige imprescindibilidade, fundadas razões, fatos contemporâneos, adequação e insuficiência de outras cautelares.
+"""),
+
+dict(slug="tentativa-desistencia-voluntaria-arrependimento-eficaz-posterior-crime-impossivel",
+titulo="Tentativa, desistência voluntária, arrependimento eficaz e posterior: diferenças (arts. 14 a 17 do CP)",
+desc="Tentativa, desistência voluntária, arrependimento eficaz e posterior e crime impossível, com tabela, exemplos e as súmulas que caem em prova policial.",
+data="2026-12-25", produto="pm-sp-soldado", tag="Direito Penal", corpo="""
+Os **arts. 14 a 17 do Código Penal** formam um dos blocos mais cobrados de Direito Penal em provas de **PM e Polícia Civil**. São cinco institutos parecidos, e a banca monta a questão com uma historinha para você identificar qual deles se aplica. A chave é saber **em que momento** o agente parou e **por que** parou.
+
+## O caminho do crime (iter criminis)
+
+| Fase | O que é | É punível? |
+|---|---|---|
+| Cogitação | Pensar no crime | Nunca |
+| Preparação | Comprar a arma, estudar o local | Em regra não, salvo se o ato já for crime por si só |
+| Execução | Começar a realizar o verbo do tipo | Sim |
+| Consumação | Reunir todos os elementos do tipo | Sim |
+| Exaurimento | Consequências após a consumação | Pode influir na pena |
+
+Tudo o que vem abaixo acontece **depois de iniciada a execução**.
+
+## Tentativa (art. 14, II)
+
+O crime é **tentado** quando, **iniciada a execução**, **não se consuma por circunstâncias alheias à vontade do agente**. A pena é a do crime consumado **diminuída de 1/3 a 2/3**, salvo disposição em contrário. Quanto mais perto da consumação, menor a diminuição.
+
+Classificações que caem:
+
+- **Tentativa branca (incruenta):** a vítima não é atingida.
+- **Tentativa cruenta (vermelha):** a vítima é atingida, mas o crime não se consuma.
+- **Tentativa perfeita (acabada):** o agente esgota todos os atos de execução e mesmo assim o resultado não ocorre.
+- **Tentativa imperfeita (inacabada):** o agente é interrompido antes de terminar os atos de execução.
+
+**Não admitem tentativa:** crimes **culposos**, **preterdolosos**, **contravenções penais** (a tentativa não é punível, art. 4º da Lei de Contravenções), crimes **omissivos próprios**, crimes **habituais** e crimes **unissubsistentes** (praticados em um só ato, como a injúria verbal).
+
+## Desistência voluntária (art. 15, 1ª parte)
+
+O agente **inicia a execução** e, **por vontade própria**, **para de executar**, embora pudesse continuar.
+
+Exemplo: o ladrão começa a forçar a porta de um carro e desiste por remorso, sem que ninguém o tenha visto.
+
+## Arrependimento eficaz (art. 15, 2ª parte)
+
+O agente **termina todos os atos de execução**, mas, por vontade própria, **age para impedir o resultado** e consegue.
+
+Exemplo: depois de envenenar a vítima, o agente se arrepende e a leva ao hospital, onde ela é salva.
+
+Nos dois casos do art. 15, o agente **responde só pelos atos já praticados**. No exemplo do veneno, ele responde pela lesão corporal que causou, e não por tentativa de homicídio. A doutrina chama esses institutos de **"ponte de ouro"**.
+
+**Fórmula de Frank**, para separar tentativa de desistência:
+
+- "Posso prosseguir, mas não quero" → **desistência voluntária**;
+- "Quero prosseguir, mas não posso" → **tentativa**.
+
+**Voluntária não é o mesmo que espontânea.** A desistência vale mesmo que alguém tenha convencido o agente a parar, desde que ele pudesse continuar.
+
+**Arrependimento eficaz precisa ser eficaz:** se a vítima morre apesar do socorro, o agente responde pelo homicídio consumado.
+
+## Arrependimento posterior (art. 16)
+
+Aqui o crime **já se consumou**. Requisitos:
+
+1. crime cometido **sem violência ou grave ameaça à pessoa**;
+2. **reparação do dano ou restituição da coisa**;
+3. por **ato voluntário** do agente;
+4. **até o recebimento da denúncia ou da queixa**.
+
+**Efeito:** a pena é **reduzida de 1/3 a 2/3**. É a **"ponte de prata"**: não afasta o crime, só diminui a pena.
+
+Exemplo: o furtador devolve o celular à vítima antes de o juiz receber a denúncia.
+
+**Súmula 554 do STF:** no estelionato por cheque sem fundos, o pagamento **após** o recebimento da denúncia não impede a ação penal. A contrario, o pagamento **antes** do recebimento impede.
+
+## Crime impossível (art. 17)
+
+Não se pune a tentativa quando, por **ineficácia absoluta do meio** ou **absoluta impropriedade do objeto**, é **impossível consumar** o crime.
+
+- **Meio absolutamente ineficaz:** tentar matar alguém com uma arma de brinquedo.
+- **Objeto absolutamente impróprio:** "matar" quem já estava morto.
+
+Se a ineficácia for **relativa** (arma de verdade que falhou), há tentativa.
+
+**Súmula 145 do STF:** não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação (**flagrante preparado**).
+
+**Súmula 567 do STJ:** sistema de vigilância ou segurança no estabelecimento comercial, **por si só**, não torna impossível a configuração do **furto**.
+
+## Tabela comparativa
+
+| Instituto | Execução | Resultado | Consequência |
+|---|---|---|---|
+| Tentativa | Iniciada, interrompida por fator externo | Não ocorre | Pena reduzida de 1/3 a 2/3 |
+| Desistência voluntária | Interrompida pelo próprio agente | Não ocorre | Responde pelos atos praticados |
+| Arrependimento eficaz | Completa, agente impede o resultado | Não ocorre | Responde pelos atos praticados |
+| Arrependimento posterior | Completa, crime consumado | Ocorre | Pena reduzida de 1/3 a 2/3 |
+| Crime impossível | Iniciada, mas consumação impossível | Não ocorre | Fato atípico |
+
+## Pegadinhas
+
+- "Arrependimento posterior cabe no roubo." **Errado.** Roubo tem violência ou grave ameaça.
+- "Na desistência voluntária, o agente responde por tentativa." **Errado.** Responde só pelos atos praticados.
+- "Desistir porque ouviu a sirene da polícia é desistência voluntária." **Errado.** É tentativa: ele parou por fator externo.
+- "A tentativa de contravenção é punida com redução." **Errado.** Não é punível.
+
+## Resumo final
+
+Parou por fator externo: tentativa. Parou porque quis: desistência voluntária. Terminou e impediu o resultado: arrependimento eficaz. Consumou e reparou antes da denúncia, sem violência: arrependimento posterior. Não tinha como consumar: crime impossível.
+"""),
+dict(slug="salario-maternidade-inss-regras-duracao-valor-carencia-concurso",
+titulo="Salário-maternidade INSS: duração, valor por categoria, carência e quem paga",
+desc="Salário-maternidade para o concurso do INSS: 120 dias, início, adoção, morte da segurada, valor de cada categoria, quem paga, carência e a decisão do STF de 2024.",
+data="2026-12-25", produto="inss", tag="Direito Previdenciário", corpo="""
+O **salário-maternidade** é um dos benefícios mais cobrados no concurso do **INSS**, porque reúne várias regras diferentes por categoria de segurado. A prova costuma trocar quem paga, qual é o valor e se há carência. Tudo abaixo segue os **arts. 71 a 73 da Lei nº 8.213/1991**, no texto compilado do Planalto.
+
+## Duração e início (art. 71)
+
+| Situação | Regra |
+|---|---|
+| Parto | **120 dias**, com início entre **28 dias antes do parto** e a **data do parto** |
+| Criança com deficiência permanente por síndrome congênita associada ao vírus Zika | Prorrogação de **60 dias** |
+| Internação da mãe ou do recém-nascido por mais de 2 semanas, por complicações do parto | Pago durante a internação e por mais **120 dias após a alta**, descontado o que foi pago antes do parto |
+
+**Atenção:** a licença de 180 dias das empresas do programa Empresa Cidadã **não** é salário-maternidade a mais pago pelo INSS. A prorrogação de 60 dias desse programa é paga pela empresa, que recebe incentivo fiscal. O benefício previdenciário é de 120 dias.
+
+## Adoção e guarda judicial (art. 71-A)
+
+O segurado ou a segurada que **adotar** ou obtiver **guarda judicial para fins de adoção** de criança tem direito a **120 dias** de salário-maternidade, pago **diretamente pela Previdência**.
+
+- O benefício vale também para o **homem** que adota.
+- Não pode ser concedido a **mais de um segurado** pelo mesmo processo de adoção ou guarda, mesmo que os dois adotantes sejam segurados (a exceção é a mãe biológica, que mantém o seu).
+
+## Morte de quem recebia (art. 71-B)
+
+Se o segurado ou a segurada que tinha direito ao benefício **falecer**, o salário-maternidade é pago, pelo **tempo que faltava**, ao **cônjuge ou companheiro sobrevivente** que também seja segurado, salvo se o filho falecer ou for abandonado. O pedido deve ser feito **até o último dia do prazo** do benefício original, e o pagamento é feito diretamente pela Previdência, calculado com base na categoria do sobrevivente.
+
+## Afastamento é obrigatório (art. 71-C)
+
+O recebimento depende do **afastamento do trabalho ou da atividade**. Quem continuar trabalhando tem o benefício **suspenso**.
+
+## Valor e quem paga, por categoria
+
+| Categoria | Valor | Quem paga |
+|---|---|---|
+| Empregada | **Remuneração integral** | A **empresa**, que compensa o valor nas contribuições |
+| Empregada de microempreendedor individual (MEI) | Remuneração integral | **Previdência**, diretamente |
+| Trabalhadora avulsa | Remuneração integral | **Previdência**, diretamente |
+| Empregada doméstica | **Último salário de contribuição** | Previdência |
+| Segurada especial | **1/12 do valor da última contribuição anual** (garantido o salário mínimo) | Previdência |
+| Contribuinte individual, facultativa e desempregada com qualidade de segurada | **1/12 da soma dos 12 últimos salários de contribuição**, em período de até 15 meses | Previdência |
+
+Para as seguradas do art. 73 (doméstica, especial e demais), a lei garante que o benefício **não será menor que um salário mínimo**.
+
+A empresa que paga o benefício da empregada deve **guardar os comprovantes por 10 anos**, para fiscalização.
+
+## Carência
+
+| Segurada | Carência |
+|---|---|
+| Empregada, empregada doméstica e trabalhadora avulsa | **Não há** |
+| Contribuinte individual, segurada especial e facultativa | **10 contribuições** no texto da lei (art. 25, III) |
+
+Em caso de **parto antecipado**, a carência de 10 meses é reduzida em tantos meses quantos forem os de antecipação.
+
+**Decisão do STF:** em março de 2024, no julgamento da **ADI 2.110**, o STF considerou **inconstitucional** a exigência de carência para o salário-maternidade das contribuintes individuais, por tratar de forma desigual as mães seguradas. O texto do art. 25, III, continua na lei compilada. Na prova, veja se o enunciado pede a **letra da lei** ou o **entendimento do STF**.
+
+## Exemplos de cobrança
+
+- "O salário-maternidade da empregada é pago diretamente pelo INSS." **Errado.** Em regra, é pago pela empresa, que compensa depois. Só a empregada do MEI recebe direto da Previdência.
+- "O adotante do sexo masculino não tem direito ao salário-maternidade." **Errado.** Tem direito por 120 dias.
+- "A segurada pode continuar trabalhando enquanto recebe o benefício." **Errado.** O afastamento é condição.
+- "A empregada doméstica precisa de 10 contribuições." **Errado.** Não há carência para ela.
+- "O benefício pode começar até 28 dias antes do parto." **Certo.**
+
+## Resumo final
+
+- 120 dias, a partir de até 28 dias antes do parto; mais 60 dias no caso da síndrome do Zika.
+- Adoção: 120 dias, também para o homem, um único benefício por processo.
+- Morte de quem recebia: o restante vai ao cônjuge ou companheiro segurado.
+- Empregada: remuneração integral, paga pela empresa. Avulsa e empregada do MEI: direto pelo INSS.
+- Doméstica: último salário de contribuição. Especial: 1/12 da contribuição anual. Demais: média de 12 salários de contribuição.
+- Carência: zero para empregada, doméstica e avulsa; 10 meses no texto legal para as demais, com a ressalva do STF.
+"""),
+
+dict(slug="especies-tributarias-impostos-taxas-contribuicoes-diferencas",
+titulo="Espécies tributárias: impostos, taxas, contribuições e empréstimos compulsórios (diferenças)",
+desc="Espécies tributárias: teoria pentapartida, diferença entre imposto, taxa e contribuição de melhoria, empréstimo compulsório, contribuições especiais e súmulas.",
+data="2026-12-25", produto="receita-federal", tag="Direito Tributário", corpo="""
+Saber diferenciar as **espécies tributárias** é a base de quase toda questão de **Direito Tributário** em concursos fiscais, como o da **Receita Federal**. O assunto parece simples, mas a banca explora os detalhes: o que define a espécie, quem pode criar cada tributo e quais súmulas do STF tratam do tema.
+
+## Conceito de tributo (art. 3º do CTN)
+
+Tributo é toda **prestação pecuniária compulsória**, em moeda ou cujo valor nela se possa exprimir, **que não constitua sanção de ato ilícito**, instituída **em lei** e cobrada mediante **atividade administrativa plenamente vinculada**.
+
+Por isso **multa não é tributo**: ela é sanção por ato ilícito.
+
+## O que define a espécie (art. 4º do CTN)
+
+A natureza jurídica do tributo é determinada pelo **fato gerador** da obrigação. São **irrelevantes**:
+
+- a **denominação** e as demais características formais adotadas pela lei;
+- a **destinação legal** do produto da arrecadação.
+
+Esse artigo é a fonte de muitas pegadinhas: chamar um imposto de "taxa" não o transforma em taxa.
+
+**Ressalva importante:** para empréstimos compulsórios e contribuições especiais, a **destinação** do dinheiro é essencial, porque a própria Constituição os define pela finalidade. É por isso que o art. 4º do CTN é lido com cuidado depois de 1988.
+
+## Teoria pentapartida
+
+O CTN (art. 5º) fala em **três** espécies: impostos, taxas e contribuições de melhoria. O **STF** adota a **teoria pentapartida**, com **cinco** espécies:
+
+| Espécie | Base constitucional | Quem cria |
+|---|---|---|
+| Impostos | Arts. 145, I, 153 a 156-A | União, estados, DF e municípios, cada um os seus |
+| Taxas | Art. 145, II | Todos os entes, conforme sua competência |
+| Contribuição de melhoria | Art. 145, III | Todos os entes, conforme a obra |
+| Empréstimos compulsórios | Art. 148 | Só a União, por lei complementar |
+| Contribuições especiais | Arts. 149, 149-A e 195 | Em regra a União; há exceções |
+
+## Impostos
+
+O imposto é o tributo cuja obrigação tem como fato gerador uma **situação independente de qualquer atividade estatal específica** relativa ao contribuinte (art. 16 do CTN). É um tributo **não vinculado**: você paga IPVA por ser proprietário de veículo, não porque o Estado fez algo específico para você.
+
+Em regra, a receita de impostos **não pode ser vinculada** a órgão, fundo ou despesa (art. 167, IV, da CF), salvo as exceções constitucionais.
+
+## Taxas
+
+As taxas têm como fato gerador (art. 77 do CTN e art. 145, II, da CF):
+
+- o **exercício regular do poder de polícia**; ou
+- a **utilização, efetiva ou potencial**, de **serviço público específico e divisível**, prestado ao contribuinte ou posto à sua disposição.
+
+São tributos **vinculados** a uma atuação estatal. Regras que caem:
+
+- A taxa **não pode ter base de cálculo própria de imposto** (art. 145, § 2º, da CF).
+- **Súmula Vinculante 29:** é constitucional a taxa que adota **um ou mais elementos** da base de cálculo de um imposto, desde que **não haja integral identidade** entre uma base e outra.
+- **Súmula Vinculante 19:** a taxa de **coleta, remoção e tratamento de lixo** proveniente de imóveis é constitucional.
+- **Súmula Vinculante 41:** o serviço de **iluminação pública não pode ser remunerado por taxa**, porque não é específico e divisível. Para isso existe a contribuição do art. 149-A.
+- A utilização **potencial** só justifica taxa de **serviço público de utilização compulsória** posto à disposição do contribuinte (art. 79 do CTN). Na taxa de poder de polícia, o STF entende que basta a existência de órgão e estrutura competentes para a fiscalização (RE 588.322).
+
+## Contribuição de melhoria
+
+É cobrada em razão de **obra pública** da qual decorra **valorização imobiliária** (art. 81 do CTN). Tem dois limites:
+
+- **limite total:** a despesa realizada com a obra;
+- **limite individual:** o acréscimo de valor que a obra trouxe a cada imóvel.
+
+Sem valorização, não há contribuição de melhoria, ainda que a obra tenha custado caro.
+
+## Empréstimos compulsórios (art. 148 da CF)
+
+Só a **União** pode instituir, e sempre por **lei complementar**, em dois casos:
+
+| Hipótese | Anterioridade |
+|---|---|
+| Despesas extraordinárias de **calamidade pública, guerra externa ou sua iminência** | Não observa a anterioridade anual nem a nonagesimal |
+| **Investimento público urgente e de relevante interesse nacional** | Precisa observar a anterioridade anual e a nonagesimal |
+
+A receita fica **vinculada** à despesa que justificou a criação, e o valor deve ser **restituído**.
+
+## Contribuições especiais
+
+- **Sociais**, inclusive as de seguridade social (art. 195), como a contribuição previdenciária e a **CBS** criada pela reforma tributária;
+- **De intervenção no domínio econômico (CIDE)**;
+- **De interesse das categorias profissionais ou econômicas** (como as dos conselhos profissionais);
+- **Contribuição de iluminação pública (art. 149-A)**, dos **municípios e do DF**, que com a EC 132/2023 passou a poder custear também sistemas de monitoramento para segurança e preservação de logradouros públicos;
+- **Contribuição previdenciária dos servidores** de estados, DF e municípios, para o regime próprio (art. 149, § 1º).
+
+**Pegadinha da reforma:** o **IBS** e o **Imposto Seletivo** são **impostos**; a **CBS** é **contribuição**.
+
+## Exemplos de cobrança
+
+- "A destinação do produto da arrecadação define a natureza do imposto." **Errado** (art. 4º do CTN).
+- "A iluminação pública pode ser cobrada por taxa." **Errado** (SV 41).
+- "Estados podem criar empréstimo compulsório em calamidade." **Errado.** Só a União.
+- "Empréstimo compulsório pode ser criado por medida provisória." **Errado.** Exige lei complementar.
+- "Multa é espécie de tributo." **Errado.** É sanção de ato ilícito.
+
+## Resumo final
+
+Imposto: não vinculado. Taxa: poder de polícia ou serviço específico e divisível. Contribuição de melhoria: obra com valorização. Empréstimo compulsório: União, lei complementar, calamidade/guerra ou investimento urgente. Contribuições especiais: definidas pela finalidade. Para o STF, são cinco espécies.
+"""),
+
+dict(slug="acentuacao-grafica-regras-novo-acordo-ortografico-concursos",
+titulo="Acentuação gráfica: regras do Novo Acordo Ortográfico que mais caem em concursos",
+desc="Acentuação gráfica para concursos: oxítonas, paroxítonas, proparoxítonas, hiatos, ditongos abertos, acento diferencial e o que mudou com o Novo Acordo, com exemplos.",
+data="2026-12-25", produto="portugues", tag="Português", corpo="""
+A **acentuação gráfica** cai de dois jeitos em concurso: em questões que pedem para justificar o acento de uma palavra e, sem aviso, na **redação**, onde cada erro tira ponto. A boa notícia é que as regras são poucas e lógicas. A má notícia é que o **Novo Acordo Ortográfico**, obrigatório no Brasil desde **2016**, mudou várias delas, e muita gente ainda acentua "idéia" e "vôo".
+
+## Primeiro passo: achar a sílaba tônica
+
+| Classificação | Sílaba tônica | Exemplos |
+|---|---|---|
+| Oxítona | última | café, armazém, caju |
+| Paroxítona | penúltima | lápis, fácil, caneta |
+| Proparoxítona | antepenúltima | lâmpada, médico, público |
+
+Saber a tônica é metade do trabalho. "Caju" é oxítona, mas termina em **u**, e oxítonas em **u** não levam acento.
+
+## Proparoxítonas: todas são acentuadas
+
+Regra sem exceção: **toda proparoxítona leva acento**. Exemplos: *árvore, fôlego, matemática, último*.
+
+Entram aqui as **proparoxítonas aparentes** (terminadas em ditongo crescente), que podem ser lidas como paroxítonas: *história, série, água, mágoa*.
+
+## Oxítonas: terminadas em A, E, O e EM
+
+Levam acento as oxítonas terminadas em:
+
+- **a(s):** sofá, Amapá, maracujás;
+- **e(s):** café, você, pontapés;
+- **o(s):** avô, cipó, robôs;
+- **em, ens:** também, armazéns, parabéns.
+
+**Não** levam: oxítonas em **i, u, r, l, z**: *tupi, caju, amor, funil, feliz*.
+
+**Monossílabos tônicos** seguem a mesma lógica: acentua-se o terminado em **a, e, o**: *pá, pé, pó, más, três, nós*.
+
+## Paroxítonas: o contrário das oxítonas
+
+Leve acento a paroxítona terminada em:
+
+| Terminação | Exemplos |
+|---|---|
+| l, n, r, x, ps | fácil, hífen, caráter, tórax, bíceps |
+| ã(s), ão(s) | ímã, órfãos, órgão |
+| i(s), us | júri, lápis, vírus |
+| um, uns | álbum, médiuns |
+| ditongo oral (seguido ou não de s) | jóquei, pônei, túneis |
+
+**Não** levam acento as paroxítonas terminadas em **a, e, o, em, ens**: *casa, ponte, livro, item, itens, jovens*.
+
+**Pegadinha:** "item" e "hifens" não têm acento; "hífen" tem (termina em **n**), mas o plural "hifens" termina em **ens**.
+
+## Hiatos: I e U tônicos
+
+Leva acento o **i** ou **u** tônico que forma **hiato** com a vogal anterior e fica **sozinho na sílaba ou seguido de s**:
+
+- *sa-í-da, ba-ú, ju-í-zes, ga-ú-cho, pa-ís*.
+
+**Não** leva acento quando:
+
+- a sílaba termina em outra letra que não **s**: *ju-iz, ra-iz, ru-im*;
+- vem seguido de **nh**: *ra-i-nha, mo-i-nho*;
+- (Novo Acordo) é **paroxítona** e o i/u vem **depois de ditongo**: *feiura, baiuca, bocaiuva*.
+
+**Atenção:** em **oxítonas**, o acento depois de ditongo continua: *Piauí, tuiuiú*.
+
+## O que mudou com o Novo Acordo
+
+| Regra | Antes | Agora |
+|---|---|---|
+| Ditongos abertos **éi, ói** em paroxítonas | idéia, heróico, assembléia | **ideia, heroico, assembleia** |
+| Hiatos **ee** e **oo** | crêem, vêem, vôo, enjôo | **creem, veem, voo, enjoo** |
+| i/u tônico após ditongo em paroxítona | feiúra | **feiura** |
+| Trema | lingüiça, freqüente | **linguiça, frequente** |
+| Acento diferencial | pára, pêlo, pólo | **para, pelo, polo** |
+
+**Cuidado com a regra dos ditongos abertos:** ela só caiu nas **paroxítonas**. Nas **oxítonas** e monossílabos, o acento continua: *herói, papéis, chapéu, céu, dói*.
+
+O trema só sobrevive em nomes próprios estrangeiros e seus derivados: *Müller, mülleriano*.
+
+## Acentos diferenciais que continuam
+
+- **pôr** (verbo) x **por** (preposição);
+- **pôde** (passado) x **pode** (presente);
+- **têm** e **vêm** (plural) x **tem** e **vem** (singular);
+- derivados de ter e vir: **ele detém / eles detêm**, **ele intervém / eles intervêm**.
+
+O acento em **fôrma** (molde) é **facultativo**.
+
+## Exemplos de cobrança
+
+1. "Saúde" e "baú" são acentuadas pela mesma regra. **Certo:** hiato de **u** tônico.
+2. "Idéia" está correta pelo Acordo vigente. **Errado:** ideia.
+3. "Herói" perdeu o acento. **Errado:** é oxítona, mantém.
+4. "Eles têm" e "ele tem" se diferenciam pelo acento. **Certo.**
+5. "Fácil" e "útil" são acentuadas por serem paroxítonas terminadas em **l**. **Certo.**
+
+## Resumo final
+
+- Proparoxítonas: todas.
+- Oxítonas: a, e, o, em (e plurais).
+- Paroxítonas: as que **não** terminam em a, e, o, em.
+- Hiato de i/u: acentua se sozinho ou com s, sem nh depois.
+- Novo Acordo: some o acento de éi/ói em paroxítonas, de ee/oo, do trema e de para/pelo/polo.
+- Ficam: pôr, pôde, têm, vêm.
+"""),
 ]
