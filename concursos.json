@@ -32,6 +32,32 @@
       "busca": "pm al pmal policia militar alagoas soldado praças cfp cebraspe policial maceio arapiraca nivel medio estadual"
     },
     {
+      "id": "pc-pe-agente-escrivao",
+      "status": "aberto",
+      "destaque": true,
+      "tag": "Prova em 07/03",
+      "tag_cor": "g",
+      "titulo": "PC PE Agente e Escrivão",
+      "uf": "PE",
+      "orgao": "Polícia Civil de Pernambuco",
+      "edital": "Edital nº 1 – PCPE/2026 · Cebraspe",
+      "banca": "Cebraspe",
+      "vagas": 1270,
+      "cargos": 2,
+      "prova": "2027-03-07",
+      "questoes": 612,
+      "cats": [
+        "prova",
+        "policial"
+      ],
+      "ordem": 2,
+      "a_partir_de": "44,90",
+      "url": "/pc-pe-agente-escrivao/",
+      "capa": "/img/pc-pe-agente-escrivao/capa.webp",
+      "imagem": "/img/pc-pe-agente-escrivao/capa.webp",
+      "busca": "pc pe pcpe policia civil pernambuco agente escrivao de policia cebraspe policial recife caruaru petrolina arcoverde nivel superior estadual"
+    },
+    {
       "id": "ibge-recenseador",
       "status": "aberto",
       "destaque": true,
@@ -55,7 +81,7 @@
         "prova"
       ],
       "tag_cor": "",
-      "ordem": 4
+      "ordem": 5
     },
     {
       "id": "portugues",
@@ -81,7 +107,7 @@
       ],
       "tag": "Para todo concurso",
       "tag_cor": "r",
-      "ordem": 8
+      "ordem": 9
     },
     {
       "id": "bnb",
@@ -107,7 +133,7 @@
         "pre"
       ],
       "tag_cor": "y",
-      "ordem": 7
+      "ordem": 8
     },
     {
       "id": "extremoz",
@@ -132,7 +158,7 @@
       ],
       "tag": "16 cargos",
       "tag_cor": "",
-      "ordem": 9
+      "ordem": 10
     },
     {
       "id": "policia-penal-rn",
@@ -169,7 +195,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 6,
+      "ordem": 7,
       "a_partir_de": "39,90",
       "url": "/inss/",
       "capa": "/img/inss/capa.webp",
@@ -193,7 +219,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 5,
+      "ordem": 6,
       "a_partir_de": "39,90",
       "url": "/bb/",
       "capa": "/img/bb/capa.webp",
@@ -219,7 +245,7 @@
       "cats": [
         "prova"
       ],
-      "ordem": 3,
+      "ordem": 4,
       "a_partir_de": "49,90",
       "url": "/receita-federal/",
       "capa": "/img/receita-federal/capa.webp",
@@ -246,7 +272,7 @@
         "prova",
         "policial"
       ],
-      "ordem": 2,
+      "ordem": 3,
       "a_partir_de": "39,90",
       "url": "/pm-sp-soldado/",
       "capa": "/img/pm-sp-soldado/capa.webp",
