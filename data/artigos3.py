@@ -4926,4 +4926,994 @@ O acento em **fôrma** (molde) é **facultativo**.
 - Novo Acordo: some o acento de éi/ói em paroxítonas, de ee/oo, do trema e de para/pelo/polo.
 - Ficam: pôr, pôde, têm, vêm.
 """),
+dict(slug="concurso-pm-pe-2027-soldado-edital-vagas-salario-datas",
+titulo="Concurso PM PE 2027 Soldado: edital, vagas, salário, requisitos e datas",
+desc="Concurso PM PE para Soldado: 1.250 vagas, soldo de R$ 5.617,92, requisitos, prova em 21/02/2027 e cronograma de todas as etapas do Edital 001/2026.",
+data="2026-12-26", produto="pm-pe-soldado", tag="PM PE", corpo="""
+O **concurso PM PE** para **Soldado QPMG** está com edital publicado e a prova já tem data: **21 de fevereiro de 2027**. O **Edital de Abertura nº 001/2026 – PMPE** saiu no Diário Oficial de Pernambuco de **29 de setembro de 2026**, com organização do **Instituto AOCP**. São **1.250 vagas** para soldado (o mesmo edital tem mais 70 para oficial, que não tratamos aqui).
+
+Abaixo está o que mais se pergunta sobre o edital: salário, requisitos, divisão das vagas, como é a prova e o calendário completo até a classificação final.
+
+## Resumo do edital
+
+| Item | O que diz o edital |
+|---|---|
+| Cargo | Soldado do Quadro de Praças Policiais Militares Gerais (QPMG) |
+| Banca | Instituto AOCP |
+| Vagas | 1.250 |
+| Soldo | R$ 5.617,92 |
+| Escolaridade | Ensino médio completo |
+| Taxa | R$ 180,00 |
+| Inscrições | encerradas (o prazo foi prorrogado até 23/11/2026) |
+| Prova objetiva e redação | 21/02/2027, pela manhã |
+
+Quem se inscreveu deve acompanhar duas datas próximas: o **edital com local e horário da prova sai em 02/02/2027** e o **cartão de informação fica disponível em 15/02/2027**.
+
+## Como as 1.250 vagas estão divididas
+
+O edital separa as vagas por modalidade de concorrência:
+
+| Modalidade | Vagas |
+|---|---|
+| Ampla concorrência | 811 |
+| Pretos e pardos | 313 |
+| Pessoas com deficiência | 63 |
+| Indígenas | 38 |
+| Quilombolas | 25 |
+| **Total** | **1.250** |
+
+A soma fecha exatamente em 1.250. Quem concorre por reserva passa por procedimentos próprios de verificação, que no cronograma ficam entre maio e junho de 2027.
+
+## Requisitos para ser Soldado da PM PE
+
+Os requisitos mais cobrados nas dúvidas dos candidatos são estes:
+
+- **Idade:** mínimo de **18 anos** na data de ingresso e máximo de **30 anos** na data da inscrição;
+- **Altura mínima:** **1,65 m para homens** e **1,60 m para mulheres**;
+- **Escolaridade:** ensino médio completo, comprovado na matrícula do curso de formação;
+- **CNH:** no mínimo **categoria B**.
+
+Repare que a escolaridade não precisa ser comprovada na inscrição, e sim na matrícula do curso de formação. Mesmo assim, não deixe para resolver isso na última hora.
+
+## Como é a prova
+
+A prova objetiva tem **60 questões de múltipla escolha com 5 alternativas** (A a E), cada uma valendo 1 ponto, divididas em três blocos de 20:
+
+| Bloco | Disciplinas |
+|---|---|
+| I | Língua Portuguesa (10) e História de Pernambuco (10) |
+| II | Raciocínio Lógico (10) e Informática (10) |
+| III | Direito Constitucional (10) e Direitos Humanos e Legislação Extravagante (10) |
+
+Para não ser eliminado, você precisa de **pelo menos 30% de cada bloco**, de **30% do total** e **não pode zerar nenhuma disciplina**. A **redação** vale **40 pontos**, tem de **15 a 20 linhas** e exige **mínimo de 12 pontos**. Somando, a primeira fase vale 100 pontos (60 da objetiva e 40 da redação).
+
+Detalhamos o conteúdo de cada disciplina no artigo [o que cai na prova da PM PE](/artigos/o-que-cai-na-prova-pm-pe-soldado-instituto-aocp/).
+
+## Etapas do concurso
+
+1. **Prova objetiva e redação** (eliminatórias e classificatórias);
+2. **Exames médicos** (eliminatório);
+3. **Exame de aptidão física – TAF** (eliminatório);
+4. **Avaliação psicológica** (eliminatória);
+5. **Curso de formação profissional** (eliminatório e classificatório), com a **investigação social** correndo em paralelo.
+
+Os índices do TAF estão no artigo [TAF da PM PE para Soldado](/artigos/taf-pm-pe-soldado-2027-indices-do-edital/).
+
+## Cronograma até a classificação final
+
+| Evento | Data prevista |
+|---|---|
+| Local e horário da prova | 02/02/2027 |
+| Prova objetiva e redação | 21/02/2027 |
+| Gabarito preliminar | 21/02/2027 |
+| Resultado final da objetiva | 09/04/2027 |
+| Resultado preliminar da redação | 26/04/2027 |
+| Exames médicos | 25 a 29/06/2027 |
+| TAF | 23/07 a 01/08/2027 |
+| Avaliação psicológica (presencial) | 29/08/2027 |
+| Classificação final | 14/10/2027 |
+
+As datas são as do Anexo I do edital e podem mudar por retificação. A última retificação, de novembro, mexeu apenas na análise dos laudos de candidatos com deficiência e manteve a prova em 21 de fevereiro. Confira sempre as publicações no site do Instituto AOCP.
+
+## Pegadinhas e dúvidas comuns
+
+- **"Tenho 30 anos, ainda posso?"** O limite de 30 anos é verificado na **data da inscrição**. Como as inscrições já terminaram, vale a idade que você tinha naquele momento.
+- **"Zerei Informática, mas fui bem no resto."** Eliminado: o edital proíbe zerar qualquer disciplina, mesmo com nota alta no total.
+- **"A redação de todo mundo é corrigida?"** Não. Pelo edital, a redação só é corrigida para quem atinge a pontuação mínima exigida na objetiva. Por isso a objetiva vem primeiro na sua preparação.
+- **"O TAF é antes do exame médico?"** Não. A ordem é exame médico, depois TAF, depois psicológico.
+
+## Resumo final
+
+- Edital 001/2026 – PMPE, Instituto AOCP, **1.250 vagas** de Soldado QPMG.
+- Soldo de **R$ 5.617,92**, ensino médio, CNH B, 18 a 30 anos, altura 1,65 m (H) e 1,60 m (M).
+- Prova em **21/02/2027**: 60 questões em 3 blocos + redação de 40 pontos.
+- Corte: 30% por bloco, 30% no total, nada zerado e 12 pontos na redação.
+- Classificação final prevista para **14/10/2027**.
+"""),
+dict(slug="taf-pm-pe-soldado-2027-indices-do-edital",
+titulo="TAF PM PE Soldado 2027: índices do edital, exercícios e regras de execução",
+desc="TAF da PM PE para Soldado: barra, salto, natação de 50 m, abdominal remador e corrida de 2.400 m com os índices mínimos do edital para homens e mulheres.",
+data="2026-12-26", produto="pm-pe-soldado", tag="PM PE", corpo="""
+O **TAF da PM PE** (no edital, **Exame de Aptidão Física**) é eliminatório: ou você atinge o índice mínimo em todos os testes, ou está fora, não importa a nota da prova escrita. Pelo cronograma do **Edital 001/2026 – PMPE**, o teste está previsto para **23 de julho a 1º de agosto de 2027**. Parece longe, mas quem começa a treinar só depois do resultado da objetiva costuma chegar no limite.
+
+Aqui estão os cinco testes, os índices exatos para homens e mulheres e as regras que mais eliminam candidatos.
+
+## Os índices mínimos do edital
+
+| Teste | Homens | Mulheres |
+|---|---|---|
+| Barra fixa | 5 repetições (dinâmica) | 25 segundos de sustentação (isometria) |
+| Salto em distância parado | 3,60 m | 2,80 m |
+| Natação 50 m | até 1 min 00 s | até 1 min 10 s |
+| Abdominal remador | 40 repetições em 1 minuto | 36 repetições em 1 minuto |
+| Corrida 2.400 m | até 11 min 30 s | até 13 min 30 s |
+
+Os índices estão nas Tabelas 14.1 (masculino) e 14.2 (feminino) do edital.
+
+## Como o TAF é dividido nos dois dias
+
+O exame acontece em **dois dias consecutivos**:
+
+- **1º dia:** barra fixa, salto em distância parado e natação de 50 m;
+- **2º dia:** abdominal remador e corrida de 2.400 m.
+
+Isso ajuda no planejamento: no segundo dia você precisa ter fôlego para a corrida logo depois do abdominal. Treine os dois na mesma sessão algumas vezes antes da prova.
+
+## Quantas tentativas você tem
+
+| Teste | Tentativas |
+|---|---|
+| Barra (dinâmica ou isometria) | 1 |
+| Salto em distância parado | até 3 (para na primeira que atingir o índice) |
+| Natação 50 m | 1 |
+| Abdominal remador | 1 |
+| Corrida 2.400 m | 1 |
+
+Só o salto dá margem de erro. Nos outros quatro testes, uma execução ruim elimina.
+
+## Regras de execução que mais eliminam
+
+**Barra fixa (homens).** A barra é **dinâmica**: cada repetição começa com os **cotovelos totalmente estendidos** e só conta quando o **queixo passa acima da barra**. O edital **proíbe balanço do corpo e impulso com as pernas** (o famoso "kipping"). Muita gente que faz 8 ou 10 em casa, com balanço, faz 3 ou 4 válidas na hora. Treine com o padrão do edital e peça para alguém contar como o avaliador contaria.
+
+**Barra isométrica (mulheres).** O teste é ficar **25 segundos** sustentada na barra. É uma tentativa só, então treine sempre com folga, mirando 35 a 40 segundos.
+
+**Abdominal remador.** Só contam as repetições **completas e corretas**. Repetição incompleta não é somada, e o avaliador avisa com um "não contei". Em ritmo de prova, 40 repetições em 60 segundos é uma a cada 1,5 segundo, então a técnica precisa estar automática.
+
+**Corrida.** A pista pode ter **300 ou 400 metros**, o que dá **8 ou 6 voltas**. Saber o número de voltas evita aquele erro de parar antes ou correr uma volta a mais.
+
+**Natação.** Estilo **livre**, e é **proibido se apoiar na borda ou nas raias** durante o percurso. Para quem não nada, os 50 m em 1 minuto são o teste mais difícil do TAF, e não dá para aprender em três semanas.
+
+## Ritmo de corrida que você precisa
+
+Fazer as contas ajuda a treinar com metas reais:
+
+| Sexo | Tempo máximo | Ritmo médio por km | Por volta de 400 m |
+|---|---|---|---|
+| Homens | 11 min 30 s | cerca de 4 min 48 s/km | cerca de 1 min 55 s |
+| Mulheres | 13 min 30 s | cerca de 5 min 38 s/km | cerca de 2 min 15 s |
+
+Os valores são aproximados (tempo total dividido por 2,4 km ou por 6 voltas). Treinar alguns segundos abaixo desse ritmo dá margem para o nervosismo e para a pista cheia.
+
+## Um plano simples até julho
+
+1. **Agora até a prova escrita:** 3 treinos por semana, curtos, para não roubar tempo de estudo. Corrida leve, barra e abdominal.
+2. **Depois de 21/02:** aumente para 4 ou 5 treinos, com natação pelo menos 2 vezes por semana se esse for seu ponto fraco.
+3. **Último mês:** faça simulados completos no formato dos dois dias, com tempo marcado.
+
+Se você tem algum problema de saúde, passe por avaliação médica antes de aumentar a carga. Lembre que o exame médico vem **antes** do TAF no cronograma (25 a 29 de junho de 2027).
+
+## Pegadinhas do TAF
+
+- **"Posso fazer a barra com pegada que eu quiser?"** Siga exatamente a descrição do edital. O que conta é o padrão do avaliador, não o da academia.
+- **"Se eu passar mal, refaço outro dia?"** Não conte com isso. Só há tentativa extra no salto.
+- **"A nota do TAF soma na classificação?"** Não. O TAF é **apenas eliminatório**: apto ou inapto.
+
+## Resumo final
+
+- Dois dias: barra, salto e natação no 1º; abdominal e corrida no 2º.
+- Homens: 5 barras, 3,60 m, 50 m em 1 min, 40 abdominais, 2.400 m em 11 min 30 s.
+- Mulheres: 25 s na barra, 2,80 m, 50 m em 1 min 10 s, 36 abdominais, 2.400 m em 13 min 30 s.
+- Uma tentativa em tudo, menos no salto (até 3).
+- Previsto para 23/07 a 01/08/2027.
+"""),
+dict(slug="o-que-cai-na-prova-pm-pe-soldado-instituto-aocp",
+titulo="O que cai na prova da PM PE Soldado: conteúdo do edital e como estudar",
+desc="O que cai na prova da PM PE para Soldado (Instituto AOCP): as 6 disciplinas, as leis cobradas, a nota de corte de cada bloco e um plano de estudo até 21/02.",
+data="2026-12-26", produto="pm-pe-soldado", tag="PM PE", corpo="""
+Saber **o que cai na prova da PM PE** é o primeiro passo para não perder tempo estudando o que o edital não pede. A prova de **Soldado QPMG** do **Edital 001/2026**, aplicada pelo **Instituto AOCP** em **21 de fevereiro de 2027**, tem **seis disciplinas com o mesmo peso**: 10 questões cada. Isso muda a estratégia, porque não existe "matéria que não vale a pena".
+
+## A estrutura da prova
+
+| Bloco | Disciplina | Questões |
+|---|---|---|
+| I | Língua Portuguesa | 10 |
+| I | História de Pernambuco | 10 |
+| II | Raciocínio Lógico | 10 |
+| II | Informática | 10 |
+| III | Direito Constitucional | 10 |
+| III | Direitos Humanos e Legislação Extravagante | 10 |
+| | Redação (15 a 20 linhas) | 40 pontos |
+
+Cada questão tem 5 alternativas e vale 1 ponto. O corte do edital é: **30% em cada bloco** (6 de 20), **30% do total** (18 de 60) e **nenhuma disciplina zerada**. Esse é o mínimo para não ser eliminado; para ser classificado entre 1.250 vagas, você vai precisar de bem mais.
+
+## Língua Portuguesa
+
+O conteúdo segue o padrão das provas de nível médio: **interpretação de texto**, tipologia e gêneros, ortografia, acentuação, classes de palavras, **concordância**, **regência**, **crase**, colocação pronominal, pontuação, sintaxe da oração e do período e reescrita de frases. Com 10 questões, a interpretação costuma ocupar uma parte grande. Gramática entra muito "dentro do texto", perguntando a função de uma palavra ou o efeito de uma troca.
+
+## História de Pernambuco
+
+É a disciplina que mais diferencia a PM PE de outros concursos, e muita gente deixa para depois. O edital pede:
+
+- colonização, **capitanias hereditárias** e **Duarte Coelho**;
+- economia do **açúcar** e a formação de **Olinda** e do **Recife**;
+- o **período holandês** e **Maurício de Nassau**;
+- os movimentos: **Insurreição Pernambucana (1654)**, **Guerra dos Mascates (1710)**, **Revolução Pernambucana (1817)**, **Confederação do Equador (1824)**, **Guerra dos Cabanos** e **Revolução Praieira (1848)**;
+- Pernambuco na República;
+- **cultura popular** (frevo, maracatu, culinária, festas) e aspectos afro-brasileiros.
+
+Dica prática: monte uma linha do tempo com ano, causa e resultado de cada movimento. Questões sobre a ordem dos fatos e sobre "qual movimento teve tal característica" são as mais previsíveis.
+
+## Raciocínio Lógico
+
+Lógica proposicional (conectivos, tabela-verdade, **equivalências** e **negações**), argumentação, diagramas e conjuntos, e a parte de **contagem**: princípio fundamental, permutação, arranjo, combinação e probabilidade. Negação de proposição composta e problemas com diagramas são os assuntos de retorno mais rápido para quem tem pouco tempo.
+
+## Informática
+
+O edital fixa versões, e isso importa: **Windows 11** (incluindo Painel de Controle e **Prompt de Comando**), **Microsoft Office 2019** (Word, Excel, PowerPoint) e **LibreOffice 7** (Writer, Calc, Impress). Também entram internet e intranet, navegadores, **computação em nuvem**, **segurança da informação** (malware, phishing, criptografia, autenticação), **backup** e restauração, arquivos e pastas e hardware. Estude atalhos e funções mais comuns do Excel e do Calc lado a lado.
+
+## Direito Constitucional
+
+Princípios fundamentais, **direitos e garantias fundamentais** (art. 5º, direitos sociais, nacionalidade, direitos políticos e remédios constitucionais), organização do Estado, administração pública e **militares dos estados (art. 42)**, os três Poderes, funções essenciais à Justiça e **defesa do Estado e das instituições democráticas**, onde está o **art. 144** (segurança pública). Súmulas vinculantes e jurisprudência dos tribunais superiores também estão no edital.
+
+## Direitos Humanos e Legislação Extravagante
+
+É o bloco com mais leis:
+
+| Tema | Norma |
+|---|---|
+| Teoria dos direitos humanos e incorporação de tratados | Constituição, art. 5º, §§ 2º e 3º |
+| Declaração Universal dos Direitos Humanos | 1948 |
+| Pacto de São José da Costa Rica | Decreto 678/1992 |
+| ECA | Lei 8.069/1990 |
+| Abuso de autoridade | Lei 13.869/2019 |
+| Tortura | Lei 9.455/1997 |
+| Maria da Penha | Lei 11.340/2006 |
+| Racismo | Lei 7.716/1989 |
+| Crimes ambientais | Lei 9.605/1998 |
+| Crimes hediondos | Lei 8.072/1990 |
+| Drogas | Lei 11.343/2006 |
+| Estatuto da Pessoa Idosa | Lei 10.741/2003 |
+| Estatuto da Juventude | Lei 12.852/2013 |
+| Estatuto dos Policiais Militares de PE | Lei Estadual 6.783/1974 |
+
+São 10 questões para muitas leis, então priorize os **tipos penais e as penas** das leis criminais (tortura, drogas, hediondos, racismo, abuso de autoridade) e os pontos mais conhecidos de cada estatuto. Temos resumos de [Lei de Tortura](/artigos/lei-de-tortura-9455-resumo-penas-omissao-concursos/), [crimes hediondos](/artigos/crimes-hediondos-lei-8072-rol-atualizado-resumo-concursos/), [Lei de Drogas](/artigos/lei-de-drogas-usuario-x-traficante-art-28-e-art-33-resumo/) e [abuso de autoridade](/artigos/lei-de-abuso-de-autoridade-13869-resumo-concursos/).
+
+## Redação
+
+Dissertação de **15 a 20 linhas**, avaliada em quatro critérios de 10 pontos: desenvolvimento do tema e argumentação, coesão e coerência, estrutura e gramática. Fuga ao tema, tipo de texto errado ou texto muito desestruturado zeram a nota. Treine pelo menos uma redação por semana sobre segurança pública, cidadania e temas sociais.
+
+## Como dividir o estudo até 21/02
+
+Com cerca de oito semanas, uma divisão possível:
+
+1. **Semanas 1 a 3:** Português, Constitucional e as leis penais (base que cai em tudo).
+2. **Semanas 4 e 5:** História de Pernambuco e Informática.
+3. **Semana 6:** Raciocínio Lógico e o restante da legislação.
+4. **Semanas 7 e 8:** questões no estilo AOCP, um simulado completo por semana e revisão dos erros.
+
+## Pegadinhas
+
+- **Zerar uma disciplina elimina**, mesmo com 50 acertos. Não abandone nenhuma.
+- **Versões do edital:** questão sobre recurso que só existe em outra versão do Office pode aparecer como alternativa errada.
+- **Leis alteradas com frequência**, como a Maria da Penha ([veja o que mudou em 2026](/artigos/lei-maria-da-penha-2026-o-que-mudou-resumo/)), devem ser estudadas pelo texto atualizado no Planalto.
+
+## Resumo final
+
+- 6 disciplinas × 10 questões, 5 alternativas, mais redação de 40 pontos.
+- Corte: 30% por bloco, 30% no total, nada zerado.
+- História de Pernambuco e as versões de software são os diferenciais do edital.
+- Legislação: foque nos tipos penais e penas.
+"""),
+dict(slug="lei-9099-juizados-especiais-criminais-transacao-penal-sursis-processual-resumo",
+titulo="Lei 9.099/95 resumo: infração de menor potencial ofensivo, transação penal e suspensão do processo",
+desc="Resumo da Lei 9.099/95 para concursos policiais: termo circunstanciado, composição civil, transação penal e suspensão condicional do processo, com súmulas.",
+data="2026-12-26", produto="pc-pe-agente-escrivao", tag="Processo Penal", corpo="""
+A **Lei 9.099/1995** criou os **Juizados Especiais Criminais (JECrim)** e é presença certa em provas de carreiras policiais, porque o policial é quem dá o primeiro passo do procedimento: o **termo circunstanciado**. As bancas cobram quatro institutos principais e as diferenças entre eles. Este resumo foi conferido no texto atual da lei, no Planalto.
+
+## O que é infração de menor potencial ofensivo (art. 61)
+
+São infrações de menor potencial ofensivo:
+
+- **todas as contravenções penais**; e
+- os **crimes com pena máxima não superior a 2 anos**, cumulada ou não com multa.
+
+O critério é a **pena máxima** em abstrato. Exemplo: um crime com pena de detenção de 6 meses a 2 anos entra; um com pena de 1 a 4 anos não entra no JECrim, mas pode receber a suspensão do processo (veja abaixo).
+
+## Os princípios do procedimento (art. 62)
+
+O processo se orienta por **oralidade, simplicidade, informalidade, economia processual e celeridade**, buscando, sempre que possível, a **reparação do dano** à vítima e a **aplicação de pena não privativa de liberdade**.
+
+## O papel da polícia: termo circunstanciado (art. 69)
+
+A autoridade policial que toma conhecimento da ocorrência **lavra termo circunstanciado** e o encaminha imediatamente ao Juizado, com o autor do fato e a vítima, providenciando as requisições dos exames periciais necessários. Não há inquérito policial como regra.
+
+O ponto mais cobrado está no parágrafo único: se o autor do fato for **encaminhado imediatamente ao Juizado** ou **assumir o compromisso de comparecer**, **não se imporá prisão em flagrante nem se exigirá fiança**. Em caso de violência doméstica, o juiz pode determinar, como cautelar, o afastamento do autor do lar.
+
+## Os quatro institutos despenalizadores
+
+| Instituto | Onde está | Quem propõe | Requisito central | Efeito |
+|---|---|---|---|---|
+| Composição dos danos civis | art. 74 | autor e vítima (acordo) | infração de menor potencial ofensivo | em ação privada ou condicionada, acordo homologado = renúncia à queixa ou representação |
+| Transação penal | art. 76 | Ministério Público | infração de menor potencial ofensivo, sem impedimentos do § 2º | pena restritiva de direitos ou multa, sem reincidência |
+| Representação nas lesões leves e culposas | art. 88 | vítima | lesão corporal leve ou culposa | a ação passa a depender de representação |
+| Suspensão condicional do processo | art. 89 | Ministério Público | pena mínima igual ou inferior a 1 ano | processo suspenso por 2 a 4 anos com condições |
+
+## Composição dos danos civis (art. 74)
+
+O acordo entre autor e vítima, reduzido a escrito e **homologado pelo juiz por sentença irrecorrível**, vale como **título executivo no juízo cível**. Se a ação penal for **privada** ou **pública condicionada à representação**, o acordo homologado **acarreta renúncia** ao direito de queixa ou de representação. Na ação pública incondicionada, o acordo não impede o prosseguimento.
+
+## Transação penal (art. 76)
+
+Havendo representação, ou sendo a ação pública incondicionada, e não sendo caso de arquivamento, o **Ministério Público pode propor a aplicação imediata de pena restritiva de direitos ou multa**.
+
+Não cabe a proposta (art. 76, § 2º) se o autor:
+
+1. já foi **condenado por crime a pena privativa de liberdade**, por sentença definitiva;
+2. já foi **beneficiado com transação nos últimos 5 anos**;
+3. tem antecedentes, conduta social, personalidade, motivos e circunstâncias que indiquem que a medida não é suficiente.
+
+Aceita a proposta, a pena **não gera reincidência** e fica registrada **apenas para impedir novo benefício em 5 anos** (§ 4º). Também não consta de certidão de antecedentes criminais.
+
+**Súmula Vinculante 35 (STF):** a homologação da transação penal **não faz coisa julgada material**. Descumpridas as cláusulas, retoma-se a situação anterior, e o MP pode oferecer denúncia ou requisitar inquérito.
+
+## Suspensão condicional do processo (art. 89)
+
+Vale para crimes com **pena mínima igual ou inferior a 1 ano**, estejam ou não na Lei 9.099. O MP, ao oferecer a denúncia, pode propor a suspensão por **2 a 4 anos**, desde que o acusado **não esteja sendo processado nem tenha sido condenado por outro crime**.
+
+Condições obrigatórias do § 1º:
+
+- reparar o dano, salvo impossibilidade;
+- não frequentar determinados lugares;
+- não se ausentar da comarca sem autorização do juiz;
+- comparecer mensalmente ao juízo para justificar suas atividades.
+
+Revogação **obrigatória**: o beneficiário passa a ser processado por **outro crime** ou não repara o dano sem motivo justificado. Revogação **facultativa**: processado por **contravenção** ou descumpre outra condição. Expirado o prazo sem revogação, o juiz **declara extinta a punibilidade**. **Não corre prescrição** durante a suspensão.
+
+**Súmula 243 (STJ):** em concurso material, formal ou continuidade delitiva, a suspensão não cabe quando a pena mínima, **somada ou com o aumento**, ultrapassar 1 ano. **Súmula 723 (STF)** traz a mesma lógica para o crime continuado.
+
+## Onde a Lei 9.099 não se aplica
+
+- **Justiça Militar** (art. 90-A);
+- **violência doméstica e familiar contra a mulher**: o art. 41 da Lei Maria da Penha afasta a Lei 9.099, e a **Súmula 536 do STJ** confirma que **não cabem transação penal nem suspensão do processo** nesses casos.
+
+## Pegadinhas de prova
+
+1. "Infração de menor potencial ofensivo é a de pena **mínima** até 2 anos." **Errado:** é pena **máxima** não superior a 2 anos.
+2. "A transação penal gera reincidência." **Errado:** só impede novo benefício por 5 anos.
+3. "A suspensão condicional do processo só cabe nas infrações de menor potencial ofensivo." **Errado:** cabe em qualquer crime com pena mínima até 1 ano.
+4. "No termo circunstanciado, o autor que se compromete a comparecer ao Juizado pode ser preso em flagrante se não pagar fiança." **Errado:** não se impõe flagrante nem se exige fiança.
+5. "Cabe transação penal em lesão corporal leve contra a mulher no âmbito doméstico." **Errado:** Súmula 536 do STJ.
+
+## Resumo final
+
+- Menor potencial ofensivo: contravenções + crimes com pena máxima até 2 anos.
+- Polícia lavra termo circunstanciado; com compromisso de comparecer, sem flagrante e sem fiança.
+- Composição civil homologada = renúncia na ação privada e na condicionada.
+- Transação: MP propõe; impedimentos do § 2º; não gera reincidência; SV 35.
+- Suspensão do processo: pena mínima até 1 ano, 2 a 4 anos de prova, sem prescrição.
+- Fora: Justiça Militar e violência doméstica contra a mulher.
+"""),
+dict(slug="declaracao-universal-dos-direitos-humanos-resumo-artigos-concursos",
+titulo="Declaração Universal dos Direitos Humanos resumo: os 30 artigos e o que cai em concursos",
+desc="Resumo da Declaração Universal dos Direitos Humanos (1948) para concursos policiais: os 30 artigos em tabela, natureza jurídica e pegadinhas de prova.",
+data="2026-12-26", produto="pm-pe-soldado", tag="Direitos Humanos", corpo="""
+A **Declaração Universal dos Direitos Humanos (DUDH)** aparece no edital de praticamente toda carreira policial que cobra Direitos Humanos, incluindo a **PM PE 2027**. É um texto curto, de **30 artigos**, e as questões costumam pedir duas coisas: o **conteúdo de um artigo específico** e a **natureza jurídica** do documento. Vamos às duas.
+
+## Dados básicos
+
+| Item | Informação |
+|---|---|
+| Adoção | 10 de dezembro de 1948 |
+| Órgão | Assembleia Geral da ONU |
+| Ato | Resolução 217 A (III) |
+| Local | Paris |
+| Estrutura | Preâmbulo + 30 artigos |
+
+O **10 de dezembro** é lembrado como Dia Internacional dos Direitos Humanos por causa dessa data.
+
+## Natureza jurídica: é tratado?
+
+Esta é a pegadinha mais comum. A DUDH foi adotada por **resolução** da Assembleia Geral, e não como tratado assinado e ratificado pelos Estados. Por isso, a posição tradicional é que ela **não tem, por si só, força jurídica vinculante** como um tratado. Ao mesmo tempo, muitos autores defendem que boa parte do seu conteúdo ganhou força de **costume internacional** e de **princípios gerais**, e ela inspirou os tratados que vieram depois, como os Pactos de 1966 e, nas Américas, o **Pacto de São José da Costa Rica** (no Brasil, Decreto 678/1992).
+
+Na prova, se a assertiva disser que "a DUDH foi ratificada pelo Brasil e incorporada com status de emenda constitucional", está **errada**. O rito do **art. 5º, § 3º, da Constituição** (aprovação em dois turnos, por três quintos dos votos, em cada Casa) vale para **tratados e convenções** internacionais sobre direitos humanos.
+
+## Os 30 artigos em uma tabela
+
+| Art. | Tema |
+|---|---|
+| 1º | Todos nascem livres e iguais em dignidade e direitos; dever de fraternidade |
+| 2º | Não discriminação (raça, cor, sexo, língua, religião, opinião, origem etc.) |
+| 3º | Vida, liberdade e segurança pessoal |
+| 4º | Proibição da escravidão e do tráfico de escravos |
+| 5º | Proibição da tortura e de tratamentos cruéis, desumanos ou degradantes |
+| 6º | Reconhecimento como pessoa perante a lei |
+| 7º | Igualdade perante a lei e proteção contra discriminação |
+| 8º | Recurso efetivo aos tribunais nacionais |
+| 9º | Ninguém será arbitrariamente preso, detido ou exilado |
+| 10 | Julgamento justo e público por tribunal independente e imparcial |
+| 11 | Presunção de inocência e irretroatividade penal |
+| 12 | Vida privada, família, lar, correspondência, honra e reputação |
+| 13 | Livre circulação no país e direito de sair e voltar ao próprio país |
+| 14 | Asilo contra perseguição |
+| 15 | Direito a uma nacionalidade |
+| 16 | Casamento com livre consentimento e proteção da família |
+| 17 | Propriedade, individual ou coletiva |
+| 18 | Liberdade de pensamento, consciência e religião, inclusive de mudar de crença |
+| 19 | Liberdade de opinião e expressão |
+| 20 | Reunião e associação pacíficas; ninguém é obrigado a se associar |
+| 21 | Participação no governo e eleições periódicas por sufrágio universal |
+| 22 | Segurança social e direitos econômicos, sociais e culturais |
+| 23 | Trabalho, salário igual por trabalho igual e sindicalização |
+| 24 | Repouso, lazer e férias remuneradas |
+| 25 | Padrão de vida adequado; proteção especial à maternidade e à infância |
+| 26 | Educação gratuita pelo menos no ensino elementar, que é obrigatório |
+| 27 | Participação na vida cultural e proteção dos direitos de autor |
+| 28 | Ordem social e internacional em que os direitos possam se realizar |
+| 29 | Deveres para com a comunidade e limites dos direitos fixados em lei |
+| 30 | Nenhuma interpretação pode servir para destruir os direitos da Declaração |
+
+## Como memorizar
+
+Uma divisão que ajuda:
+
+- **Arts. 1º e 2º:** a base, igualdade e não discriminação.
+- **Arts. 3º a 21:** direitos **civis e políticos** (liberdades, garantias processuais, privacidade, nacionalidade, política).
+- **Arts. 22 a 27:** direitos **econômicos, sociais e culturais** (seguridade, trabalho, descanso, padrão de vida, educação, cultura).
+- **Arts. 28 a 30:** fechamento, com a ordem internacional, os **deveres** e a **cláusula de interpretação**.
+
+Essa divisão conversa com a teoria das **gerações (ou dimensões) de direitos**, que também está nos editais: a primeira ligada às liberdades civis e políticas, a segunda aos direitos sociais e econômicos.
+
+## Os artigos mais ligados à atividade policial
+
+Para quem vai ser policial, os artigos **3º, 5º, 9º, 10 e 11** são os que mais conversam com o dia a dia e com a Constituição:
+
+- **Art. 5º** (tortura) tem paralelo no art. 5º, III, da Constituição e na **Lei 9.455/1997**;
+- **Art. 9º** (prisão arbitrária) dialoga com as regras de prisão em flagrante e por ordem judicial (art. 5º, LXI, da Constituição);
+- **Art. 11** (presunção de inocência) corresponde ao art. 5º, LVII, da Constituição.
+
+## Pegadinhas de prova
+
+1. "A DUDH foi aprovada pelo Conselho de Segurança da ONU." **Errado:** pela **Assembleia Geral**.
+2. "A DUDH não prevê deveres, apenas direitos." **Errado:** o **art. 29** fala em deveres para com a comunidade.
+3. "A DUDH garante educação gratuita em todos os níveis." **Errado:** gratuita **pelo menos** no ensino elementar e fundamental; o elementar é **obrigatório**; o superior é acessível conforme o mérito.
+4. "A Declaração admite que um direito seja interpretado para destruir outro direito nela previsto." **Errado:** art. 30.
+5. "A DUDH obriga a pessoa a se filiar a uma associação profissional." **Errado:** art. 20 diz que ninguém pode ser obrigado a fazer parte de uma associação.
+
+## Resumo final
+
+- Adotada em **10/12/1948**, pela **Assembleia Geral da ONU**, Resolução **217 A (III)**.
+- Preâmbulo + **30 artigos**: civis e políticos (3º a 21), econômicos, sociais e culturais (22 a 27).
+- É **resolução**, não tratado; a força vinculante formal é discutida, mas o conteúdo influencia todo o sistema.
+- Art. 29: deveres. Art. 30: cláusula de interpretação.
+"""),
+dict(slug="racismo-e-injuria-racial-diferenca-lei-7716-lei-14532-resumo",
+titulo="Racismo e injúria racial: diferença após a Lei 14.532/2023, penas e o que cai",
+desc="Diferença entre racismo e injúria racial depois da Lei 14.532/2023: art. 2º-A e art. 20 da Lei 7.716, penas, aumentos e a injúria do art. 140 do Código Penal.",
+data="2026-12-26", produto="pm-al-soldado", tag="Legislação Especial", corpo="""
+A diferença entre **racismo e injúria racial** mudou bastante com a **Lei 14.532/2023**, e as bancas de concursos policiais gostam de cobrar exatamente o "antes e depois". Hoje, a **injúria racial** está dentro da **Lei 7.716/1989** (Lei do Racismo), no **art. 2º-A**, e não mais no Código Penal. Vamos organizar o assunto como ele aparece na prova, com base no texto atual das leis no Planalto.
+
+## Antes e depois da Lei 14.532/2023
+
+| Ponto | Antes | Depois |
+|---|---|---|
+| Onde estava a injúria por raça, cor, etnia ou procedência nacional | Código Penal, art. 140, § 3º | Lei 7.716/1989, **art. 2º-A** |
+| Pena da injúria racial | reclusão de 1 a 3 anos e multa | **reclusão de 2 a 5 anos e multa** |
+| O que sobrou no art. 140, § 3º, do CP | raça, cor, etnia, religião, origem, idoso, deficiência | **religião, pessoa idosa ou com deficiência** |
+
+## Injúria racial (art. 2º-A da Lei 7.716)
+
+É **injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional**.
+
+- **Pena:** reclusão de **2 a 5 anos** e multa.
+- **Parágrafo único:** a pena é **aumentada de metade** se o crime for cometido mediante **concurso de duas ou mais pessoas**.
+
+A marca da injúria é a ofensa dirigida a **uma pessoa determinada**, atingindo a honra dela por um elemento racial. Exemplo: xingar um colega de trabalho usando termo pejorativo ligado à cor da pele dele.
+
+## Racismo em sentido estrito (art. 20 da Lei 7.716)
+
+É **praticar, induzir ou incitar a discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional**.
+
+- **Pena:** reclusão de **1 a 3 anos** e multa.
+- **§ 2º:** se for cometido por **meio de comunicação social, redes sociais, internet** ou publicação de qualquer natureza, a pena é de **2 a 5 anos** e multa.
+- **§ 2º-A:** se cometido no contexto de **atividades esportivas, religiosas, artísticas ou culturais destinadas ao público**, reclusão de **2 a 5 anos** e **proibição de frequentar** esses locais por **3 anos**.
+- **§ 2º-B:** as mesmas penas para quem obstar, impedir ou usar violência contra manifestações ou práticas religiosas.
+
+Aqui a conduta atinge a **coletividade**, um grupo inteiro. Exemplo: publicar nas redes sociais que pessoas de determinada etnia não deveriam ser contratadas.
+
+## Quadro comparativo para a prova
+
+| | Injúria racial | Racismo (art. 20) |
+|---|---|---|
+| Dispositivo | Lei 7.716, art. 2º-A | Lei 7.716, art. 20 |
+| Quem é atingido | pessoa determinada (honra) | coletividade, grupo |
+| Elementos | raça, cor, etnia, procedência nacional | raça, cor, etnia, **religião**, procedência nacional |
+| Pena base | 2 a 5 anos | 1 a 3 anos |
+| Aumento específico | metade, se 2 ou mais pessoas | 2 a 5 anos se por redes sociais/comunicação |
+
+Repare: **religião** aparece no art. 20, mas **não** no art. 2º-A. A injúria que usa elemento religioso continua no **art. 140, § 3º, do Código Penal**, com pena de **reclusão de 1 a 3 anos e multa**, assim como a injúria por condição de **pessoa idosa ou com deficiência**.
+
+## Aumentos de pena comuns (arts. 20-A e 20-B)
+
+- **Art. 20-A:** aumento de **1/3 até a metade** quando os crimes ocorrem em contexto ou com intuito de **descontração, diversão ou recreação**. É o chamado "racismo recreativo", a "piada" racista.
+- **Art. 20-B:** aumento de **1/3 até a metade** para os crimes dos arts. 2º-A e 20 praticados por **funcionário público** no exercício de suas funções ou a pretexto de exercê-las. Esse é especialmente importante para quem vai ser policial.
+
+## Outras regras importantes
+
+- **Art. 20-C:** na interpretação, o juiz deve considerar discriminatória qualquer atitude ou tratamento dado a pessoa ou grupo minoritário que cause **constrangimento, humilhação, vergonha, medo ou exposição indevida**, e que normalmente não seria dispensado a outros grupos.
+- **Art. 20-D:** a vítima dos crimes de racismo deve estar acompanhada de **advogado ou defensor público** em todos os atos processuais.
+
+## Imprescritível e inafiançável
+
+A Constituição, no **art. 5º, XLII**, diz que a **prática do racismo constitui crime inafiançável e imprescritível**, sujeito a pena de reclusão. Antes mesmo da Lei 14.532, o **STF**, no **HC 154.248** (2021), entendeu que a injúria racial é espécie de racismo e, portanto, também **imprescritível**. Com a mudança para a Lei 7.716, esse entendimento ficou alinhado com o texto legal.
+
+## Pegadinhas de prova
+
+1. "A injúria racial continua prevista no art. 140, § 3º, do Código Penal." **Errado:** saiu do CP e foi para o art. 2º-A da Lei 7.716.
+2. "A injúria em razão de religião passou para a Lei 7.716." **Errado:** a injúria religiosa continua no art. 140, § 3º, do CP.
+3. "A pena da injúria racial é de 1 a 3 anos." **Errado:** é de **2 a 5 anos** e multa.
+4. "O policial que comete injúria racial em serviço tem a pena aumentada." **Certo:** art. 20-B, de 1/3 até a metade.
+5. "Racismo praticado pela internet tem a mesma pena do caput." **Errado:** o § 2º prevê 2 a 5 anos.
+
+## Resumo final
+
+- Injúria racial = ofensa à honra de **pessoa determinada** por raça, cor, etnia ou procedência nacional, **art. 2º-A**, **2 a 5 anos**.
+- Racismo = discriminação contra **grupo**, **art. 20**, **1 a 3 anos** (2 a 5 nas redes ou em eventos públicos).
+- Religião, pessoa idosa e deficiência: injúria do **art. 140, § 3º, do CP** (1 a 3 anos).
+- Aumentos: recreativo (20-A) e funcionário público (20-B).
+- Racismo é inafiançável e imprescritível (CF, art. 5º, XLII).
+"""),
+dict(slug="lancamento-tributario-modalidades-oficio-declaracao-homologacao-ctn",
+titulo="Lançamento tributário: modalidades de ofício, por declaração e por homologação (CTN)",
+desc="Lançamento tributário no CTN, arts. 142 a 150: conceito, as três modalidades com exemplos, revisão de ofício e o que a LC 236/2026 mudou no tema.",
+data="2026-12-26", produto="receita-federal", tag="Direito Tributário", corpo="""
+O **lançamento tributário** é o ato que **constitui o crédito tributário**, e é um dos temas mais previsíveis de Direito Tributário em provas fiscais como a da **Receita Federal**. O assunto está nos **arts. 142 a 150 do Código Tributário Nacional** (Lei 5.172/1966), que foram parcialmente alterados pela **Lei Complementar 236/2026**. Este resumo segue o texto compilado do Planalto.
+
+## Conceito (art. 142)
+
+Compete **privativamente à autoridade administrativa** constituir o crédito tributário pelo lançamento, que é o procedimento destinado a:
+
+- verificar a ocorrência do **fato gerador**;
+- determinar a **matéria tributável**;
+- calcular o **montante** do tributo;
+- identificar o **sujeito passivo**;
+- sendo o caso, **propor a aplicação da penalidade**.
+
+A atividade é **vinculada e obrigatória**, sob pena de responsabilidade funcional (§ 1º, com redação dada pela LC 236/2026). Ou seja, a autoridade não escolhe se lança: verificado o fato gerador, ela deve lançar.
+
+Guarde a lógica: o **fato gerador** faz nascer a **obrigação**; o **lançamento** constitui o **crédito**.
+
+## Lei aplicável (arts. 143 e 144)
+
+- **Moeda estrangeira (art. 143):** a conversão é feita pelo câmbio do **dia do fato gerador**.
+- **Lei do fato gerador (art. 144):** o lançamento se rege pela lei **vigente na data do fato gerador**, ainda que depois modificada ou revogada. É uma aplicação da irretroatividade.
+- **Exceção (§ 1º):** aplica-se ao lançamento a lei posterior que institua **novos critérios de apuração ou processos de fiscalização**, amplie os **poderes de investigação** ou dê **maiores garantias ou privilégios** ao crédito, **exceto** para atribuir responsabilidade tributária a terceiros. São regras de procedimento, por isso alcançam fatos passados.
+
+## Alteração do lançamento (arts. 145 e 146)
+
+Depois de **notificado** ao sujeito passivo, o lançamento só pode ser alterado por:
+
+1. **impugnação** do sujeito passivo;
+2. **recurso de ofício**;
+3. **iniciativa de ofício** da autoridade, nos casos do art. 149.
+
+A **mudança de critério jurídico** adotado pela administração só vale, para o mesmo sujeito passivo, quanto a **fatos geradores posteriores** à sua introdução (art. 146). A LC 236/2026 ampliou o texto para alcançar mudanças decorrentes de decisão administrativa ou judicial e de sentença arbitral na arbitragem especial tributária e aduaneira.
+
+## As três modalidades
+
+| Modalidade | Artigo | Quem faz o quê | Exemplos clássicos |
+|---|---|---|---|
+| De ofício (direto) | art. 149 | a autoridade apura tudo sozinha, com os dados que já tem | IPTU, IPVA, taxas, autos de infração |
+| Por declaração (misto) | art. 147 | o contribuinte declara, a autoridade calcula e notifica | ITBI e ITCMD em muitas legislações locais |
+| Por homologação (autolançamento) | art. 150 | o contribuinte apura e paga antes; a autoridade homologa | IRPF, IRPJ, ICMS, IPI, PIS, Cofins |
+
+Os exemplos variam conforme a lei de cada ente. A prova cobra principalmente o **critério**: quem tem a iniciativa e em que momento o contribuinte participa.
+
+## Lançamento por declaração (art. 147)
+
+É feito com base na **declaração do sujeito passivo ou de terceiro**, que presta à autoridade as informações de fato indispensáveis.
+
+- **Retificação pelo declarante (§ 1º):** quando quer **reduzir ou excluir** tributo, só é admitida mediante **comprovação do erro** e **antes de notificado o lançamento**.
+- **Erros visíveis (§ 2º):** os apuráveis pelo próprio exame da declaração são **retificados de ofício** pela autoridade.
+
+## Arbitramento (art. 148)
+
+Quando o cálculo depende do valor de bens, direitos, serviços ou atos, e as declarações ou documentos do contribuinte forem **omissos ou não merecerem fé**, a autoridade pode **arbitrar** o valor, mediante processo regular, **ressalvada a avaliação contraditória**. Arbitramento **não é modalidade** de lançamento: é uma técnica usada dentro de um lançamento de ofício.
+
+## Lançamento e revisão de ofício (art. 149)
+
+O art. 149 tem nove incisos. Os mais cobrados:
+
+- quando a **lei** assim determinar (inciso I);
+- declaração **não prestada** no prazo (II);
+- falta de atendimento a **pedido de esclarecimento** (III);
+- **falsidade, erro ou omissão** em elemento de declaração obrigatória (IV);
+- ação ou omissão que dê lugar a **penalidade pecuniária** (VI);
+- **dolo, fraude ou simulação** (VII);
+- **fato não conhecido ou não provado** no lançamento anterior (VIII);
+- **fraude ou falta funcional** da autoridade no lançamento anterior (IX).
+
+**Parágrafo único:** a revisão só pode começar enquanto **não extinto o direito da Fazenda Pública**, ou seja, dentro do prazo decadencial.
+
+## Lançamento por homologação (art. 150)
+
+A lei atribui ao sujeito passivo o dever de **antecipar o pagamento** sem prévio exame da autoridade. O lançamento se completa com a **homologação**, expressa ou tácita.
+
+- **§ 1º:** o pagamento antecipado extingue o crédito **sob condição resolutória** da ulterior homologação.
+- **§ 4º:** se a lei não fixar outro prazo, a homologação ocorre em **5 anos a contar do fato gerador**; passado esse prazo sem manifestação, considera-se **homologado tacitamente**, salvo dolo, fraude ou simulação.
+- **Novos §§ 5º e 6º (LC 236/2026):** havendo **dolo, fraude ou simulação**, o prazo segue o **art. 173, I** (primeiro dia do exercício seguinte); havendo **pagamento parcial**, o prazo decadencial conta do **fato gerador**.
+
+Para entender os prazos com calma, veja [decadência e prescrição tributária](/artigos/decadencia-e-prescricao-tributaria-diferenca/).
+
+## Pegadinhas de prova
+
+1. "O lançamento é atividade discricionária." **Errado:** é vinculada e obrigatória.
+2. "O lançamento se rege pela lei vigente na data em que é realizado." **Errado:** pela lei da data do **fato gerador** (com as exceções procedimentais do § 1º).
+3. "Lei posterior que amplia poderes de fiscalização pode ser usada para atribuir responsabilidade a terceiros por fatos passados." **Errado:** essa é justamente a ressalva do art. 144, § 1º.
+4. "Arbitramento é a quarta modalidade de lançamento." **Errado.**
+5. "No lançamento por homologação, o pagamento antecipado extingue o crédito de forma definitiva." **Errado:** sob condição resolutória.
+
+## Resumo final
+
+- Lançamento constitui o crédito; é privativo, vinculado e obrigatório.
+- Lei do fato gerador, salvo normas de procedimento e garantias.
+- Três modalidades: de ofício (149), por declaração (147) e por homologação (150).
+- Homologação tácita em 5 anos do fato gerador; com dolo, fraude ou simulação, art. 173, I.
+- LC 236/2026 mexeu nos arts. 142, 146 e 150.
+"""),
+dict(slug="auxilio-acidente-inss-requisitos-valor-quem-tem-direito-concurso",
+titulo="Auxílio-acidente INSS: requisitos, valor, quem tem direito e acumulação",
+desc="Auxílio-acidente para o concurso do INSS: requisitos do art. 86 da Lei 8.213, valor de 50%, segurados com direito, carência e regras de acumulação.",
+data="2026-12-26", produto="inss", tag="INSS", corpo="""
+O **auxílio-acidente** é o benefício do INSS que mais confunde candidatos, porque se parece com o auxílio por incapacidade temporária e com a aposentadoria por incapacidade, mas tem lógica própria: ele é uma **indenização**. Quem entende essa ideia acerta a maioria das questões. O resumo abaixo segue o texto atual da **Lei 8.213/1991** no Planalto.
+
+## O que é (art. 86, caput)
+
+O auxílio-acidente é concedido **como indenização** ao segurado quando, **após a consolidação das lesões** decorrentes de **acidente de qualquer natureza**, resultarem **sequelas que impliquem redução da capacidade** para o trabalho que ele **habitualmente exercia**.
+
+Três pontos dessa frase caem muito:
+
+1. **Indenização:** o segurado pode continuar trabalhando e recebendo salário.
+2. **Acidente de qualquer natureza:** não precisa ser acidente do trabalho. Vale um acidente doméstico ou de trânsito fora do serviço.
+3. **Redução da capacidade:** não é incapacidade total. Se houver incapacidade total e permanente, o caso é de aposentadoria por incapacidade permanente.
+
+## Quem tem direito (art. 18, § 1º)
+
+Só alguns segurados podem receber auxílio-acidente:
+
+| Segurado | Tem direito? |
+|---|---|
+| Empregado | sim |
+| Empregado doméstico | sim |
+| Trabalhador avulso | sim |
+| Segurado especial | sim |
+| Contribuinte individual | não |
+| Facultativo | não |
+
+São os segurados dos incisos I, II, VI e VII do art. 11. O contribuinte individual e o facultativo ficam de fora, e essa é uma das pegadinhas mais frequentes.
+
+## Carência (art. 26, I)
+
+O auxílio-acidente **independe de carência**, assim como a pensão por morte e o salário-família. Veja a lista completa no nosso artigo sobre [carência no INSS](/artigos/carencia-inss-tabela-beneficios/).
+
+## Valor e início
+
+| Regra | Onde está | O que diz |
+|---|---|---|
+| Valor | art. 86, § 1º | **50% do salário de benefício** |
+| Início | art. 86, § 2º | dia seguinte ao da **cessação do auxílio por incapacidade temporária** |
+| Fim | art. 86, § 1º | véspera do início de **qualquer aposentadoria** ou data do óbito |
+| Salário | art. 86, § 2º e § 3º | é devido independentemente de qualquer remuneração; receber salário não prejudica o benefício |
+
+Por ser indenização, o valor **pode ser inferior ao salário mínimo**. Isso é coerente com a Constituição, que garante o mínimo ao benefício que **substitui** o salário de contribuição ou o rendimento do trabalho; o auxílio-acidente não substitui, apenas complementa.
+
+## Acumulação: o que pode e o que não pode
+
+- **Com salário:** pode. É a essência do benefício.
+- **Com outro benefício, exceto aposentadoria:** pode (art. 86, § 3º). Exemplo: auxílio-acidente com pensão por morte.
+- **Com qualquer aposentadoria:** **não pode** (art. 86, § 2º). O benefício termina na véspera da aposentadoria.
+- **Mais de um auxílio-acidente:** **não pode** (art. 124, V).
+- **Com seguro-desemprego:** **pode**. O parágrafo único do art. 124 veda seguro-desemprego com benefício de prestação continuada, **exceto pensão por morte ou auxílio-acidente**.
+
+**Súmula 507 do STJ:** a acumulação de auxílio-acidente com aposentadoria só é possível se a **lesão incapacitante e a aposentadoria forem anteriores a 11/11/1997**, data da mudança feita pela Medida Provisória que deu origem à Lei 9.528/1997.
+
+E como o segurado não perde o valor quando se aposenta? O **art. 31** manda que o valor mensal do auxílio-acidente **integre o salário de contribuição** para o cálculo do salário de benefício de qualquer aposentadoria. Ou seja, ele "entra" na conta da aposentadoria.
+
+## Perda auditiva (art. 86, § 4º)
+
+A perda da audição, **em qualquer grau**, só dá direito ao auxílio-acidente quando, além do reconhecimento do **nexo de causa** entre o trabalho e a doença, resultar **comprovadamente** na **redução ou perda da capacidade** para o trabalho que o segurado habitualmente exercia.
+
+## Comparação rápida com os benefícios por incapacidade
+
+| | Auxílio por incapacidade temporária | Auxílio-acidente | Aposentadoria por incapacidade permanente |
+|---|---|---|---|
+| Situação | incapaz **temporariamente** | capaz, mas com **capacidade reduzida** | incapaz **total e permanentemente** |
+| Natureza | substitui a renda | **indeniza** | substitui a renda |
+| Carência | 12 contribuições (com exceções) | **não tem** | 12 contribuições (com exceções) |
+| Pode trabalhar recebendo? | não | **sim** | não |
+
+## Pegadinhas de prova
+
+1. "O auxílio-acidente só é devido em caso de acidente do trabalho." **Errado:** acidente de **qualquer natureza**.
+2. "O contribuinte individual tem direito ao auxílio-acidente." **Errado:** só empregado, doméstico, avulso e segurado especial.
+3. "O auxílio-acidente exige carência de 12 contribuições." **Errado:** independe de carência.
+4. "O auxílio-acidente pode ser acumulado com aposentadoria concedida em 2020." **Errado:** é vedado; a exceção da Súmula 507 é para lesão e aposentadoria anteriores a 11/11/1997.
+5. "O auxílio-acidente cessa quando o segurado volta a trabalhar." **Errado:** é devido independentemente de remuneração.
+
+## Resumo final
+
+- Indenização por **sequela que reduz** a capacidade para o trabalho habitual.
+- Acidente de **qualquer natureza**; **sem carência**.
+- Só para **empregado, doméstico, avulso e segurado especial**.
+- **50% do salário de benefício**, a partir do dia seguinte à cessação do auxílio por incapacidade temporária.
+- Acumula com salário e outros benefícios, **menos aposentadoria** e outro auxílio-acidente.
+- Seu valor entra no cálculo da futura aposentadoria (art. 31).
+"""),
+dict(slug="copom-e-taxa-selic-o-que-e-como-funciona-meta-de-inflacao-concursos",
+titulo="Copom e taxa Selic: o que é, como funciona e a meta de inflação (resumo para concursos)",
+desc="Copom e taxa Selic para concursos bancários: quem vota, como são as reuniões, Selic Meta x Selic Over, meta contínua de inflação e o que cai na prova.",
+data="2026-12-26", produto="bb", tag="Conhecimentos Bancários", corpo="""
+**Copom e taxa Selic** estão entre os temas de política monetária mais cobrados em **Conhecimentos Bancários** e **Atualidades do Mercado Financeiro**, em provas como as do **Banco do Brasil** e do **Banco do Nordeste**. As questões cobram quem decide, como a decisão é comunicada e qual é a relação entre Selic e inflação. O resumo abaixo foi conferido nas páginas do Banco Central e no Decreto 12.079/2024.
+
+## O que é o Copom
+
+O **Comitê de Política Monetária (Copom)** é o órgão do **Banco Central do Brasil** que define a **meta para a taxa Selic**. Foi instituído em **20 de junho de 1996**.
+
+| Item | Como funciona |
+|---|---|
+| Quem vota | o **Presidente** e os **Diretores** do Banco Central |
+| Como decide | por **maioria simples** de votos |
+| Reuniões ordinárias | **oito por ano**, com calendário divulgado com antecedência |
+| Formato | duas sessões em dias seguidos: análise da conjuntura e, no segundo dia, a decisão |
+| Comunicado | divulgado ao fim da segunda sessão, a partir das 18h |
+| Ata | publicada às 8h da terça-feira da semana seguinte, dentro de 6 dias úteis |
+
+Chefes de departamentos técnicos do BC participam da primeira sessão, mas **sem voto**. Na prova, se a assertiva disser que o Ministro da Fazenda vota no Copom, está **errada**: o Ministro integra o **Conselho Monetário Nacional (CMN)**, que é outro órgão.
+
+## Copom x CMN: quem faz o quê
+
+| Órgão | Papel na política monetária |
+|---|---|
+| **CMN** | fixa a **meta de inflação**, o **intervalo de tolerância** e o **índice de preços**, sob proposta do Ministro da Fazenda |
+| **Copom (BC)** | define a **meta da Selic** para perseguir a meta de inflação |
+| **Banco Central** | executa a política, atuando no mercado aberto para manter a Selic efetiva próxima da meta |
+
+Esse é o coração do **regime de metas para a inflação**: o governo, via CMN, diz **onde** a inflação deve estar; o Banco Central, via Copom, escolhe **o juro** para levá-la até lá. A meta é medida pelo **IPCA**, calculado pelo IBGE.
+
+## Selic Meta e Selic Over
+
+- **Selic Meta:** a taxa **definida pelo Copom** em cada reunião. É a que aparece no noticiário.
+- **Selic efetiva (ou Selic Over):** a taxa média das operações compromissadas de um dia com **títulos públicos federais** registradas no **Sistema Especial de Liquidação e de Custódia (Selic)**. O BC atua com operações de mercado aberto para que ela fique **próxima da meta**.
+
+O nome da taxa vem do próprio sistema: **Selic** = Sistema Especial de Liquidação e de Custódia.
+
+## Como a Selic afeta a inflação
+
+O raciocínio cobrado nas provas é o da **transmissão da política monetária**:
+
+1. O Copom **sobe** a Selic.
+2. O crédito fica **mais caro** e aplicar dinheiro fica mais atraente.
+3. Famílias e empresas **consomem e investem menos**.
+4. A demanda cai e a **inflação tende a desacelerar**.
+
+O caminho inverso vale para a **redução** da Selic, que estimula a atividade econômica. Por isso se fala em **política monetária contracionista** (alta de juros) e **expansionista** (queda de juros).
+
+## A meta contínua de inflação
+
+Desde **1º de janeiro de 2025**, vale o sistema do **Decreto 12.079/2024**, conhecido como **meta contínua**:
+
+- a meta é verificada **todo mês**, olhando a inflação **acumulada em 12 meses**, e não mais só no fim do ano-calendário;
+- a meta fixada pelo CMN é de **3%**, com **intervalo de tolerância de 1,5 ponto percentual** para cima ou para baixo;
+- a meta é considerada **descumprida** quando a inflação fica **fora do intervalo por seis meses consecutivos**;
+- nesse caso, o BC publica uma **nota no Relatório de Política Monetária** e uma **carta aberta ao Ministro da Fazenda**, explicando as causas, as providências e o prazo esperado para a inflação voltar ao intervalo;
+- mudanças na meta pelo CMN exigem antecedência mínima de **36 meses**.
+
+O decreto revogou o antigo **Decreto 3.088/1999**, que criou o regime de metas, mantendo-o apenas para a meta de 2024.
+
+## Os instrumentos de política monetária
+
+Além da Selic, as provas cobram os instrumentos clássicos do BC:
+
+| Instrumento | Efeito de um aumento |
+|---|---|
+| Operações de mercado aberto (venda de títulos) | retira dinheiro de circulação (contracionista) |
+| Recolhimento compulsório | menos dinheiro para os bancos emprestarem (contracionista) |
+| Redesconto (taxa maior ou acesso mais restrito) | crédito de liquidez mais caro (contracionista) |
+
+O **mercado aberto** é o instrumento mais usado no dia a dia, justamente para manter a Selic efetiva perto da meta.
+
+## Pegadinhas de prova
+
+1. "O CMN define a taxa Selic." **Errado:** quem define é o **Copom**; o CMN fixa a **meta de inflação**.
+2. "O Ministro da Fazenda tem voto no Copom." **Errado:** só o Presidente e os Diretores do BC votam.
+3. "Com a meta contínua, a meta é verificada apenas em dezembro." **Errado:** a verificação é mensal, com a inflação de 12 meses.
+4. "A carta aberta é enviada quando a inflação fica fora do intervalo em um único mês." **Errado:** são **seis meses consecutivos**.
+5. "Elevar a Selic é uma política expansionista." **Errado:** é **contracionista**.
+
+## Resumo final
+
+- Copom: órgão do BC, criado em 1996, **8 reuniões por ano**, votam Presidente e Diretores.
+- Define a **Selic Meta**; a **Selic Over** é a média das compromissadas de um dia com títulos públicos.
+- CMN fixa a **meta de inflação** (3% ± 1,5 p.p., IPCA).
+- Meta contínua desde 2025: descumprimento após **6 meses seguidos** fora do intervalo, com carta aberta.
+- Selic alta = crédito caro = demanda menor = inflação menor.
+"""),
+dict(slug="fne-fundo-constitucional-de-financiamento-do-nordeste-resumo-concurso-bnb",
+titulo="FNE: Fundo Constitucional de Financiamento do Nordeste, resumo para o concurso do BNB",
+desc="FNE para o concurso do Banco do Nordeste: origem no art. 159 da Constituição, Lei 7.827/89, fonte dos recursos, semiárido, beneficiários e quem administra.",
+data="2026-12-26", produto="bnb", tag="Banco do Nordeste", corpo="""
+O **FNE (Fundo Constitucional de Financiamento do Nordeste)** é o principal instrumento de crédito do **Banco do Nordeste** e, por isso, um assunto natural para a prova de **Analista Bancário do BNB**. Ele é regulado pela **Lei 7.827/1989**, que também criou o FNO (Norte) e o FCO (Centro-Oeste). Este resumo foi conferido no texto compilado da lei no Planalto e na Constituição.
+
+## De onde vem o FNE: a Constituição
+
+O **art. 159, I, "c", da Constituição** destina **3%** do produto da arrecadação do **Imposto de Renda** e do **IPI** a programas de financiamento ao **setor produtivo** das regiões **Norte, Nordeste e Centro-Oeste**, por meio de suas **instituições financeiras de caráter regional**, de acordo com os planos regionais de desenvolvimento. O mesmo dispositivo assegura **ao semiárido do Nordeste a metade** dos recursos destinados à região.
+
+A **Lei 7.827/1989** regulamentou esse comando e criou os três fundos.
+
+## Como os 3% são divididos (art. 6º)
+
+| Fundo | Região | Parcela do IR e IPI | Administrador |
+|---|---|---|---|
+| **FNE** | Nordeste | **1,8%** | **Banco do Nordeste (BNB)** |
+| FNO | Norte | 0,6% | Banco da Amazônia (Basa) |
+| FCO | Centro-Oeste | 0,6% | Banco do Brasil |
+| **Total** | | **3%** | |
+
+O FNE recebe sozinho **60%** do total dos fundos constitucionais (1,8 de 3 pontos). Essa conta já caiu em prova.
+
+## Objetivo e área de atuação
+
+O **art. 2º** diz que os fundos têm o objetivo de contribuir para o **desenvolvimento econômico e social** das regiões, por meio das instituições financeiras federais de caráter regional, mediante **financiamento a programas de setores produtivos**, em compatibilidade com os planos regionais.
+
+A área do FNE (art. 5º) abrange os nove estados do Nordeste (**MA, PI, CE, RN, PB, PE, AL, SE e BA**) e também as partes de **Minas Gerais** e do **Espírito Santo** incluídas na área de atuação da **Sudene**. O **semiárido** é a região natural inserida na área da Sudene, definida em portaria.
+
+E a regra do semiárido está repetida na lei: o FNE aplica **metade** dos recursos que recebe em atividades **no semiárido** (art. 2º, § 2º).
+
+## Quem pode tomar crédito (art. 4º)
+
+São beneficiários os **produtores e empresas**, **pessoas físicas e jurídicas**, e as **cooperativas de produção** que desenvolvam atividades produtivas nos setores:
+
+- agropecuário;
+- mineral;
+- industrial e agroindustrial;
+- comercial e de serviços.
+
+A lei também permite financiar **estudantes** de cursos superiores e de educação profissional técnica **não gratuitos** e projetos de **infraestrutura econômica**, dentro das regras de cada programa.
+
+## Diretrizes que mais caem (art. 3º)
+
+Entre as diretrizes da lei, as mais cobradas são:
+
+- concessão de financiamentos **exclusivamente aos setores produtivos** das regiões;
+- **tratamento preferencial** às atividades produtivas de **pequenos e miniprodutores rurais**, **pequenas e microempresas** e às que utilizem intensivamente matérias-primas e mão de obra locais;
+- **preservação do meio ambiente**;
+- prazos e custos adequados às peculiaridades da atividade;
+- **vedação de aplicação de recursos a fundo perdido**.
+
+Fique atento a esta última: o FNE **não doa**, ele **empresta**. Assertiva que fale em "subvenção a fundo perdido com recursos do FNE" está errada.
+
+## Quem administra (art. 13)
+
+A administração do FNE é **distinta e autônoma** em relação aos outros fundos e é exercida por três órgãos:
+
+| Órgão | Papel |
+|---|---|
+| **Conselho Deliberativo da Sudene** | aprova anualmente as diretrizes, prioridades e programas de financiamento |
+| **Ministério responsável pela integração e desenvolvimento regional** | estabelece diretrizes e orientações gerais, compatibilizando com a política nacional |
+| **Banco do Nordeste** | aplica os recursos, analisa e contrata as operações, conforme os programas aprovados |
+
+O conselho deliberativo deve **aprovar os programas até 15 de dezembro** de cada ano, para vigorar no ano seguinte (art. 14).
+
+## Outras regras de prova
+
+- Os recursos dos fundos **não estão sujeitos às restrições de controle monetário** de natureza conjuntural (art. 2º, § 1º).
+- O BNB pode receber os recursos para operar **em nome próprio**, dentro de limites ligados ao seu patrimônio fixados pelo **CMN** (art. 9º-A).
+- Outras instituições autorizadas pelo Banco Central podem operar recursos repassados pelo banco administrador, assumindo o risco da operação perante o fundo (art. 9º).
+
+## Pegadinhas de prova
+
+1. "O FNE recebe 3% do IR e do IPI." **Errado:** recebe **1,8%**; os 3% são a soma dos três fundos.
+2. "O FCO é administrado pelo Banco do Nordeste." **Errado:** pelo **Banco do Brasil**.
+3. "O FNE pode aplicar recursos a fundo perdido em projetos sociais." **Errado:** a lei veda.
+4. "A área do FNE se limita aos nove estados do Nordeste." **Errado:** inclui as partes de MG e ES da área da Sudene.
+5. "O semiárido deve receber um terço dos recursos do FNE." **Errado:** **metade**.
+
+## Resumo final
+
+- Base: **CF, art. 159, I, "c"** (3% do IR e IPI) e **Lei 7.827/1989**.
+- FNE = **1,8%**, administrado pelo **BNB**; FNO (Basa) e FCO (BB) com 0,6% cada.
+- **Metade** para o **semiárido**.
+- Só setor produtivo, preferência a pequenos, **sem fundo perdido**.
+- Programas aprovados pelo **Conselho Deliberativo da Sudene** até 15 de dezembro.
+"""),
+dict(slug="uso-do-hifen-novo-acordo-ortografico-regras-prefixos-concursos",
+titulo="Uso do hífen no Novo Acordo Ortográfico: regras dos prefixos e pegadinhas de concurso",
+desc="Uso do hífen pelo Novo Acordo Ortográfico: a regra das vogais, h, r e s, prefixos especiais e compostos, com tabela de exemplos e pegadinhas de concursos.",
+data="2026-12-26", produto="portugues", tag="Português", corpo="""
+O **uso do hífen** é o ponto do **Novo Acordo Ortográfico** que mais derruba candidato em questões de ortografia. A boa notícia é que, com prefixos, quase tudo se resolve com uma regra só: **olhar a última letra do prefixo e a primeira letra da palavra seguinte**. Vamos por partes, com exemplos que aparecem em prova.
+
+## A regra de ouro dos prefixos
+
+| Situação | Hífen? | Exemplos |
+|---|---|---|
+| Vogal final do prefixo **igual** à vogal inicial da palavra | **sim** | anti-inflamatório, micro-ondas, contra-ataque, auto-observação |
+| Vogal final do prefixo **diferente** da vogal inicial | **não** | autoestima, infraestrutura, extraescolar, semianalfabeto |
+| Palavra começa com **h** | **sim** | anti-higiênico, super-homem, pré-história, sobre-humano |
+| Prefixo termina em vogal e palavra começa com **r** ou **s** | **não**, e a consoante **dobra** | antirracismo, contrarregra, minissaia, ultrassom |
+| Prefixo termina em consoante e palavra começa com a **mesma consoante** | **sim** | inter-regional, sub-base, super-resistente, hiper-realista |
+| Prefixo termina em consoante e palavra começa com **outra** consoante ou vogal | **não** | hipermercado, superinteressante, intermunicipal |
+
+Resumindo em uma frase: **letras iguais se separam, letras diferentes se juntam**, com o cuidado do **h** (sempre hífen) e do **r/s** depois de vogal (junta e dobra).
+
+## As exceções que mais caem
+
+**1. Prefixo "co-".** Mesmo diante de **o**, o "co" se junta: **coordenar, cooperar, coobrigação**. E, em geral, também se junta antes de h, com a queda do h: **coerdeiro**.
+
+**2. Prefixo "re-".** Também se junta diante de **e**: **reeleição, reeditar, reescrever**.
+
+**3. "sub-" diante de r.** Usa hífen: **sub-reitor, sub-região**. E diante de b: **sub-base**.
+
+**4. "pan-" e "circum-".** Usam hífen antes de **vogal, h, m e n**: **pan-americano, circum-navegação**.
+
+**5. Prefixos que sempre pedem hífen:** **ex-** (no sentido de "anterior"), **vice-**, **sem-**, **além-**, **aquém-**, **recém-**, **pós-**, **pré-** e **pró-** (estes três quando **acentuados** e com sentido próprio): **ex-diretor, vice-presidente, sem-terra, recém-nascido, pós-graduação, pré-escolar, pró-reitor**. Sem acento, juntam-se: **pospor, prever, promover**.
+
+**6. "não" e "quase" com valor de prefixo:** **não** levam hífen: **não fumante, quase delito**.
+
+## Palavras compostas
+
+Nos compostos sem prefixo, a orientação geral é:
+
+- **mantêm o hífen** os compostos em que os elementos conservam a sua identidade, como **guarda-chuva, arco-íris, segunda-feira, conta-gotas, beija-flor**;
+- **mantêm o hífen** os nomes de **espécies** animais e vegetais: **bem-te-vi, couve-flor, erva-doce, bem-me-quer**;
+- **perderam o hífen** os compostos em que se perdeu a noção de composição: **mandachuva, paraquedas, paraquedista, girassol, pontapé**;
+- **locuções** em geral **não têm hífen**: **fim de semana, dia a dia, cão de guarda, café com leite**. As exceções consagradas pelo uso mantêm: **água-de-colônia, arco-da-velha, cor-de-rosa, mais-que-perfeito, pé-de-meia, ao deus-dará, à queima-roupa**.
+
+"Dia a dia" perdeu o hífen até como substantivo ("o dia a dia do policial"). É uma das palavras mais cobradas.
+
+## "Bem" e "mal"
+
+- **Bem** costuma pedir hífen: **bem-vindo, bem-estar, bem-humorado, bem-feito**. Às vezes se junta: **benfeitor, benquerer**.
+- **Mal** só leva hífen antes de **vogal, h ou l**: **mal-estar, mal-humorado, mal-limpo**. Antes de outras consoantes, junta: **malcriado, malfeito, malvisto**.
+
+## Teste rápido
+
+Classifique como certo ou errado:
+
+1. **autoescola** — **certo** (vogais diferentes).
+2. **micro-ondas** — **certo** (vogais iguais).
+3. **anti-rugas** — **errado**: o correto é **antirrugas** (vogal + r, dobra).
+4. **semi-novo** — **errado**: **seminovo** (vogal + consoante diferente).
+5. **super-homem** — **certo** (palavra com h).
+6. **coautor** — **certo** ("co" se junta).
+7. **mal-criado** — **errado**: **malcriado** (mal antes de c junta).
+8. **pré-natal** — **certo** (pré acentuado, com sentido próprio).
+9. **contra-regra** — **errado**: **contrarregra**.
+10. **paraquedas** — **certo** (perdeu o hífen no Acordo).
+
+## Pegadinhas comuns
+
+- **"Autoestima" com hífen:** errado. O **o** e o **e** são vogais diferentes.
+- **"Infra-estrutura":** errado. É **infraestrutura**.
+- **"Ex-namorado" sem hífen:** errado. "Ex-" no sentido de anterior **sempre** usa hífen.
+- **"Mini-saia":** errado. **Minissaia** (vogal + s, dobra).
+- **"Hiper-mercado":** errado. **Hipermercado** (consoante + consoante diferente).
+
+## Resumo final
+
+- Prefixo + palavra: **iguais separam, diferentes juntam**.
+- Palavra com **h**: hífen (com poucas exceções, como "co-").
+- Vogal + **r/s**: junta e **dobra** (antirracismo, ultrassom).
+- Sempre com hífen: **ex-, vice-, sem-, além-, aquém-, recém-** e **pós-, pré-, pró-** acentuados.
+- Locuções sem hífen (**dia a dia, fim de semana**), menos as consagradas (**cor-de-rosa**).
+- **Mal-** só com hífen antes de vogal, h ou l.
+"""),
 ]
