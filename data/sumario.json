@@ -1572,5 +1572,372 @@
    "t": "Simulado completo · Escrivão de Polícia",
    "i": []
   }
+ ],
+ "pm-pe-soldado": [
+  {
+   "t": "Como é o concurso de Soldado da PM PE",
+   "i": [
+    "O concurso",
+    "A estrutura da prova",
+    "Como esta apostila está organizada",
+    "Plano de estudo até 21 de fevereiro"
+   ]
+  },
+  {
+   "t": "As etapas depois da prova: TAF, saúde, psicológico e investigação social",
+   "i": [
+    "A sequência das fases",
+    "Exame de aptidão física (TAF)",
+    "Exame médico",
+    "Avaliação psicológica",
+    "Investigação social",
+    "Curso de Formação Profissional"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa: leitura e texto",
+   "i": [
+    "Compreensão e interpretação de textos",
+    "Tipologias e gêneros textuais",
+    "Figuras de linguagem",
+    "Variação linguística"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa: palavras, classes e crase",
+   "i": [
+    "Estrutura das palavras",
+    "Formação de palavras",
+    "Significação das palavras (semântica)",
+    "Substantivo, adjetivo, artigo e numeral",
+    "Pronomes",
+    "Verbos",
+    "Advérbio, preposição, conjunção, interjeição",
+    "Crase"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa: norma-padrão",
+   "i": [
+    "Ortografia oficial",
+    "Acentuação gráfica",
+    "Concordância verbal",
+    "Concordância nominal",
+    "Regência verbal e nominal",
+    "Colocação pronominal"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa: sintaxe, coesão e pontuação",
+   "i": [
+    "Sintaxe da oração",
+    "Sintaxe do período composto",
+    "Funções do \"que\" e do \"se\"",
+    "Relações semânticas entre orações, períodos e parágrafos",
+    "Coesão e coerência",
+    "Pontuação",
+    "Reescrita de frases e trechos"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Redação",
+   "i": [
+    "A redação da PM PE em números",
+    "Como o Instituto AOCP corrige: os 4 critérios",
+    "A estrutura em 15 a 20 linhas",
+    "A introdução",
+    "O desenvolvimento",
+    "A conclusão",
+    "Coesão: banco de conectivos para a redação",
+    "Erros que mais tiram pontos",
+    "Repertório sobre segurança pública",
+    "Quatro temas propostos com roteiro",
+    "Redação-modelo comentada",
+    "Roteiro de prova e checklist final"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · História de Pernambuco",
+   "i": [
+    "Ocupação e colonização",
+    "O açúcar e a sociedade açucareira",
+    "Formação de Olinda e do Recife",
+    "A presença holandesa (1630–1654)",
+    "Movimentos de resistência e emancipação",
+    "Quadro comparativo dos movimentos",
+    "Linha do tempo geral (Colônia e Império)",
+    "Pernambuco no período republicano",
+    "Símbolos e datas cívicas de Pernambuco",
+    "Cultura popular",
+    "Aspectos afro-brasileiros em Pernambuco",
+    "Revisão final: o que mais cai"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Raciocínio Lógico",
+   "i": [
+    "Proposições",
+    "Conectivos lógicos",
+    "Tabela-verdade",
+    "Tautologia, contradição e contingência",
+    "Equivalências lógicas",
+    "Negação de proposições compostas",
+    "Quantificadores e proposições categóricas",
+    "Lógica de argumentação",
+    "Falácias informais",
+    "Analogias e inferências",
+    "Diagramas lógicos (Euler-Venn)",
+    "Conjuntos e problemas com diagramas"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Raciocínio Lógico: contagem e probabilidade",
+   "i": [
+    "Princípio fundamental da contagem",
+    "Fatorial",
+    "Permutações",
+    "Arranjo simples",
+    "Combinação simples",
+    "Probabilidade"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Informática",
+   "i": [
+    "Internet e intranet",
+    "Navegadores",
+    "Serviços de internet",
+    "Computação em nuvem",
+    "Segurança da informação",
+    "Backup (cópia de segurança)"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Informática: computador, arquivos, Windows 11 e Prompt de Comando",
+   "i": [
+    "Organização do computador (hardware)",
+    "Software e programas",
+    "Arquivos e pastas",
+    "Windows 11",
+    "Prompt de Comando (CMD)"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Informática: Microsoft Office 2019 e LibreOffice 7",
+   "i": [
+    "Recursos comuns do Office 2019",
+    "Microsoft Word 2019",
+    "Microsoft Excel 2019",
+    "Microsoft PowerPoint 2019",
+    "LibreOffice 7",
+    "Tabela comparativa de atalhos: Word 2019 (PT) × Writer (LibreOffice 7)"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Direito Constitucional: princípios fundamentais e direitos e garantias",
+   "i": [
+    "Princípios fundamentais (arts. 1º a 4º)",
+    "Teoria dos direitos fundamentais",
+    "Direitos e deveres individuais e coletivos (art. 5º)",
+    "Remédios constitucionais",
+    "Direitos sociais (arts. 6º a 11)",
+    "Nacionalidade (arts. 12 e 13)",
+    "Direitos políticos (arts. 14 a 16)",
+    "Partidos políticos (art. 17)"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Direito Constitucional: organização do Estado, Administração Pública e Poderes",
+   "i": [
+    "Organização político-administrativa (arts. 18 e 19)",
+    "Repartição de competências",
+    "Estados, Municípios e Distrito Federal",
+    "Intervenção (arts. 34 a 36)",
+    "Administração Pública (arts. 37 a 41)",
+    "Militares dos Estados (art. 42 e art. 142, §§ 2º e 3º)",
+    "Poder Legislativo",
+    "Poder Executivo",
+    "Poder Judiciário",
+    "Funções essenciais à Justiça (arts. 127 a 135)"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Direito Constitucional: defesa do Estado, segurança pública e jurisprudência",
+   "i": [
+    "Sistema constitucional das crises (arts. 136 a 141)",
+    "Forças Armadas (arts. 142 e 143)",
+    "Segurança pública (art. 144, com a EC 142/2026)",
+    "Súmulas vinculantes e jurisprudência dominante para a prova policial"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · Direitos Humanos",
+   "i": [
+    "Teoria geral dos direitos humanos",
+    "Evolução histórica e gerações (dimensões)",
+    "Incorporação dos tratados de direitos humanos ao direito brasileiro",
+    "Declaração Universal dos Direitos Humanos (ONU, 1948)",
+    "Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica)",
+    "Uso da força pela polícia"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Estatuto da Criança e do Adolescente",
+   "i": [
+    "Disposições preliminares",
+    "Direitos fundamentais",
+    "Medidas de proteção (arts. 98 a 102)",
+    "Prática de ato infracional",
+    "Medidas socioeducativas (arts. 112 a 125)",
+    "Atuação policial: apreensão e apresentação (arts. 171 a 190)",
+    "Conselho Tutelar (arts. 131 a 140)",
+    "Crimes em espécie (arts. 225 a 244-C)",
+    "Infrações administrativas de interesse policial (arts. 245 a 258-C)"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Lei de Abuso de Autoridade",
+   "i": [
+    "Disposições gerais (art. 1º)",
+    "Sujeitos do crime (art. 2º)",
+    "Ação penal (art. 3º)",
+    "Efeitos da condenação e penas restritivas de direitos (arts. 4º e 5º)",
+    "Independência das instâncias (arts. 6º a 8º)",
+    "Procedimento (art. 39)",
+    "Crimes em espécie (arts. 9º a 38)",
+    "Alterações em outras leis (arts. 40 a 44)"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Lei de Tortura",
+   "i": [
+    "Fundamentos constitucionais e internacionais",
+    "O art. 1º: modalidades de tortura",
+    "Figuras equiparadas, omissão e qualificadoras",
+    "Causas de aumento (§ 4º)",
+    "Efeitos da condenação e regime (§§ 5º a 7º)",
+    "Extraterritorialidade (art. 2º)",
+    "Disposições finais (arts. 3º e 4º)",
+    "Competência e outros pontos"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Estatuto da Pessoa Idosa e Estatuto da Juventude",
+   "i": [
+    "Estatuto da Pessoa Idosa: disposições preliminares",
+    "Pessoa idosa: direitos fundamentais de interesse policial",
+    "Pessoa idosa: medidas de proteção (arts. 43 a 45)",
+    "Pessoa idosa: crimes (arts. 93 a 108)",
+    "Estatuto da Juventude: disposições gerais",
+    "Juventude: direitos dos jovens (arts. 4º a 38)",
+    "Juventude: SINAJUVE e conselhos (arts. 39 a 47)",
+    "A Lei estadual nº 18.926/2025 (Pernambuco)"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Lei Maria da Penha (Lei nº 11.340/2006)",
+   "i": [
+    "Visão geral e fundamento constitucional",
+    "Conceito de violência doméstica e familiar (art. 5º)",
+    "Formas de violência (art. 7º)",
+    "Assistência à mulher (arts. 8º e 9º)",
+    "Atendimento pela autoridade policial (arts. 10 a 12-D)",
+    "Procedimentos judiciais (arts. 13 a 17-A e 41)",
+    "Medidas protetivas de urgência (arts. 18 a 24)",
+    "Crime de descumprimento de medida protetiva (art. 24-A)",
+    "Ministério Público, assistência judiciária e equipe multidisciplinar",
+    "Alterações em outros diplomas (arts. 42 a 45)",
+    "Quadro-resumo de prazos"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Crimes de Preconceito de Raça ou de Cor (Lei nº 7.716/1989)",
+   "i": [
+    "Fundamento constitucional",
+    "Objeto da lei e motivos discriminatórios (art. 1º)",
+    "Injúria racial (art. 2º-A) — Lei nº 14.532/2023",
+    "Crimes em espécie (arts. 3º a 14)",
+    "O crime do art. 20 (praticar, induzir ou incitar)",
+    "Causas de aumento e regras de interpretação (arts. 20-A a 20-D)",
+    "Efeitos da condenação (arts. 16 e 18)",
+    "Aspectos processuais",
+    "Quadro final de revisão"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Crimes Ambientais (Lei nº 9.605/1998)",
+   "i": [
+    "Fundamento constitucional e visão geral",
+    "Concurso de pessoas e responsabilidade da pessoa jurídica",
+    "Aplicação da pena à pessoa física (arts. 6º a 20)",
+    "Penas aplicáveis à pessoa jurídica (arts. 21 a 24)",
+    "Apreensão do produto e do instrumento (art. 25)",
+    "Ação e processo penal (arts. 26 a 28)",
+    "Crimes contra a fauna (arts. 29 a 37)",
+    "Crimes contra a flora (arts. 38 a 53)",
+    "Poluição e outros crimes ambientais (arts. 54 a 61)",
+    "Ordenamento urbano e patrimônio cultural (arts. 62 a 65)",
+    "Crimes contra a administração ambiental (arts. 66 a 69-A)",
+    "Infração administrativa ambiental (arts. 70 a 76)",
+    "Quadro de revisão rápida"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Crimes Hediondos (Lei nº 8.072/1990)",
+   "i": [
+    "Fundamento constitucional e sistema legal",
+    "Rol dos crimes hediondos (art. 1º, caput) — Código Penal",
+    "Crimes hediondos fora do Código Penal (art. 1º, parágrafo único)",
+    "Vedações e regras do art. 2º",
+    "Progressão de regime — LEP, art. 112 (redação de 2026)",
+    "Livramento condicional e saída temporária",
+    "Outras disposições da Lei nº 8.072/1990",
+    "Quadro final de revisão"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Legislação Extravagante: Lei de Drogas (Lei nº 11.343/2006)",
+   "i": [
+    "Conceito de droga e proibição",
+    "Porte para consumo pessoal (art. 28)",
+    "Tráfico de drogas (art. 33)",
+    "Demais crimes (arts. 34 a 39)",
+    "Causas de aumento (arts. 40 e 40-A)",
+    "Colaboração, fixação da pena e vedações (arts. 41 a 47)",
+    "Procedimento policial e penal (arts. 48 a 59)",
+    "Quadro comparativo final"
+   ]
+  },
+  {
+   "t": "MÓDULO 9 · Estatuto dos Policiais Militares de Pernambuco",
+   "i": [
+    "Generalidades (arts. 1º a 9º)",
+    "Ingresso na Polícia Militar (arts. 10 e 11)",
+    "Hierarquia e disciplina (arts. 12 a 18)",
+    "Cargo e função policial-militar (arts. 19 a 25)",
+    "Obrigações policiais-militares: valor e ética (arts. 26 a 29)",
+    "Deveres, compromisso, comando e subordinação (arts. 30 a 39)",
+    "Violação das obrigações e dos deveres (arts. 40 a 48)",
+    "Direitos (arts. 49 a 51)",
+    "Remuneração (arts. 52 a 57)",
+    "Promoção (arts. 58 a 60)",
+    "Férias e outros afastamentos (arts. 61 a 63)",
+    "Licenças (arts. 64 a 67)",
+    "Prerrogativas (arts. 68 a 74)",
+    "Sistema de Proteção Social (arts. 74-A e seguintes — LC nº 460/2021)",
+    "Situações especiais (arts. 75 a 84)",
+    "Desligamento ou exclusão do serviço ativo (arts. 85 a 118)",
+    "Tempo de serviço (arts. 119 a 127)",
+    "Casamento, recompensas e disposições finais (arts. 128 a 141)",
+    "Quadro de números do Estatuto"
+   ]
+  },
+  {
+   "t": "Simulado completo · PM PE Soldado",
+   "i": [
+    "Proposta de redação",
+    "Folha de respostas"
+   ]
+  }
  ]
 }
