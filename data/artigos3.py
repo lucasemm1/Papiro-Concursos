@@ -5916,4 +5916,1074 @@ Classifique como certo ou errado:
 - Locuções sem hífen (**dia a dia, fim de semana**), menos as consagradas (**cor-de-rosa**).
 - **Mal-** só com hífen antes de vogal, h ou l.
 """),
+dict(slug="concurso-pc-to-2027-oficial-investigador-edital-vagas-salario-datas",
+titulo="Concurso PC TO 2027: edital de Oficial Investigador, vagas, salário, requisitos e datas",
+desc="Concurso PC TO Oficial Investigador: 323 vagas, salário de R$ 7.917,97, nível superior e CNH B, inscrições até 1º/2 e prova Cebraspe em 25/04/2027.",
+data="2026-12-27", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+O **concurso PC TO** saiu: o **Edital nº 1 – PCTO**, de 17/12/2026, organizado pelo **Cebraspe**, abre **323 vagas** para **Oficial Investigador de Polícia Civil** do Tocantins. É uma das melhores oportunidades policiais de nível superior do início de 2027, com salário perto de R$ 8 mil e prova em abril. Abaixo está tudo o que você precisa saber para se inscrever e planejar o estudo.
+
+## Resumo do edital
+
+| Item | O que diz o edital |
+|---|---|
+| Cargo | Oficial Investigador de Polícia Civil |
+| Banca | Cebraspe |
+| Vagas | 323 |
+| Remuneração | R$ 7.917,97 |
+| Jornada | 40 horas semanais |
+| Escolaridade | graduação em qualquer área (diploma reconhecido pelo MEC) |
+| Outro requisito | CNH categoria B |
+| Taxa | R$ 220,00 |
+| Inscrições | de 11/1 a 1º/2/2027, no site do Cebraspe |
+| Provas objetiva e discursiva | 25/04/2027, de manhã |
+| Cidades de prova | Araguaína, Gurupi e Palmas |
+
+## O que é o Oficial Investigador
+
+O cargo de **Oficial Investigador** é a nova carreira de investigação da Polícia Civil do Tocantins: ele **unificou os antigos cargos de Agente e Escrivão de Polícia**, seguindo o modelo da Lei Orgânica Nacional das Polícias Civis. Na prática, quem entrar vai atuar em investigação, cumprimento de diligências, formalização de procedimentos e uso de tecnologia na apuração de crimes, o que explica o peso enorme de **Informática** na prova.
+
+## Distribuição das 323 vagas
+
+| Grupo | Vagas |
+|---|---|
+| Ampla concorrência | 226 |
+| Pessoas com deficiência | 33 |
+| Negros | 32 |
+| Indígenas | 16 |
+| Quilombolas | 16 |
+
+Repare que o edital tem reserva específica para **indígenas e quilombolas**, além das cotas para PcD e negros. Quem vai concorrer por cota precisa marcar a opção já na inscrição e seguir os procedimentos próprios de cada grupo.
+
+## Requisitos para tomar posse
+
+Os requisitos são comprovados **na posse**, não na inscrição. Os principais:
+
+- ser brasileiro (ou português, nos termos do Estatuto da Igualdade);
+- ter **18 anos completos** na posse;
+- **diploma de graduação em qualquer área**;
+- **CNH categoria B**;
+- estar em dia com as obrigações eleitorais e, para homens, militares;
+- gozar dos direitos políticos;
+- ter idoneidade moral, aptidão física e mental e ser aprovado em todas as etapas.
+
+Entre os requisitos listados no edital não aparecem idade máxima nem altura mínima, exigências comuns em concursos de PM.
+
+## Datas principais do cronograma
+
+| Data | Evento |
+|---|---|
+| 11/1 a 1º/2/2027 | pedidos de isenção e inscrições |
+| 24/2/2027 | resultado final da isenção |
+| 26/2/2027 | último dia para pagar a taxa |
+| 12/4/2027 | edital com os locais de prova |
+| 25/4/2027 | provas objetiva e discursiva |
+| 27/4/2027 | gabaritos preliminares e padrão de resposta da discursiva |
+| 24/5/2027 | resultado final da objetiva e provisório da discursiva |
+
+O cronograma é **previsto** e pode mudar por edital. Acompanhe sempre a página do concurso no site do Cebraspe.
+
+## Como é a prova
+
+A primeira fase reúne, no mesmo dia, uma **prova objetiva de 80 questões de múltipla escolha (A a E)** e uma **redação de até 15 linhas**, em **4h30**. Cada questão vale 1 ponto e **erro não desconta**, ao contrário do estilo Certo ou Errado que o Cebraspe costuma usar.
+
+- Para passar na objetiva, é preciso fazer **pelo menos 40 dos 80 pontos**.
+- A redação só é corrigida para os mais bem colocados: **1.130** candidatos de ampla concorrência, **165** PcD, **160** negros, **80** indígenas e **80** quilombolas.
+- A discursiva vale **20 pontos** e trata de tema ligado às atribuições do cargo.
+
+## Todas as etapas
+
+1. Prova objetiva (eliminatória e classificatória);
+2. Prova discursiva (eliminatória e classificatória);
+3. Exames médicos;
+4. Teste de aptidão física (TAF);
+5. Avaliação psicológica;
+6. Investigação social;
+7. Curso de formação profissional na ESPOL/TO, com no mínimo 450 horas-aula, em Palmas.
+
+## Pegadinhas e cuidados
+
+- **Não é Certo ou Errado.** Treine com questões de A a E: a estratégia de deixar em branco não faz sentido aqui, porque o erro não tira ponto.
+- **Informática tem 17 questões**, mais que Português (10). Ignorar essa matéria é o erro mais caro do concurso.
+- **A CNH é requisito de posse.** Se você ainda não tem, comece o processo agora.
+- **Atestado médico para o TAF** precisa ser emitido no máximo 15 dias antes do teste.
+
+## Resumo final
+
+PC TO 2027: 323 vagas de Oficial Investigador, R$ 7.917,97, nível superior em qualquer área e CNH B, inscrições de 11/1 a 1º/2/2027 (taxa de R$ 220) e prova Cebraspe em 25/04/2027, com 80 questões de A a E e redação de 15 linhas. São cerca de quatro meses de preparação: dá tempo de fechar o edital se o estudo começar já, com prioridade para Informática, Português e Matemática/RLM.
+"""),
+dict(slug="taf-pc-to-oficial-investigador-indices-edital-cebraspe",
+titulo="TAF PC TO Oficial Investigador: índices do edital e como é cada teste",
+desc="TAF PC TO 2027: flexão, abdominal, shuttle run e corrida de 12 minutos com os índices mínimos do edital para homens e mulheres, regras e dicas de treino.",
+data="2026-12-27", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+O **TAF da PC TO** é a etapa física do concurso de **Oficial Investigador** da Polícia Civil do Tocantins (Edital nº 1 – PCTO/2026, Cebraspe). Ele é **eliminatório**: não dá nota, mas quem não atinge o mínimo em qualquer teste está fora. A boa notícia é que os índices são conhecidos desde já, então dá para treinar com meta clara enquanto estuda para a prova de abril.
+
+## Os quatro testes e os índices mínimos
+
+| Teste | Homens | Mulheres |
+|---|---|---|
+| Flexão de braços no solo (1 minuto) | **25** repetições, em 4 apoios | **20** repetições, em 6 apoios |
+| Flexão abdominal (1 minuto) | **35** repetições | **28** repetições |
+| Shuttle run (corrida de ir e vir) | até **12 segundos** | até **14 segundos** |
+| Corrida de 12 minutos | **2.200 metros** | **1.800 metros** |
+
+Os testes são feitos **nessa ordem**, com intervalo mínimo de **5 minutos** entre eles, e **todos são obrigatórios**.
+
+## Como é cada teste
+
+### Flexão de braços
+
+Os homens fazem a flexão tradicional, em **quatro apoios** (mãos e pontas dos pés). As mulheres fazem em **seis apoios**, com os joelhos também no chão. Em 1 minuto, conta-se o número de repetições corretas: descer até aproximar o tronco do solo e estender totalmente os cotovelos na subida. Repetição incompleta não conta.
+
+### Flexão abdominal
+
+Também dura **1 minuto**, **sem pausa**. O ritmo constante vale mais que um início explosivo: quem começa rápido demais costuma travar perto dos 40 segundos.
+
+### Shuttle run
+
+O candidato corre num percurso de **9,14 metros**, buscando e levando **dois blocos de madeira** (de 5 x 5 x 10 cm) de uma linha para a outra. O tempo-limite é **12 s para homens** e **14 s para mulheres**. A técnica pesa muito: frear com o pé de trás, abaixar com os joelhos flexionados e colocar o bloco (não jogar) atrás da linha.
+
+### Corrida de 12 minutos
+
+É o teste que mais elimina. A meta é **2.200 m (homens)** e **1.800 m (mulheres)**, o que dá um ritmo médio de cerca de **5min27s por km** para eles e **6min40s por km** para elas. Aqui há **uma única tentativa**.
+
+## Segunda tentativa: quando existe
+
+Na flexão de braços, na abdominal e no shuttle run, quem **não atingir o mínimo** pode fazer **uma segunda tentativa**, depois de pelo menos 5 minutos. Ela **não serve para melhorar uma marca** que já passou: é só para quem falhou na primeira. Na **corrida de 12 minutos não há segunda chance**.
+
+## Regras que eliminam fora da pista
+
+- **Atestado médico**: deve declarar expressamente que o candidato está **apto, sem restrições**, para o TAF, e ter sido emitido **no máximo 15 dias antes** do teste. Sem ele, o candidato não faz o teste e é eliminado.
+- **Filmagem**: os testes são filmados, e recusar a filmagem elimina.
+- **Exame toxicológico**: há coleta de urina logo depois dos testes, e resultado positivo elimina.
+- **Roupa**: camiseta, calção ou bermuda, tênis e meias. Em área militar pode ser exigida calça comprida; o edital não aceita boné, regata nem camiseta estampada.
+
+## Plano de treino em 4 fases (sugestão)
+
+| Fase | Foco | Exemplo de semana |
+|---|---|---|
+| 1 (4 semanas) | base aeróbica | 3 corridas leves de 30 a 40 min + 2 treinos de força |
+| 2 (4 semanas) | ritmo | 1 treino intervalado (ex.: 6 x 400 m) + 1 longão + 1 corrida no ritmo da prova |
+| 3 (3 semanas) | simulação | TAF completo na ordem do edital, 1 vez por semana |
+| 4 (1 semana) | polimento | volume menor, descanso e só ajustes de técnica |
+
+Para flexão e abdominal, faça séries até perto da falha, 3 vezes por semana, e meça sempre em 1 minuto cronometrado. O shuttle run se treina com 6 a 8 repetições do percurso, com descanso completo, focando na troca de direção.
+
+## Pegadinhas do TAF
+
+- **Mulheres fazem flexão em 6 apoios, não em 4.** Treine exatamente do jeito do edital.
+- **Repetição fora do padrão não conta**, mesmo que você "faça" a quantidade. Peça para alguém filmar e conferir sua execução.
+- **Atestado com data antiga elimina**: marque a consulta perto da data do TAF.
+- **Não deixe o treino para depois da objetiva.** Entre o resultado da prova e o TAF costuma haver poucas semanas.
+
+## Resumo final
+
+TAF PC TO Oficial Investigador: flexão (25 H / 20 M), abdominal (35 H / 28 M), shuttle run (12 s H / 14 s M) e corrida de 12 minutos (2.200 m H / 1.800 m M), nessa ordem, com segunda tentativa só nos três primeiros testes. Comece agora com treino de corrida, que é o teste que mais reprova.
+"""),
+dict(slug="o-que-cai-prova-pc-to-oficial-investigador-conteudo-edital",
+titulo="O que cai na prova da PC TO Oficial Investigador: matérias, questões e como estudar",
+desc="O que cai na prova da PC TO 2027: as 80 questões por matéria, o conteúdo de Informática, Direito e legislação, a redação de 15 linhas e um plano de estudo.",
+data="2026-12-27", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+Saber **o que cai na prova da PC TO** é o primeiro passo para estudar com eficiência para **Oficial Investigador** (Edital nº 1 – PCTO/2026, Cebraspe). A prova de **25 de abril de 2027** tem **80 questões de múltipla escolha (A a E)** e uma **redação de até 15 linhas**. A distribuição das questões foge do padrão de outros concursos policiais, e isso muda a ordem de prioridade do estudo.
+
+## Questões por matéria
+
+| Matéria | Questões | % da objetiva |
+|---|---|---|
+| Informática | **17** | 21% |
+| Língua Portuguesa | 10 | 12,5% |
+| Matemática e raciocínio lógico | 10 | 12,5% |
+| Contabilidade geral | 5 | 6,25% |
+| Direitos Humanos | 5 | 6,25% |
+| Estatística | 5 | 6,25% |
+| Direito administrativo | 5 | 6,25% |
+| Direito constitucional | 5 | 6,25% |
+| Direito penal | 5 | 6,25% |
+| Direito processual penal | 5 | 6,25% |
+| História e geografia do Tocantins | 4 | 5% |
+| Legislação especial | 4 | 5% |
+
+Cada questão vale 1 ponto, **erro não desconta** e a nota mínima é **40 pontos**. Informática, Português e Matemática/RLM somam **37 questões**, quase metade da prova.
+
+## O que estudar em cada matéria
+
+### Informática (17 questões)
+
+É a matéria-chave. O edital vai muito além do pacote Office: cobra **Windows 10/11 e Microsoft 365** (Word, Excel e PowerPoint), **redes e internet**, **segurança da informação**, **crimes cibernéticos**, **preservação de evidências digitais**, **dispositivos móveis**, **OSINT** (investigação em fontes abertas), **dados e inteligência artificial**, **criptoativos** e legislação de tecnologia, como o **Marco Civil da Internet**, a **LGPD**, a **Lei 12.737/2012** (invasão de dispositivo) e a **Convenção de Budapeste**.
+
+### Língua Portuguesa (10)
+
+Interpretação de texto, coesão, ortografia, morfossintaxe, pontuação, concordância, regência, crase, reescrita de frases e redação oficial. No Cebraspe, interpretação e reescrita costumam ser a maior parte.
+
+### Matemática e raciocínio lógico (10)
+
+Conjuntos numéricos, medidas, razão e proporção, porcentagem, equações, funções, análise combinatória, progressões, lógica proposicional e de argumentação e probabilidade.
+
+### Estatística e Contabilidade (5 cada)
+
+Em Estatística: estatística descritiva (média, mediana, moda, variância e desvio-padrão), probabilidade básica e condicional e técnicas de amostragem. Em Contabilidade: conceitos, patrimônio, atos e fatos, escrituração, contas, balancete, **balanço patrimonial** e **DRE**.
+
+### Direito (20 questões no total)
+
+- **Constitucional:** direitos e garantias fundamentais (art. 5º), organização do Estado, administração pública, Poderes, funções essenciais à justiça e **segurança pública (art. 144)**.
+- **Administrativo:** atos, poderes, organização administrativa, responsabilidade civil do Estado, improbidade, processo administrativo, licitações e agentes públicos.
+- **Penal:** princípios, teoria do crime, aplicação da lei penal, crimes contra a pessoa, o patrimônio, a dignidade sexual e a administração pública, e leis especiais (hediondos, tortura, drogas, abuso de autoridade, organizações criminosas, Maria da Penha, ECA, entre outras).
+- **Processual penal:** inquérito policial, provas, prisões e liberdade provisória, medidas cautelares, prisão temporária, juizados especiais criminais e a **Lei 12.830/2013** (investigação conduzida pelo delegado).
+
+### Direitos Humanos (5)
+
+Teoria geral, sistemas global e interamericano, direitos humanos na Constituição, grupos vulneráveis, segurança pública, **uso proporcional da força**, prevenção da tortura e direitos da pessoa presa.
+
+### Legislação especial (4) e Tocantins (4)
+
+A legislação especial cobra o **Estatuto dos Servidores da Polícia Civil do Tocantins (Lei 3.461/2019)** e a **Lei Orgânica Nacional das Polícias Civis**. Em História e Geografia do Tocantins entram o movimento separatista e a criação do estado, divisão territorial, clima, população, povos indígenas e quilombolas, economia, energia, meio ambiente e unidades de conservação.
+
+## A redação de 15 linhas
+
+A discursiva vale **20 pontos** e trata de tema ligado às atribuições do cargo. Em 15 linhas não há espaço para introdução longa: apresente a tese na primeira frase, desenvolva dois argumentos objetivos e feche com uma conclusão curta. A correção avalia **conteúdo** e **domínio da língua**, e só é feita para quem passou na objetiva dentro do número de classificados do edital.
+
+## Plano de estudo por prioridade
+
+| Prioridade | Matérias | Por quê |
+|---|---|---|
+| 1 | Informática, Português, Matemática/RLM | 37 questões, quase metade da prova |
+| 2 | Os quatro Direitos e Direitos Humanos | 25 questões, conteúdo que se conecta |
+| 3 | Estatística e Contabilidade | 10 questões, matemática aplicada |
+| 4 | Legislação especial e Tocantins | 8 questões, leitura dirigida no fim |
+
+## Pegadinhas de quem estuda para esta prova
+
+- **Usar material de "Agente" genérico**: o peso de Informática investigativa (OSINT, evidência digital, criptoativos) é específico deste edital.
+- **Treinar só Certo ou Errado**: aqui o formato é A a E, e o chute não é punido.
+- **Deixar a redação para a última semana**: escrever em 15 linhas exige treino de síntese.
+
+## Resumo final
+
+A prova da PC TO tem 80 questões de A a E (mínimo de 40 pontos) e redação de 15 linhas. Informática (17), Português (10) e Matemática/RLM (10) concentram quase metade dos pontos; os quatro Direitos e Direitos Humanos somam outras 25 questões. Estude nessa ordem e reserve as últimas semanas para a legislação da PC TO, o Tocantins e simulados.
+"""),
+dict(slug="lei-12830-2013-investigacao-criminal-delegado-resumo",
+titulo="Lei 12.830/2013 resumo: investigação criminal conduzida pelo delegado de polícia",
+desc="Lei 12.830/2013 resumida: natureza jurídica da função, requisições, avocação de inquérito, remoção, indiciamento privativo e o que mais cai em concursos policiais.",
+data="2026-12-27", produto="pc-to-oficial-investigador", tag="Processo Penal", corpo="""
+A **Lei 12.830/2013** é curta (só quatro artigos), mas aparece com frequência em provas de Polícia Civil e está expressamente no edital da **PC TO 2027**. Ela trata da **investigação criminal conduzida pelo delegado de polícia** e dá garantias à condução do inquérito. Como o texto é pequeno, as bancas cobram os detalhes literais, e é aí que mora a pegadinha.
+
+## Art. 2º, caput: natureza das funções
+
+As funções de **polícia judiciária** e a **apuração de infrações penais** exercidas pelo delegado são de **natureza jurídica, essenciais e exclusivas de Estado**.
+
+Guarde os três adjetivos: **jurídica, essencial e exclusiva de Estado**. Questões costumam trocar "jurídica" por "administrativa" ou "política".
+
+## Os parágrafos do art. 2º, um a um
+
+| Dispositivo | O que diz |
+|---|---|
+| § 1º | Ao delegado, **na qualidade de autoridade policial**, cabe a condução da investigação criminal por meio de **inquérito policial ou outro procedimento previsto em lei**, para apurar as **circunstâncias, a materialidade e a autoria** das infrações penais |
+| § 2º | Durante a investigação, cabe ao delegado a **requisição de perícia, informações, documentos e dados** que interessem à apuração |
+| § 3º | **Vetado** |
+| § 4º | O inquérito ou outro procedimento em curso só pode ser **avocado ou redistribuído por superior hierárquico** mediante **despacho fundamentado**, por motivo de **interesse público** ou nas hipóteses de **inobservância dos procedimentos** previstos em regulamento da corporação que prejudique a eficácia da investigação |
+| § 5º | A **remoção** do delegado só ocorre por **ato fundamentado** |
+| § 6º | O **indiciamento**, **privativo do delegado**, é feito por **ato fundamentado**, mediante **análise técnico-jurídica** do fato, indicando **autoria, materialidade e suas circunstâncias** |
+
+## Art. 3º: cargo e tratamento protocolar
+
+O cargo de delegado de polícia é **privativo de bacharel em Direito**. O delegado deve receber o **mesmo tratamento protocolar** dispensado aos **magistrados**, aos membros da **Defensoria Pública** e do **Ministério Público** e aos **advogados**.
+
+Atenção: a lei fala em **tratamento protocolar** (forma de tratamento, cerimonial), e não em equiparação de remuneração, prerrogativas ou carreira.
+
+## Art. 4º: vigência
+
+A lei entrou em vigor **na data de sua publicação** (junho de 2013).
+
+## Indiciamento: o ponto mais cobrado
+
+O indiciamento é o ato pelo qual o delegado aponta formalmente alguém como **provável autor** da infração investigada. Pela Lei 12.830/2013 ele é:
+
+- **privativo do delegado**: nem o juiz nem o Ministério Público podem determinar que o delegado indicie alguém;
+- **fundamentado**: exige motivação, com indicação de autoria, materialidade e circunstâncias;
+- **técnico-jurídico**: depende de análise do fato à luz do Direito, não de mera suspeita.
+
+Essa lógica é reforçada pela jurisprudência dos tribunais superiores, que considera indevida a requisição judicial de indiciamento, justamente por ser ato privativo da autoridade policial.
+
+## Relação com o inquérito policial
+
+A lei **não cria** o inquérito (que está no CPP, arts. 4º a 23), mas protege a sua condução. Na prova, combine os dois:
+
+- o inquérito continua **dispensável**, **escrito**, **sigiloso** e **inquisitivo**, nos termos do CPP;
+- a Lei 12.830 acrescenta que ele é conduzido pelo delegado **com independência técnica**, só pode ser tirado dele por **despacho fundamentado** e termina, se for o caso, com o **indiciamento fundamentado**.
+
+## Exemplo de questão
+
+*"O superior hierárquico pode avocar inquérito em curso a qualquer tempo, independentemente de motivação, em razão do poder hierárquico."*
+
+**Errado.** A avocação ou redistribuição exige **despacho fundamentado** e só cabe por **interesse público** ou por **inobservância de procedimentos** que prejudique a eficácia da investigação (art. 2º, § 4º).
+
+## Pegadinhas da Lei 12.830/2013
+
+- **"Natureza administrativa"**: errado. É natureza **jurídica**.
+- **"O MP pode requisitar o indiciamento"**: errado. O indiciamento é **privativo do delegado**.
+- **"A remoção do delegado depende de autorização judicial"**: errado. Depende de **ato fundamentado** da administração.
+- **"O delegado tem as mesmas prerrogativas dos magistrados"**: errado. A lei garante o mesmo **tratamento protocolar**.
+- **"A investigação só pode ser feita por inquérito"**: errado. Pode ser por inquérito **ou outro procedimento previsto em lei** (como o termo circunstanciado).
+- **§ 3º**: foi **vetado**; se a questão citar um conteúdo para ele, desconfie.
+
+## Resumo final
+
+Lei 12.830/2013: funções do delegado são **jurídicas, essenciais e exclusivas de Estado**; ele conduz a investigação e pode **requisitar** perícias, informações, documentos e dados; avocação e redistribuição exigem **despacho fundamentado**; remoção, **ato fundamentado**; o **indiciamento é privativo do delegado** e fundamentado; o cargo é **privativo de bacharel em Direito**, com **tratamento protocolar** igual ao de juízes, MP, Defensoria e advogados.
+"""),
+dict(slug="feminicidio-art-121-a-codigo-penal-lei-14994-resumo",
+titulo="Feminicídio no art. 121-A do Código Penal: pena, aumentos e o que mudou com a Lei 14.994/2024",
+desc="Feminicídio como crime autônomo (art. 121-A do CP): pena de 20 a 40 anos, causas de aumento, comunicabilidade, hediondez e reflexos na LEP, resumidos para concursos.",
+data="2026-12-27", produto="pm-al-soldado", tag="Direito Penal", corpo="""
+O **feminicídio** deixou de ser uma qualificadora do homicídio e virou **crime autônomo**, no **art. 121-A do Código Penal**, com a **Lei 14.994/2024** (o chamado Pacote Antifeminicídio), publicada em 10/10/2024. A mudança aumentou a pena, criou novas causas de aumento e mexeu em vários outros dispositivos. É um dos temas mais prováveis nas provas policiais de 2027.
+
+## Antes e depois da Lei 14.994/2024
+
+| Ponto | Antes | Depois |
+|---|---|---|
+| Onde estava | art. 121, § 2º, VI (qualificadora do homicídio) | **art. 121-A** (crime autônomo) |
+| Pena | reclusão de 12 a 30 anos | **reclusão de 20 a 40 anos** |
+| Causas de aumento | art. 121, § 7º | **art. 121-A, § 2º** |
+| Hediondo | sim, como homicídio qualificado | sim, **expressamente** como art. 121-A |
+
+Os antigos § 2º, VI, § 2º-A e § 7º do art. 121 foram **revogados**.
+
+## O tipo penal
+
+**Art. 121-A:** matar mulher **por razões da condição do sexo feminino**. Pena: **reclusão, de 20 a 40 anos**.
+
+Pelo **§ 1º**, há razões da condição do sexo feminino quando o crime envolve:
+
+1. **violência doméstica e familiar**; ou
+2. **menosprezo ou discriminação à condição de mulher**.
+
+Como continua sendo crime doloso contra a vida, o julgamento segue no **Tribunal do Júri**.
+
+## Causas de aumento (§ 2º): de 1/3 até a metade
+
+| Inciso | Situação |
+|---|---|
+| I | durante a **gestação**, nos **3 meses posteriores ao parto**, ou se a vítima é **mãe ou responsável** por criança, adolescente ou pessoa com deficiência |
+| II | contra **menor de 14 anos**, **maior de 60**, **pessoa com deficiência** ou portadora de **doença degenerativa** que acarrete condição limitante ou de vulnerabilidade |
+| III | na **presença física ou virtual** de **descendente ou ascendente** da vítima |
+| IV | em **descumprimento de medida protetiva** de urgência da Lei Maria da Penha |
+| V | nas circunstâncias dos incisos **III, IV e VIII do § 2º do art. 121** (meio cruel, recurso que dificulta a defesa, arma de uso restrito ou proibido etc.) |
+
+Repare no inciso V: circunstâncias que no homicídio seriam **qualificadoras** viraram, no feminicídio, **causas de aumento**.
+
+## Comunicabilidade (§ 3º)
+
+As circunstâncias pessoais **elementares** do crime, previstas no § 1º, **comunicam-se ao coautor ou partícipe**. Ou seja: quem ajuda o agressor sabendo que o crime é praticado por razões da condição de mulher também responde por feminicídio.
+
+## Outros pontos alterados pela mesma lei
+
+| Dispositivo | Mudança |
+|---|---|
+| Lesão corporal (art. 129, § 13) | contra a mulher por razões da condição do sexo feminino: **reclusão de 2 a 5 anos** |
+| Ameaça (art. 147) | **pena em dobro** nesse contexto, e a ação passa a ser **incondicionada** nessa hipótese |
+| Crimes contra a honra (art. 141, § 3º) | **pena em dobro** quando cometidos contra a mulher por essas razões |
+| Vias de fato (LCP, art. 21) | pena aplicada **em triplo** nesse contexto |
+| Descumprimento de medida protetiva (Lei 11.340, art. 24-A) | **reclusão de 2 a 5 anos, e multa** |
+| Efeitos da condenação (art. 92) | perda do poder familiar, tutela ou curatela e **impedimento para cargo público e mandato eletivo** entre o trânsito em julgado e o cumprimento da pena, de forma **automática** |
+
+## Execução penal
+
+- **Progressão de regime**: o condenado por feminicídio, se **primário**, só progride depois de cumprir **55% da pena**, e é **vedado o livramento condicional** (art. 112, VI-A, da LEP).
+- **Visita íntima ou conjugal**: vedada ao preso condenado por crime contra a mulher por razões da condição do sexo feminino.
+- **Monitoração eletrônica**: obrigatória quando o condenado usufruir de benefício que permita saída do estabelecimento.
+- **Transferência**: o preso que ameaçar ou praticar violência contra a vítima ou seus familiares durante a pena deve ser transferido para estabelecimento distante da residência deles.
+
+## E os fatos anteriores a outubro de 2024?
+
+A lei nova é **mais grave** e, por isso, **não retroage** (art. 5º, XL, da Constituição). Quem matou antes de 10/10/2024 responde pela regra antiga: homicídio qualificado pelo feminicídio, com pena de 12 a 30 anos.
+
+## Exemplo de questão
+
+*"Após a Lei 14.994/2024, o feminicídio passou a ser crime autônomo, punido com reclusão de 12 a 30 anos."*
+
+**Errado.** O crime é autônomo, mas a pena é de **20 a 40 anos**.
+
+## Pegadinhas
+
+- **"Qualificadora do homicídio"**: não é mais. É o **art. 121-A**.
+- **Pena máxima de 40 anos**: coincide com o limite máximo de cumprimento de pena do art. 75 do CP.
+- **Aumento de 1/3 até a metade**, e não "de 1/3 a 2/3".
+- **Presença virtual** de descendente ou ascendente (por videochamada, por exemplo) também aumenta a pena.
+- **Ameaça contra mulher** por razões da condição do sexo feminino não depende de representação.
+
+## Resumo final
+
+Feminicídio: **art. 121-A**, matar mulher por razões da condição do sexo feminino (violência doméstica ou menosprezo/discriminação), **reclusão de 20 a 40 anos**, aumento de **1/3 até a metade** nas hipóteses do § 2º, elementares **comunicáveis** ao coautor, **hediondo**, progressão com **55%** para o primário e **sem livramento condicional**.
+"""),
+dict(slug="principio-da-insignificancia-requisitos-stf-sumulas-stj",
+titulo="Princípio da insignificância: requisitos do STF, súmulas do STJ e onde não se aplica",
+desc="Princípio da insignificância para concursos: os 4 vetores do STF, reincidência, descaminho até R$ 20 mil, Súmulas 589, 599 e 606 do STJ e tabela de crimes.",
+data="2026-12-27", produto="pm-sp-soldado", tag="Direito Penal", corpo="""
+O **princípio da insignificância** (ou princípio da bagatela) é cobrado em praticamente todo concurso policial, quase sempre com casos práticos: furto de objeto barato, descaminho de pequeno valor, munição isolada. Para acertar, você precisa de três coisas: os **requisitos**, as **súmulas** e a lista de **onde ele não cabe**.
+
+## O que é
+
+A insignificância afasta a **tipicidade material** do fato. A conduta até se encaixa no texto da lei (tipicidade formal), mas a lesão ao bem jurídico é tão pequena que não justifica a intervenção do Direito Penal. Resultado: **o fato é atípico**, e não há crime.
+
+Ele decorre de outros princípios, como a **intervenção mínima**, a **fragmentariedade** e a **subsidiariedade** do Direito Penal.
+
+## Os 4 requisitos (vetores) do STF
+
+O STF fixou, a partir do HC 84.412 (2004), quatro vetores **cumulativos**, também adotados pelo STJ:
+
+| Vetor | Ideia |
+|---|---|
+| **M**ínima ofensividade da conduta | a ação, em si, ofende pouco |
+| **A**usência de periculosidade social da ação | o fato não gera perigo à sociedade |
+| **R**eduzido grau de reprovabilidade do comportamento | a conduta merece pouca censura |
+| **I**nexpressividade da lesão jurídica provocada | o dano ao bem jurídico é mínimo |
+
+Um macete conhecido é a sigla **MARI**. Faltou um vetor, não se aplica.
+
+## Reincidência e reiteração
+
+Segundo a jurisprudência do STJ, **reincidência, maus antecedentes e reiteração delitiva** afastam, **em regra**, a insignificância. **Excepcionalmente**, ela pode ser aplicada quando o caso concreto mostrar **reduzidíssimo grau de reprovabilidade** (por exemplo, furto de alimentos de valor ínfimo por pessoa em situação de rua). Na prova, a regra geral é a que costuma ser cobrada.
+
+## As súmulas que mais caem
+
+| Súmula do STJ | Conteúdo |
+|---|---|
+| **589** | não se aplica a crimes ou contravenções penais praticados **contra a mulher no âmbito das relações domésticas** |
+| **599** | não se aplica aos **crimes contra a administração pública** |
+| **606** | não se aplica à **transmissão clandestina de sinal de internet via radiofrequência** (art. 183 da Lei 9.472/1997) |
+
+Sobre a Súmula 599, atenção: o próprio STJ admite exceção para o **descaminho**, que é crime contra a administração pública, mas segue regra própria.
+
+## Descaminho e crimes tributários federais
+
+No **descaminho** e nos crimes tributários federais, a insignificância incide quando o tributo devido **não ultrapassa R$ 20.000,00**, valor que tem como base o art. 20 da Lei 10.522/2002, atualizado pelas Portarias 75 e 130 do Ministério da Fazenda (Tema 157 do STJ). Para tributos **estaduais e municipais**, esse parâmetro só vale se houver **lei local** no mesmo sentido.
+
+## Tabela: onde cabe e onde não cabe
+
+| Situação | Insignificância? |
+|---|---|
+| Furto simples de bem de valor ínfimo | **em regra, sim** |
+| Descaminho até R$ 20 mil | **sim** |
+| Contrabando (mercadoria proibida) | **não**, em regra |
+| Roubo (violência ou grave ameaça) | **não** |
+| Violência doméstica contra a mulher | **não** (Súmula 589) |
+| Crimes contra a administração pública | **não** (Súmula 599), salvo descaminho |
+| Moeda falsa | **não** (ofende a fé pública) |
+| Tráfico de drogas | **não**, segundo a jurisprudência dominante |
+| Rádio/internet clandestina | **não** (Súmula 606) |
+| Posse ou porte de pequena quantidade de munição, **sem arma** apta e sem outro crime | **excepcionalmente, sim** |
+| Munição apreendida junto com outro crime | **não** |
+
+## Insignificância x bagatela imprópria x furto famélico
+
+- **Insignificância (bagatela própria):** o fato é **atípico** desde o início.
+- **Bagatela imprópria:** o fato é típico e relevante, mas, pelas circunstâncias posteriores, a **pena se torna desnecessária**.
+- **Furto famélico:** furtar para matar a fome em situação extrema é tratado como **estado de necessidade**, que exclui a **ilicitude** (não a tipicidade).
+
+## Exemplo de questão
+
+*"Para o STF, a aplicação do princípio da insignificância exige a presença de apenas um dos seguintes vetores: mínima ofensividade, ausência de periculosidade social, reduzido grau de reprovabilidade ou inexpressividade da lesão."*
+
+**Errado.** Os quatro vetores são **cumulativos**.
+
+## Pegadinhas
+
+- Insignificância exclui a **tipicidade material**, e não a ilicitude nem a culpabilidade.
+- O valor do bem **não é o único critério**: as condições do caso e da vítima também contam.
+- **Súmula 599** tem a exceção do descaminho.
+- O limite de **R$ 20 mil** é para tributos **federais**.
+
+## Resumo final
+
+Princípio da insignificância: exclui a **tipicidade material**; exige os **4 vetores cumulativos** (MARI); reincidência afasta em regra; não cabe em violência doméstica (**589**), crimes contra a administração pública (**599**, salvo descaminho), internet clandestina (**606**), roubo, moeda falsa e tráfico; cabe no descaminho até **R$ 20 mil**.
+"""),
+dict(slug="busca-pessoal-e-domiciliar-cpp-fundada-suspeita-stf",
+titulo="Busca pessoal e busca domiciliar no CPP: fundada suspeita, mandado e o que diz o STF",
+desc="Busca pessoal e domiciliar (arts. 240 a 250 do CPP): quando dispensa mandado, fundada suspeita, horário, Tema 280 do STF e pegadinhas para concursos policiais.",
+data="2026-12-27", produto="pm-pe-soldado", tag="Processo Penal", corpo="""
+A **busca pessoal** e a **busca domiciliar** estão nos **arts. 240 a 250 do Código de Processo Penal** e são tema obrigatório em provas de PM e Polícia Civil, porque tocam diretamente o dia a dia do policial. As bancas cobram tanto a letra do CPP quanto o que os tribunais superiores decidiram sobre **fundada suspeita** e **entrada em casa sem mandado**.
+
+## As duas espécies (art. 240)
+
+| | Busca domiciliar | Busca pessoal |
+|---|---|---|
+| Onde | na casa (conceito amplo) | na pessoa, em suas roupas, bolsas e pertences |
+| Regra | exige **mandado judicial** | **independe de mandado** nos casos do art. 244 |
+| Fundamento constitucional | inviolabilidade do domicílio (art. 5º, XI) | intimidade e liberdade |
+
+## Finalidades da busca domiciliar (art. 240, § 1º)
+
+A busca domiciliar serve para, havendo **fundadas razões**:
+
+- prender criminosos;
+- apreender coisas achadas ou obtidas por meios criminosos;
+- apreender instrumentos de falsificação e objetos falsificados;
+- apreender armas e munições e instrumentos usados no crime;
+- descobrir objetos necessários à prova da infração ou à defesa do réu;
+- apreender cartas destinadas ao acusado, quando haja suspeita de que o conhecimento do conteúdo possa ser útil;
+- apreender **pessoas vítimas de crimes**;
+- colher **qualquer elemento de convicção**.
+
+## Quando a busca pessoal dispensa mandado (art. 244)
+
+A busca pessoal **independe de mandado**:
+
+1. no caso de **prisão**;
+2. quando houver **fundada suspeita** de que a pessoa esteja na posse de **arma proibida** ou de objetos ou papéis que constituam **corpo de delito**;
+3. quando a medida for determinada **no curso de busca domiciliar**.
+
+## O que é "fundada suspeita"
+
+A jurisprudência recente endureceu esse conceito. O STJ (RHC 158.580/BA, 2022) entendeu que a fundada suspeita precisa estar apoiada em **elementos concretos e objetivos**, descritos pelo policial, e não em impressões subjetivas como "atitude suspeita", "nervosismo" ou o simples fato de estar em local conhecido pelo tráfico. Em 2024, no HC 208.240, o STF afirmou que a busca pessoal sem mandado precisa de **elementos indiciários objetivos** e **não pode** se basear em **raça, sexo, orientação sexual, cor da pele ou aparência física**.
+
+Na prova, a ideia central é: **fundada suspeita = indícios objetivos e justificáveis**, nunca intuição.
+
+## Busca em veículo
+
+A busca em **veículo** é, em regra, equiparada à **busca pessoal**, e não exige mandado se houver fundada suspeita. A exceção é quando o veículo serve de **moradia** (como a cabine-leito de caminhão usada para dormir), situação em que recebe a proteção de domicílio.
+
+## Busca domiciliar: regras de execução
+
+- **Horário (art. 245):** a busca com mandado é feita **de dia**, salvo se o morador **consentir** que seja à noite.
+- **Antes de entrar:** os executores mostram e leem o mandado ao morador e o intimam a abrir a porta.
+- **Recusa:** em caso de desobediência, a porta pode ser **arrombada**, e pode ser usada força contra coisas existentes no interior.
+- **Ausência do morador:** intima-se um vizinho para assistir à diligência.
+- **Ao final:** lavra-se **auto circunstanciado**, assinado por **duas testemunhas presenciais**.
+- **Moderação (art. 248):** em casa habitada, a busca não deve molestar os moradores mais do que o indispensável.
+
+O conceito de **casa** é amplo e inclui qualquer compartimento habitado, aposento ocupado de habitação coletiva e compartimento **não aberto ao público** onde alguém exerce profissão ou atividade (como o escritório nos fundos de uma loja).
+
+Cumprir mandado de busca domiciliar **após as 21h ou antes das 5h** é crime de **abuso de autoridade** (Lei 13.869/2019, art. 22, § 1º, III).
+
+## Entrada sem mandado: o Tema 280 do STF
+
+A Constituição (art. 5º, XI) permite entrar em casa sem consentimento em **flagrante delito**, **desastre**, para **prestar socorro** ou, **durante o dia**, por **ordem judicial**. Como o flagrante permite a entrada **a qualquer hora**, o STF (RE 603.616, Tema 280) fixou que a entrada forçada sem mandado só é lícita, **mesmo à noite**, quando amparada em **fundadas razões**, **devidamente justificadas a posteriori**, que indiquem situação de flagrante dentro da casa, sob pena de responsabilidade disciplinar, civil e penal do agente e de **nulidade** das provas.
+
+Sobre o **consentimento do morador**, o STJ (HC 598.051/SP, 2021) passou a exigir prova de que ele foi **livre e voluntário**. O tema continua em evolução nos tribunais, mas a regra para a prova é: o ônus de demonstrar a legalidade da entrada é do **Estado**.
+
+## Outras regras cobradas
+
+- **Busca em mulher (art. 249):** feita por **outra mulher**, se isso não importar retardamento ou prejuízo da diligência.
+- **Documento em poder do defensor (art. 243, § 2º):** **não** pode ser apreendido, salvo se constituir **elemento do corpo de delito**.
+- **Perseguição (art. 250):** a autoridade pode entrar em território de outra jurisdição, inclusive de outro Estado, para apreender pessoa ou coisa, apresentando-se à autoridade local.
+
+## Pegadinhas
+
+- **Busca domiciliar à noite com mandado** só com **consentimento do morador**; em **flagrante**, a entrada pode ocorrer a qualquer hora.
+- **"Atitude suspeita"** sozinha **não** é fundada suspeita.
+- A busca em mulher por outra mulher **não é absoluta**: cede se houver prejuízo à diligência.
+- Veículo é busca **pessoal**, salvo se usado como moradia.
+
+## Resumo final
+
+Busca domiciliar exige **mandado**, de **dia**, salvo consentimento, flagrante, desastre ou socorro; a entrada sem mandado exige **fundadas razões justificadas depois** (Tema 280). Busca pessoal **dispensa mandado** em prisão, **fundada suspeita** objetiva ou durante busca domiciliar, e nunca pode se basear em aparência ou cor da pele.
+"""),
+dict(slug="eca-ato-infracional-medidas-socioeducativas-internacao-resumo",
+titulo="ECA para concursos policiais: ato infracional, medidas socioeducativas e prazos da internação",
+desc="ECA resumido para concursos: ato infracional, apreensão de adolescente, as medidas socioeducativas do art. 112, prazos da internação e súmulas do STJ que caem.",
+data="2026-12-27", produto="pm-al-soldado", tag="Legislação Especial", corpo="""
+O **Estatuto da Criança e do Adolescente (Lei 8.069/1990)** aparece em quase todo edital policial, e a parte mais cobrada é a do **ato infracional**: como o policial deve agir na apreensão, quais são as **medidas socioeducativas** e os **prazos da internação**. São números fáceis de confundir na hora da prova, então organize-os em tabela.
+
+## Criança x adolescente
+
+| | Criança | Adolescente |
+|---|---|---|
+| Idade (art. 2º) | até **12 anos incompletos** | de **12 a 18 anos** |
+| Se pratica ato infracional | recebe **medidas de proteção** (art. 101) | recebe **medidas socioeducativas** (art. 112) |
+
+Excepcionalmente, nos casos previstos em lei, o ECA se aplica a pessoas **entre 18 e 21 anos** (como na execução da internação).
+
+## O que é ato infracional
+
+**Ato infracional** é a conduta descrita como **crime ou contravenção penal** (art. 103). Os menores de 18 anos são **penalmente inimputáveis** (art. 104), e considera-se a idade do adolescente **na data do fato**.
+
+## Apreensão do adolescente
+
+- O adolescente só pode ser **privado de liberdade** em **flagrante de ato infracional** ou por **ordem escrita e fundamentada** do juiz (art. 106).
+- Ele tem direito a saber **quem são os responsáveis** pela apreensão e a ser **informado de seus direitos**.
+- A **internação provisória**, antes da sentença, pode durar no máximo **45 dias** (art. 108), e exige decisão fundamentada com indícios suficientes de autoria e materialidade e necessidade imperiosa da medida.
+
+## As medidas socioeducativas (art. 112)
+
+| Medida | Ponto-chave |
+|---|---|
+| Advertência | admoestação verbal, reduzida a termo e assinada |
+| Obrigação de reparar o dano | restituição, ressarcimento ou outra compensação, nos atos com reflexo patrimonial |
+| Prestação de serviços à comunidade | tarefas gratuitas, por **no máximo 6 meses**, até **8 horas semanais**, sem prejudicar escola ou trabalho |
+| Liberdade assistida | acompanhamento por orientador, prazo **mínimo de 6 meses** |
+| Semiliberdade | **sem prazo determinado**, com escolarização e profissionalização obrigatórias |
+| Internação | privação de liberdade, com **brevidade e excepcionalidade** |
+| Medidas de proteção do art. 101, I a VI | podem ser aplicadas também ao adolescente |
+
+A medida deve levar em conta a **capacidade de cumprimento**, as circunstâncias e a gravidade da infração, e **trabalho forçado é proibido**.
+
+## Internação: os números que mais caem
+
+| Regra | Prazo |
+|---|---|
+| Prazo determinado | **não tem** |
+| Reavaliação da manutenção | **no máximo a cada 6 meses** |
+| Tempo máximo de internação | **3 anos** |
+| Liberação compulsória | aos **21 anos** de idade |
+| Internação por descumprimento reiterado de medida anterior ("internação-sanção") | até **3 meses** |
+| Internação provisória | até **45 dias** |
+
+## Quando cabe a internação (art. 122)
+
+Só em três hipóteses, de forma **taxativa**:
+
+1. ato infracional cometido mediante **grave ameaça ou violência à pessoa**;
+2. **reiteração** no cometimento de outras infrações graves;
+3. **descumprimento reiterado e injustificável** de medida anteriormente imposta.
+
+E mesmo assim, **nunca** se houver outra medida adequada. A internação deve ser cumprida em entidade **exclusiva para adolescentes**, separada do abrigo, com separação por idade, compleição física e gravidade da infração (art. 123).
+
+## Súmulas do STJ sobre o tema
+
+| Súmula | Conteúdo |
+|---|---|
+| **492** | o ato infracional análogo ao **tráfico de drogas**, por si só, **não conduz obrigatoriamente** à internação |
+| **338** | a **prescrição penal** é aplicável às medidas socioeducativas |
+| **342** | é **nula** a desistência de outras provas diante da **confissão** do adolescente |
+| **605** | a **maioridade penal** não interfere na apuração do ato infracional nem na medida em curso, enquanto não atingidos **21 anos** |
+
+## Exemplo de questão
+
+*"A internação do adolescente pode durar até 3 anos e deve ser reavaliada, no máximo, a cada 6 meses, sendo a liberação compulsória aos 21 anos."*
+
+**Certo.** É o que diz o art. 121 do ECA.
+
+## Pegadinhas
+
+- **Criança não recebe medida socioeducativa**, só medida de proteção.
+- **Internação provisória: 45 dias**; não confunda com os 3 meses da internação-sanção.
+- **Liberdade assistida tem prazo mínimo** de 6 meses; **prestação de serviços tem prazo máximo** de 6 meses.
+- **Semiliberdade não tem prazo determinado**, e aplicam-se a ela, no que couber, as regras da internação.
+- **Tráfico não leva automaticamente à internação** (Súmula 492): falta violência ou grave ameaça à pessoa.
+
+## Resumo final
+
+ECA: ato infracional é crime ou contravenção praticado por menor de 18; criança recebe medida de proteção e adolescente, medida socioeducativa. Internação: hipóteses taxativas do art. 122, sem prazo determinado, reavaliação a cada **6 meses**, máximo de **3 anos**, liberação aos **21**; internação provisória de **45 dias**; internação-sanção de até **3 meses**.
+"""),
+dict(slug="acao-penal-publica-privada-especies-representacao-decadencia",
+titulo="Ação penal pública e privada: espécies, representação, decadência e perempção",
+desc="Ação penal pública e privada para concursos: espécies, representação, decadência (com o novo prazo de 12 meses de 2026), renúncia, perdão e perempção.",
+data="2026-12-27", produto="pc-pe-agente-escrivao", tag="Processo Penal", corpo="""
+A **ação penal** é o direito de pedir ao Judiciário a aplicação da lei penal a um caso concreto. Nas provas de Polícia Civil, o tema aparece em duas frentes: saber **quem pode propor** a ação em cada crime e dominar os **institutos de extinção** (decadência, renúncia, perdão e perempção). Em 2026 houve uma mudança importante no prazo de decadência, que já pode ser cobrada.
+
+## As espécies de ação penal
+
+| Espécie | Quem propõe | Peça | Exemplo |
+|---|---|---|---|
+| Pública incondicionada | Ministério Público, sem depender de ninguém | denúncia | homicídio, roubo, estupro |
+| Pública condicionada à representação | MP, desde que a vítima represente | denúncia | ameaça (regra geral), estelionato (regra geral) |
+| Pública condicionada à requisição do Ministro da Justiça | MP, após requisição | denúncia | crime contra a honra do Presidente da República |
+| Privada exclusiva | vítima ou representante legal | queixa-crime | calúnia, difamação e injúria (regra geral) |
+| Privada personalíssima | **só** a vítima | queixa-crime | induzimento a erro essencial e ocultação de impedimento no casamento (art. 236 do CP) |
+| Privada subsidiária da pública | vítima, se o MP ficar **inerte** | queixa substitutiva | qualquer crime de ação pública não proposto no prazo |
+
+A regra está no **art. 100 do Código Penal**: a ação é **pública**, salvo quando a lei declara expressamente que é privativa do ofendido.
+
+## Princípios de cada uma
+
+| Ação pública | Ação privada |
+|---|---|
+| **Obrigatoriedade**: havendo justa causa, o MP deve denunciar | **Oportunidade**: a vítima decide se propõe |
+| **Indisponibilidade**: o MP **não pode desistir** da ação (art. 42 do CPP) | **Disponibilidade**: a vítima pode perdoar ou deixar perimir |
+| **Oficialidade**: proposta por órgão oficial | **Indivisibilidade**: a queixa contra um autor obriga o processo de todos (art. 48 do CPP) |
+
+## Representação e decadência
+
+A **representação** é a manifestação de vontade da vítima autorizando o MP a agir. Ela pode ser feita **oralmente ou por escrito**, ao **juiz**, ao **MP** ou à **autoridade policial** (art. 39 do CPP), e é **retratável até o oferecimento da denúncia** (art. 25 do CPP).
+
+O prazo de **decadência** para representar ou oferecer queixa é, em regra, de **6 meses**, contados do dia em que a vítima **souber quem é o autor do crime** (art. 38 do CPP e art. 103 do CP).
+
+**Novidade de 2026:** a **Lei 15.438/2026** ampliou esse prazo para **12 meses** nos crimes de **violência doméstica e familiar contra a mulher**. A lei acrescentou parágrafo único ao art. 103 do CP, o § 2º ao art. 38 do CPP e o art. 16-A à Lei Maria da Penha.
+
+Na Lei Maria da Penha há ainda outra regra: a **renúncia à representação** só é admitida **perante o juiz**, em **audiência designada para esse fim**, antes do recebimento da denúncia (art. 16).
+
+## Casos de ação que mais caem
+
+- **Estelionato**: desde o Pacote Anticrime, depende de **representação**, salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz (art. 171, § 5º, do CP).
+- **Lesão corporal leve e culposa**: dependem de representação (Lei 9.099/95, art. 88), **exceto** em violência doméstica contra a mulher, em que a ação é **pública incondicionada** (Súmula 542 do STJ).
+- **Crimes contra a dignidade sexual**: ação **pública incondicionada** (art. 225 do CP, desde a Lei 13.718/2018).
+- **Ameaça**: depende de representação, **salvo** quando praticada contra a mulher por razões da condição do sexo feminino (art. 147, § 2º, do CP).
+
+## Institutos que extinguem a punibilidade na ação privada
+
+| Instituto | Quando | Característica |
+|---|---|---|
+| **Decadência** | antes da queixa | perda do prazo de 6 meses (ou 12, no caso da Lei 15.438/2026) |
+| **Renúncia** | **antes** da queixa | ato **unilateral**; feita a um dos autores, se estende a todos (art. 49 do CPP) |
+| **Perdão** | **depois** da queixa, até o trânsito em julgado | ato **bilateral**: só produz efeito para quem **aceita** (art. 51 do CPP) |
+| **Perempção** | durante o processo | sanção à negligência do querelante (art. 60 do CPP) |
+
+## Hipóteses de perempção (art. 60 do CPP)
+
+1. o querelante deixa de promover o andamento do processo por **30 dias seguidos**;
+2. falecido ou incapaz o querelante, ninguém comparece para prosseguir em **60 dias**;
+3. o querelante deixa de comparecer, sem motivo justificado, a ato do processo em que deveria estar presente, ou não pede a condenação nas **alegações finais**;
+4. a pessoa jurídica querelante se extingue sem deixar sucessor.
+
+Perempção **só existe na ação privada exclusiva**. Na subsidiária da pública, se a vítima for negligente, o MP **retoma a ação como parte principal**.
+
+## Pegadinhas
+
+- **Perdão é bilateral, renúncia é unilateral.**
+- **Representação é retratável até o oferecimento** (não o recebimento) da denúncia.
+- O MP **pode desistir de recurso**? Não: o art. 576 do CPP proíbe desistir de recurso interposto, e o art. 42 proíbe desistir da ação.
+- **Ação privada subsidiária** é garantia constitucional (art. 5º, LIX) e só cabe se o MP ficar **inerte**; se ele pediu arquivamento, não cabe.
+- O novo prazo de **12 meses** vale só para violência doméstica e familiar **contra a mulher**.
+
+## Resumo final
+
+Ação pública: MP, por denúncia (incondicionada, condicionada à representação ou à requisição do Ministro da Justiça). Ação privada: vítima, por queixa (exclusiva, personalíssima ou subsidiária). Decadência em **6 meses** (**12 meses** em violência doméstica contra a mulher, Lei 15.438/2026); renúncia antes, perdão depois da queixa; perempção nas 4 hipóteses do art. 60 do CPP.
+"""),
+dict(slug="imposto-de-importacao-fato-gerador-base-de-calculo-contribuinte",
+titulo="Imposto de Importação: fato gerador, base de cálculo e contribuinte (CTN e Regulamento Aduaneiro)",
+desc="Imposto de Importação resumido: fato gerador, momento de ocorrência, base de cálculo, alíquotas, contribuinte e responsáveis no CTN e no Regulamento Aduaneiro.",
+data="2026-12-27", produto="receita-federal", tag="Legislação Aduaneira", corpo="""
+O **Imposto de Importação (II)** é cobrado ao mesmo tempo em **Direito Tributário** e em **Legislação Aduaneira** nos concursos da Receita Federal, e as bancas gostam de cruzar as duas fontes: o **CTN (arts. 19 a 22)** e o **Regulamento Aduaneiro (Decreto 6.759/2009)**. Este resumo organiza fato gerador, momento, base de cálculo e sujeitos em tabelas.
+
+## Competência e características
+
+- **Competência:** União (art. 153, I, da Constituição).
+- **Função:** predominantemente **extrafiscal**, usada para regular o comércio exterior e proteger a indústria nacional.
+- **Alíquotas:** o **Poder Executivo** pode alterá-las, atendidas as condições e os limites da lei (art. 153, § 1º, da CF; art. 21 do CTN). Na prática, isso é feito pela Camex.
+- **Anterioridade:** o II é **exceção** tanto à anterioridade anual quanto à **noventena** (art. 150, § 1º, da CF). Uma alíquota majorada pode valer **imediatamente**.
+
+## Incidência (RA, art. 69)
+
+O imposto incide sobre **mercadoria estrangeira**, inclusive bagagem de viajante e bens recebidos como presente, amostra ou a título gratuito.
+
+Mercadoria **nacional ou nacionalizada** exportada que **retorna** ao País é, em regra, tratada como **estrangeira** (art. 70), salvo exceções como retorno de mercadoria enviada em consignação e não vendida no prazo, devolução por defeito técnico, mudança nas regras do país importador, guerra ou calamidade.
+
+## Fato gerador
+
+| Fonte | Texto (resumido) |
+|---|---|
+| CTN, art. 19 | **entrada de produtos estrangeiros no território nacional** |
+| RA, art. 72 | **entrada de mercadoria estrangeira no território aduaneiro** |
+
+O território aduaneiro compreende **todo o território nacional**.
+
+## Momento em que se considera ocorrido o fato gerador (RA, art. 73)
+
+Para efeito de cálculo, considera-se ocorrido o fato gerador:
+
+| Situação | Momento |
+|---|---|
+| Mercadoria submetida a **despacho para consumo** (regra geral) | data do **registro da declaração de importação** |
+| Remessa postal, bagagem, extravio apurado e mercadoria não declarada consumida, revendida ou não localizada, entre outros | dia do **lançamento** do crédito tributário |
+| Hipótese específica de mercadoria em recinto alfandegado | data do **vencimento do prazo de permanência** |
+| **Admissão temporária para utilização econômica** | data do **registro da declaração de admissão temporária** |
+
+Na prova, a regra que mais cai é a primeira: o fato gerador é a **entrada**, mas, para fins de cálculo, considera-se ocorrido no **registro da DI**.
+
+## Não incidência (RA, art. 71): exemplos
+
+O imposto **não incide**, entre outros casos, sobre mercadoria que chega por **erro de expedição** e é redestinada ou devolvida, mercadoria **de reposição** de outra defeituosa, mercadoria **devolvida ao exterior antes do registro da DI**, mercadoria **destruída sob controle aduaneiro** antes do desembaraço e mercadoria sujeita a **pena de perdimento** (salvo se não localizada, consumida ou revendida).
+
+## Base de cálculo
+
+| Fonte | Alíquota específica | Alíquota ad valorem | Leilão |
+|---|---|---|---|
+| CTN, art. 20 | **unidade de medida** adotada pela lei | **preço normal** do produto | **preço da arrematação** |
+| RA, art. 75 | **quantidade** na unidade de medida | **valor aduaneiro** | — |
+
+O **valor aduaneiro** é apurado conforme o **Acordo de Valoração Aduaneira** (art. VII do GATT). O primeiro método é o **valor de transação** (preço efetivamente pago ou a pagar), ao qual se somam o **frete** e o **seguro** até o porto, aeroporto ou ponto de fronteira de entrada, além dos gastos de carga, descarga e manuseio associados ao transporte.
+
+## Alíquotas (RA, art. 90)
+
+Aplicam-se as alíquotas da **Tarifa Externa Comum (TEC)** do Mercosul sobre a base de cálculo. Ficam de fora dessa regra os regimes próprios, como **remessas postais e encomendas aéreas** no regime de tributação simplificada e **bagagem** no regime especial.
+
+## Contribuinte e responsáveis
+
+| Fonte | Contribuinte | Responsável |
+|---|---|---|
+| CTN, art. 22 | **importador** ou quem a lei a ele equiparar; **arrematante** de produtos apreendidos ou abandonados | — |
+| RA, art. 104 e 105 | **importador**; **destinatário de remessa postal internacional**; **adquirente de mercadoria entrepostada** | **transportador**; **depositário**; qualquer outra pessoa que a lei designar |
+
+## Exemplo de questão
+
+*"Por ser extrafiscal, o Imposto de Importação pode ter sua alíquota aumentada por ato do Poder Executivo, mas a nova alíquota só pode ser cobrada após 90 dias da publicação."*
+
+**Errado.** O II é exceção à anterioridade anual **e** à noventena: a alíquota majorada pode ser exigida de imediato.
+
+## Pegadinhas
+
+- **CTN fala em "território nacional"**, o RA em **"território aduaneiro"**: na prática, são a mesma área.
+- O **fato gerador** é a entrada; o **registro da DI** é o momento considerado para cálculo.
+- O **arrematante** em leilão é contribuinte pelo CTN; o **transportador** e o **depositário** são responsáveis pelo RA.
+- Alteração de alíquota pelo Executivo deve respeitar **condições e limites da lei**.
+
+## Resumo final
+
+II: competência da União, extrafiscal, exceção à anterioridade anual e à noventena; fato gerador é a **entrada de mercadoria estrangeira no território aduaneiro**, considerado ocorrido no **registro da DI** na importação para consumo; base de cálculo é o **valor aduaneiro** (ad valorem) ou a **quantidade** (específica); contribuinte é o **importador** (e equiparados), com transportador e depositário como responsáveis.
+"""),
+dict(slug="aposentadoria-por-incapacidade-permanente-requisitos-calculo-inss",
+titulo="Aposentadoria por incapacidade permanente: requisitos, carência, cálculo e o acréscimo de 25%",
+desc="Aposentadoria por incapacidade permanente no INSS: requisitos, carência de 12 meses, cálculo da EC 103 (validado pelo STF), acidente de trabalho, 25% e perícias.",
+data="2026-12-27", produto="inss", tag="Direito Previdenciário", corpo="""
+A **aposentadoria por incapacidade permanente** (antiga aposentadoria por invalidez) é um dos benefícios mais cobrados no concurso do **INSS**, porque reúne carência, cálculo da Reforma da Previdência e regras de cessação. Em dezembro de 2025, o STF confirmou a forma de cálculo criada pela EC 103/2019, o que deixou o tema ainda mais atual.
+
+## Quem tem direito
+
+Tem direito o segurado que, **estando ou não em gozo de auxílio por incapacidade temporária**, for considerado **incapaz** para o trabalho e **insuscetível de reabilitação** para atividade que lhe garanta a subsistência (art. 42 da Lei 8.213/1991). A incapacidade é verificada em **perícia médica** do INSS.
+
+## Carência
+
+| Situação | Carência |
+|---|---|
+| Regra geral | **12 contribuições mensais** |
+| Acidente de qualquer natureza ou causa | **dispensada** |
+| Doença profissional ou do trabalho | **dispensada** |
+| Doenças e afecções da lista do Ministério da Saúde e da Previdência (art. 151) | **dispensada**, se surgirem após a filiação |
+
+## Doença preexistente
+
+A doença ou lesão que o segurado **já tinha ao se filiar** ao RGPS **não dá direito** ao benefício, **salvo** quando a incapacidade resultar de **progressão ou agravamento** dessa doença ou lesão (art. 42, § 2º).
+
+## Como é calculado o valor
+
+A EC 103/2019 (art. 26) mudou o cálculo:
+
+| Caso | Valor |
+|---|---|
+| Regra geral | **60% da média** de todos os salários de contribuição desde julho de 1994, **+ 2% por ano** de contribuição que passar de **20 anos (homem)** ou **15 anos (mulher)** |
+| Incapacidade por **acidente de trabalho**, **doença profissional** ou **doença do trabalho** | **100% da média** |
+
+O valor nunca pode ser **inferior a um salário mínimo**, porque o benefício substitui a renda do trabalhador (art. 201, § 2º, da CF).
+
+**STF, Tema 1300 (RE 1.469.150):** em julgamento concluído em 18/12/2025, o Supremo declarou **constitucional** pagar o benefício pela regra de 60% + 2% quando a incapacidade for constatada **depois** da Reforma da Previdência.
+
+### Exemplo
+
+Segurado homem, com **25 anos** de contribuição, média de R$ 3.000,00, incapacidade por doença comum:
+
+- excedente sobre 20 anos: 5 anos x 2% = **10%**;
+- coeficiente: 60% + 10% = **70%**;
+- valor: 70% de R$ 3.000,00 = **R$ 2.100,00**.
+
+Se a incapacidade decorresse de acidente de trabalho, o valor seria **100% da média: R$ 3.000,00**.
+
+## O acréscimo de 25% (art. 45)
+
+O aposentado por incapacidade permanente que precisar da **assistência permanente de outra pessoa** tem o valor do benefício aumentado em **25%**. Regras cobradas:
+
+- é devido **mesmo que o valor ultrapasse o teto** do RGPS;
+- é **recalculado** quando o benefício que lhe deu origem for reajustado;
+- **cessa com a morte** do aposentado e **não se incorpora** à pensão por morte;
+- vale **só para esta aposentadoria**, e não para as demais.
+
+## Início do benefício
+
+Quando a aposentadoria vem depois de um auxílio por incapacidade temporária, ela começa no dia seguinte ao fim desse auxílio. Se não houve auxílio anterior, para o **segurado empregado** ela é devida a partir do **16º dia do afastamento** (a empresa paga os **primeiros 15 dias**), ou da **data do requerimento**, se entre o afastamento e o pedido passarem mais de 30 dias (art. 43).
+
+## Quando o benefício é cancelado
+
+- **Retorno voluntário ao trabalho**: o aposentado que volta a trabalhar tem a aposentadoria **cancelada automaticamente** a partir da data do retorno (art. 46).
+- **Recuperação da capacidade**: verificada em perícia, leva à cessação do benefício, com as regras de transição do art. 47.
+
+## Perícias de revisão
+
+O aposentado por incapacidade está sujeito a **exames médicos periódicos**, sob pena de suspensão do benefício. Ficam **isentos** da revisão, em regra, os aposentados com **60 anos ou mais**, ou com **55 anos ou mais** e **15 anos** desde a concessão do benefício (ou do auxílio que o precedeu).
+
+## Pegadinhas
+
+- **Carência é de 12 meses**, e não de 180 (essa é a da aposentadoria programada).
+- **Acidente de qualquer natureza** dispensa carência, mas só **acidente de trabalho** (e doenças ocupacionais) garante **100% da média**.
+- O **acréscimo de 25%** pode ultrapassar o teto, mas não passa para a pensão.
+- Quem já era incapaz ao se filiar **não tem direito**, salvo agravamento.
+- O nome mudou: a Constituição, desde a EC 103, fala em **incapacidade permanente**, e não mais em invalidez.
+
+## Resumo final
+
+Aposentadoria por incapacidade permanente: segurado incapaz e insuscetível de reabilitação, carência de **12 meses** (dispensada em acidente, doença ocupacional e doenças da lista), valor de **60% + 2%** por ano acima de 20 (H) ou 15 (M), ou **100%** se acidentária, regra confirmada pelo STF no **Tema 1300**; **25%** a mais para quem precisa de ajuda permanente; cancelamento automático com retorno voluntário ao trabalho.
+"""),
+dict(slug="porcentagem-para-concursos-aumentos-descontos-sucessivos",
+titulo="Porcentagem para concursos: aumentos e descontos sucessivos com o fator multiplicativo",
+desc="Porcentagem para concursos sem decoreba: fator multiplicativo, aumentos e descontos sucessivos, variação percentual e pontos percentuais, com exemplos resolvidos.",
+data="2026-12-27", produto="bb", tag="Matemática", corpo="""
+A **porcentagem** aparece em toda prova de Matemática de concurso, e quase sempre no mesmo formato: um preço sobe, depois cai, e a pergunta é quanto mudou no total. Quem soma e subtrai porcentagens erra. Quem usa o **fator multiplicativo** resolve em uma linha. É assim que funciona.
+
+## Porcentagem é uma fração de 100
+
+**x% = x/100.** Assim, 25% = 0,25, 8% = 0,08 e 150% = 1,5.
+
+Calcular 18% de 450: 0,18 x 450 = **81**.
+
+Um atalho útil: **x% de y = y% de x**. Por exemplo, 8% de 50 = 50% de 8 = **4**.
+
+## O fator multiplicativo
+
+| Operação | Fator | Exemplo |
+|---|---|---|
+| Aumento de i% | **1 + i** | aumento de 15% → x 1,15 |
+| Desconto de i% | **1 − i** | desconto de 15% → x 0,85 |
+
+Em vez de calcular o aumento e somar, **multiplique pelo fator**. Um produto de R$ 80,00 com aumento de 15% passa a custar 80 x 1,15 = **R$ 92,00**.
+
+## Aumentos e descontos sucessivos
+
+Variações sucessivas se **multiplicam**, nunca se somam.
+
+**Exemplo 1.** Um preço sobe 20% e depois cai 20%. Qual a variação total?
+
+Fator total: 1,20 x 0,80 = **0,96**. O preço final é 96% do inicial: houve **queda de 4%**, e não "variação zero".
+
+**Exemplo 2.** Dois aumentos sucessivos de 10%.
+
+1,10 x 1,10 = **1,21** → aumento total de **21%** (e não 20%).
+
+**Exemplo 3.** Descontos sucessivos de 10% e 20%.
+
+0,90 x 0,80 = **0,72** → desconto total de **28%** (e não 30%).
+
+A ordem das variações **não altera** o resultado: 0,80 x 0,90 também dá 0,72.
+
+## Descobrindo o valor original
+
+Se um produto custa **R$ 138,00** depois de um aumento de 15%, qual era o preço antes?
+
+Preço original x 1,15 = 138 → preço original = 138 ÷ 1,15 = **R$ 120,00**.
+
+Erro clássico: tirar 15% de 138 (o que daria R$ 117,30). O percentual foi aplicado sobre o valor **antigo**, então é preciso **dividir pelo fator**.
+
+## Variação percentual
+
+**Variação = (valor final − valor inicial) ÷ valor inicial**
+
+Uma ação passou de R$ 40,00 para R$ 50,00: (50 − 40) ÷ 40 = 0,25 → **alta de 25%**.
+
+Se voltar de R$ 50,00 para R$ 40,00: (40 − 50) ÷ 50 = −0,20 → **queda de 20%**. A base muda, por isso os percentuais de ida e volta são diferentes.
+
+## Pontos percentuais x por cento
+
+Se a taxa de inadimplência passou de **4%** para **5%**:
+
+- subiu **1 ponto percentual** (5 − 4);
+- subiu **25%** em termos relativos (1 ÷ 4).
+
+As bancas adoram essa diferença, principalmente em questões com dados econômicos, como juros e inflação.
+
+## Porcentagem de porcentagem
+
+"30% dos clientes de uma agência têm cartão, e 40% desses usam o cartão todo mês." Qual o percentual do total que usa o cartão todo mês?
+
+0,30 x 0,40 = 0,12 → **12%** dos clientes.
+
+## Questão resolvida
+
+*Um produto teve dois aumentos sucessivos, de 25% e 20%, e depois um desconto de 40%. Em relação ao preço inicial, o preço final é:*
+
+Fator: 1,25 x 1,20 x 0,60 = 1,50 x 0,60 = **0,90**.
+
+O preço final é **10% menor** que o inicial.
+
+## Tabela de frações úteis
+
+| Percentual | Fração | Percentual | Fração |
+|---|---|---|---|
+| 10% | 1/10 | 50% | 1/2 |
+| 12,5% | 1/8 | 60% | 3/5 |
+| 20% | 1/5 | 66,6...% | 2/3 |
+| 25% | 1/4 | 75% | 3/4 |
+| 33,3...% | 1/3 | 80% | 4/5 |
+| 40% | 2/5 | 87,5% | 7/8 |
+
+## Pegadinhas
+
+- **Aumento de x% seguido de desconto de x%** sempre dá **prejuízo**: fator (1 + i)(1 − i) = 1 − i².
+- **Não some porcentagens sucessivas.** Multiplique os fatores.
+- **Para achar o valor original, divida** pelo fator, não subtraia o percentual.
+- **Pontos percentuais ≠ por cento.**
+- **Lucro sobre o custo ≠ lucro sobre a venda**: confira sempre qual é a base do percentual no enunciado.
+
+## Resumo final
+
+Converta porcentagem em fator: aumento = **1 + i**, desconto = **1 − i**. Variações sucessivas se **multiplicam**; para voltar ao valor original, **divida pelo fator**; variação percentual = diferença ÷ valor inicial; e pontos percentuais medem diferença absoluta entre taxas.
+"""),
+dict(slug="vozes-verbais-voz-passiva-analitica-sintetica-transposicao",
+titulo="Vozes verbais: ativa, passiva analítica, passiva sintética e reflexiva (com transposição)",
+desc="Vozes verbais para concursos: como identificar voz ativa, passiva analítica, sintética e reflexiva, transpor frases sem mudar o tempo verbal e acertar a concordância.",
+data="2026-12-27", produto="portugues", tag="Português", corpo="""
+As **vozes verbais** caem em concurso de três formas: identificar a voz de uma frase, **transpor** da ativa para a passiva (ou o contrário) mantendo o sentido e acertar a **concordância** da passiva sintética. As três dependem de uma ideia só: a relação entre o **sujeito** e a **ação** do verbo.
+
+## As vozes em uma tabela
+
+| Voz | O sujeito... | Exemplo |
+|---|---|---|
+| **Ativa** | pratica a ação | *A polícia prendeu o suspeito.* |
+| **Passiva analítica** | sofre a ação (ser + particípio) | *O suspeito foi preso pela polícia.* |
+| **Passiva sintética** | sofre a ação (verbo + pronome **se**) | *Prenderam-se os suspeitos* / *Vendem-se casas.* |
+| **Reflexiva** | pratica e sofre a ação | *O candidato se feriu no TAF.* |
+
+## Voz passiva analítica
+
+Estrutura: **verbo auxiliar (geralmente "ser") + particípio do verbo principal**, com ou sem **agente da passiva** (quem pratica a ação, introduzido por "por" ou "pelo").
+
+- *O edital foi publicado pelo Cebraspe.* (agente: pelo Cebraspe)
+- *As provas serão aplicadas em abril.* (sem agente expresso)
+
+O **particípio concorda** com o sujeito: *As inscrições foram **prorrogadas***.
+
+## Voz passiva sintética
+
+Estrutura: **verbo transitivo direto + se** (pronome apassivador). Ela equivale a uma passiva analítica:
+
+- *Abriram-se as inscrições.* = *As inscrições **foram abertas**.*
+- *Publicou-se o resultado.* = *O resultado **foi publicado**.*
+
+O termo que parece objeto é, na verdade, **sujeito**. Por isso o verbo **concorda** com ele:
+
+- *Vende**-se** a casa* / *Vend**em**-se as casas*;
+- *Precisa-se de funcionários* fica no **singular**, porque "precisar" é transitivo indireto e o "se" ali é **índice de indeterminação do sujeito**, não apassivador.
+
+Macete: tente transformar em passiva analítica. Se der certo (*casas são vendidas*), é passiva e o verbo concorda. Se não der (*funcionários são precisados*), é sujeito indeterminado e o verbo fica no singular.
+
+## Voz reflexiva
+
+O sujeito **pratica e recebe** a ação, e o pronome (me, te, se, nos, vos) tem função de objeto:
+
+- *Ela se olhou no espelho.*
+- *Nós nos preparamos para a prova.*
+
+Existe ainda a **reflexiva recíproca**, com sujeito plural em que um age sobre o outro: *Os candidatos se cumprimentaram.*
+
+## Como transpor da ativa para a passiva
+
+Só verbos **transitivos diretos** (ou diretos e indiretos) admitem passiva. Passo a passo:
+
+1. o **objeto direto** da ativa vira **sujeito** da passiva;
+2. o **sujeito** da ativa vira **agente da passiva**;
+3. o verbo vira **ser + particípio**, com o **ser no mesmo tempo e modo** do verbo original.
+
+| Ativa | Passiva analítica |
+|---|---|
+| A banca **corrige** as redações. (presente) | As redações **são corrigidas** pela banca. |
+| A banca **corrigiu** as redações. (pretérito perfeito) | As redações **foram corrigidas** pela banca. |
+| A banca **corrigia** as redações. (pretérito imperfeito) | As redações **eram corrigidas** pela banca. |
+| A banca **corrigirá** as redações. (futuro do presente) | As redações **serão corrigidas** pela banca. |
+| A banca **corrigiria** as redações. (futuro do pretérito) | As redações **seriam corrigidas** pela banca. |
+| A banca **tinha corrigido** as redações. (mais-que-perfeito composto) | As redações **tinham sido corrigidas** pela banca. |
+
+Com locução verbal, o auxiliar mantém o tempo e entra o "ser": *A banca **vai corrigir** as redações* → *As redações **vão ser corrigidas** pela banca.*
+
+## Exemplo de questão
+
+*Na frase "Os candidatos aprovados serão convocados pela comissão", a transposição para a voz ativa correta é:*
+
+**"A comissão convocará os candidatos aprovados."** O "serão" está no futuro do presente, então o verbo da ativa também fica no futuro do presente.
+
+## Pegadinhas
+
+- **Verbo transitivo indireto não tem passiva**: *Obedeceram ao regulamento* não vira "o regulamento foi obedecido" na norma tradicional (há exceções consagradas como "obedecer", "pagar" e "perdoar", mas a banca costuma cobrar a regra).
+- **"Ser + particípio" nem sempre é passiva**: em *O candidato é aprovado* pode haver passiva; em *Ele é casado*, "casado" é adjetivo (estado), não ação sofrida.
+- **Mudar o tempo verbal na transposição** é o erro mais comum nas alternativas.
+- **"Aluga-se apartamentos"** está **errado**: o certo é *Alugam-se apartamentos*.
+- **"Trata-se de questões"** fica no singular: "tratar de" é transitivo indireto.
+
+## Resumo final
+
+Ativa: sujeito age. Passiva analítica: **ser + particípio**, agente com "por". Passiva sintética: **VTD + se**, e o verbo concorda com o sujeito. Reflexiva: sujeito age sobre si mesmo. Na transposição, o objeto direto vira sujeito, o sujeito vira agente e o **"ser" assume o tempo do verbo original**.
+"""),
 ]
