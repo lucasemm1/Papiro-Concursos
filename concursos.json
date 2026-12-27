@@ -58,6 +58,32 @@
       "busca": "pm pe pmpe policia militar pernambuco soldado qpmg instituto aocp policial recife olinda caruaru petrolina ensino medio estadual"
     },
     {
+      "id": "pc-to-oficial-investigador",
+      "status": "aberto",
+      "destaque": true,
+      "tag": "Prova em 25/04",
+      "tag_cor": "g",
+      "titulo": "PC TO Oficial Investigador",
+      "uf": "TO",
+      "orgao": "Polícia Civil do Tocantins",
+      "edital": "Edital nº 1 – PCTO/2026 · Cebraspe",
+      "banca": "Cebraspe",
+      "vagas": 323,
+      "cargos": 1,
+      "prova": "2027-04-25",
+      "questoes": 665,
+      "cats": [
+        "prova",
+        "policial"
+      ],
+      "ordem": 3,
+      "a_partir_de": "44,90",
+      "url": "/pc-to-oficial-investigador/",
+      "capa": "/img/pc-to-oficial-investigador/capa.webp",
+      "imagem": "/img/pc-to-oficial-investigador/capa.webp",
+      "busca": "pc to pcto policia civil tocantins oficial investigador investigador escrivao agente cebraspe policial palmas araguaina gurupi nivel superior estadual"
+    },
+    {
       "id": "pc-pe-agente-escrivao",
       "status": "aberto",
       "destaque": true,
@@ -76,7 +102,7 @@
         "prova",
         "policial"
       ],
-      "ordem": 3,
+      "ordem": 4,
       "a_partir_de": "44,90",
       "url": "/pc-pe-agente-escrivao/",
       "capa": "/img/pc-pe-agente-escrivao/capa.webp",
@@ -107,7 +133,7 @@
         "prova"
       ],
       "tag_cor": "",
-      "ordem": 6
+      "ordem": 7
     },
     {
       "id": "portugues",
@@ -133,7 +159,7 @@
       ],
       "tag": "Para todo concurso",
       "tag_cor": "r",
-      "ordem": 10
+      "ordem": 11
     },
     {
       "id": "bnb",
@@ -159,7 +185,7 @@
         "pre"
       ],
       "tag_cor": "y",
-      "ordem": 9
+      "ordem": 10
     },
     {
       "id": "extremoz",
@@ -184,7 +210,7 @@
       ],
       "tag": "16 cargos",
       "tag_cor": "",
-      "ordem": 11
+      "ordem": 12
     },
     {
       "id": "policia-penal-rn",
@@ -221,7 +247,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 8,
+      "ordem": 9,
       "a_partir_de": "39,90",
       "url": "/inss/",
       "capa": "/img/inss/capa.webp",
@@ -245,7 +271,7 @@
       "cats": [
         "pre"
       ],
-      "ordem": 7,
+      "ordem": 8,
       "a_partir_de": "39,90",
       "url": "/bb/",
       "capa": "/img/bb/capa.webp",
@@ -271,7 +297,7 @@
       "cats": [
         "prova"
       ],
-      "ordem": 5,
+      "ordem": 6,
       "a_partir_de": "49,90",
       "url": "/receita-federal/",
       "capa": "/img/receita-federal/capa.webp",
@@ -298,7 +324,7 @@
         "prova",
         "policial"
       ],
-      "ordem": 4,
+      "ordem": 5,
       "a_partir_de": "39,90",
       "url": "/pm-sp-soldado/",
       "capa": "/img/pm-sp-soldado/capa.webp",

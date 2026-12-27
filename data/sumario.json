@@ -1939,5 +1939,266 @@
     "Folha de respostas"
    ]
   }
+ ],
+ "pc-to-oficial-investigador": [
+  {
+   "t": "Como é o concurso da Polícia Civil do Tocantins",
+   "i": [
+    "O concurso",
+    "A estrutura da prova",
+    "As fases do concurso",
+    "Cronograma previsto (Anexo I)",
+    "Qual legislação é cobrada",
+    "Como usar esta apostila"
+   ]
+  },
+  {
+   "t": "MÓDULO 0 · As etapas depois da prova: exames, TAF, psicológico e investigação social",
+   "i": [
+    "Ordem das fases",
+    "Exames médicos",
+    "Teste de aptidão física (TAF)",
+    "Avaliação psicológica",
+    "Investigação social",
+    "Curso de formação profissional (segunda etapa)",
+    "Requisitos para a posse (item 3)"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Legislação Especial: Estatuto da PC TO, LONPC e Lei 4.653/2025",
+   "i": [
+    "Panorama: as três leis do edital",
+    "Lei nº 3.461/2019 – Estatuto dos Servidores da Polícia Civil do Tocantins",
+    "Lei nº 14.735/2023 – Lei Orgânica Nacional das Polícias Civis (LONPC)",
+    "Lei estadual nº 4.653/2025 – adaptação do Tocantins à LONPC",
+    "Quadros comparativos",
+    "Pegadinhas mais prováveis"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Noções de Direito Constitucional",
+   "i": [
+    "Constituição de 1988: princípios fundamentais e poder constituinte",
+    "Aplicabilidade das normas constitucionais",
+    "Direitos e garantias fundamentais",
+    "Organização político-administrativa do Estado",
+    "Administração pública (arts. 37 a 41)",
+    "Poder Executivo (arts. 76 a 91)",
+    "Poder Legislativo (arts. 44 a 75)",
+    "Poder Judiciário (arts. 92 a 126)",
+    "Funções essenciais à justiça (arts. 127 a 135)",
+    "Defesa do Estado e das instituições democráticas (arts. 136 a 144)"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · Direitos Humanos",
+   "i": [
+    "Teoria geral dos direitos humanos",
+    "Sistemas de proteção dos direitos humanos",
+    "Democracia, cidadania e direitos humanos",
+    "Direitos humanos e grupos vulneráveis",
+    "Segurança pública e direitos humanos",
+    "Política Nacional de Direitos Humanos, educação e cultura de direitos humanos"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Noções de Direito Administrativo",
+   "i": [
+    "Estado, governo e administração pública",
+    "Direito administrativo",
+    "Ato administrativo",
+    "Poderes da administração pública",
+    "Regime jurídico-administrativo",
+    "Responsabilidade civil do Estado",
+    "Serviços públicos",
+    "Organização administrativa",
+    "Controle da administração pública",
+    "Processo administrativo (Lei 9.784/1999)",
+    "Licitações e contratos administrativos (Lei 14.133/2021)",
+    "Agente público",
+    "Cargo, emprego e função pública"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Noções de Direito Penal",
+   "i": [
+    "Princípios básicos do Direito Penal",
+    "Crime e contravenção penal",
+    "Aplicação da lei penal",
+    "Crimes contra a pessoa",
+    "Crimes contra o patrimônio",
+    "Crimes contra a dignidade sexual",
+    "Crimes contra a administração pública",
+    "Disposições constitucionais aplicáveis ao Direito Penal (item 21 do edital)"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Legislação Penal Especial I",
+   "i": [
+    "Crimes hediondos (Lei nº 8.072/1990)",
+    "Crimes resultantes de preconceito de raça ou de cor (Lei nº 7.716/1989)",
+    "Crimes de abuso de autoridade (Lei nº 13.869/2019)",
+    "Crimes de tortura (Lei nº 9.455/1997)",
+    "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+    "Organizações criminosas (Lei nº 12.850/2013)"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · Legislação Penal Especial II",
+   "i": [
+    "Crimes de trânsito (Lei nº 9.503/1997 – CTB, arts. 291 a 312-B)",
+    "Violência doméstica e familiar contra a mulher (Lei nº 11.340/2006 – Lei Maria da Penha)",
+    "Lei de Drogas (Lei nº 11.343/2006)",
+    "Violência doméstica e familiar contra a criança e o adolescente (Lei nº 14.344/2022 – Lei Henry Borel)",
+    "Crimes ambientais (Lei nº 9.605/1998)",
+    "Estatuto do Desarmamento (Lei nº 10.826/2003)",
+    "Estatuto da Juventude (Lei nº 12.852/2013)"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Noções de Direito Processual Penal",
+   "i": [
+    "Aplicação da lei processual penal no tempo, no espaço e em relação às pessoas",
+    "Inquérito policial",
+    "Prova",
+    "Prisão e liberdade provisória",
+    "Medidas cautelares diversas da prisão",
+    "Prisão temporária (Lei nº 7.960/1989)",
+    "Juizados Especiais Criminais (Lei nº 9.099/1995)",
+    "Investigação criminal conduzida pelo delegado de polícia (Lei nº 12.830/2013)",
+    "Disposições constitucionais aplicáveis ao processo penal"
+   ]
+  },
+  {
+   "t": "MÓDULO 9 · Língua Portuguesa",
+   "i": [
+    "Compreensão e interpretação de textos de gêneros variados",
+    "Reconhecimento de tipos e gêneros textuais",
+    "Ortografia oficial",
+    "Mecanismos de coesão textual",
+    "Emprego das classes de palavras",
+    "Termos da oração e relações de coordenação",
+    "Relações de subordinação",
+    "Emprego dos sinais de pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Emprego do sinal indicativo de crase",
+    "Colocação dos pronomes átonos",
+    "Reescrita de frases e parágrafos: como a banca cobra",
+    "Significação das palavras",
+    "Substituição de palavras ou de trechos de texto",
+    "Reorganização da estrutura de orações e de períodos",
+    "Reescrita de textos de diferentes gêneros e níveis de formalidade",
+    "Correspondência oficial: aspectos gerais da redação oficial",
+    "Pronomes de tratamento, vocativo e signatário",
+    "O padrão ofício",
+    "Finalidade dos expedientes oficiais",
+    "Adequação da linguagem e do formato ao gênero"
+   ]
+  },
+  {
+   "t": "MÓDULO 10 · Informática",
+   "i": [
+    "Sistema operacional Windows",
+    "Microsoft 365",
+    "Redes de computadores e Internet",
+    "Redes e Internet aplicadas à investigação",
+    "Segurança da informação",
+    "Crimes cibernéticos e fraudes eletrônicas",
+    "Preservação de evidências digitais",
+    "Dispositivos móveis",
+    "Investigação em fontes abertas (OSINT)",
+    "Dados e inteligência artificial",
+    "Noções básicas de criptoativos",
+    "Legislação aplicada à tecnologia e à investigação digital"
+   ]
+  },
+  {
+   "t": "MÓDULO 11 · Matemática e Raciocínio Lógico",
+   "i": [
+    "Conjuntos numéricos: inteiros, racionais e reais",
+    "Sistema legal de medidas",
+    "Razões e proporções",
+    "Equações e inequações de 1º e 2º graus",
+    "Sistemas lineares",
+    "Funções e gráficos",
+    "Princípios de contagem",
+    "Progressões aritméticas e geométricas",
+    "Compreensão de estruturas lógicas",
+    "Lógica de argumentação: analogias, inferências, deduções e conclusões",
+    "Lógica sentencial (ou proposicional)",
+    "Lógica de primeira ordem",
+    "Princípios de contagem e probabilidade",
+    "Operações com conjuntos",
+    "Raciocínio lógico envolvendo problemas aritméticos, geométricos e matriciais"
+   ]
+  },
+  {
+   "t": "MÓDULO 12 · Estatística",
+   "i": [
+    "Estatística descritiva e análise exploratória de dados",
+    "Probabilidade",
+    "Técnicas de amostragem"
+   ]
+  },
+  {
+   "t": "MÓDULO 13 · Contabilidade Geral",
+   "i": [
+    "Conceitos, objetivos e finalidades da contabilidade",
+    "Patrimônio",
+    "Atos e fatos administrativos",
+    "Contas",
+    "Plano de contas",
+    "Escrituração",
+    "Contabilização de operações contábeis diversas",
+    "Balancete de verificação",
+    "Balanço patrimonial",
+    "Demonstração do resultado do exercício (DRE)",
+    "Normas Brasileiras de Contabilidade"
+   ]
+  },
+  {
+   "t": "MÓDULO 14 · História e Geografia do Tocantins",
+   "i": [
+    "Visão geral do estado",
+    "Ocupação colonial: bandeiras, ouro e julgados",
+    "Movimentos separatistas",
+    "O processo de criação do Estado",
+    "Organização política e territorial",
+    "Símbolos do Tocantins",
+    "Patrimônio histórico e cultural",
+    "Geografia física",
+    "Dinâmica populacional",
+    "Povos indígenas e comunidades quilombolas",
+    "Matriz produtiva",
+    "Matriz energética",
+    "A questão ambiental",
+    "Unidades de conservação",
+    "Atualidades: economia, política e desenvolvimento (2025–2026)",
+    "Revisão final: o que mais cai"
+   ]
+  },
+  {
+   "t": "MÓDULO 15 · Prova Discursiva: redação de até 15 linhas",
+   "i": [
+    "O que o edital diz sobre a discursiva",
+    "Como o Cebraspe corrige: conteúdo e erros",
+    "Estrutura do texto dissertativo em 15 linhas",
+    "Conectivos e expressões de coesão",
+    "Banco de repertório para o Oficial Investigador",
+    "Atualidades que podem virar tema ou repertório",
+    "Erros que mais tiram ponto",
+    "Dez temas prováveis ligados às atribuições do Oficial Investigador",
+    "Redações-modelo comentadas",
+    "Gestão do tempo no dia da prova",
+    "Checklist final"
+   ]
+  },
+  {
+   "t": "Simulado completo · PC TO Oficial Investigador",
+   "i": [
+    "Proposta de redação"
+   ]
+  }
  ]
 }
