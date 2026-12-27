@@ -236,3 +236,5 @@ body{padding-bottom:84px}}
 .dqa:hover{background:#F6C24C;color:#0A1729;transform:translateY(-50%) scale(1.07)}
 .dqp{left:-26px}.dqn{right:-26px}
 @media(max-width:700px){.dqa{width:42px;height:42px;top:auto;bottom:-6px;transform:none}.dqa:hover{transform:scale(1.05)}.dqp{left:0}.dqn{right:0}}
+
+.atop{margin:22px 0 6px;padding:14px 18px;border-left:3px solid var(--gr);background:rgba(255,255,255,.04);border-radius:0 10px 10px 0}.atop a{color:#F6C24C;font-weight:700}

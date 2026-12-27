@@ -185,13 +185,52 @@ Com cerca de seis semanas até a prova, dá para cobrir todo o edital estudando 
 """),
 dict(
 slug="concurso-banco-do-nordeste-2027-analista-bancario",
-titulo="Concurso Banco do Nordeste: como foi o último edital de Analista Bancário",
-desc="Último concurso do Banco do Nordeste (Cesgranrio, 2024): 710 vagas de Analista Bancário 1, 60 questões e Conhecimentos Bancários com 80% da nota. Veja o que estudar.",
-data="2026-12-20", produto="bnb", tag="Banco do Nordeste",
+titulo="Concurso BNB 2027: vagas, banca FGV, salário e o que estudar para Analista Bancário",
+desc="Concurso Banco do Nordeste 2027 confirmado: 744 vagas, 240 para Analista Bancário de nível médio, FGV contratada e salário inicial de R$ 4.381,78. Veja o que já se sabe e o que estudar.",
+data="2026-12-20", atualizado="2026-12-27", produto="bnb", tag="Banco do Nordeste",
 corpo="""
-O último concurso do **Banco do Nordeste (BNB)** foi o **Edital nº 1 – BNB, de 26/01/2024**, organizado pela **Fundação Cesgranrio**. Foram **710 vagas** (410 imediatas e 300 de cadastro de reserva) para **Analista Bancário 1**, de **nível médio**, com remuneração inicial de **R$ 3.788,16** na época. A prova foi aplicada em 28/04/2024.
+O concurso do **Banco do Nordeste (BNB)** está confirmado. O banco assinou contrato com a **Fundação Getulio Vargas (FGV)** em 23 de dezembro de 2026 e, no dia seguinte, o presidente Paulo Câmara anunciou **744 oportunidades** para 2027. A previsão dele é realizar o concurso **no primeiro semestre**. O **edital ainda não saiu**, então as datas de inscrição e de prova não estão definidas.
 
-## Como foi a prova
+## Resumo do concurso BNB 2027
+
+| Item | O que já se sabe |
+|---|---|
+| Situação | Banca contratada, edital ainda não publicado |
+| Banca | FGV |
+| Total | 744 (186 vagas imediatas + 558 de cadastro de reserva) |
+| Analista Bancário | 240 (60 imediatas + 180 de cadastro) |
+| Escolaridade do Analista Bancário | Nível médio |
+| Salário inicial do Analista Bancário | R$ 4.381,78 |
+| Previsão | Primeiro semestre de 2027 |
+
+## Vagas por cargo
+
+| Cargo | Imediatas | Cadastro | Total |
+|---|---|---|---|
+| Analista Bancário (nível médio) | 60 | 180 | 240 |
+| Analista de Sistema | 110 | 330 | 440 |
+| Advogado | 10 | 30 | 40 |
+| Médico do Trabalho | 2 | 6 | 8 |
+| Engenheiro de Segurança do Trabalho | 2 | 6 | 8 |
+| Engenheiro Ambiental | 1 | 3 | 4 |
+| Assistente Social | 1 | 3 | 4 |
+
+Os cargos de especialista exigem formação superior na área e têm salário inicial a partir de R$ 7.584,43.
+
+## O que deve cair para Analista Bancário
+
+Segundo o termo de referência do concurso, divulgado por portais especializados, a prova objetiva deve ter:
+
+- Língua Portuguesa;
+- Raciocínio Lógico e Quantitativo;
+- Noções de Tecnologia da Informação e Competências Digitais;
+- Conhecimentos Bancários.
+
+O número de questões e os pesos ainda não foram divulgados. Só o edital confirma o conteúdo final.
+
+## Como foi a última prova
+
+O concurso anterior foi o **Edital nº 1 – BNB, de 26/01/2024**, organizado pela **Cesgranrio**, com 710 vagas de Analista Bancário 1 (410 imediatas e 300 de cadastro).
 
 | Parte | Disciplina | Questões | Peso |
 |---|---|---|---|
@@ -201,13 +240,24 @@ O último concurso do **Banco do Nordeste (BNB)** foi o **Edital nº 1 – BNB, 
 
 **Conhecimentos Bancários valeram 80% da nota.** Era preciso fazer pelo menos 50% do total, 50% nos Básicos e 50% em Bancários, sem zerar disciplina.
 
-## O que estudar em Conhecimentos Bancários
+## O que muda com a FGV
 
-Sistema Financeiro Nacional, operações de crédito, serviços bancários, aspectos jurídicos e garantias, o próprio Banco do Nordeste (FNE, Crediamigo, Agroamigo, Pronaf), ética e responsabilidade socioambiental e atualidades do mercado financeiro.
+A banca mudou, e o jeito de perguntar muda junto. A FGV costuma trabalhar com textos mais longos e com o sentido das palavras em Português. Nas demais matérias, é comum partir de uma situação prática. Vale treinar com questões recentes da banca, sem abandonar a teoria.
 
-## Vale começar antes do edital?
+## O que estudar antes do edital
 
-Vale. Bancos públicos costumam repetir a estrutura de um concurso para o outro, e Conhecimentos Bancários é uma matéria grande. Quem chega ao edital com a base pronta usa o período de inscrição só para revisar.
+1. **Conhecimentos Bancários primeiro.** É a maior matéria: Sistema Financeiro Nacional, operações de crédito, garantias, serviços bancários, ética, compliance e os programas do próprio BNB (FNE, Crediamigo, Agroamigo e Pronaf).
+2. **Português toda semana**, com interpretação de texto em todas as sessões.
+3. **Raciocínio lógico e matemática financeira**: porcentagem, juros simples e compostos, taxas e sistemas de amortização.
+4. **Informática e competências digitais**, que não tinham disciplina própria na prova de 2024.
+
+## Perguntas frequentes
+
+**O edital do BNB 2027 já saiu?** Não. A banca foi contratada em 23/12/2026 e o cronograma ainda será divulgado.
+
+**Precisa de faculdade para Analista Bancário?** Não. O cargo é de nível médio.
+
+**Vale começar agora?** Vale. Conhecimentos Bancários é uma matéria grande, e quem chega ao edital com a base pronta usa o período de inscrição para revisar.
 """),
 ]
 

@@ -11,6 +11,8 @@ from pathlib import Path
 RAIZ = Path(__file__).parent
 sys.path.insert(0, str(RAIZ / "data"))
 from produtos import PRODUTOS  # noqa: E402
+import markdown as _md  # noqa: E402
+from artigos import ARTIGOS  # noqa: E402
 
 dados = json.loads((RAIZ / "concursos.json").read_text(encoding="utf-8"))
 site = dados["site"]
@@ -61,7 +63,7 @@ def head(titulo, desc, extra="", path="/", img="/img/receita-federal/capa.webp",
 <meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta name="theme-color" content="#06101D">
 <link rel="icon" type="image/svg+xml" href="/logo.svg">{FONTES}<link rel="stylesheet" href="/assets/v2.css">
 {PIXEL}{extra}
-<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script><script defer src="/_vercel/insights/script.js"></script>
+<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script><script defer src="/_vercel/insights/script.js"></script><script defer src="/assets/origem.js"></script>
 </head>"""
 
 def capa(c): return c.get("capa") or c.get("imagem", "")
@@ -200,6 +202,19 @@ def home():
 <script src="/assets/v2.js" defer></script>
 </body></html>"""
 
+def artigos_de(pid):
+    """Artigos de um concurso: primeiro os guias ("concurso-...", "o que cai", TAF, prova), depois os mais novos."""
+    guia = lambda a: bool(re.match(r"concurso-|taf-|prova-|o-que-cai", a["slug"])) or "-como-e-a-prova" in a["slug"]
+    xs = sorted([a for a in ARTIGOS if a["produto"] == pid], key=lambda a: a.get("atualizado", a["data"]), reverse=True)
+    return sorted(xs, key=lambda a: not guia(a))
+def leia_tambem(a, n=8):
+    """2 guias do concurso + rodízio pelos demais, para todo artigo receber links internos."""
+    xs = [x for x in artigos_de(a["produto"]) if x["slug"] != a["slug"]]
+    topo, resto = xs[:2], xs[2:]
+    k = sum(map(ord, a["slug"])) % len(resto) if resto else 0
+    xs = topo + (resto[k:] + resto[:k])
+    if len(xs) < n: xs += [x for x in ARTIGOS if x["produto"] != a["produto"]][:n - len(xs)]
+    return xs[:n]
 def produto(p):
     c = next(x for x in dados["concursos"] if x["id"] == p["catalogo"])
     ck = p["checkout"]
@@ -220,6 +235,8 @@ def produto(p):
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in p["faq"])
     rel = "".join(card(x) for x in abertos if x["id"] != c["id"])[:100000]
     prova = c.get("prova", "")
+    ats = artigos_de(c["id"])[:9]
+    blog = ("""<section class="sec t0" id="artigos"><span class="k">Estude de graça</span><h2 class="h2">Artigos sobre este concurso</h2><div class="al">""" + "".join(f'<a class="ai" href="/artigos/{a["slug"]}/"><span class="k">{e(a["tag"])}</span><h3>{e(a["titulo"])}</h3><p>{e(a["desc"])}</p></a>' for a in ats) + "</div></section>") if ats else ""
     caixa = lambda cls: f"""<div class="bx {cls}"><div class="cv"><img src="/img/{p['img']}/capa.webp" alt="Capa da apostila {e(p['titulo'])}"></div>
 <div class="pr"><b>R$ {e(p['preco'])}</b><span>pagamento único</span></div><p class="nt">PDF com acesso imediato · Pix, cartão ou boleto</p>
 <a class="b b-y b-lg b-full" href="{ck}">Quero a apostila →</a><ul>{rec}</ul>
@@ -243,6 +260,7 @@ def produto(p):
 <section class="sec t0" id="dentro"><span class="k">Por dentro</span><h2 class="h2">Veja as páginas antes de comprar</h2><p class="lead">Quadros de atenção, tabelas, exemplos resolvidos e questões com gabarito comentado.</p><div class="pv2">{pv}</div></section>
 <section class="sec t0" id="bonus"><span class="k">O que vem junto</span><h2 class="h2">Muito além da teoria</h2><div class="bo">{bo}</div></section>
 <section class="sec t0 fq" id="faq" style="grid-template-columns:1fr;gap:10px"><div><span class="k">Dúvidas</span><h2 class="h2">Perguntas frequentes</h2></div><div>{faq}</div></section>
+{blog}
 </main><aside style="padding-top:62px;align-self:stretch">{caixa('')}</aside></div>
 <section class="sec"><div class="w"><span class="k">Continue estudando</span><h2 class="h2">Outras apostilas</h2><div class="pg rel">{rel}</div></div></section>
 {footer()}
@@ -265,21 +283,21 @@ for f in ["extremoz/index.html"]:
     (RAIZ / f).write_text(s, encoding="utf-8")
 
 # ---------- artigos ----------
-import markdown as _md
-from artigos import ARTIGOS
 por_id_c = {c["id"]: c for c in dados["concursos"]}
 def pagina_artigo(a):
     c = por_id_c.get(a["produto"], {})
     corpo = _md.markdown(a["corpo"], extensions=["tables"])
     cta = f"""<div class="acta"><img src="{e(capa(c))}" alt=""><div><span class="k">Apostila Papiro</span><h3>{e(c.get('titulo',''))} · {e(c.get('orgao',''))}</h3><p>Teoria do zero, questões comentadas no estilo da banca e simulado completo. R$ {e(c.get('a_partir_de',''))}, acesso imediato e 7 dias de garantia.</p><a class="b b-y" href="{e(c.get('url','/'))}?utm_source=blog&utm_medium=artigo&utm_campaign={a['slug']}">Conhecer a apostila →</a></div></div>""" if c else ""
-    rel = sorted([x for x in ARTIGOS if x["slug"] != a["slug"]], key=lambda x: x["produto"] != a["produto"])[:6]
+    rel = leia_tambem(a)
+    chamada = f'<p class="atop">Está estudando para concurso? <a href="{e(c.get("url","/"))}?utm_source=blog&utm_medium=artigo-topo&utm_campaign={a["slug"]}">Veja a apostila {e(c["titulo"])} em PDF, por R$ {e(c["a_partir_de"])}</a></p>' if c else ""
+    mod = a.get("atualizado", a["data"]); quando = ("atualizado em " if a.get("atualizado") else "") + br(mod)
     outros = "".join(f'<a href="/artigos/{x["slug"]}/">{e(x["titulo"])}</a>' for x in rel)
-    art_ld = ld({"@context":"https://schema.org","@type":"Article","headline":a["titulo"],"description":a["desc"],"datePublished":a["data"],"dateModified":a["data"],"author":{"@type":"Organization","name":"Papiro Concursos"},"publisher":{"@type":"Organization","name":"Papiro Concursos","logo":{"@type":"ImageObject","url":DOM + "/logo.svg"}},"image":DOM + capa(c),"mainEntityOfPage":DOM + f"/artigos/{a['slug']}/"})
+    art_ld = ld({"@context":"https://schema.org","@type":"Article","headline":a["titulo"],"description":a["desc"],"datePublished":a["data"],"dateModified":mod,"author":{"@type":"Organization","name":"Papiro Concursos"},"publisher":{"@type":"Organization","name":"Papiro Concursos","logo":{"@type":"ImageObject","url":DOM + "/logo.svg"}},"image":DOM + capa(c),"mainEntityOfPage":DOM + f"/artigos/{a['slug']}/"})
     return head(a["titulo"] + " | Papiro Concursos", a["desc"], art_ld, f"/artigos/{a['slug']}/", capa(c) or "/logo.svg", "article") + f"""<body>
 {header()}
 <div class="w ar"><div class="crumb"><a href="/">Início</a><span>/</span><a href="/artigos/">Artigos</a><span>/</span>{e(a['tag'])}</div>
-<article><span class="k">{e(a['tag'])} · {br(a['data'])}</span><h1>{e(a['titulo'])}</h1><p class="lead">{e(a['desc'])}</p>
-<div class="arb">{corpo}</div>{cta}</article>
+<article><span class="k">{e(a['tag'])} · {quando}</span><h1>{e(a['titulo'])}</h1><p class="lead">{e(a['desc'])}</p>
+{chamada}<div class="arb">{corpo}</div>{cta}</article>
 <aside class="aro"><h4>Leia também</h4>{outros}</aside></div>
 {footer()}
 <script src="/assets/v2.js" defer></script></body></html>"""
@@ -295,8 +313,8 @@ for a in ARTIGOS:
     (RAIZ / "artigos" / a["slug"]).mkdir(exist_ok=True)
     (RAIZ / "artigos" / a["slug"] / "index.html").write_text(pagina_artigo(a), encoding="utf-8")
 # ---------- sitemap e robots ----------
-hoje = date.today().isoformat()
-urls = [("/", "1.0")] + [(f"/{p['pasta']}/", "0.9") for p in PRODUTOS.values()] + [("/extremoz/", "0.6"), ("/artigos/", "0.7")] + [(f"/artigos/{a['slug']}/", "0.7") for a in ARTIGOS]
-(RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{DOM}{u}</loc><lastmod>{hoje}</lastmod><priority>{pr}</priority></url>" for u, pr in urls) + "</urlset>\n", encoding="utf-8")
+ult = lambda pid: max([a.get("atualizado", a["data"]) for a in ARTIGOS if pid is None or a["produto"] == pid] or [""])
+urls = [("/", "1.0", ult(None))] + [(f"/{p['pasta']}/", "0.9", ult(p["catalogo"])) for p in PRODUTOS.values()] + [("/extremoz/", "0.6", ""), ("/artigos/", "0.7", ult(None))] + [(f"/artigos/{a['slug']}/", "0.7", a.get("atualizado", a["data"])) for a in ARTIGOS]
+(RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{DOM}{u}</loc>{f'<lastmod>{lm}</lastmod>' if lm else ''}<priority>{pr}</priority></url>" for u, pr, lm in urls) + "</urlset>\n", encoding="utf-8")
 (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /obrigado/\nSitemap: {DOM}/sitemap.xml\n", encoding="utf-8")
 print(f"home + {len(PRODUTOS)} páginas de produto geradas ({len(abertos)} no catálogo).")
