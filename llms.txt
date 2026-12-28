@@ -2,7 +2,7 @@
 
 > Apostilas em PDF para concursos públicos brasileiros, montadas a partir do edital, com teoria do zero, questões comentadas e simulado. Pagamento único pela Kiwify (Pix, cartão ou boleto), acesso após a aprovação e 7 dias de garantia.
 
-Projeto independente, sem vínculo com bancas ou órgãos. Datas de prova podem mudar por retificação.
+Projeto independente criado por um casal de professores licenciados, um deles em sala de aula, sem vínculo com bancas ou órgãos. Datas de prova podem mudar por retificação.
 
 ## Apostilas
 
@@ -22,7 +22,7 @@ Projeto independente, sem vínculo com bancas ou órgãos. Datas de prova podem 
 
 ## Sobre
 
-- [Como fazemos as apostilas](https://papiroconcursos.com.br/sobre/)
+- [Quem somos e como fazemos as apostilas](https://papiroconcursos.com.br/sobre/)
 
 ## Guias gratuitos por concurso
 
