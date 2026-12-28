@@ -10,7 +10,7 @@ PRODUTOS = {
  "ibge": dict(
     catalogo="ibge-recenseador", pasta="ibge", img="ibge", sumario="ibge",
     titulo="IBGE Recenseador 2027", preco="29,90", checkout="https://pay.kiwify.com.br/r5CBakg",
-    seo_titulo="Apostila IBGE Recenseador 2027 (Censo Agro) — Papiro Concursos",
+    seo_titulo="Apostila IBGE 2027 Recenseador em PDF (Cesgranrio) | Papiro Concursos",
     seo_desc="Apostila completa IBGE Recenseador, 12º Censo Agropecuário: Conhecimentos Técnicos, Português e Matemática, 269 questões comentadas e 3 simulados no estilo Cesgranrio. R$ 29,90.",
     chips=[("g", "Prova em 31/01/2027"), ("", "Fundação Cesgranrio"), ("", "Edital nº 03/2026"), ("y", "Nível fundamental")],
     h1='IBGE <span class="hl">Recenseador</span> 2027',
@@ -38,7 +38,7 @@ PRODUTOS = {
  "pm-pe-soldado": dict(
     catalogo="pm-pe-soldado", pasta="pm-pe-soldado", img="pm-pe-soldado", sumario="pm-pe-soldado",
     titulo="PM PE Soldado", preco="39,90", checkout="https://pay.kiwify.com.br/xC409cU",
-    seo_titulo="Apostila PM PE Soldado 2027 (Instituto AOCP) — Papiro Concursos",
+    seo_titulo="Apostila PM PE 2027 Soldado em PDF (AOCP) | Papiro Concursos",
     seo_desc="Apostila completa para Soldado QPMG da Polícia Militar de Pernambuco, Edital nº 001/2026 (Instituto AOCP, 1.250 vagas, prova em 21/02/2027): Português, Redação, História de Pernambuco, Raciocínio Lógico, Informática, Constitucional, Direitos Humanos, Legislação Extravagante e Estatuto dos PMs de PE. 734 questões comentadas. R$ 39,90.",
     chips=[["g","Edital publicado"],["","Edital nº 001/2026 – PMPE"],["","Instituto AOCP"],["y","Prova em 21/02/2027"]],
     h1='PM PE <span class="hl">Soldado</span>',
@@ -72,7 +72,7 @@ PRODUTOS = {
  "pc-to-oficial-investigador": dict(
     catalogo="pc-to-oficial-investigador", pasta="pc-to-oficial-investigador", img="pc-to-oficial-investigador", sumario="pc-to-oficial-investigador",
     titulo="PC TO Oficial Investigador", preco="44,90", checkout="https://pay.kiwify.com.br/qzFArfe",
-    seo_titulo="Apostila PC TO Oficial Investigador 2027 (Cebraspe) — Papiro Concursos",
+    seo_titulo="Apostila PC TO 2027 Oficial Investigador em PDF (Cebraspe) | Papiro",
     seo_desc="Apostila completa para Oficial Investigador da Polícia Civil do Tocantins, Edital nº 1 – PCTO/2026 (Cebraspe, 323 vagas, prova em 25/4/2027): Informática com investigação digital, Português, Matemática e RLM, Direito, Direitos Humanos, Estatuto da PC TO e LONPC, Estatística, Contabilidade, História e Geografia do TO, redação e TAF. 665 questões comentadas. R$ 44,90.",
     chips=[["g","Edital publicado"],["","Edital nº 1 – PCTO/2026"],["","Cebraspe"],["y","Prova em 25/04/2027"]],
     h1='PC TO <span class="hl">Oficial Investigador</span>',
@@ -108,7 +108,7 @@ PRODUTOS = {
  "pc-pe-agente-escrivao": dict(
     catalogo="pc-pe-agente-escrivao", pasta="pc-pe-agente-escrivao", img="pc-pe-agente-escrivao", sumario="pc-pe-agente-escrivao",
     titulo="PC PE Agente e Escrivão", preco="44,90", checkout="https://pay.kiwify.com.br/oOE6yqt",
-    seo_titulo="Apostila PC PE Agente e Escrivão 2027 (Cebraspe) — Papiro Concursos",
+    seo_titulo="Apostila PC PE 2027 Agente e Escrivão em PDF (Cebraspe) | Papiro",
     seo_desc="Apostila completa para Agente e Escrivão da Polícia Civil de Pernambuco, Edital nº 1 – PCPE/2026 (Cebraspe, 1.270 vagas, prova em 7/3/2027): Legislação de PE, Constitucional, Administrativo, Penal, leis especiais, Processo Penal, Português, Informática, RLM, Estatística, Contabilidade, Arquivologia, redação e TAF. 612 questões comentadas. R$ 44,90.",
     chips=[["g","Edital publicado"],["","Edital nº 1 – PCPE/2026"],["","Cebraspe"],["y","Prova em 07/03/2027"]],
     h1='PC PE <span class="hl">Agente e Escrivão</span>',
@@ -142,7 +142,7 @@ PRODUTOS = {
  "pm-al-soldado": dict(
     catalogo="pm-al-soldado", pasta="pm-al-soldado", img="pm-al-soldado", sumario="pm-al-soldado",
     titulo="PM AL Soldado", preco="39,90", checkout="https://pay.kiwify.com.br/fx79uRM",
-    seo_titulo="Apostila PM AL Soldado 2027 (Cebraspe) — Papiro Concursos",
+    seo_titulo="Apostila PM AL 2027 Soldado em PDF (Cebraspe) | Papiro Concursos",
     seo_desc="Apostila completa para Soldado da PM de Alagoas, Edital nº 1 – PMAL/2026 (Cebraspe, 1.000 vagas, prova em 17/01/2027): Estatuto e RDPMAL, Lei 14.751, Código Penal, leis penais especiais, Penal e Processo Penal Militar, Português, Matemática, Informática, Alagoas e redação. 1.344 itens Certo/Errado comentados. R$ 39,90.",
     chips=[["g","Edital publicado"],["","Edital nº 1 – PMAL/2026"],["","Cebraspe"],["y","Prova em 17/01/2027"]],
     h1='PM AL <span class="hl">Soldado</span>',
@@ -175,7 +175,7 @@ PRODUTOS = {
  "pm-sp-soldado": dict(
     catalogo="pm-sp-soldado", pasta="pm-sp-soldado", img="pm-sp-soldado", sumario="pm-sp-soldado",
     titulo="PM SP Soldado", preco="39,90", checkout="https://pay.kiwify.com.br/A4UJZ45",
-    seo_titulo="Apostila PM SP Soldado 2027 (Vunesp) — Papiro Concursos",
+    seo_titulo="Apostila PM SP 2027 Soldado em PDF (Vunesp) | Papiro Concursos",
     seo_desc="Apostila completa para Soldado da PM SP, Edital DP-4/321/26 (Vunesp, 2.000 vagas, prova em 28/02/2027): Português, Matemática, Conhecimentos Gerais, Informática, Administração Pública, Redação e TAF. 211 questões comentadas e simulado de 60. R$ 39,90.",
     chips=[["g","Edital aberto"],["","Edital DP-4/321/26"],["","Vunesp"],["y","Prova em 28/02/2027"]],
     h1='PM SP <span class="hl">Soldado</span>',
@@ -208,7 +208,7 @@ PRODUTOS = {
  "bacen-tecnico": dict(
     catalogo="bacen-tecnico", pasta="bacen-tecnico", img="bacen-tecnico", sumario="bacen-tecnico",
     titulo="Banco Central Técnico", preco="49,90", checkout="https://pay.kiwify.com.br/kAboQuA",
-    seo_titulo="Apostila Banco Central Técnico 2027 (FGV) — Papiro Concursos",
+    seo_titulo="Apostila Bacen 2027: Técnico do Banco Central em PDF (FGV) | Papiro",
     seo_desc="Apostila completa para Técnico do Banco Central, Edital nº 2/2026 (FGV, 50 vagas, nível médio, R$ 8.300, prova em 11/04/2027): Português, RLM, Letramento em Tecnologia, Direito, Gestão Pública, Orçamento, Segurança e Redação. 655 questões comentadas. R$ 49,90.",
     chips=[["g","Edital publicado"],["","Edital nº 2/2026"],["","FGV"],["y","Prova em 11/04/2027"]],
     h1='Banco Central <span class="hl">Técnico</span>',
@@ -241,7 +241,7 @@ PRODUTOS = {
  "receita-federal": dict(
     catalogo="receita-federal", pasta="receita-federal", img="receita-federal", sumario="receita-federal",
     titulo="Receita Federal Analista-Tributário", preco="49,90", checkout="https://pay.kiwify.com.br/EUz0ftg",
-    seo_titulo="Apostila Receita Federal Analista-Tributário 2027 (FGV) — Papiro Concursos",
+    seo_titulo="Apostila Receita Federal 2027: Analista-Tributário em PDF (FGV) | Papiro",
     seo_desc="Apostila completa para Analista-Tributário da Receita Federal, Edital nº 1/2026 (FGV, prova em 21/03/2027): Contabilidade, Direito Tributário e Previdenciário, Legislação Tributária com CBS e Imposto Seletivo, Legislação Aduaneira, Básicos e discursiva. 371 questões comentadas. R$ 49,90.",
     chips=[["g","Edital aberto"],["","Edital nº 1/2026"],["","FGV"],["y","Prova em 21/03/2027"]],
     h1='Receita Federal <span class="hl">Analista-Tributário</span>',
@@ -273,7 +273,7 @@ PRODUTOS = {
  "bb": dict(
     catalogo="bb", pasta="bb", img="bb", sumario="bb",
     titulo="Banco do Brasil Escriturário", preco="39,90", checkout="https://pay.kiwify.com.br/aQFSRff",
-    seo_titulo="Apostila Banco do Brasil Escriturário Agente Comercial (pré-edital) — Papiro Concursos",
+    seo_titulo="Apostila Banco do Brasil 2027: Escriturário em PDF (pré-edital) | Papiro",
     seo_desc="Apostila pré-edital Banco do Brasil Escriturário – Agente Comercial, base edital 2022 Cesgranrio: Bancários, Atualidades, Matemática Financeira, Informática, Vendas e Negociação, Português, Inglês e Redação, com 329 questões comentadas. R$ 39,90.",
     chips=[["y","Pré-edital"],["","Base: edital 2022"],["","Cesgranrio"],["g","Nível médio"]],
     h1='Banco do Brasil <span class="hl">Escriturário</span>',
@@ -305,7 +305,7 @@ PRODUTOS = {
  "inss": dict(
     catalogo="inss", pasta="inss", img="inss", sumario="inss",
     titulo="INSS Técnico do Seguro Social", preco="39,90", checkout="https://pay.kiwify.com.br/6ef989S",
-    seo_titulo="Apostila INSS Técnico do Seguro Social 2027 (pré-edital) — Papiro Concursos",
+    seo_titulo="Apostila INSS 2027: Técnico do Seguro Social em PDF (pré-edital) | Papiro",
     seo_desc="Apostila pré-edital INSS Técnico do Seguro Social, base edital 2022 Cebraspe: Seguridade, custeio, benefícios, LOAS, EC 103, Ética, Constitucional, Administrativo, Informática, RLM e Português, com mais de 400 itens Certo/Errado comentados. R$ 39,90.",
     chips=[("y", "Pré-edital"), ("", "Base: edital 2022"), ("", "Cebraspe"), ("g", "Nível médio")],
     h1='INSS <span class="hl">Técnico</span> do Seguro Social',
@@ -329,7 +329,7 @@ PRODUTOS = {
          ("Tem os Conhecimentos Específicos completos?", "Tem: Seguridade Social, legislação previdenciária, segurados, custeio, decadência, crimes, recursos, todos os benefícios, qualidade de segurado, serviços, LOAS, seguro-defeso, pensões especiais, RPPS, EC 103, LC 142 e IN 128."),
          ("As questões são no formato do Cebraspe?", "Sim. São itens inéditos para julgar como certos ou errados, com gabarito comentado e simulado de 120 itens com a pontuação da banca."),
          *FAQ_BASE]),
- "bnb": dict(
+ "bnb": dict(resumo_base="a partir do edital de 2024, da Cesgranrio", resumo_banca="FGV, já contratada (a apostila segue o edital de 2024)", 
     catalogo="bnb", pasta="bnb", img="bnb", sumario="bnb",
     titulo="Banco do Nordeste", preco="34,90", checkout="https://pay.kiwify.com.br/6n4xJ9E",
     seo_titulo="Apostila BNB 2027: Banco do Nordeste, Analista Bancário (PDF) — Papiro",
@@ -358,7 +358,7 @@ PRODUTOS = {
  "portugues": dict(
     catalogo="portugues", pasta="portugues", img="portugues", sumario="portugues",
     titulo="Português para Concursos", preco="39,90", checkout="https://pay.kiwify.com.br/bkTgFGa",
-    seo_titulo="Apostila Português para Concursos — Papiro Concursos",
+    seo_titulo="Apostila de Português para Concursos em PDF com questões | Papiro",
     seo_desc="Apostila de Português para concursos: teoria completa, macetes e 78 questões comentadas no estilo Cesgranrio, FGV, Cebraspe e Vunesp. R$ 39,90.",
     chips=[("g", "Todo o Brasil"), ("", "Fundamental, médio e superior"), ("y", "4 bancas")],
     h1='Português <span class="hl">para Concursos</span>',
