@@ -2200,5 +2200,245 @@
     "Proposta de redação"
    ]
   }
+ ],
+ "bacen-tecnico": [
+  {
+   "t": "Comece por aqui",
+   "i": [
+    "O concurso",
+    "A estrutura da prova",
+    "Como esta apostila está organizada",
+    "Plano de estudo até 11 de abril",
+    "Sobre este material"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa",
+   "i": [
+    "Compreensão e interpretação de textos",
+    "Tipos e gêneros textuais",
+    "Ortografia oficial",
+    "Coesão: referenciação, substituição e conectores",
+    "Tempos e modos verbais",
+    "Classes de palavras",
+    "Coordenação entre orações e termos",
+    "Subordinação entre orações e termos",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Crase",
+    "Colocação dos pronomes átonos",
+    "Reescrita: significação das palavras",
+    "Substituição de palavras e de trechos",
+    "Reorganização de orações e períodos",
+    "Reescrita e níveis de formalidade"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Raciocínio Lógico-Matemático e Matemática Financeira",
+   "i": [
+    "Lógica proposicional",
+    "Equivalências e negações",
+    "Argumentação e diagramas lógicos",
+    "Raciocínio lógico-quantitativo",
+    "Análise combinatória",
+    "Probabilidade",
+    "Conjuntos e diagramas de Venn",
+    "Estatística básica",
+    "Juros simples e juros compostos",
+    "Taxas: nominal, efetiva, equivalente, real e aparente",
+    "Convenções, equivalência de capitais e datas focais",
+    "Descontos",
+    "Séries de pagamentos e fluxos de caixa",
+    "Sistemas de amortização",
+    "Análise de investimentos: VPL, TIR e payback",
+    "Inflação, indexação e custo efetivo",
+    "Tabela de fatores financeiros"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · Letramento em Tecnologia",
+   "i": [
+    "Banco de dados e SGBD: conceitos fundamentais",
+    "Tabelas, registros, campos e relacionamentos",
+    "Modelagem de dados: entidades e cardinalidade",
+    "Chaves primárias e estrangeiras",
+    "Operações básicas: incluir, consultar, alterar e excluir",
+    "Linguagem SQL: consultas e manipulação",
+    "Integridade, redundância e normalização",
+    "Bancos relacionais x não relacionais (NoSQL)",
+    "Segurança da informação: conceitos e objetivos",
+    "A tríade CID e outros princípios",
+    "Autenticação, autorização e controle de acesso",
+    "Métodos de autenticação: senha, MFA e biometria",
+    "Ameaças: malware, phishing e ataques",
+    "Medidas de proteção: antivírus, firewall e criptografia",
+    "Armazenamento, compartilhamento e transmissão seguros",
+    "LGPD: proteção de dados pessoais",
+    "Gestão de incidentes de segurança",
+    "Inteligência Artificial: conceitos e aplicações",
+    "IA, Machine Learning e Deep Learning",
+    "Aprendizado supervisionado, não supervisionado e por reforço",
+    "Dados de treinamento, validação e teste",
+    "IA nos processos organizacionais",
+    "IA generativa, LLMs e prompts",
+    "Limitações da IA: alucinações, vieses e erros",
+    "Ética, transparência, privacidade e responsabilidade",
+    "Avaliação crítica e supervisão humana"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Cidadania",
+   "i": [
+    "Ética e moral: conceitos e diferenças",
+    "Ética, princípios e valores",
+    "Ética, democracia e exercício da cidadania",
+    "Ética e função pública",
+    "Código de Ética: Decreto nº 1.171/1994",
+    "Lei nº 8.112/1990: deveres e proibições",
+    "Lei nº 8.112/1990: acumulação de cargos",
+    "Lei nº 8.112/1990: responsabilidades",
+    "Lei nº 8.112/1990: penalidades disciplinares",
+    "Lei nº 8.429/1992: disposições gerais",
+    "Lei nº 8.429/1992: atos de improbidade e sanções"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Noções de Direito Constitucional",
+   "i": [
+    "A Constituição de 1988: visão geral",
+    "Princípios Fundamentais (arts. 1º a 4º)",
+    "Direitos fundamentais: teoria essencial",
+    "Direitos individuais e coletivos (art. 5º)",
+    "Remédios constitucionais",
+    "Direitos sociais (arts. 6º a 11)",
+    "Administração Pública: disposições gerais (art. 37)",
+    "Servidores públicos civis (arts. 38 a 41)",
+    "Poder Legislativo: organização e competências",
+    "Processo legislativo em noções",
+    "Poder Executivo",
+    "Poder Judiciário",
+    "Banco Central e Sistema Financeiro na Constituição"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Noções de Direito Administrativo",
+   "i": [
+    "Atos administrativos: conceito e requisitos",
+    "Atributos, classificação e espécies dos atos",
+    "Extinção e invalidação dos atos administrativos",
+    "Lei 8.112/1990: disposições preliminares",
+    "Provimento: nomeação, posse e exercício",
+    "Estágio probatório e estabilidade",
+    "Vacância",
+    "Vencimento, remuneração e indenizações",
+    "Gratificações, adicionais e férias",
+    "Licenças, afastamentos e concessões",
+    "Tempo de serviço e direito de petição",
+    "Regime disciplinar: visão geral",
+    "Seguridade social do servidor",
+    "Disposições gerais da Lei 8.112/1990"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · Gestão Pública",
+   "i": [
+    "Estado, Governo e Sociedade",
+    "Administração Estratégica",
+    "Organização do Estado e da gestão",
+    "Departamentalização, descentralização e desconcentração",
+    "Agentes públicos e sua gestão",
+    "Serviço de atendimento ao cidadão",
+    "Comunicação, relacionamento interpessoal e equipes",
+    "Gestão de conflitos",
+    "Governança na gestão pública"
+   ]
+  },
+  {
+   "t": "MÓDULO 8 · Gestão de Pessoas",
+   "i": [
+    "Modelos de administração pública e papéis do Estado",
+    "O papel da área de recursos humanos",
+    "Recrutamento e seleção",
+    "Benefícios, higiene, segurança e qualidade de vida",
+    "Gestão de desempenho",
+    "Gestão com foco em resultados e por competências",
+    "Treinamento, desenvolvimento e educação",
+    "Bancos de dados e sistemas de informação de RH"
+   ]
+  },
+  {
+   "t": "MÓDULO 9 · Gestão Logística e Patrimonial",
+   "i": [
+    "Recursos materiais e patrimoniais",
+    "Nível de serviço logístico",
+    "Ética na administração de materiais",
+    "Função suprimento: previsão de demanda",
+    "Reposição de estoques: segurança e ponto de pedido",
+    "Compras e contratações na Lei 14.133/2021",
+    "Seleção de fornecedores, SRP e pregão",
+    "Função armazenagem: classificação e curva ABC",
+    "Estocagem, movimentação, recebimento e embalagem",
+    "Inventário, avaliação e custos de estoques",
+    "Administração patrimonial",
+    "Função documentação: protocolo e arquivo",
+    "Sigilo e tabela de temporalidade"
+   ]
+  },
+  {
+   "t": "MÓDULO 10 · Gestão Orçamentária e Financeira",
+   "i": [
+    "Fundamentos da gestão orçamentária e financeira",
+    "PPA, LDO, LOA e o processo orçamentário",
+    "Princípios, classificação e créditos orçamentários",
+    "Execução orçamentária e financeira",
+    "Gestão financeira de despesas e contratos",
+    "Contabilidade aplicada ao setor público",
+    "Controle, transparência e Lei de Responsabilidade Fiscal",
+    "Custos, análise de desvios e tomada de decisão",
+    "Controles gerenciais, riscos e governança orçamentária"
+   ]
+  },
+  {
+   "t": "MÓDULO 11 · Segurança Institucional",
+   "i": [
+    "Riscos operacionais aplicados à segurança",
+    "Continuidade de negócios e gerenciamento de crises",
+    "Prevenção de fraudes e delitos internos",
+    "Inteligência competitiva e segurança corporativa",
+    "Segurança da informação e comunicações (SIC)"
+   ]
+  },
+  {
+   "t": "MÓDULO 12 · Redação (Prova Discursiva)",
+   "i": [
+    "Regras do edital para a redação",
+    "Como a FGV corrige: os quatro critérios",
+    "Simulação de correção: do texto à nota",
+    "Estrutura do texto dissertativo-argumentativo",
+    "Planejamento, contagem de linhas e gestão do tempo",
+    "Repertório por eixo do edital",
+    "Banco de conectivos e operadores argumentativos",
+    "Erros que mais derrubam a nota",
+    "12 temas prováveis com proposta comentada",
+    "Redações-modelo comentadas"
+   ]
+  },
+  {
+   "t": "SIMULADO · 80 questões no formato da prova",
+   "i": [
+    "Língua Portuguesa",
+    "Raciocínio Lógico Matemático",
+    "Letramento em Tecnologia",
+    "Cidadania",
+    "Noções de Direito Constitucional e Administrativo",
+    "Gestão Pública",
+    "Gestão de Pessoas",
+    "Gestão Logística e Patrimonial",
+    "Gestão Orçamentária e Financeira",
+    "Segurança Institucional",
+    "Gabarito e correção"
+   ]
+  }
  ]
 }

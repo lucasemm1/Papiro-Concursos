@@ -139,7 +139,7 @@ def home():
                  f'{setas}<div class="dqd">{dots}</div></div></div></section>') if sl else ""
     objetivos = [
         ("banco", "#F6C24C", "Carreira bancária", "Banco do Brasil e Banco do Nordeste, com Conhecimentos Bancários completo.", "banco"),
-        ("mapa", "#2FD39A", "Concursos federais", "Receita Federal, INSS e IBGE, de nível médio e superior.", "federal"),
+        ("mapa", "#2FD39A", "Concursos federais", "Banco Central, Receita Federal, INSS e IBGE, de nível médio e superior.", "federal"),
         ("escudo", "#7DA8FF", "Carreiras policiais", "PM e Polícia Civil: editais abertos e pré-editais, com TAF e legislação.", "policia"),
         ("escola", "#B9A7FF", "Prefeituras e Educação", "Professores e equipe multiprofissional de prefeituras.", "prefeitura"),
         ("livro", "#EF6A4C", "Disciplinas para todos", "Português do zero ao avançado, para qualquer concurso.", "portugues"),
@@ -167,7 +167,7 @@ def home():
 <h1>Estude pelo material que <span class="hl">segue o edital</span>, item por item</h1>
 <p class="lead">Teoria explicada do zero, questões comentadas no estilo da banca e simulados no formato oficial. Escolha o seu concurso e comece hoje.</p>
 <form class="bs" action="/" onsubmit="return papiroBusca(this.q.value)"><input name="q" id="q" type="search" placeholder="Qual é o seu concurso? Ex.: IBGE, banco, professor" autocomplete="off"><button class="b b-y" type="submit">Buscar apostila</button></form>
-<div class="qk">Mais buscados: <a href="#vitrine" data-q="receita">Receita Federal</a><a href="#vitrine" data-q="banco do brasil">Banco do Brasil</a><a href="#vitrine" data-q="inss">INSS</a><a href="#vitrine" data-q="ibge">IBGE Recenseador</a><a href="#vitrine" data-q="nordeste">Banco do Nordeste</a><a href="#vitrine" data-q="portugues">Português</a><a href="#vitrine" data-q="professor">Professor</a></div>
+<div class="qk">Mais buscados: <a href="#vitrine" data-q="banco central">Banco Central</a><a href="#vitrine" data-q="receita">Receita Federal</a><a href="#vitrine" data-q="banco do brasil">Banco do Brasil</a><a href="#vitrine" data-q="inss">INSS</a><a href="#vitrine" data-q="ibge">IBGE Recenseador</a><a href="#vitrine" data-q="nordeste">Banco do Nordeste</a><a href="#vitrine" data-q="portugues">Português</a><a href="#vitrine" data-q="professor">Professor</a></div>
 <div class="ck"><div>{ic('raio')}PDF liberado na hora</div><div>{ic('escudo')}7 dias de garantia</div><div>{ic('cadeado')}Pix, cartão ou boleto</div></div>
 </div><div class="stk">{pilha}<div class="fl a"><b>{total_q}+</b>questões comentadas</div><div class="fl c"><b>Edital aberto</b>Receita Federal, prova em 21/03</div></div></div></section>
 

@@ -279,6 +279,32 @@
       "busca": "banco do brasil bb escriturario agente comercial bancario bancarios banco cesgranrio vendas negociacao informatica nacional nivel medio federal"
     },
     {
+      "id": "bacen-tecnico",
+      "status": "aberto",
+      "destaque": true,
+      "tag": "Edital aberto",
+      "tag_cor": "g",
+      "titulo": "Banco Central",
+      "uf": "Nacional",
+      "orgao": "Técnico do Banco Central",
+      "edital": "Edital nº 2/2026 · FGV",
+      "banca": "FGV",
+      "vagas": 50,
+      "cargos": 1,
+      "inscricoes_ate": "2027-02-04",
+      "prova": "2027-04-11",
+      "questoes": 655,
+      "cats": [
+        "prova"
+      ],
+      "ordem": 5.5,
+      "a_partir_de": "49,90",
+      "url": "/bacen-tecnico/",
+      "capa": "/img/bacen-tecnico/capa.webp",
+      "imagem": "/img/bacen-tecnico/capa.webp",
+      "busca": "banco central bacen bcb tecnico suporte tecnico administrativo fgv federal banco nivel medio"
+    },
+    {
       "id": "receita-federal",
       "status": "aberto",
       "destaque": true,
