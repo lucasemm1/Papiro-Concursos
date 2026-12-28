@@ -297,7 +297,7 @@
       "cats": [
         "prova"
       ],
-      "ordem": 5.5,
+      "ordem": 0.1,
       "a_partir_de": "49,90",
       "url": "/bacen-tecnico/",
       "capa": "/img/bacen-tecnico/capa.webp",
@@ -323,7 +323,7 @@
       "cats": [
         "prova"
       ],
-      "ordem": 6,
+      "ordem": 0.2,
       "a_partir_de": "49,90",
       "url": "/receita-federal/",
       "capa": "/img/receita-federal/capa.webp",

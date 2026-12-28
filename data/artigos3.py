@@ -7800,4 +7800,297 @@ Como foi aprovado antes da EC 45/2004 e sem o rito do art. 5º, § 3º, da Const
 
 Veja também o resumo da [Declaração Universal dos Direitos Humanos](/artigos/declaracao-universal-dos-direitos-humanos-resumo-artigos-concursos/) e o plano de [como estudar para a PM PE em 55 dias](/artigos/concurso-pm-pe-soldado-como-estudar-55-dias-cronograma/).
 """),
+dict(slug="concurso-banco-central-2027-tecnico-edital-vagas-salario",
+titulo="Concurso Banco Central 2027 para Técnico: edital, vagas, salário e datas",
+desc="Concurso Banco Central 2027 para Técnico: 50 vagas de nível médio, salário de R$ 8.300, inscrições de 04/01 a 04/02 e prova em 11/04. Veja o resumo do edital.",
+data="2026-12-28", produto="bacen-tecnico", tag="Banco Central", corpo="""
+O **concurso do Banco Central para Técnico** tem edital publicado: são **50 vagas imediatas** mais cadastro de reserva, com exigência de **nível médio** e salário inicial de **R$ 8.300,00**. As inscrições vão de **4 de janeiro a 4 de fevereiro de 2027**, no site da **FGV**, e a prova está prevista para **11 de abril de 2027**. As regras estão no **Edital nº 2/2026**, publicado no Diário Oficial da União em 28 de dezembro de 2026.
+
+## Resumo do edital
+
+| Item | Informação |
+|---|---|
+| Cargo | Técnico do Banco Central, área de Suporte Técnico Administrativo |
+| Escolaridade | ensino médio completo |
+| Vagas | 50 + cadastro de reserva |
+| Salário inicial | R$ 8.300,00 |
+| Jornada | 40 horas semanais |
+| Banca | FGV |
+| Taxa | R$ 70,00 |
+| Prova | 11/04/2027 (data provável), das 8h às 13h30 |
+| Locais de prova | todas as capitais, incluindo Brasília |
+
+## Datas para anotar
+
+| Etapa | Data |
+|---|---|
+| Inscrições | 04/01/2027 (16h) a 04/02/2027 (18h) |
+| Pedido de isenção da taxa | 04/01 (16h) a **06/01/2027 (18h)** |
+| Pagamento da taxa | até 05/02/2027 |
+| Divulgação dos locais de prova | a partir de 05/04/2027 |
+| Prova objetiva e redação | 11/04/2027 |
+
+O prazo da isenção é o mais curto: são só três dias. Veja [quem tem direito e como pedir](/artigos/concurso-banco-central-2027-inscricao-isencao-taxa-tecnico/).
+
+## Como as 50 vagas estão divididas
+
+| Modalidade | Vagas |
+|---|---|
+| Ampla concorrência | 31 |
+| Pretos e pardos | 13 |
+| Pessoas com deficiência | 3 |
+| Indígenas | 2 |
+| Quilombolas | 1 |
+
+## Onde o aprovado vai trabalhar
+
+A lotação pode ser em **qualquer unidade do Banco Central no país**, sem direito de escolha. O Banco tem sede em Brasília e unidades em Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo. Pense nisso antes de se inscrever: a prova é na sua capital, mas a vaga pode ser em outra.
+
+## Etapas do concurso
+
+1. **Prova objetiva**, com 80 questões.
+2. **Redação**, aplicada no mesmo dia.
+3. **Sindicância da vida pregressa**, que é eliminatória.
+
+Veja [o que cai na prova e quantos acertos são necessários](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/).
+
+## Técnico ou Auditor?
+
+No mesmo dia saiu o edital de **Auditor**, que tem 100 vagas e exige **nível superior**. São editais, provas e conteúdos diferentes. Este artigo e a [apostila de Técnico do Banco Central](/bacen-tecnico/) tratam só do cargo de **Técnico**.
+
+## Perguntas frequentes
+
+**Precisa de faculdade para ser Técnico do Banco Central?** Não. O edital pede ensino médio completo ou equivalente.
+
+**Qual é o salário do Técnico do Banco Central?** R$ 8.300,00 iniciais, para 40 horas semanais.
+
+**A prova é só em Brasília?** Não. Está prevista para todas as capitais do país.
+
+**Quanto custa a inscrição?** R$ 70,00, com pagamento até 5 de fevereiro de 2027.
+
+Datas podem mudar por retificação. Confirme sempre no site da FGV.
+"""),
+dict(slug="concurso-banco-central-2027-inscricao-isencao-taxa-tecnico",
+titulo="Isenção da taxa do concurso Banco Central 2027: quem tem direito e como pedir",
+desc="Isenção da taxa do concurso Banco Central 2027 (Técnico): pedido só de 4 a 6 de janeiro. Veja quem tem direito, prazos e como fazer a inscrição na FGV.",
+data="2026-12-28", produto="bacen-tecnico", tag="Banco Central", corpo="""
+O pedido de **isenção da taxa do concurso do Banco Central** para Técnico só pode ser feito em **três dias**: das **16h de 4 de janeiro às 18h de 6 de janeiro de 2027**, no momento da inscrição, no site da **FGV**. Têm direito os inscritos no **CadÚnico** com renda familiar de até **meio salário mínimo por pessoa** e os **doadores de medula óssea**. Quem não pedir isenção paga **R$ 70,00**.
+
+## Prazos
+
+| Etapa | Data |
+|---|---|
+| Início das inscrições | 04/01/2027, às 16h |
+| Fim do pedido de isenção | **06/01/2027, às 18h** |
+| Fim das inscrições | 04/02/2027, às 18h |
+| Último dia para pagar | 05/02/2027 |
+
+## Quem pode pedir
+
+- **CadÚnico:** integrante de família inscrita no Cadastro Único, com renda mensal por pessoa de até meio salário mínimo.
+- **Doador de medula óssea.**
+
+Os documentos exigidos em cada caso estão no Edital nº 2/2026. Leia essa parte antes do dia 4, porque o prazo não dá tempo de correr atrás de papel.
+
+## O que deixar pronto antes de 4 de janeiro
+
+1. Confira se o seu **CadÚnico** está atualizado e anote o seu **NIS**.
+2. Se for doador de medula, separe o comprovante.
+3. Tenha em mãos CPF, documento de identidade e um e-mail que você acessa sempre.
+4. Decida se vai concorrer por **reserva de vagas**, porque a opção costuma ser marcada na inscrição.
+
+## Passo a passo da inscrição
+
+1. A partir das 16h de 4 de janeiro, entre no site da FGV Conhecimento e abra a página do concurso do Banco Central.
+2. Escolha o cargo certo. O edital de **Técnico** é diferente do edital de **Auditor**.
+3. Preencha os seus dados e, se for o caso, marque o pedido de isenção.
+4. Se não tiver direito à isenção, emita a guia (GRU) de R$ 70,00 e pague até 5 de fevereiro.
+5. Guarde o comprovante e volte ao site para ver se a inscrição foi confirmada.
+
+## E se a isenção for negada?
+
+A inscrição só termina em 4 de fevereiro. Acompanhe o resultado no site da FGV e, se o pedido for negado, veja no edital como pagar a taxa dentro do prazo para não ficar de fora.
+
+## Depois de se inscrever
+
+A prova está prevista para 11 de abril. Veja [o que cai](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/), monte a sua rotina com o [cronograma de 14 semanas](/artigos/concurso-banco-central-2027-tecnico-cronograma-de-estudo/) e conheça a [apostila de Técnico do Banco Central](/bacen-tecnico/).
+
+## Perguntas frequentes
+
+**Até quando posso pedir isenção da taxa do Banco Central?** Até as 18h de 6 de janeiro de 2027.
+
+**Quanto custa a inscrição para Técnico?** R$ 70,00.
+
+**Doador de sangue tem isenção?** Os casos previstos no edital são CadÚnico, dentro do limite de renda, e doador de medula óssea.
+
+**Posso me inscrever depois do dia 6?** Pode, até as 18h de 4 de fevereiro. Só o pedido de isenção termina antes.
+"""),
+dict(slug="concurso-banco-central-2027-tecnico-o-que-cai-na-prova",
+titulo="O que cai na prova do Banco Central 2027 para Técnico e quantos acertos precisa",
+desc="O que cai na prova de Técnico do Banco Central 2027 (FGV): 80 questões por disciplina, peso de cada bloco, mínimo de acertos e como funciona a redação.",
+data="2026-12-28", produto="bacen-tecnico", tag="Banco Central", corpo="""
+A prova de **Técnico do Banco Central** tem **80 questões objetivas** e **uma redação**, no mesmo dia. São **30 questões de Conhecimentos Gerais** (peso 1) e **50 de Conhecimentos Específicos** (peso 1,2). Para não ser eliminado, você precisa acertar pelo menos **15 dos Gerais** e **25 dos Específicos**, e tirar no mínimo **30 dos 60 pontos** da redação.
+
+## Quantas questões por disciplina
+
+| Disciplina | Questões | Pontos |
+|---|---|---|
+| Língua Portuguesa | 10 | 10 |
+| Letramento em Tecnologia | 10 | 10 |
+| Raciocínio Lógico Matemático | 6 | 6 |
+| Cidadania | 4 | 4 |
+| **Total de Gerais** | **30** | **30** |
+| Direito Constitucional e Administrativo | 10 | 12 |
+| Gestão Pública | 8 | 9,6 |
+| Gestão de Pessoas | 8 | 9,6 |
+| Gestão Logística e Patrimonial | 8 | 9,6 |
+| Gestão Orçamentária e Financeira | 8 | 9,6 |
+| Segurança Institucional | 8 | 9,6 |
+| **Total de Específicos** | **50** | **60** |
+
+## O que essa conta mostra
+
+- As **quatro disciplinas de Gestão** somam **32 questões** e **38,4 pontos**. É o maior bloco da prova.
+- Os Específicos valem **60 dos 90 pontos** da objetiva.
+- A **redação vale 60 pontos**, o mesmo que todos os Específicos juntos. Deixar para treinar no fim é o erro mais caro deste concurso.
+
+## Quantos acertos para passar?
+
+O mínimo do edital é de 15 + 25, ou seja, **40 acertos em 80**. Isso só evita a eliminação. A redação de cada modalidade é corrigida apenas para os **155 mais bem colocados** na objetiva, além das candidatas incluídas pela regra de equalização de gênero. A nota de corte deste concurso ainda não existe, e qualquer número que você ler por aí é palpite. Trabalhe para acertar bem mais do que o mínimo.
+
+## Principais assuntos
+
+- **Português:** interpretação, coesão, classes de palavras, concordância, regência, crase, pontuação e reescrita.
+- **Letramento em Tecnologia:** banco de dados, SQL, segurança da informação, LGPD e inteligência artificial.
+- **Raciocínio Lógico Matemático:** lógica, contagem, probabilidade, juros, descontos e amortização.
+- **Cidadania:** ética no serviço público, deveres da Lei 8.112 e improbidade.
+- **Direito:** direitos fundamentais, administração pública, atos administrativos e Lei 8.112/1990.
+- **Gestão:** planejamento, pessoas, compras pela Lei 14.133/2021, estoques, patrimônio, orçamento público e Lei de Responsabilidade Fiscal.
+- **Segurança Institucional:** riscos, continuidade de negócios, prevenção de fraudes e proteção da informação.
+
+## Como é a redação
+
+É um texto **dissertativo-argumentativo de 20 a 30 linhas**, que vale até 60 pontos. Quem tirar menos de 30 está fora. A prova inteira vai das 8h às 13h30, então treine com relógio: a redação precisa caber no mesmo tempo das 80 questões.
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova de Técnico do Banco Central?** São 80 questões objetivas e uma redação.
+
+**Cai economia na prova de Técnico?** Economia não é uma disciplina do edital de Técnico. O foco está em Direito, Gestão e Segurança Institucional.
+
+**Qual é o mínimo para não ser eliminado?** 15 acertos nos Gerais, 25 nos Específicos e 30 pontos na redação.
+
+Para estudar nessa ordem, veja o [cronograma até 11 de abril](/artigos/concurso-banco-central-2027-tecnico-cronograma-de-estudo/) e a [apostila de Técnico do Banco Central](/bacen-tecnico/), que segue o edital item por item.
+"""),
+dict(slug="concurso-banco-central-2027-tecnico-cronograma-de-estudo",
+titulo="Cronograma de estudo para o Banco Central 2027 (Técnico): 14 semanas até a prova",
+desc="Cronograma de estudo para Técnico do Banco Central 2027: plano de 14 semanas, de 4 de janeiro a 11 de abril, com disciplinas, revisão, redação e simulado.",
+data="2026-12-28", produto="bacen-tecnico", tag="Banco Central", corpo="""
+De **4 de janeiro a 11 de abril de 2027** são **14 semanas** até a prova de **Técnico do Banco Central**. Dá para passar por todo o edital uma vez, revisar e fazer simulado, desde que você comece pelos **Conhecimentos Específicos**, que valem 60 dos 90 pontos da objetiva, e escreva **uma redação por semana** desde cedo.
+
+## O plano, semana a semana
+
+| Semana | Foco principal | Junto com |
+|---|---|---|
+| 1 (04/01) | Gestão Pública | Português: interpretação e coesão |
+| 2 (11/01) | Direito Constitucional | Português: classes de palavras |
+| 3 (18/01) | Direito Administrativo e Lei 8.112 | Cidadania |
+| 4 (25/01) | Gestão Orçamentária e Financeira | RLM: lógica |
+| 5 (01/02) | Gestão Orçamentária e Financeira (fim) | RLM: contagem e probabilidade |
+| 6 (08/02) | Gestão Logística: estoques e compras | Letramento: banco de dados e SQL |
+| 7 (15/02) | Gestão Logística: patrimônio e arquivo | Letramento: segurança e LGPD |
+| 8 (22/02) | Gestão de Pessoas | Letramento: inteligência artificial |
+| 9 (01/03) | Segurança Institucional | Português: concordância, regência e crase |
+| 10 (08/03) | Matemática Financeira | Português: pontuação e reescrita |
+| 11 (15/03) | Revisão dos Específicos, parte 1 | Questões comentadas |
+| 12 (22/03) | Revisão dos Específicos, parte 2 | Questões comentadas |
+| 13 (29/03) | Simulado completo, com redação e relógio | Correção dos erros |
+| 14 (05/04) | Revisão leve e pontos fracos | Local de prova e documentos |
+
+O prazo de inscrição termina na **semana 5**, em 4 de fevereiro. O pedido de isenção fecha antes, em **6 de janeiro**. Veja [como pedir a isenção](/artigos/concurso-banco-central-2027-inscricao-isencao-taxa-tecnico/).
+
+## Como dividir o dia
+
+- **Com 2 horas:** 1h10 de teoria da disciplina principal, 30 minutos de questões e 20 minutos de revisão do dia anterior.
+- **Com 4 horas:** dois blocos de 1h20 (disciplina principal e a que vai junto), 50 minutos de questões e 30 minutos de revisão.
+- **No fim de semana:** uma redação de 20 a 30 linhas e a correção dos erros da semana.
+
+## Três ajustes que fazem diferença
+
+1. **Não estude só o que gosta.** Existe mínimo nos dois blocos: 15 acertos nos Gerais e 25 nos Específicos.
+2. **Leve a redação a sério.** Ela vale 60 pontos, e menos de 30 elimina.
+3. **Resolva questões desde a primeira semana.** A FGV cobra interpretação do enunciado, e isso se aprende fazendo.
+
+## E se eu começar atrasado?
+
+Junte as semanas 4 e 5, corte a teoria longa do que você já sabe e mantenha as três últimas semanas como estão. Revisão e simulado são a parte que menos pode cair.
+
+## Perguntas frequentes
+
+**Dá tempo de estudar do zero para o Banco Central?** Dá para ver todo o edital em 14 semanas com uma rotina constante. O resultado depende da sua base e das horas por dia, e ninguém pode prometer aprovação.
+
+**Por onde começar?** Pelas disciplinas de Gestão e por Direito, que concentram a maior parte dos pontos.
+
+**Quantas redações fazer?** Uma por semana já dá mais de dez até a prova.
+
+A [apostila de Técnico do Banco Central](/bacen-tecnico/) traz a teoria dessas disciplinas, 655 questões comentadas e um simulado de 80. Confira também [o que cai na prova](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/).
+"""),
+dict(slug="apostila-banco-central-tecnico-2027-como-escolher",
+titulo="Apostila Banco Central Técnico 2027: 7 pontos para conferir antes de comprar",
+desc="Vai comprar apostila para Técnico do Banco Central 2027? Veja 7 pontos para conferir antes: edital, cargo, banca, redação, amostra, garantia e preço.",
+data="2026-12-28", produto="bacen-tecnico", tag="Banco Central", corpo="""
+Antes de comprar uma **apostila para Técnico do Banco Central**, confira se ela foi feita em cima do **Edital nº 2/2026**, publicado em **28 de dezembro de 2026**, e se é para o cargo de **Técnico**, e não de Auditor. Esses dois pontos já eliminam boa parte dos materiais que não servem. Abaixo estão os sete que valem para qualquer editora, inclusive para a nossa.
+
+## 1. É do edital de 2026?
+
+Material feito para editais antigos pode não ter a **Lei 14.133/2021**, a **LGPD** ou **inteligência artificial**, que estão no edital atual. Procure o número do edital na página de venda.
+
+## 2. É para Técnico?
+
+O Banco Central publicou dois editais no mesmo dia. **Técnico** pede nível médio e **Auditor** pede nível superior. As disciplinas são diferentes.
+
+## 3. Cobre todas as disciplinas?
+
+São dez blocos na objetiva: Português, Raciocínio Lógico Matemático, Letramento em Tecnologia, Cidadania, Direito Constitucional e Administrativo, Gestão Pública, Gestão de Pessoas, Gestão Logística e Patrimonial, Gestão Orçamentária e Financeira e Segurança Institucional. Peça o **sumário completo**.
+
+## 4. Tem redação?
+
+A redação vale **60 pontos** e elimina quem tira menos de 30. Apostila que não trata dela deixa de fora uma parte grande da nota.
+
+## 5. As questões têm comentário?
+
+Gabarito seco diz se você errou, mas não diz por quê. Prefira questões **comentadas** e no formato da **FGV**, com cinco alternativas.
+
+## 6. Dá para ver por dentro?
+
+Uma página de venda séria mostra páginas reais do material, número de páginas e número de questões antes do pagamento.
+
+## 7. Tem garantia e pagamento seguro?
+
+Em compra pela internet, o Código de Defesa do Consumidor prevê **7 dias para desistir**. Veja como pedir o reembolso antes de pagar e desconfie de quem só aceita Pix para conta de pessoa física, sem página de compra.
+
+## Como fica a apostila da Papiro nesses pontos
+
+| Ponto | Apostila da Papiro |
+|---|---|
+| Edital | nº 2/2026, item por item |
+| Cargo | só Técnico |
+| Disciplinas | todas as do edital, em 2 volumes e 848 páginas |
+| Redação | regras, critérios, 12 temas prováveis e 5 modelos |
+| Questões | 655 comentadas, mais simulado de 80 |
+| Amostra | sumário completo e páginas reais no site |
+| Garantia e preço | 7 dias pela Kiwify, R$ 49,90 em pagamento único |
+
+É um material escrito, em PDF, sem videoaula e sem professor tirando dúvida todo dia. Se você precisa de aula para aprender, um cursinho pode servir melhor. [Veja a apostila por dentro](/bacen-tecnico/) e leia [quem está por trás da Papiro](/sobre/).
+
+## Perguntas frequentes
+
+**Vale a pena comprar apostila logo que o edital sai?** Vale se ela for do edital certo e se você for começar a estudar. A prova está prevista para 11 de abril de 2027.
+
+**A apostila de Auditor serve para Técnico?** Não. São editais com conteúdos diferentes.
+
+**Apostila garante aprovação?** Não. Ela organiza o estudo. O resultado depende da sua dedicação e da concorrência.
+
+Leia também: [resumo do edital](/artigos/concurso-banco-central-2027-tecnico-edital-vagas-salario/) e [o que cai na prova](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/).
+"""),
 ]
