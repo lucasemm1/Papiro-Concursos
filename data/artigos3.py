@@ -6986,4 +6986,818 @@ Com locução verbal, o auxiliar mantém o tempo e entra o "ser": *A banca **vai
 
 Ativa: sujeito age. Passiva analítica: **ser + particípio**, agente com "por". Passiva sintética: **VTD + se**, e o verbo concorda com o sujeito. Reflexiva: sujeito age sobre si mesmo. Na transposição, o objeto direto vira sujeito, o sujeito vira agente e o **"ser" assume o tempo do verbo original**.
 """),
+dict(slug="concurso-ibge-recenseador-2027-quantos-acertos-para-passar-nota-minima",
+titulo="Concurso IBGE Recenseador 2027: quantos acertos para passar na prova",
+desc="Quantos acertos para passar no IBGE Recenseador 2027: nota mínima de 18 pontos, 1 por disciplina, desempate e simulações de nota com o edital 03/2026.",
+data="2026-12-28", produto="ibge-recenseador", tag="IBGE", corpo="""
+Para **não ser eliminado** na prova de **Recenseador do IBGE**, você precisa de **pelo menos 18 acertos nas 60 questões** (30% da prova) e de **pelo menos 1 acerto em cada disciplina**. Essa é a regra do item 11.1 do **Edital nº 03/2026**, organizado pela **Cesgranrio**, com prova em **31 de janeiro de 2027**. Mas passar do mínimo não garante contratação: a classificação é por **área de trabalho**, e quem fica com as vagas é quem tem as maiores notas na sua área.
+
+## Como a prova é pontuada
+
+| Disciplina | Questões | Pontos |
+|---|---|---|
+| Língua Portuguesa | 15 | 15 |
+| Matemática | 15 | 15 |
+| Conhecimentos Técnicos | 30 | 30 |
+| **Total** | **60** | **60** |
+
+Todas as questões têm **peso 1** e cinco alternativas (A a E). A nota final do processo seletivo é **a própria nota da prova objetiva** (item 12.1): não há redação, título ou outra fase que some pontos.
+
+## Os dois mínimos do edital
+
+1. **18 pontos no total** (30% de 60);
+2. **1 ponto em cada disciplina**, ou seja, não pode zerar Português, Matemática nem Conhecimentos Técnicos.
+
+Quem não cumpre os dois ao mesmo tempo é eliminado (item 11.2).
+
+## Simulações de nota
+
+| Candidato | Português | Matemática | Técnicos | Total | Situação |
+|---|---|---|---|---|---|
+| A | 6 | 4 | 8 | 18 | Aprovado no mínimo |
+| B | 0 | 8 | 20 | 28 | **Eliminado** (zerou Português) |
+| C | 5 | 3 | 9 | 17 | **Eliminado** (abaixo de 18) |
+| D | 10 | 9 | 24 | 43 | Aprovado, com boa chance de classificação |
+
+O caso B mostra a pegadinha: 28 pontos, bem acima do mínimo, e mesmo assim eliminado por uma disciplina zerada.
+
+## Por que mirar bem acima de 18
+
+O edital diferencia **aprovados dentro do número de vagas** (classificados) de **aprovados fora das vagas** (item 12.2.1). A ordem é decrescente de nota, **por área de trabalho e por modalidade de concorrência** (item 12.5). Em áreas com muita procura e poucas vagas, a nota de quem entra tende a ser alta; em áreas rurais com pouca concorrência, pode ficar perto do mínimo. Não existe uma nota de corte nacional.
+
+Uma meta prática é tentar **acertar pelo menos 2 de cada 3 questões** (cerca de 40 pontos), sem negligenciar nenhuma disciplina.
+
+## Conhecimentos Técnicos valem o dobro na prática
+
+Os **Conhecimentos Técnicos** têm 30 das 60 questões, metade da prova. E são o **primeiro critério de desempate depois da idade**. Ou seja, quem estudou bem o material do Censo Agropecuário ganha duas vezes: na nota e no empate.
+
+## Critérios de desempate (item 12.3.1)
+
+1. idade igual ou superior a **60 anos** até o último dia de inscrição;
+2. **maior nota em Conhecimentos Técnicos**;
+3. **maior nota em Matemática**;
+4. ter exercido a função de **jurado**;
+5. **maior idade**.
+
+## Errar tira ponto?
+
+Não. Cada questão certa vale 1 ponto e o edital não prevê desconto por erro. Por isso, **não deixe nenhuma questão em branco**: no fim do tempo, marque a alternativa mais provável nas que sobrarem.
+
+## Depois da prova: o treinamento também elimina
+
+Quem for contratado faz um **treinamento híbrido** (remoto e presencial). Com aproveitamento **abaixo de 60%** nas avaliações, o candidato refaz o treinamento; se continuar abaixo de 60%, é considerado **inapto** e pode ter o contrato rescindido (itens 14.1 a 14.3).
+
+Veja também [como é a prova do IBGE Recenseador](/artigos/ibge-recenseador-2027-como-e-a-prova/), o [salário e os benefícios do Recenseador](/artigos/concurso-ibge-recenseador-2027-salario-auxilio-alimentacao-contrato/) e o [cronograma completo até o resultado](/artigos/concurso-ibge-recenseador-2027-datas-cronograma-cci-gabarito-resultado/).
+
+## Perguntas frequentes
+
+**Quantas questões preciso acertar no IBGE Recenseador?** No mínimo 18 das 60, com pelo menos 1 em cada disciplina. Para ser chamado, o ideal é ficar bem acima disso, porque a classificação é por área de trabalho.
+
+**Se eu zerar Matemática, estou fora?** Sim. O edital exige pelo menos 1 ponto em cada disciplina, qualquer que seja o total.
+
+**A nota de corte é igual em todo o Brasil?** Não. Cada área de trabalho tem sua própria lista, e a nota do último chamado depende da concorrência local. Se faltarem aprovados, o IBGE pode chamar candidatos de áreas vizinhas da mesma UF (item 12.6).
+"""),
+
+dict(slug="concurso-ibge-recenseador-2027-salario-auxilio-alimentacao-contrato",
+titulo="Concurso IBGE Recenseador 2027: salário, auxílio-alimentação e contrato",
+desc="Salário do Recenseador IBGE 2027: R$ 1.741 fixos + até R$ 2.629 por produção, auxílio-alimentação de R$ 1.192, jornada de 40h e duração do contrato.",
+data="2026-12-28", produto="ibge-recenseador", tag="IBGE", corpo="""
+O **Recenseador do IBGE** do **12º Censo Agropecuário** recebe uma **parcela fixa de R$ 1.741,00** mais uma **parcela variável por produção, que pode chegar a R$ 2.629,00 por mês**, totalizando até **R$ 4.370,00**. Além disso, há **auxílio-alimentação de R$ 1.192,00**. Os valores estão no **Edital nº 03/2026** (itens 3.1 e 3.4), com 27.279 vagas temporárias e prova em 31 de janeiro de 2027.
+
+## Resumo da remuneração
+
+| Parcela | Valor mensal | Observação |
+|---|---|---|
+| Parcela fixa | R$ 1.741,00 | Garantida |
+| Parcela variável | até R$ 2.629,00 | Depende da produção (estabelecimentos recenseados) |
+| **Remuneração máxima** | **R$ 4.370,00** | Fixa + variável no teto |
+| Auxílio-alimentação | R$ 1.192,00 | Item 3.4, "a" |
+| Auxílio para deslocamentos | sem valor no edital | Item 3.4.1 |
+
+## A conta: quanto dá no mês
+
+O que muda de uma pessoa para outra é a produção. Três cenários, somando o auxílio-alimentação:
+
+| Cenário | Fixa | Variável | Auxílio-alimentação | Total no mês |
+|---|---|---|---|---|
+| Produção baixa (variável zero) | R$ 1.741,00 | R$ 0,00 | R$ 1.192,00 | R$ 2.933,00 |
+| Metade do teto da variável | R$ 1.741,00 | R$ 1.314,50 | R$ 1.192,00 | R$ 4.247,50 |
+| Teto da variável | R$ 1.741,00 | R$ 2.629,00 | R$ 1.192,00 | R$ 5.562,00 |
+
+Os cenários são contas sobre os valores do edital, não uma promessa de ganho: a parcela variável depende do trabalho de campo efetivamente feito. Os R$ 5.562,00 do último cenário são o máximo possível somando tudo, antes de descontos legais.
+
+## Jornada e contrato
+
+- **Jornada:** 40 horas semanais (item 3.3). Por ser trabalho de campo em estabelecimentos agropecuários, a rotina inclui deslocamentos e horários que variam conforme a área.
+- **Contrato:** temporário, com **estimativa inicial de até 6 meses**, podendo ser prorrogado dentro do limite total de **4 anos** (itens 3.6 e 3.6.1).
+- **Treinamento:** obrigatório, híbrido (remoto e presencial). Quem fica abaixo de 60% de aproveitamento mesmo depois de refazer o treinamento é considerado inapto (itens 14.1 a 14.3).
+
+## Requisitos para assumir
+
+- **Ensino fundamental completo**;
+- **18 anos completos** na data da contratação;
+- aprovação e classificação na prova objetiva da sua área de trabalho.
+
+## O que pesar antes de contar com a parcela variável
+
+A parcela variável é paga pela produção, então três fatores pesam no valor final:
+
+- **distância entre os estabelecimentos** da sua área: em zonas rurais extensas, cada visita toma mais tempo;
+- **acesso e clima**: estrada de terra, período de chuva e propriedades isoladas reduzem o número de visitas por dia;
+- **experiência com o questionário**: quem domina os conceitos do Censo Agropecuário preenche mais rápido e com menos retrabalho, o que também ajuda no treinamento, que exige 60% de aproveitamento.
+
+Por isso, faça o orçamento pessoal contando com a **parcela fixa e o auxílio-alimentação** e trate a variável como complemento.
+
+## Vale a pena?
+
+Depende do seu objetivo. Para quem procura renda em 2027 com exigência de escolaridade baixa, o pacote é bom: a parcela fixa mais o auxílio-alimentação já passam de R$ 2.900,00. Para quem mora perto da área escolhida e tem disponibilidade para o campo, a parcela variável pode quase dobrar a remuneração fixa. Em contrapartida, é contrato temporário, sem estabilidade.
+
+Para chegar lá, a prova é o primeiro passo: veja [quantos acertos você precisa para passar](/artigos/concurso-ibge-recenseador-2027-quantos-acertos-para-passar-nota-minima/) e [como é a prova do IBGE Recenseador](/artigos/ibge-recenseador-2027-como-e-a-prova/).
+
+## Perguntas frequentes
+
+**Quanto ganha um Recenseador do IBGE em 2027?** A parcela fixa é de R$ 1.741,00 e a variável pode chegar a R$ 2.629,00, até R$ 4.370,00 de remuneração. O auxílio-alimentação de R$ 1.192,00 é pago à parte.
+
+**O salário é fixo?** Só uma parte. A parcela variável depende da produção, isto é, do trabalho de coleta realizado no mês.
+
+**Quanto tempo dura o contrato?** A estimativa inicial do edital é de até 6 meses, com possibilidade de prorrogação até o limite de 4 anos.
+"""),
+
+dict(slug="concurso-ibge-recenseador-2027-datas-cronograma-cci-gabarito-resultado",
+titulo="Concurso IBGE Recenseador 2027: datas, cartão de confirmação, gabarito e resultado",
+desc="Cronograma do IBGE Recenseador 2027: cartão de confirmação em 26/01, prova em 31/01, gabarito em 01/02, resultado em 05/03 e final em 30/04/2027.",
+data="2026-12-28", produto="ibge-recenseador", tag="IBGE", corpo="""
+A prova do **IBGE Recenseador** é no **domingo, 31 de janeiro de 2027, das 13h às 17h** (horário de Brasília). Antes disso, o **Cartão de Confirmação de Inscrição (CCI)**, com o seu local de prova, sai em **26 de janeiro**. O **gabarito preliminar** é divulgado em **1º de fevereiro** e o **resultado final** do processo seletivo está previsto para **30 de abril de 2027**. As datas são do Anexo IV do **Edital nº 03/2026** (Cesgranrio) e podem mudar por retificação.
+
+## Calendário daqui até a prova
+
+| Data | O que acontece |
+|---|---|
+| 04/01/2027 | Abre o prazo de acerto cadastral (vai até 20/04/2027) |
+| 05/01/2027 | Relação definitiva das inscrições |
+| **26/01/2027** | **Divulgação do CCI**, com local e horário |
+| 26 a 29/01/2027 | Atendimento sobre local de prova e CCI |
+| **31/01/2027** | **Prova objetiva**, das 13h às 17h |
+
+Confira o CCI assim que sair, e não no dia da prova. Se houver erro de local ou de dados, o período de 26 a 29 de janeiro é o momento de pedir correção.
+
+## Depois da prova
+
+| Data | O que acontece |
+|---|---|
+| 01/02/2027 | Gabarito preliminar |
+| 02 e 03/02/2027 | Recurso contra questões e gabarito |
+| 05/03/2027 | Imagem do cartão-resposta, respostas aos recursos e resultado preliminar |
+| 08 e 09/03/2027 | Recurso contra o resultado preliminar |
+| 11/03/2027 | Respostas aos recursos e convocação para procedimentos complementares |
+| 16 a 19/03/2027 | Consulta à avaliação telepresencial (cotas para pretos e pardos) |
+| 22/03 a 07/04/2027 | Caracterização da deficiência e verificação documental (PcD, indígenas e quilombolas) |
+| 23/03 a 07/04/2027 | Avaliação telepresencial (pretos e pardos) |
+| 16/04/2027 | Resultados preliminares dos procedimentos complementares |
+| 29/04/2027 | Resultados definitivos dos procedimentos complementares |
+| **30/04/2027** | **Resultado final** |
+
+## Quanto tempo falta: um plano de 5 semanas
+
+Contando a partir de 28 de dezembro, faltam **34 dias** para a prova. Uma divisão possível:
+
+| Semana | Foco |
+|---|---|
+| 1 (28/12 a 03/01) | Conhecimentos Técnicos: conceitos do Censo Agropecuário |
+| 2 (04 a 10/01) | Conhecimentos Técnicos + Matemática básica |
+| 3 (11 a 17/01) | Português (interpretação) + Matemática |
+| 4 (18 a 24/01) | Questões da Cesgranrio nas três disciplinas |
+| 5 (25 a 31/01) | Simulado de 60 questões em 4 horas, revisão e CCI |
+
+Os Conhecimentos Técnicos abrem o plano porque valem metade da prova e são o primeiro critério de desempate depois da idade. Veja [quantos acertos você precisa](/artigos/concurso-ibge-recenseador-2027-quantos-acertos-para-passar-nota-minima/) e [como é a prova](/artigos/ibge-recenseador-2027-como-e-a-prova/).
+
+## Datas que costumam confundir
+
+- **Acerto cadastral até 20/04/2027:** é o prazo para corrigir dados pessoais, e não para mudar de área de trabalho ou de cargo.
+- **Resultado preliminar (05/03) não é contratação:** depois dele ainda vêm recursos e os procedimentos das cotas, até o resultado final de 30/04.
+- **Convocação:** o edital prevê que o IBGE chame os classificados por e-mail e/ou telefone informados na inscrição. Mantenha esses dados atualizados.
+
+## No dia da prova
+
+- A prova dura **4 horas**, contando instruções, coleta da digital e preenchimento do cartão-resposta. Na prática, sobram menos de 4 minutos por questão.
+- O CCI informa o horário de **abertura e fechamento dos portões**. Chegue antes.
+- Leve documento oficial com foto e confira no CCI e no edital quais materiais são permitidos na sala.
+- É de **responsabilidade do candidato** identificar o local correto (item 10.3), por isso confira o endereço com antecedência.
+
+## Perguntas frequentes
+
+**Quando sai o local de prova do IBGE Recenseador?** No Cartão de Confirmação de Inscrição, previsto para 26/01/2027, no site da Cesgranrio.
+
+**Que horas é a prova?** Das 13h às 17h, horário de Brasília. Quem mora em estados com fuso diferente precisa converter o horário.
+
+**Quando sai o resultado?** O preliminar sai em 05/03/2027 e o final, depois das etapas das cotas, em 30/04/2027.
+"""),
+
+dict(slug="concurso-receita-federal-2027-quantos-acertos-para-passar-analista-tributario",
+titulo="Concurso Receita Federal 2027: quantos acertos para passar em Analista-Tributário",
+desc="Quantos acertos para passar no concurso Receita Federal 2027: mínimo de 30 nos Básicos e 40 nos Específicos, discursiva e simulações de nota até 250 pontos.",
+data="2026-12-28", produto="receita-federal", tag="Receita Federal", corpo="""
+Para não ser eliminado na prova de **Analista-Tributário da Receita Federal**, você precisa acertar **pelo menos 30 das 60 questões de Conhecimentos Básicos** e **pelo menos 40 das 80 questões de Conhecimentos Específicos**, sem zerar nenhuma disciplina, e fazer **pelo menos 15 dos 30 pontos na discursiva**. Isso vem das regras do **Edital nº 1/2026** (FGV), com prova em **21 de março de 2027**. Mas o mínimo só mantém você no jogo: com 116 vagas, a aprovação depende da classificação.
+
+## A conta dos mínimos
+
+| Bloco | Questões | Peso | Pontos máximos | Mínimo (50%) | Acertos mínimos |
+|---|---|---|---|---|---|
+| Conhecimentos Básicos | 60 | 1 | 60 | 30 pontos | **30 acertos** |
+| Conhecimentos Específicos | 80 | 2 | 160 | 80 pontos | **40 acertos** |
+| **Objetiva** | **140** | | **220** | **110 pontos** | **70 acertos** |
+| Discursiva | 1 questão | | 30 | 15 pontos | |
+| **Nota final** | | | **250** | | |
+
+Repare que **cada acerto nos Específicos vale 2 pontos**, o dobro de um acerto nos Básicos. Uma questão de Legislação Aduaneira vale o mesmo que duas de Português.
+
+## Nenhuma disciplina zerada
+
+Além dos 50% por bloco, o edital elimina quem zera qualquer disciplina. Isso importa principalmente nas disciplinas com poucas questões:
+
+| Disciplina | Questões |
+|---|---|
+| Língua Inglesa | 8 |
+| Raciocínio Lógico-Matemático e Estatística | 8 |
+| Direito Constitucional | 8 |
+| Direito Administrativo | 8 |
+| Administração Geral e Pública e Finanças Públicas | 8 |
+
+Com 8 questões, um dia ruim em Inglês pode significar zero. Por isso, mesmo as menores disciplinas precisam de algum estudo.
+
+## Simulações de nota
+
+| Candidato | Básicos (acertos) | Específicos (acertos) | Objetiva | Discursiva | Nota final | Situação |
+|---|---|---|---|---|---|---|
+| A | 30 | 40 | 30 + 80 = 110 | 15 | 125 | Aprovado no mínimo |
+| B | 45 | 38 | 45 + 76 = 121 | — | — | **Eliminado** (menos de 40 nos Específicos) |
+| C | 36 | 55 | 36 + 110 = 146 | 20 | 166 | Aprovado, competitivo |
+| D | 40 | 60 | 40 + 120 = 160 | 22 | 182 | Aprovado, forte |
+
+O candidato B tem a objetiva maior que a do A e mesmo assim é eliminado, porque não chegou a 50% nos Específicos. A lição: **os Específicos são o bloco que decide**, pelo peso e pelo corte.
+
+## A discursiva não é corrigida para todos
+
+A discursiva de Analista é **uma questão de Direito Tributário e Previdenciário**, de **20 a 30 linhas**, valendo 30 pontos. Ela só é corrigida para os mais bem classificados na objetiva: **até quatro vezes o número de vagas**, ou seja, **464 provas** para Analista-Tributário, além das correções adicionais previstas no edital. Quem fica fora desse grupo não tem a discursiva corrigida, mesmo tendo passado nos 50%.
+
+Na prática, então, o "mínimo" real para seguir no concurso é **ficar entre os primeiros colocados na objetiva**, não apenas atingir 110 pontos.
+
+## Onde ganhar pontos
+
+Os Específicos somam 160 dos 220 pontos da objetiva. Dentro deles:
+
+| Disciplina | Questões | Pontos |
+|---|---|---|
+| Legislação Tributária | 22 | 44 |
+| Legislação Aduaneira | 22 | 44 |
+| Direito Tributário e Previdenciário | 20 | 40 |
+| Contabilidade Geral | 16 | 32 |
+
+Direito Tributário e Previdenciário conta duas vezes: 40 pontos na objetiva e a discursiva inteira. Veja o conteúdo completo em [o que cai na prova de Analista-Tributário](/artigos/concurso-receita-federal-2027-analista-tributario-o-que-cai/) e resumos como [lançamento tributário](/artigos/lancamento-tributario-modalidades-oficio-declaracao-homologacao-ctn/) e [imposto de importação](/artigos/imposto-de-importacao-fato-gerador-base-de-calculo-contribuinte/).
+
+## Errar tira ponto?
+
+A nota é a soma dos pontos das questões certas, sem desconto por erro na prova de múltipla escolha da FGV. Então **não deixe questão em branco**: no fim, marque a alternativa mais provável.
+
+## Perguntas frequentes
+
+**Quantas questões preciso acertar na Receita Federal?** No mínimo 30 nos Básicos e 40 nos Específicos (70 no total), sem zerar disciplina. Para ter a discursiva corrigida, é preciso estar entre os 464 primeiros da objetiva para Analista, além das correções adicionais do edital.
+
+**Qual a nota máxima do Analista-Tributário?** 250 pontos: 220 da objetiva e 30 da discursiva.
+
+**Qual a nota mínima na discursiva?** 15 dos 30 pontos.
+"""),
+
+dict(slug="concurso-receita-federal-2027-inscricoes-isencao-taxa-requisitos",
+titulo="Concurso Receita Federal 2027: inscrições, isenção da taxa e requisitos",
+desc="Inscrições do concurso Receita Federal 2027 até 04/02, isenção da taxa até 05/01, taxa de R$ 130 (Analista) e requisitos do edital FGV, passo a passo.",
+data="2026-12-28", produto="receita-federal", tag="Receita Federal", corpo="""
+As **inscrições do concurso Receita Federal 2027** estão abertas **até as 16h de 4 de fevereiro de 2027**, no site da **FGV**. A taxa é de **R$ 130,00 para Analista-Tributário** e **R$ 230,00 para Auditor-Fiscal**, com pagamento até **5 de fevereiro**. Quem quer **isenção** tem prazo menor: o pedido vai **só até as 16h de 5 de janeiro de 2027**. Para os dois cargos, o requisito é **diploma de nível superior em qualquer área**.
+
+## Datas das inscrições
+
+| Etapa | Data |
+|---|---|
+| Inscrições | 21/12/2026 (16h) a 04/02/2027 (16h) |
+| Pedido de isenção | 21/12/2026 (16h) a **05/01/2027 (16h)** |
+| Resultado preliminar da isenção | 19/01/2027 |
+| Resultado definitivo da isenção | 01/02/2027 |
+| Pagamento da taxa | até 05/02/2027 |
+| Locais de prova | a partir de 15/03/2027 |
+| Provas objetiva e discursiva | 21/03/2027 |
+
+## Quem tem direito à isenção
+
+O edital prevê isenção para:
+
+- inscritos no **CadÚnico** com **renda familiar mensal per capita de até meio salário mínimo**;
+- **doadores de medula óssea** em entidades reconhecidas pelo Ministério da Saúde.
+
+Um detalhe de calendário: o resultado definitivo da isenção sai em 1º de fevereiro, e as inscrições terminam em 4 de fevereiro. Se o seu pedido for negado, sobram poucos dias para pagar a taxa. Fique atento ao resultado preliminar, em 19 de janeiro, para já se organizar.
+
+## Taxas e forma de pagamento
+
+| Cargo | Taxa |
+|---|---|
+| Analista-Tributário | R$ 130,00 |
+| Auditor-Fiscal | R$ 230,00 |
+
+O pagamento é feito por **DARF (código 1571)** ou **PIX**, até 5 de fevereiro de 2027. A inscrição só vale com o pagamento confirmado.
+
+## Requisitos para tomar posse
+
+Os requisitos são exigidos na posse, mas vale conferir agora se você vai cumpri-los:
+
+- **diploma de curso superior em qualquer área**, registrado e de instituição reconhecida pelo MEC;
+- nacionalidade **brasileira** ou **portuguesa** com estatuto de igualdade;
+- gozo dos direitos políticos e quitação com as obrigações **eleitorais** e, para homens, **militares**;
+- aptidão física e mental;
+- **18 anos completos** na data da posse;
+- aprovação na **Pesquisa de Vida Pregressa** e na **Investigação Social**.
+
+Não há exigência de experiência profissional nem de formação específica em Direito ou Contabilidade.
+
+## Vagas e cotas
+
+São **116 vagas de Analista-Tributário** (76 de ampla concorrência, 6 PcD, 29 para negros, 3 para indígenas e 2 para quilombolas) e **30 de Auditor-Fiscal**. Quem vai concorrer por reserva de vagas precisa marcar a opção **na inscrição**.
+
+## Passo a passo da inscrição
+
+1. Acesse o site da FGV Conhecimento e localize o concurso da Receita Federal.
+2. Faça ou atualize seu cadastro com CPF e dados pessoais.
+3. Escolha o cargo e, se for o caso, a modalidade de reserva de vagas.
+4. Se tiver direito, faça o pedido de isenção até 05/01; senão, emita o DARF ou pague por PIX.
+5. Guarde o comprovante e acompanhe a confirmação da inscrição no site.
+
+## Depois de se inscrever
+
+Até a prova, em 21 de março, são cerca de 12 semanas. Veja [o que cai na prova de Analista-Tributário](/artigos/concurso-receita-federal-2027-analista-tributario-o-que-cai/) e [quantos acertos você precisa para passar](/artigos/concurso-receita-federal-2027-quantos-acertos-para-passar-analista-tributario/).
+
+## Perguntas frequentes
+
+**Até quando vão as inscrições da Receita Federal?** Até as 16h de 4 de fevereiro de 2027, com pagamento até 5 de fevereiro.
+
+**Precisa de formação específica para Analista-Tributário?** Não. Basta diploma de nível superior em qualquer área.
+
+**Onde é a prova?** Em todas as capitais e no Distrito Federal. O local exato sai a partir de 15 de março de 2027.
+"""),
+
+dict(slug="concurso-bnb-2027-como-a-fgv-cobra-conhecimentos-bancarios-questoes",
+titulo="Concurso BNB 2027: como a FGV cobra Conhecimentos Bancários (com questões)",
+desc="Concurso BNB 2027 com FGV: como a banca cobra Conhecimentos Bancários, com 4 questões no estilo FGV resolvidas sobre FGC, fiança, SFN e FNE.",
+data="2026-12-28", produto="bnb", tag="BNB", corpo="""
+No **concurso BNB 2027**, a **FGV** deve cobrar **Conhecimentos Bancários** do jeito que costuma cobrar nas outras matérias: com **situações práticas**, enunciados mais longos e alternativas que exigem saber a regra **e** aplicá-la a um caso. Decorar definição ajuda pouco; o que conta é resolver o problema do cliente ou do banco. A banca foi contratada em 23 de dezembro de 2026 e o **edital ainda não saiu**, então o número de questões e os pesos ainda não são conhecidos.
+
+## O que muda em relação à prova de 2024
+
+A prova anterior (Edital nº 1 – BNB, de 2024) foi da **Cesgranrio**, com 40 questões de Conhecimentos Bancários com peso 2, equivalentes a 80% da nota. A troca de banca não muda o conteúdo da matéria, mas muda o formato:
+
+| Ponto | Tendência da FGV |
+|---|---|
+| Enunciado | Caso concreto: cliente, valor, prazo, garantia |
+| Alternativas | Parecidas entre si; a diferença está em um detalhe da regra |
+| Cobrança | Aplicação da regra, não só o conceito |
+| Cálculo | Contas simples dentro de questões de produto ou garantia |
+
+As quatro questões abaixo são **autorais**, escritas no estilo da banca para você treinar. Não são questões de provas anteriores.
+
+## Questão 1 (FGC)
+
+Joana tem R$ 300 mil em CDB no Banco Alfa e R$ 100 mil em LCI no Banco Beta. Os dois bancos pertencem ao mesmo conglomerado, que sofre liquidação extrajudicial. Considerando apenas as regras gerais do FGC, Joana tem garantido:
+
+A) R$ 400 mil.
+B) R$ 350 mil.
+C) R$ 250 mil.
+D) R$ 500 mil.
+E) R$ 100 mil.
+
+**Gabarito: C.** O limite de **R$ 250 mil** vale **por CPF, por conglomerado**, e não por banco. Somando CDB e LCI no mesmo grupo, a garantia total fica em R$ 250 mil. A alternativa D é a pegadinha de quem soma dois limites. Revise em [FGC: o que cobre e limites](/artigos/fgc-fundo-garantidor-de-creditos-concursos-bancarios/).
+
+## Questão 2 (garantias pessoais)
+
+Em um contrato de financiamento, Carlos assinou como fiador de uma empresa, sem renunciar a nenhum benefício. Com o atraso das parcelas, o banco cobrou Carlos antes da empresa. Carlos pode:
+
+A) nada alegar, porque o fiador é sempre devedor solidário.
+B) exigir que primeiro sejam executados os bens da empresa devedora.
+C) alegar que a fiança é nula por não ter sido dada em título de crédito.
+D) exigir que o banco cobre primeiro os avalistas.
+E) recusar o pagamento, porque a fiança só vale até metade da dívida.
+
+**Gabarito: B.** É o **benefício de ordem** (art. 827 do Código Civil): o fiador pode exigir que primeiro se executem os bens do devedor, salvo se tiver renunciado a ele ou se obrigado como principal pagador (art. 828). No **aval**, que é garantia de título de crédito, não existe benefício de ordem. Veja [aval e fiança: diferenças](/artigos/aval-e-fianca-diferencas-concursos-bancarios/).
+
+## Questão 3 (Sistema Financeiro Nacional)
+
+Um analista precisa indicar qual órgão é responsável por **fixar as diretrizes** das políticas monetária, creditícia e cambial e qual **fiscaliza as instituições financeiras**. A correspondência correta é:
+
+A) CVM e Banco Central, respectivamente.
+B) Banco Central e CMN, respectivamente.
+C) CMN e Banco Central, respectivamente.
+D) CMN e CVM, respectivamente.
+E) Banco Central e CVM, respectivamente.
+
+**Gabarito: C.** O **CMN** é o órgão **normativo** máximo do SFN; o **Banco Central** executa a política e **supervisiona as instituições financeiras**; a **CVM** cuida do mercado de valores mobiliários. Revise em [estrutura do SFN](/artigos/sistema-financeiro-nacional-estrutura-cmn-bcb-cvm/).
+
+## Questão 4 (FNE)
+
+Sobre o Fundo Constitucional de Financiamento do Nordeste (FNE), assinale a afirmativa correta.
+
+A) É administrado pelo Banco do Brasil e recebe 0,6% da arrecadação do IR e do IPI.
+B) Recebe 1,8% da arrecadação do IR e do IPI e deve aplicar metade dos recursos no semiárido.
+C) Financia apenas pessoas jurídicas do setor industrial.
+D) Foi criado por medida provisória em 2001.
+E) Atende somente aos nove estados do Nordeste, sem exceção.
+
+**Gabarito: B.** Pela **Lei 7.827/1989**, o FNE recebe **1,8%** do IR e do IPI (dos 3% do art. 159, I, "c", da Constituição) e aplica **metade no semiárido**. É administrado pelo **BNB**, atende pessoas físicas e jurídicas de vários setores e também partes de Minas Gerais e do Espírito Santo na área da Sudene. Resumo completo em [FNE para o concurso BNB](/artigos/fne-fundo-constitucional-de-financiamento-do-nordeste-resumo-concurso-bnb/).
+
+## Como treinar para esse estilo
+
+1. **Estude a regra e o número juntos:** limite do FGC, percentuais do FNE, prazos e exceções.
+2. **Transforme cada tópico em caso:** "se o cliente fizer X, o que acontece?".
+3. **Leia todas as alternativas:** na FGV, duas costumam parecer certas, e a diferença está em uma palavra ("sempre", "somente", "por banco").
+4. **Faça questões recentes da FGV** em provas bancárias e de outras áreas, para se acostumar ao tamanho dos enunciados.
+
+Veja o panorama completo em [concurso BNB 2027: vagas, banca e o que estudar](/artigos/concurso-banco-do-nordeste-2027-analista-bancario/).
+
+## Perguntas frequentes
+
+**A FGV já divulgou o conteúdo de Conhecimentos Bancários do BNB?** Não. O edital ainda não foi publicado; o conteúdo final só será conhecido com ele.
+
+**As questões da Cesgranrio de 2024 ainda servem?** Servem para o conteúdo, que tende a se repetir. Para o formato, complemente com questões da FGV.
+
+**Conhecimentos Bancários vai pesar tanto quanto em 2024?** Não há como saber antes do edital. Em 2024, valeu 80% da nota; trate como a matéria principal até sair a nova distribuição.
+"""),
+
+dict(slug="concurso-pm-al-soldado-quantos-acertos-para-passar-nota-minima-cebraspe",
+titulo="Concurso PM AL Soldado: quantos acertos para passar (nota mínima e cálculo Cebraspe)",
+desc="Quantos acertos para passar na PM AL Soldado: mínimos de 10, 21 e 36 pontos, como um erro anula um acerto e simulações de nota com o edital do Cebraspe.",
+data="2026-12-28", produto="pm-al-soldado", tag="PM AL", corpo="""
+Para **passar na prova objetiva da PM AL Soldado** (17 de janeiro de 2027), você precisa de **pelo menos 10 pontos na P1**, **21 pontos na P2** e **36 pontos no total** das objetivas, considerando que nenhum item seja anulado. Só que, no **Cebraspe**, ponto não é acerto: **cada item errado desconta um ponto**. Então a pergunta certa é "qual saldo de acertos menos erros eu preciso?". As regras estão no **Edital nº 1 – PMAL, de 19 de março de 2026**.
+
+## Como a nota é calculada
+
+| Prova | Itens | Valor do acerto | Valor do erro | Em branco |
+|---|---|---|---|---|
+| P1 – Conhecimentos básicos | 50 | +1 | −1 | 0 |
+| P2 – Conhecimentos específicos | 70 | +1 | −1 | 0 |
+
+Sem itens anulados, a nota de cada prova é simplesmente **acertos − erros**. A nota das objetivas é a soma de P1 e P2.
+
+## Os mínimos do edital
+
+O edital calcula os mínimos por fórmula, que depende de quantos itens tiverem o gabarito alterado:
+
+- **P1:** parte inteira de (50 − itens anulados na P1) × 0,2 → **10 pontos** sem anulação;
+- **P2:** parte inteira de (70 − itens anulados na P2) × 0,3 → **21 pontos** sem anulação;
+- **Total:** parte inteira de (120 − itens anulados) × 0,3 → **36 pontos** sem anulação.
+
+Repare: 10 + 21 = 31, mas o total exige **36**. Quem fica raspando o mínimo nas duas provas é eliminado pelo total.
+
+Se houver anulações, os mínimos caem um pouco. Com 2 itens anulados na P1, por exemplo: (50 − 2) × 0,2 = 9,6, e o mínimo da P1 passa a ser **9**.
+
+## Simulações de nota
+
+| Candidato | P1 (certos/errados) | Nota P1 | P2 (certos/errados) | Nota P2 | Total | Situação |
+|---|---|---|---|---|---|---|
+| A | 28 / 12 | 16 | 38 / 17 | 21 | 37 | Aprovado no mínimo |
+| B | 22 / 10 | 12 | 32 / 10 | 22 | 34 | **Eliminado** (total abaixo de 36) |
+| C | 30 / 5 | 25 | 40 / 25 | 15 | 40 | **Eliminado** (P2 abaixo de 21) |
+| D | 35 / 8 | 27 | 50 / 10 | 40 | 67 | Aprovado, competitivo |
+
+O candidato C acertou 70 itens, mais que o A (66), e foi eliminado porque errou demais na P2. **Marcar tudo não compensa** quando a taxa de acerto é baixa.
+
+## Quando vale chutar
+
+Como erro e acerto têm o mesmo valor, um item só vale a pena se você tiver **mais de 50% de chance de acertar**. Uma regra prática:
+
+- **sabe a resposta:** marque;
+- **eliminou a dúvida para "quase certeza":** marque;
+- **está em 50/50:** deixe em branco, especialmente se já estiver perto do mínimo da prova.
+
+## A discursiva também tem conta
+
+A redação (P3) vale **30 pontos** e exige **pelo menos 15**. A nota é:
+
+**NPD = NC − 6 × NE ÷ TL**
+
+em que NC é a nota de conteúdo, NE o número de erros de língua e TL o total de linhas escritas (até 30). Exemplos:
+
+| Nota de conteúdo | Erros | Linhas | Desconto | Nota final |
+|---|---|---|---|---|
+| 22 | 5 | 28 | 6 × 5 ÷ 28 = 1,07 | 20,93 |
+| 22 | 5 | 15 | 6 × 5 ÷ 15 = 2,00 | 20,00 |
+| 17 | 8 | 20 | 6 × 8 ÷ 20 = 2,40 | 14,60 (**eliminado**) |
+
+Texto mais longo dilui o peso de cada erro. E fugir do tema zera a redação.
+
+## Passar no mínimo não basta
+
+Só tem a redação corrigida quem fica dentro de um número de classificados nas objetivas: **1.500 na ampla concorrência**, **100 PcD** e **400 no grupo PPIQ**. Com 1.000 vagas no total, a nota que garante a correção da redação tende a ficar bem acima de 36.
+
+Veja também o [resumo do edital da PM AL](/artigos/concurso-pm-al-soldado-edital-vagas-salario-requisitos/), [como funciona o Certo ou Errado do Cebraspe](/artigos/prova-cebraspe-certo-ou-errado-como-funciona-um-erro-anula-um-acerto/) e o [plano para os últimos 20 dias](/artigos/concurso-pm-al-soldado-como-estudar-20-dias-antes-da-prova/).
+
+## Perguntas frequentes
+
+**Quantos acertos preciso na PM AL?** Não é número de acertos, é saldo: acertos menos erros. Sem anulação, o saldo mínimo é 10 na P1, 21 na P2 e 36 no total.
+
+**Item em branco tira ponto?** Não. Vale zero.
+
+**Se um item for anulado, eu ganho o ponto?** Pelo edital, itens anulados pontuam para todos os candidatos, e os mínimos são recalculados pela fórmula.
+"""),
+
+dict(slug="concurso-pm-al-soldado-como-estudar-20-dias-antes-da-prova",
+titulo="Concurso PM AL Soldado: como estudar nos 20 dias antes da prova",
+desc="Como estudar para a PM AL Soldado nos 20 dias até 17/01/2027: cronograma dia a dia, o que priorizar na P2, treino de Certo ou Errado e redação.",
+data="2026-12-28", produto="pm-al-soldado", tag="PM AL", corpo="""
+Faltam **20 dias** para a prova da **PM AL Soldado**, em **17 de janeiro de 2027**. Nesse prazo, não dá para ver todo o edital do zero: o melhor uso do tempo é **priorizar a P2** (70 dos 120 itens), **treinar o Certo ou Errado do Cebraspe** todos os dias e escrever **pelo menos três redações**. Abaixo está um cronograma dia a dia, pensado para quem tem de 3 a 4 horas por dia.
+
+## O que pesa mais
+
+| Prova | Itens | Peso no total |
+|---|---|---|
+| P1 – Português, Matemática, Informática e Conhecimentos de Alagoas | 50 | 42% |
+| P2 – Legislação PM AL, Lei 14.751/2023, Penal, leis especiais, Administrativo, Constitucional, Processo Penal, Penal Militar, Processo Penal Militar e Direitos Humanos | 70 | 58% |
+| P3 – Redação sobre Atualidades | 30 pontos | — |
+
+A P2 vale mais e ainda é o **primeiro critério de desempate** depois da idade. É por ela que o plano começa.
+
+## Cronograma de 20 dias
+
+| Dias | Datas | Foco principal | Treino |
+|---|---|---|---|
+| 1 a 3 | 28 a 30/12 | Estatuto da PM AL (Lei 5.346/1992) e Regulamento Disciplinar (Decreto 37.042/1996) | 40 itens C/E por dia |
+| 4 a 5 | 31/12 a 01/01 | Lei 14.751/2023 (Lei Orgânica das PMs) | 1ª redação |
+| 6 a 8 | 02 a 04/01 | Código Penal (parte geral e crimes mais cobrados) e leis especiais | 40 itens por dia |
+| 9 a 10 | 05 a 06/01 | Penal Militar e Processo Penal Militar | 2ª redação |
+| 11 a 12 | 07 a 08/01 | Constitucional (art. 5º e art. 144) e Direitos Humanos | 40 itens por dia |
+| 13 a 14 | 09 a 10/01 | Português (interpretação, sintaxe, pontuação) | **Simulado 1** (120 itens, 4h30) |
+| 15 a 16 | 11 a 12/01 | Matemática, Informática e Conhecimentos de Alagoas | 3ª redação |
+| 17 | 13/01 | Correção do simulado: revisar só o que errou | **Simulado 2** |
+| 18 a 19 | 14 a 15/01 | Revisão de lei seca da P2 e resumos | 30 itens por dia |
+| 20 | 16/01 | Descanso, documentos e trajeto até o local | — |
+
+O dia 17 é a prova, à tarde, com 4h30 para as objetivas e a redação.
+
+## Como treinar o Certo ou Errado
+
+No Cebraspe, **um erro anula um acerto**. Por isso, o treino não é só acertar: é **calibrar quando deixar em branco**. Ao corrigir seus itens, separe em três grupos:
+
+1. marcou e acertou;
+2. marcou e errou;
+3. deixou em branco.
+
+Se o grupo 2 estiver grande, você está chutando demais. A conta de quanto isso custa está no artigo [quantos acertos para passar na PM AL](/artigos/concurso-pm-al-soldado-quantos-acertos-para-passar-nota-minima-cebraspe/).
+
+## A legislação da PM AL primeiro
+
+O Estatuto e o Regulamento Disciplinar da PM AL quase não aparecem em outros concursos, então pouca gente chega bem preparada. Foque em:
+
+- hierarquia e disciplina, círculos e precedência;
+- direitos, deveres e prerrogativas do policial militar;
+- transgressões disciplinares, classificação e punições;
+- situações especiais (agregação, reversão, licenciamento, exclusão).
+
+## Redação em 3 passos
+
+A discursiva tem até **30 linhas** sobre **Atualidades** e mínimo de **15 pontos**. Escreva perto do limite de linhas, porque o desconto por erro é dividido pelo número de linhas. Estrutura simples: introdução com a tese, dois parágrafos de argumento com exemplo concreto e conclusão.
+
+## Os últimos dias
+
+- Não comece matéria nova depois de 14 de janeiro.
+- Confira o local de prova no site do Cebraspe assim que for divulgado; a prova é em Maceió ou Arapiraca.
+- Durma bem nos dois dias anteriores: são 4h30 de prova.
+
+Veja o [resumo do edital](/artigos/concurso-pm-al-soldado-edital-vagas-salario-requisitos/) e o [TAF da PM AL](/artigos/taf-pm-al-soldado-indices-edital-cebraspe/), a etapa seguinte, que vale treinar em paralelo.
+
+## Perguntas frequentes
+
+**Dá para passar estudando só 20 dias?** Depende da base que você já tem. Em 20 dias, a prioridade é revisar e treinar o que mais pesa, não aprender tudo do zero.
+
+**Devo largar Matemática?** Não. Ela está na P1, e a P1 tem nota mínima própria. Revise o básico e faça itens.
+
+**Quantas horas por dia?** O plano foi feito para 3 a 4 horas. Com menos tempo, mantenha a ordem e reduza o número de itens por dia.
+"""),
+
+dict(slug="concurso-pm-sp-soldado-como-estudar-60-dias-cronograma",
+titulo="Concurso PM SP Soldado: como estudar em 60 dias até a prova (cronograma)",
+desc="Como estudar para a PM SP Soldado em 60 dias até 28/02/2027: cronograma semanal pelo peso de cada matéria da Vunesp, redação e meta de acertos.",
+data="2026-12-28", produto="pm-sp-soldado", tag="PM SP", corpo="""
+Faltam cerca de **60 dias** para a prova da **PM SP Soldado**, em **28 de fevereiro de 2027**. Dá tempo de cobrir todo o edital da **Vunesp** se você seguir o peso das matérias: **Português e Matemática somam 35 das 60 questões**, e a **redação vale 40 pontos**. O cronograma abaixo divide as 9 semanas em três fases: base, questões e simulados. Quem ainda não se inscreveu tem **até 7 de janeiro de 2027**.
+
+## Onde estão os pontos
+
+| Parte | Questões ou pontos | Mínimo |
+|---|---|---|
+| Língua Portuguesa | 20 | — |
+| Matemática | 15 | — |
+| Conhecimentos Gerais | 15 | — |
+| Informática | 5 | — |
+| Administração Pública | 5 | — |
+| **Objetiva** | **60 pontos** | **30 pontos** |
+| Redação | 40 pontos | 20 pontos |
+
+E lembre: para o TAF, são convocados os **12.000 mais bem classificados** nos Exames de Conhecimentos. O mínimo só evita a eliminação; a meta precisa ser maior.
+
+## Uma meta realista
+
+Uma meta que costuma deixar o candidato competitivo é algo como **42 a 45 acertos na objetiva** e **28 a 30 pontos na redação**. Por exemplo:
+
+| Disciplina | Meta de acertos |
+|---|---|
+| Português | 15 de 20 |
+| Matemática | 10 de 15 |
+| Conhecimentos Gerais | 10 de 15 |
+| Informática | 4 de 5 |
+| Administração Pública | 4 de 5 |
+| **Total** | **43 de 60** |
+
+Isso é uma referência para orientar o estudo, não uma nota de corte oficial: o edital não divulga corte prévio.
+
+## Cronograma de 9 semanas
+
+| Semana | Datas | Foco | Redação |
+|---|---|---|---|
+| 1 | 28/12 a 03/01 | Português (interpretação, classes, concordância) e Matemática (frações, porcentagem, regra de três) | — |
+| 2 | 04 a 10/01 | Português (regência, crase, pontuação) e Matemática (equações, sistemas, sistema métrico) | 1ª |
+| 3 | 11 a 17/01 | Conhecimentos Gerais: História Geral e do Brasil | 2ª |
+| 4 | 18 a 24/01 | Geografia, Atualidades e Informática | 3ª |
+| 5 | 25 a 31/01 | Administração Pública: CF (art. 5º, 37, 42 e 144), Constituição Paulista e LAI | 4ª |
+| 6 | 01 a 07/02 | Questões da Vunesp em todas as matérias | 5ª |
+| 7 | 08 a 14/02 | **Simulado 1** e revisão dos erros | 6ª |
+| 8 | 15 a 21/02 | **Simulado 2**, revisão de Português e Matemática | 7ª |
+| 9 | 22 a 28/02 | Revisão leve, Atualidades e descanso | — |
+
+São **7 redações** até a prova, uma por semana a partir da segunda.
+
+## Distribuição do tempo por dia
+
+Com 3 horas por dia, uma divisão proporcional ao peso:
+
+- **1h** de Português;
+- **45 min** de Matemática, sempre com exercícios;
+- **45 min** da matéria da semana (Gerais, Informática ou Administração Pública);
+- **30 min** de revisão do dia anterior.
+
+## Três erros que custam vaga
+
+1. **Estudar Direito Penal.** O edital de Soldado não cobra Penal nem Processo Penal. Veja [o que cai na prova da PM SP](/artigos/o-que-cai-na-prova-da-pm-sp-soldado-vunesp/).
+2. **Deixar a redação para fevereiro.** Ela vale 40 pontos e tem mínimo de 20. Veja [como a redação da PM SP é corrigida](/artigos/redacao-pm-sp-vunesp-como-e-corrigida/).
+3. **Esquecer o TAF.** Ele vem logo depois da prova escrita. Comece a treinar agora com os índices do [TAF da PM SP](/artigos/taf-pm-sp-soldado-2027-indices-do-edital/).
+
+## Perguntas frequentes
+
+**60 dias é suficiente para a PM SP?** É um prazo bom para quem tem ensino médio recente e consegue estudar todos os dias. Quem tem pouco tempo deve concentrar o esforço em Português, Matemática e redação.
+
+**Atualidades de que período?** Dos 6 meses anteriores à publicação do edital, como diz o Anexo B.
+
+**Ainda dá para se inscrever?** Sim, até as 23h59 de 7 de janeiro de 2027, no site da Vunesp, com pagamento da taxa de R$ 110,00 até 8 de janeiro.
+"""),
+
+dict(slug="concurso-pm-pe-soldado-como-estudar-55-dias-cronograma",
+titulo="Concurso PM PE Soldado: como estudar em 55 dias até a prova (cronograma)",
+desc="Como estudar para a PM PE Soldado em 55 dias até 21/02/2027: cronograma semanal das 6 disciplinas do Instituto AOCP, redação e meta de acertos.",
+data="2026-12-28", produto="pm-pe-soldado", tag="PM PE", corpo="""
+Faltam **55 dias** para a prova da **PM PE Soldado**, em **21 de fevereiro de 2027**. A prova do **Instituto AOCP** tem **seis disciplinas com 10 questões cada** e uma **redação de 40 pontos**. Como todas as matérias valem o mesmo, o plano não pode abandonar nenhuma: a regra do edital elimina quem **zera qualquer disciplina** ou faz menos de **30% em um bloco**. O cronograma abaixo cobre tudo em 8 semanas.
+
+## A estrutura e os mínimos
+
+| Bloco | Disciplinas | Questões | Mínimo do bloco |
+|---|---|---|---|
+| I | Português (10) e História de Pernambuco (10) | 20 | 6 |
+| II | Raciocínio Lógico (10) e Informática (10) | 20 | 6 |
+| III | Direito Constitucional (10) e Direitos Humanos e Legislação Extravagante (10) | 20 | 6 |
+| | **Total da objetiva** | **60** | **18** |
+| | Redação (15 a 20 linhas) | 40 pontos | 12 |
+
+A primeira fase vale 100 pontos (60 da objetiva e 40 da redação). Com 1.250 vagas, o mínimo é só o começo.
+
+## Uma meta de acertos
+
+Uma referência para orientar o estudo, não uma nota de corte oficial:
+
+| Disciplina | Meta |
+|---|---|
+| Português | 7 de 10 |
+| História de Pernambuco | 7 de 10 |
+| Raciocínio Lógico | 6 de 10 |
+| Informática | 7 de 10 |
+| Direito Constitucional | 7 de 10 |
+| Direitos Humanos e Legislação | 7 de 10 |
+| **Total** | **41 de 60** |
+
+Somando uma redação de 28 pontos, seriam 69 dos 100 pontos da primeira fase.
+
+## Cronograma de 8 semanas
+
+| Semana | Datas | Foco | Redação |
+|---|---|---|---|
+| 1 | 28/12 a 03/01 | Português (interpretação, concordância, regência, crase) e História de PE (colonização, período holandês) | — |
+| 2 | 04 a 10/01 | História de PE (movimentos de 1654 a 1848) e Raciocínio Lógico (proposições, negação) | 1ª |
+| 3 | 11 a 17/01 | Raciocínio Lógico (contagem e probabilidade) e Informática (Windows 11, Office 2019, LibreOffice) | 2ª |
+| 4 | 18 a 24/01 | Informática (segurança, nuvem, backup) e Constitucional (art. 5º, 42 e 144) | 3ª |
+| 5 | 25 a 31/01 | Direitos Humanos: DUDH, Pacto de São José, ECA, tortura, abuso de autoridade | 4ª |
+| 6 | 01 a 07/02 | Legislação: drogas, hediondos, Maria da Penha, racismo, ambientais, Estatuto da PM PE | 5ª |
+| 7 | 08 a 14/02 | **Simulado 1** (60 questões + redação) e revisão | 6ª |
+| 8 | 15 a 21/02 | **Simulado 2**, revisão leve e descanso | — |
+
+No meio do caminho, em **2 de fevereiro**, sai o edital com local e horário da prova. Anote.
+
+## Por que História de Pernambuco merece atenção
+
+É a disciplina que só a PM PE cobra, então poucos candidatos chegam preparados. São 10 questões, o mesmo peso de Português. Monte uma linha do tempo com ano, causa e consequência de cada movimento, que é o formato mais previsível de questão.
+
+## A legislação extravagante cabe em 2 semanas
+
+O bloco III tem muitas leis para 10 questões. Priorize **tipos penais e penas** das leis criminais e os pontos centrais de cada tratado. Temos resumos de [Lei de Tortura](/artigos/lei-de-tortura-9455-resumo-penas-omissao-concursos/), [Declaração Universal dos Direitos Humanos](/artigos/declaracao-universal-dos-direitos-humanos-resumo-artigos-concursos/) e [Pacto de São José da Costa Rica](/artigos/pacto-de-sao-jose-da-costa-rica-resumo-artigos-concursos-policiais/).
+
+O conteúdo de cada disciplina está em [o que cai na prova da PM PE](/artigos/o-que-cai-na-prova-pm-pe-soldado-instituto-aocp/) e os índices do teste físico em [TAF da PM PE](/artigos/taf-pm-pe-soldado-2027-indices-do-edital/).
+
+## Perguntas frequentes
+
+**Qual matéria estudar primeiro para a PM PE?** Português e História de Pernambuco, que formam o bloco I. Mas como todas valem 10 questões, nenhuma pode ficar sem estudo.
+
+**Zerar uma disciplina elimina mesmo?** Sim. O edital elimina quem zera qualquer disciplina, mesmo com total alto.
+
+**A redação é corrigida para todos?** Não. Só para quem atinge a pontuação mínima exigida na objetiva.
+"""),
+
+dict(slug="pacto-de-sao-jose-da-costa-rica-resumo-artigos-concursos-policiais",
+titulo="Pacto de São José da Costa Rica: resumo dos artigos que mais caem em concursos policiais",
+desc="Resumo do Pacto de São José da Costa Rica (Decreto 678/1992) para concursos policiais: vida, integridade, prisão, garantias judiciais, Comissão e Corte.",
+data="2026-12-28", produto="pm-pe-soldado", tag="Direitos Humanos", corpo="""
+O **Pacto de São José da Costa Rica** é o nome popular da **Convenção Americana sobre Direitos Humanos**, de 22 de novembro de 1969. O Brasil aderiu em **25 de setembro de 1992** e a promulgou pelo **Decreto nº 678, de 6 de novembro de 1992**. Nas provas policiais, os artigos que mais caem são os da **liberdade pessoal (art. 7º)**, das **garantias judiciais (art. 8º)**, da **integridade (art. 5º)** e da **vida (art. 4º)**, além da estrutura da **Comissão** e da **Corte Interamericana**. Ele está, por exemplo, no edital da **PM PE Soldado**.
+
+## Tabela dos artigos mais cobrados
+
+| Artigo | Tema | O que cai |
+|---|---|---|
+| 1º | Obrigação de respeitar | Estados se comprometem a respeitar e garantir os direitos, sem discriminação |
+| 4º | Vida | Protegida "em geral, desde o momento da concepção"; limites à pena de morte |
+| 5º | Integridade pessoal | Proibição de tortura; a pena não passa da pessoa do delinquente |
+| 7º | Liberdade pessoal | Apresentação sem demora a um juiz; proibição de prisão por dívida |
+| 8º | Garantias judiciais | Presunção de inocência, defesa, duplo grau, confissão sem coação |
+| 9º | Legalidade e retroatividade | Não há crime sem lei anterior; retroage a lei mais benéfica |
+| 27 | Suspensão de garantias | Lista de direitos que nunca podem ser suspensos |
+| 34 e 52 | Comissão e Corte | Sete membros cada |
+
+## Art. 4º: direito à vida e pena de morte
+
+- A vida deve ser protegida pela lei "**em geral, desde o momento da concepção**".
+- Nos países que não aboliram a pena de morte, ela **só pode ser imposta pelos delitos mais graves**.
+- **Não se pode restabelecer** a pena de morte nos Estados que a aboliram.
+- Não se aplica pena de morte a quem, no momento do crime, era **menor de 18 anos ou maior de 70**, nem a **mulher grávida**.
+
+Pegadinha comum: a Convenção não proíbe a pena de morte em todos os casos; ela a **limita**.
+
+## Art. 5º: integridade pessoal
+
+- Ninguém deve ser submetido a **torturas** nem a penas ou tratos cruéis, desumanos ou degradantes.
+- **A pena não pode passar da pessoa do delinquente** (princípio da intranscendência).
+- As penas privativas de liberdade têm como finalidade essencial a **reforma e a readaptação social** dos condenados.
+
+## Art. 7º: liberdade pessoal
+
+É o artigo mais ligado à atividade policial.
+
+- **7.5:** toda pessoa presa deve ser conduzida, **sem demora, à presença de um juiz** ou outra autoridade autorizada por lei. É a base da **audiência de custódia**, hoje prevista no art. 310 do CPP, que fixa o prazo de até 24 horas após a prisão.
+- **7.6:** o preso tem direito a recorrer a um juiz para que decida, sem demora, sobre a **legalidade da prisão**.
+- **7.7:** **ninguém deve ser detido por dívida**, exceto por **inadimplemento de obrigação alimentar**.
+
+Por causa do art. 7.7, o STF editou a **Súmula Vinculante 25**: "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito". A Constituição ainda menciona o depositário infiel (art. 5º, LXVII), mas o STF entendeu que o tratado, com status **supralegal**, impede a lei de regulamentar essa prisão. **Só a prisão do devedor de alimentos continua válida.**
+
+## Art. 8º: garantias judiciais
+
+- **Presunção de inocência** enquanto não se comprove legalmente a culpa.
+- Direito de **defender-se pessoalmente** ou por **defensor** de sua escolha.
+- Direito de **recorrer da sentença** para juiz ou tribunal superior (**duplo grau de jurisdição**).
+- A **confissão** só é válida se feita **sem coação** de nenhuma natureza.
+
+## Art. 27: o que nunca pode ser suspenso
+
+Em guerra, perigo público ou emergência que ameace o Estado, alguns direitos podem ser suspensos temporariamente. Mas **não** os dos arts. **3** (personalidade jurídica), **4** (vida), **5** (integridade), **6** (proibição da escravidão), **9** (legalidade e retroatividade), **12** (consciência e religião), **17** (família), **18** (nome), **19** (criança), **20** (nacionalidade) e **23** (direitos políticos), nem as garantias judiciais indispensáveis para protegê-los.
+
+## Comissão e Corte Interamericana
+
+| Órgão | Composição | Quem pode acionar |
+|---|---|---|
+| Comissão Interamericana de Direitos Humanos | 7 membros (art. 34) | **Qualquer pessoa**, grupo de pessoas ou ONG legalmente reconhecida pode apresentar petição (art. 44) |
+| Corte Interamericana de Direitos Humanos | 7 juízes, sem dois da mesma nacionalidade (art. 52) | **Somente os Estados-Partes e a Comissão** (art. 61) |
+
+A pegadinha clássica: **o cidadão não leva caso direto à Corte**. Ele peticiona à Comissão, que pode submeter o caso à Corte.
+
+Ao aderir, o Brasil fez uma **declaração interpretativa**: as visitas e inspeções **in loco** da Comissão dependem da **anuência expressa do Estado**.
+
+## Status do Pacto no Brasil
+
+Como foi aprovado antes da EC 45/2004 e sem o rito do art. 5º, § 3º, da Constituição, o Pacto tem, segundo o STF, status **supralegal**: abaixo da Constituição e acima das leis.
+
+## Perguntas frequentes
+
+**O Pacto de São José proíbe a pena de morte?** Não totalmente. Ele limita a pena de morte aos delitos mais graves, proíbe restabelecê-la onde foi abolida e veda sua aplicação a menores de 18, maiores de 70 e grávidas.
+
+**Ainda existe prisão civil por dívida no Brasil?** Só a do devedor de alimentos. A do depositário infiel é ilícita (Súmula Vinculante 25).
+
+**Uma pessoa pode processar o Brasil na Corte Interamericana?** Não diretamente. Ela peticiona à Comissão; só a Comissão e os Estados-Partes submetem casos à Corte.
+
+Veja também o resumo da [Declaração Universal dos Direitos Humanos](/artigos/declaracao-universal-dos-direitos-humanos-resumo-artigos-concursos/) e o plano de [como estudar para a PM PE em 55 dias](/artigos/concurso-pm-pe-soldado-como-estudar-55-dias-cronograma/).
+"""),
 ]

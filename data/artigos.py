@@ -165,13 +165,15 @@ dict(
 slug="ibge-recenseador-2027-como-e-a-prova",
 titulo="IBGE Recenseador 2027: como é a prova do 12º Censo Agropecuário",
 desc="Prova do IBGE Recenseador em 31/01/2027 (Cesgranrio): 27.279 vagas, 60 questões. Veja o conteúdo de Conhecimentos Técnicos, Português e Matemática e como estudar até a prova.",
-data="2026-12-20", produto="ibge-recenseador", tag="IBGE",
+data="2026-12-20", atualizado="2026-12-28", produto="ibge-recenseador", tag="IBGE",
 corpo="""
 O **IBGE** abriu **27.279 vagas** temporárias de **Recenseador** para o **12º Censo Agropecuário**, pelo **Edital nº 03/2026**, com organização da **Fundação Cesgranrio**. A prova está marcada para **31 de janeiro de 2027**.
 
 ## Como é a prova
 
-- **60 questões** objetivas, com Língua Portuguesa, Matemática e **Conhecimentos Técnicos**, a parte com mais peso no estudo.
+- **60 questões** objetivas de cinco alternativas, todas com peso 1: **15 de Língua Portuguesa**, **15 de Matemática** e **30 de Conhecimentos Técnicos**, metade da prova.
+- A prova é das **13h às 17h** (horário de Brasília). O Cartão de Confirmação, com o local, sai em **26/01/2027**.
+- Para não ser eliminado, é preciso fazer **pelo menos 18 pontos** e **pelo menos 1 ponto em cada disciplina**. Veja as simulações em [quantos acertos para passar no IBGE Recenseador](/artigos/concurso-ibge-recenseador-2027-quantos-acertos-para-passar-nota-minima/).
 - Os Conhecimentos Técnicos são cobrados a partir do **material oficial** do IBGE sobre o Censo Agropecuário: conceitos de estabelecimento agropecuário, produtor, condição legal das terras, uso das terras, efetivos de animais, lavouras, a rotina do recenseador e a coleta de dados.
 
 ## Como estudar até 31 de janeiro
@@ -181,7 +183,9 @@ O **IBGE** abriu **27.279 vagas** temporárias de **Recenseador** para o **12º 
 3. **Matemática:** porcentagem, frações, razões e proporções, regra de três e problemas do dia a dia.
 4. **Simulados cronometrados** nas duas últimas semanas.
 
-Com cerca de seis semanas até a prova, dá para cobrir todo o edital estudando de uma a duas horas por dia, desde que o foco esteja nos Conhecimentos Técnicos.
+O calendário completo, do gabarito ao resultado final, está em [datas do IBGE Recenseador 2027](/artigos/concurso-ibge-recenseador-2027-datas-cronograma-cci-gabarito-resultado/), e a remuneração em [salário do Recenseador](/artigos/concurso-ibge-recenseador-2027-salario-auxilio-alimentacao-contrato/).
+
+Com cerca de cinco semanas até a prova, dá para cobrir todo o edital estudando de uma a duas horas por dia, desde que o foco esteja nos Conhecimentos Técnicos.
 """),
 dict(
 slug="concurso-banco-do-nordeste-2027-analista-bancario",
