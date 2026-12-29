@@ -2970,7 +2970,7 @@ Regras dessa delegação:
 dict(slug="concurso-pm-al-soldado-edital-vagas-salario-requisitos",
 titulo="Concurso PM AL Soldado: edital, vagas, salário, requisitos e data da prova",
 desc="Concurso PM AL Soldado: 1.000 vagas, R$ 6.067,51 após o curso, requisitos, etapas e prova Cebraspe em 17/01/2027. O resumo do Edital nº 1 – PMAL.",
-data="2026-12-24", produto="pm-al-soldado", tag="PM AL", corpo="""
+data="2026-12-24", atualizado="2026-12-29", produto="pm-al-soldado", tag="PM AL", corpo="""
 O **concurso PM AL** para **Soldado** está na reta final: as provas objetivas e a discursiva estão marcadas para **17 de janeiro de 2027**, aplicadas pelo **Cebraspe** em **Maceió e Arapiraca**. O certame é regido pelo **Edital nº 1 – PMAL, de 19 de março de 2026**, que já recebeu várias retificações (entre elas a que incluiu vagas para pessoas com deficiência e reabriu as inscrições). Este resumo junta o que mais se pergunta sobre o edital.
 
 ## Resumo do edital de Soldado
@@ -3056,6 +3056,20 @@ Faltando poucas semanas, a estratégia que mais rende é:
 - Um erro anula um acerto; mínimos de 10 (P1), 21 (P2) e 36 no total, sem anulações.
 - Depois vêm TAF, médica, psicológica, investigação social e toxicológico, todos eliminatórios.
 - A P2, com 70 itens, pesa mais e decide o desempate: comece por ela.
+
+Veja [o que cai em cada disciplina](/artigos/o-que-cai-na-prova-pm-al-soldado-cebraspe-conteudo-edital/), [quantos acertos você precisa](/artigos/concurso-pm-al-soldado-quantos-acertos-para-passar-nota-minima-cebraspe/) e os [índices do TAF](/artigos/taf-pm-al-soldado-indices-edital-cebraspe/).
+
+## Perguntas frequentes
+
+**Quando é a prova da PM AL para Soldado?** As provas objetivas e a discursiva são em 17 de janeiro de 2027, à tarde, em Maceió e Arapiraca.
+
+**Quanto ganha um Soldado da PM AL?** R$ 2.354,67 como Soldado-Aluno no curso de formação e R$ 6.067,51 depois do curso.
+
+**Qual é a idade máxima para Soldado PM AL?** 30 anos na data limite das inscrições, com 18 anos completos na matrícula.
+
+**Precisa de CNH para a PM AL?** Sim. O edital exige CNH de no mínimo categoria B.
+
+**As inscrições da PM AL ainda estão abertas?** Não. O prazo reaberto terminou em 16 de outubro de 2026.
 """),
 
 dict(slug="taf-pm-al-soldado-indices-edital-cebraspe",
@@ -5119,7 +5133,7 @@ Se você tem algum problema de saúde, passe por avaliação médica antes de au
 dict(slug="o-que-cai-na-prova-pm-pe-soldado-instituto-aocp",
 titulo="O que cai na prova da PM PE Soldado: conteúdo do edital e como estudar",
 desc="O que cai na prova da PM PE para Soldado (Instituto AOCP): as 6 disciplinas, as leis cobradas, a nota de corte de cada bloco e um plano de estudo até 21/02.",
-data="2026-12-26", produto="pm-pe-soldado", tag="PM PE", corpo="""
+data="2026-12-26", atualizado="2026-12-29", produto="pm-pe-soldado", tag="PM PE", corpo="""
 Saber **o que cai na prova da PM PE** é o primeiro passo para não perder tempo estudando o que o edital não pede. A prova de **Soldado QPMG** do **Edital 001/2026**, aplicada pelo **Instituto AOCP** em **21 de fevereiro de 2027**, tem **seis disciplinas com o mesmo peso**: 10 questões cada. Isso muda a estratégia, porque não existe "matéria que não vale a pena".
 
 ## A estrutura da prova
@@ -5213,6 +5227,18 @@ Com cerca de oito semanas, uma divisão possível:
 - Corte: 30% por bloco, 30% no total, nada zerado.
 - História de Pernambuco e as versões de software são os diferenciais do edital.
 - Legislação: foque nos tipos penais e penas.
+
+Veja também [quantos acertos você precisa para passar](/artigos/concurso-pm-pe-soldado-quantos-acertos-para-passar-nota-minima-aocp/) e o [cronograma de 55 dias](/artigos/concurso-pm-pe-soldado-como-estudar-55-dias-cronograma/).
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova da PM PE para Soldado?** São 60 questões objetivas, 10 por disciplina, e uma redação de 15 a 20 linhas.
+
+**Cai história de Pernambuco na PM PE?** Sim. História de Pernambuco tem 10 questões, o mesmo peso de Português.
+
+**Quem é a banca da PM PE 2027?** O Instituto AOCP, com prova em 21 de fevereiro de 2027.
+
+**Quanto vale a redação da PM PE?** 40 pontos, em quatro critérios de 10 pontos cada.
 """),
 dict(slug="lei-9099-juizados-especiais-criminais-transacao-penal-sursis-processual-resumo",
 titulo="Lei 9.099/95 resumo: infração de menor potencial ofensivo, transação penal e suspensão do processo",
@@ -5919,7 +5945,7 @@ Classifique como certo ou errado:
 dict(slug="concurso-pc-to-2027-oficial-investigador-edital-vagas-salario-datas",
 titulo="Concurso PC TO 2027: edital de Oficial Investigador, vagas, salário, requisitos e datas",
 desc="Concurso PC TO Oficial Investigador: 323 vagas, salário de R$ 7.917,97, nível superior e CNH B, inscrições até 1º/2 e prova Cebraspe em 25/04/2027.",
-data="2026-12-27", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+data="2026-12-27", atualizado="2026-12-29", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
 O **concurso PC TO** saiu: o **Edital nº 1 – PCTO**, de 17/12/2026, organizado pelo **Cebraspe**, abre **323 vagas** para **Oficial Investigador de Polícia Civil** do Tocantins. É uma das melhores oportunidades policiais de nível superior do início de 2027, com salário perto de R$ 8 mil e prova em abril. Abaixo está tudo o que você precisa saber para se inscrever e planejar o estudo.
 
 ## Resumo do edital
@@ -6010,6 +6036,20 @@ A primeira fase reúne, no mesmo dia, uma **prova objetiva de 80 questões de m�
 ## Resumo final
 
 PC TO 2027: 323 vagas de Oficial Investigador, R$ 7.917,97, nível superior em qualquer área e CNH B, inscrições de 11/1 a 1º/2/2027 (taxa de R$ 220) e prova Cebraspe em 25/04/2027, com 80 questões de A a E e redação de 15 linhas. São cerca de quatro meses de preparação: dá tempo de fechar o edital se o estudo começar já, com prioridade para Informática, Português e Matemática/RLM.
+
+Veja [o que cai em cada matéria](/artigos/o-que-cai-prova-pc-to-oficial-investigador-conteudo-edital/) e o [cronograma de estudo até 25 de abril](/artigos/concurso-pc-to-oficial-investigador-como-estudar-cronograma-ate-a-prova/).
+
+## Perguntas frequentes
+
+**Quando abrem as inscrições da PC TO 2027?** Em 11 de janeiro de 2027, no site do Cebraspe, e vão até 1º de fevereiro. A taxa é de R$ 220,00.
+
+**Qual é o salário de Oficial Investigador da PC TO?** R$ 7.917,97, para 40 horas semanais.
+
+**Precisa de faculdade para Oficial Investigador?** Sim. É exigida graduação em qualquer área, além de CNH categoria B, comprovadas na posse.
+
+**Tem idade máxima ou altura mínima na PC TO?** Esses requisitos não aparecem na lista do edital.
+
+**Onde é a prova da PC TO?** Em Araguaína, Gurupi e Palmas, em 25 de abril de 2027, de manhã.
 """),
 dict(slug="taf-pc-to-oficial-investigador-indices-edital-cebraspe",
 titulo="TAF PC TO Oficial Investigador: índices do edital e como é cada teste",
@@ -6082,7 +6122,7 @@ TAF PC TO Oficial Investigador: flexão (25 H / 20 M), abdominal (35 H / 28 M), 
 dict(slug="o-que-cai-prova-pc-to-oficial-investigador-conteudo-edital",
 titulo="O que cai na prova da PC TO Oficial Investigador: matérias, questões e como estudar",
 desc="O que cai na prova da PC TO 2027: as 80 questões por matéria, o conteúdo de Informática, Direito e legislação, a redação de 15 linhas e um plano de estudo.",
-data="2026-12-27", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+data="2026-12-27", atualizado="2026-12-29", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
 Saber **o que cai na prova da PC TO** é o primeiro passo para estudar com eficiência para **Oficial Investigador** (Edital nº 1 – PCTO/2026, Cebraspe). A prova de **25 de abril de 2027** tem **80 questões de múltipla escolha (A a E)** e uma **redação de até 15 linhas**. A distribuição das questões foge do padrão de outros concursos policiais, e isso muda a ordem de prioridade do estudo.
 
 ## Questões por matéria
@@ -6159,6 +6199,18 @@ A discursiva vale **20 pontos** e trata de tema ligado às atribuições do carg
 ## Resumo final
 
 A prova da PC TO tem 80 questões de A a E (mínimo de 40 pontos) e redação de 15 linhas. Informática (17), Português (10) e Matemática/RLM (10) concentram quase metade dos pontos; os quatro Direitos e Direitos Humanos somam outras 25 questões. Estude nessa ordem e reserve as últimas semanas para a legislação da PC TO, o Tocantins e simulados.
+
+Para dividir esse conteúdo no tempo, veja o [cronograma de 16 semanas até a prova](/artigos/concurso-pc-to-oficial-investigador-como-estudar-cronograma-ate-a-prova/).
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova da PC TO?** São 80 questões de múltipla escolha (A a E) e uma redação de até 15 linhas.
+
+**Qual matéria mais cai na prova de Oficial Investigador da PC TO?** Informática, com 17 questões.
+
+**A prova da PC TO é de certo ou errado?** Não. É de múltipla escolha, e erro não desconta.
+
+**Cai história do Tocantins na PC TO?** Sim. História e Geografia do Tocantins têm 4 questões.
 """),
 dict(slug="lei-12830-2013-investigacao-criminal-delegado-resumo",
 titulo="Lei 12.830/2013 resumo: investigação criminal conduzida pelo delegado de polícia",
@@ -8092,5 +8144,717 @@ Em compra pela internet, o Código de Defesa do Consumidor prevê **7 dias para 
 **Apostila garante aprovação?** Não. Ela organiza o estudo. O resultado depende da sua dedicação e da concorrência.
 
 Leia também: [resumo do edital](/artigos/concurso-banco-central-2027-tecnico-edital-vagas-salario/) e [o que cai na prova](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/).
+"""),
+dict(slug="concurso-banco-central-2027-tecnico-quantos-acertos-para-passar",
+titulo="Concurso Banco Central 2027 Técnico: quantos acertos para passar na prova FGV",
+desc="Quantos acertos para passar no concurso Banco Central Técnico 2027: mínimo de 15 + 25 questões, conta dos pesos e simulações de nota feitas com o edital.",
+data="2026-12-29", produto="bacen-tecnico", tag="Banco Central", corpo="""
+Para não ser eliminado na prova de **Técnico do Banco Central** (FGV, 11 de abril de 2027), você precisa acertar **pelo menos 15 das 30 questões de Conhecimentos Gerais** e **25 das 50 de Conhecimentos Específicos**, ou seja, **40 acertos em 80**, e tirar **30 dos 60 pontos da redação**. Esse é o piso do **Edital nº 2/2026**. Para ser aprovado dentro das **50 vagas**, a conta é outra, e é ela que este artigo faz.
+
+## Como a nota da objetiva é calculada
+
+| Bloco | Questões | Peso | Pontos possíveis | Mínimo |
+|---|---|---|---|---|
+| Conhecimentos Gerais | 30 | 1 | 30 | 15 acertos |
+| Conhecimentos Específicos | 50 | 1,2 | 60 | 25 acertos |
+| **Objetiva** | **80** | | **90** | **40 acertos** |
+| Redação | 1 | | 60 | 30 pontos |
+
+A prova é de múltipla escolha e erro não tira ponto. A consequência direta: **não deixe nenhuma questão em branco**. Um chute entre cinco alternativas ainda tem 20% de chance de somar.
+
+## Quanto vale cada acerto
+
+Cada acerto nos Específicos vale **1,2 ponto**; nos Gerais, **1 ponto**. Parece pouca diferença, mas some:
+
+- 5 acertos a mais nos Específicos = **6 pontos**;
+- 5 acertos a mais nos Gerais = **5 pontos**.
+
+Os Específicos valem **dois terços da objetiva** (60 de 90). E as quatro disciplinas de Gestão (Pública, de Pessoas, Logística e Patrimonial, Orçamentária e Financeira) somam 32 questões e **38,4 pontos**, mais do que todo o bloco de Gerais.
+
+## Simulações de nota
+
+Fizemos a conta para cinco perfis de candidato:
+
+| Candidato | Gerais (acertos) | Específicos (acertos) | Pontos na objetiva | Situação |
+|---|---|---|---|---|
+| A | 15 | 25 | 15 + 30 = **45** | no limite do mínimo |
+| B | 28 | 24 | 28 + 28,8 = **56,8** | **eliminado**: 24 nos Específicos |
+| C | 20 | 30 | 20 + 36 = **56** | aprovado na objetiva |
+| D | 22 | 38 | 22 + 45,6 = **67,6** | competitivo |
+| E | 25 | 42 | 25 + 50,4 = **75,4** | muito competitivo |
+
+O candidato B acertou 52 questões, mais que o C (50), e mesmo assim está fora, porque ficou uma questão abaixo do mínimo dos Específicos. **Os mínimos são por bloco**, e o bloco mais difícil para quem vem de outras áreas costuma ser justamente o de Gestão.
+
+## Passar no mínimo não garante a redação
+
+A redação não é corrigida para todos. O edital limita a correção aos **155** mais bem classificados na objetiva, observadas as regras das modalidades de vaga, além das candidatas incluídas pela regra de equalização de gênero. Quem fica raspando os 40 acertos dificilmente entra nesse grupo.
+
+E a redação pesa muito: são **60 pontos**, o mesmo valor de todos os Específicos. Um candidato que faz 45 na redação e outro que faz 32 estão separados por 13 pontos, o equivalente a quase **11 questões** de Conhecimentos Específicos.
+
+## Qual meta usar no estudo
+
+A nota de corte do Técnico do Banco Central ainda não existe: nenhum resultado deste edital foi divulgado, e qualquer número que circular agora é palpite. Uma meta de trabalho razoável, feita a partir da conta acima:
+
+1. **Específicos: 38 ou mais** (76%). Dá margem sobre o mínimo de 25 e faz mais da metade dos pontos da objetiva.
+2. **Gerais: 22 ou mais** (73%). Português e Letramento em Tecnologia, com 10 questões cada, são onde esses pontos estão.
+3. **Redação: 40 ou mais**, treinando pelo menos uma por semana a partir de fevereiro.
+
+Isso dá cerca de **67 pontos na objetiva**, o perfil D da tabela. Não é promessa de vaga: é uma referência para medir seus simulados.
+
+## Como usar essa conta no seu simulado
+
+Depois de cada simulado de 80 questões, calcule assim:
+
+**Nota = acertos em Gerais + (acertos em Específicos × 1,2)**
+
+Anote também os dois mínimos separadamente. Se em algum simulado você ficar abaixo de 25 nos Específicos, a prioridade da semana seguinte é a disciplina de Gestão em que mais errou, não Português.
+
+Veja [o que cai em cada disciplina](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/), o [cronograma de estudo até 11 de abril](/artigos/concurso-banco-central-2027-tecnico-cronograma-de-estudo/) e o [resumo do edital](/artigos/concurso-banco-central-2027-tecnico-edital-vagas-salario/). A [apostila de Técnico do Banco Central](/bacen-tecnico/) segue o conteúdo do edital, com questões comentadas e simulado.
+
+## Perguntas frequentes
+
+**Quantos acertos preciso para passar no Técnico do Banco Central?** O mínimo é 15 acertos nos Gerais e 25 nos Específicos, 40 no total, mais 30 pontos na redação. Para ficar entre os aprovados, é preciso bem mais que isso.
+
+**Erro desconta na prova do Banco Central?** Não. A prova é de múltipla escolha da FGV e erro não tira ponto, então não deixe questões em branco.
+
+**Qual é a nota de corte do Técnico do Banco Central?** Ainda não existe. Ela só será conhecida depois da prova de 11 de abril de 2027 e dos resultados oficiais.
+
+**Quanto vale a redação?** Até 60 pontos, com mínimo de 30. A correção é feita só para os mais bem classificados na objetiva.
+"""),
+
+dict(slug="prova-banco-central-tecnico-fgv-como-a-banca-cobra-questoes",
+titulo="Prova Banco Central Técnico 2027: como a FGV cobra, com questões no estilo da banca",
+desc="Prova do Banco Central Técnico 2027 pela FGV: como a banca cobra cada bloco do edital, com 5 questões no estilo da FGV resolvidas e comentadas.",
+data="2026-12-29", produto="bacen-tecnico", tag="Banco Central", corpo="""
+A prova de **Técnico do Banco Central** de **11 de abril de 2027** é da **FGV**: 80 questões de múltipla escolha com cinco alternativas (A a E), sem desconto por erro, mais uma redação. Em relação a outras bancas, a FGV costuma usar **enunciados longos, situações práticas e alternativas muito parecidas entre si**. Abaixo, o que esperar de cada bloco do Edital nº 2/2026 e cinco questões que escrevemos no estilo da banca, com a resolução.
+
+## O que muda quando a banca é a FGV
+
+| Característica | O que isso exige de você |
+|---|---|
+| Textos longos em Português | leitura atenta do enunciado inteiro, não só do trecho destacado |
+| Perguntas sobre sentido e reescrita | saber se a troca de palavras muda o significado |
+| Situação prática em Direito e Gestão | aplicar a regra a um caso, não só lembrar o artigo |
+| Alternativas com uma palavra de diferença | eliminar pelo detalhe ("sempre", "apenas", "vedado") |
+| Cinco alternativas, sem desconto | responder tudo, mesmo no chute |
+
+## Bloco por bloco
+
+- **Língua Portuguesa (10 questões):** interpretação, coesão (a quem o pronome se refere), troca de conectivos, pontuação e reescrita.
+- **Letramento em Tecnologia (10):** banco de dados, SQL, segurança da informação, LGPD e inteligência artificial. A FGV tende a perguntar o que um comando faz, não a sintaxe decorada.
+- **Raciocínio Lógico Matemático (6):** lógica, contagem, probabilidade e matemática financeira (juros, descontos e amortização).
+- **Direito Constitucional e Administrativo (10, peso 1,2):** direitos fundamentais, administração pública, atos administrativos e Lei 8.112/1990.
+- **As quatro Gestões (32, peso 1,2):** planejamento, pessoas, compras pela Lei 14.133/2021, estoques, patrimônio, orçamento e LRF. É o bloco que decide a prova.
+- **Segurança Institucional (8, peso 1,2):** riscos, continuidade de negócios, fraudes e proteção da informação, quase sempre em situações de rotina.
+
+## Cinco questões no estilo da FGV
+
+### Questão 1 (Língua Portuguesa)
+
+"O servidor reviu os processos, **embora** o prazo já tivesse terminado." A troca do termo destacado que **mantém o sentido** da frase é:
+
+A) porque B) portanto C) ainda que D) assim que E) desde que
+
+**Resposta: C.** "Embora" e "ainda que" são concessivos: a ação acontece apesar do obstáculo. "Porque" é causa, "portanto" é conclusão, "assim que" é tempo e "desde que" é condição. A FGV gosta dessa questão porque três alternativas "soam bem" na frase, mas mudam o sentido.
+
+### Questão 2 (Letramento em Tecnologia)
+
+Uma tabela PEDIDOS tem as colunas SETOR e VALOR. O analista quer o **total gasto por setor**. O comando adequado é:
+
+A) SELECT SETOR, VALOR FROM PEDIDOS ORDER BY SETOR
+B) SELECT SETOR, SUM(VALOR) FROM PEDIDOS GROUP BY SETOR
+C) SELECT SUM(SETOR) FROM PEDIDOS
+D) SELECT SETOR FROM PEDIDOS WHERE SUM(VALOR) > 0
+E) SELECT COUNT(VALOR) FROM PEDIDOS GROUP BY VALOR
+
+**Resposta: B.** SUM soma os valores e GROUP BY faz uma linha por setor. A alternativa A só ordena, a D usa função de agregação no WHERE (o filtro de grupo seria com HAVING) e a E conta registros em vez de somar.
+
+### Questão 3 (Raciocínio Lógico Matemático)
+
+Uma aplicação de R$ 10.000,00 rende 10% ao ano em juros compostos. Ao fim de 2 anos, o montante é:
+
+A) R$ 11.000,00 B) R$ 12.000,00 C) R$ 12.100,00 D) R$ 12.200,00 E) R$ 13.310,00
+
+**Resposta: C.** 10.000 × 1,1 × 1,1 = 12.100. A alternativa B é a armadilha de quem calcula juros simples, e a E é o valor de 3 anos.
+
+### Questão 4 (Gestão Logística e Patrimonial)
+
+Pela Lei 14.133/2021, **não** é modalidade de licitação:
+
+A) pregão B) concorrência C) leilão D) diálogo competitivo E) tomada de preços
+
+**Resposta: E.** O art. 28 da Lei 14.133/2021 lista pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite existiam na Lei 8.666/1993 e não foram mantidos. A FGV costuma usar modalidades antigas como alternativa errada.
+
+### Questão 5 (Segurança Institucional)
+
+Depois de uma falha elétrica, uma unidade passou a operar em outro prédio, seguindo um roteiro definido com antecedência, até o local principal voltar a funcionar. Esse roteiro faz parte do:
+
+A) inventário patrimonial B) plano de continuidade de negócios C) termo de responsabilidade D) controle de estoques E) relatório de gestão fiscal
+
+**Resposta: B.** O plano de continuidade define como manter as atividades críticas funcionando durante uma interrupção. A questão não pede definição decorada: descreve uma situação e pede o nome do instrumento.
+
+## Como treinar para esse estilo
+
+1. **Leia o enunciado até o fim antes das alternativas.** A FGV coloca a informação decisiva na última frase.
+2. **Marque as palavras que restringem** ("apenas", "sempre", "vedado", "salvo") em cada alternativa.
+3. **Resolva questões da FGV de concursos federais recentes**, priorizando Gestão e Direito Administrativo, que pesam 1,2.
+4. **Cronometre:** são 80 questões e uma redação de 20 a 30 linhas entre 8h e 13h30.
+
+Veja também [quantos acertos você precisa para passar](/artigos/concurso-banco-central-2027-tecnico-quantos-acertos-para-passar/) e [o que cai na prova](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/). A [apostila de Técnico do Banco Central](/bacen-tecnico/) traz teoria e questões comentadas de todas as disciplinas do edital.
+
+## Perguntas frequentes
+
+**Qual é a banca do concurso do Banco Central para Técnico?** A FGV, conforme o Edital nº 2/2026, com prova prevista para 11 de abril de 2027.
+
+**A prova do Banco Central é de certo ou errado?** Não. São 80 questões de múltipla escolha com cinco alternativas, e erro não desconta.
+
+**Qual matéria mais pesa na prova de Técnico?** O bloco de Gestão: quatro disciplinas com 8 questões cada, peso 1,2, somando 38,4 dos 90 pontos da objetiva.
+
+**Vale estudar com provas antigas do Banco Central?** Vale para o conteúdo, mas as provas anteriores foram de outra banca. Para o estilo, treine com questões recentes da FGV.
+"""),
+
+dict(slug="concurso-receita-federal-2027-analista-tributario-como-estudar-80-dias",
+titulo="Concurso Receita Federal 2027: como estudar em 80 dias para Analista-Tributário",
+desc="Como estudar para o concurso Receita Federal 2027 em 80 dias até a prova de 21/03: plano semanal por peso das disciplinas, horas por matéria e revisão.",
+data="2026-12-29", produto="receita-federal", tag="Receita Federal", corpo="""
+Do fim de dezembro até a prova de **21 de março de 2027** são cerca de **80 dias** para o concurso de **Analista-Tributário da Receita Federal** (FGV, Edital nº 1/2026). Com esse prazo, a regra é estudar na proporção dos pontos: os **Conhecimentos Específicos valem 160 dos 220 pontos** da objetiva, e só Legislação Tributária e Legislação Aduaneira valem **88**. Abaixo está um plano semana a semana feito a partir dessa conta.
+
+## Onde estão os pontos
+
+| Disciplina | Questões | Peso | Pontos | % da objetiva |
+|---|---|---|---|---|
+| Legislação Tributária | 22 | 2 | 44 | 20% |
+| Legislação Aduaneira | 22 | 2 | 44 | 20% |
+| Direito Tributário e Previdenciário | 20 | 2 | 40 | 18% |
+| Contabilidade Geral | 16 | 2 | 32 | 15% |
+| Língua Portuguesa | 10 | 1 | 10 | 5% |
+| Fluência em Dados | 10 | 1 | 10 | 5% |
+| Inglês, RLM e Estatística, Constitucional, Administrativo, AGP e Finanças | 8 cada | 1 | 40 | 18% |
+
+Quatro disciplinas concentram **73% da objetiva**. E Direito Tributário e Previdenciário ainda é o tema da **discursiva de 30 pontos**.
+
+## Quantas horas por matéria
+
+Para quem consegue **3 horas por dia, 6 dias por semana**, são cerca de **200 horas** até a prova, já descontando a última semana de revisão. Uma divisão proporcional aos pontos, com ajuste para o tamanho de cada conteúdo:
+
+| Bloco | Horas | Por quê |
+|---|---|---|
+| Legislação Tributária | 38 | maior peso e muitos tributos (IR, CSLL, PIS/Cofins, IPI, CBS) |
+| Legislação Aduaneira | 38 | mesmo peso, conteúdo que quase ninguém traz de outros concursos |
+| Direito Tributário e Previdenciário | 34 | objetiva + discursiva |
+| Contabilidade Geral | 30 | exige exercício, não só leitura |
+| Básicos (7 disciplinas) | 50 | cerca de 7 horas cada, com foco em Português e Fluência em Dados |
+| Discursivas | 10 | uma por semana a partir da semana 4 |
+
+Se você tem menos tempo, corte primeiro nos Básicos de 8 questões, nunca nos Específicos. Lembre que o edital exige **50% nos Básicos e 50% nos Específicos**, sem zerar disciplina, então nenhuma matéria pode ficar de fora.
+
+## Plano semana a semana
+
+| Semanas | Foco principal | Em paralelo |
+|---|---|---|
+| 1 e 2 (até 10/01) | CTN: competência, espécies tributárias, obrigação, crédito, lançamento | Português |
+| 3 e 4 | Legislação Tributária: IR, CSLL, PIS/Cofins | Contabilidade (balanço e DRE) |
+| 5 e 6 | Legislação Aduaneira: território, controle, tributos e regimes especiais | Fluência em Dados |
+| 7 e 8 | Legislação Tributária: IPI, IOF, ITR, Simples, CBS e Imposto Seletivo | Previdenciário (custeio) |
+| 9 e 10 | Aduaneira: despacho, infrações e penalidades | Constitucional, Administrativo e AGP |
+| 11 | Inglês, RLM e Estatística; simulado completo | discursiva |
+| 12 (15 a 20/03) | revisão de lei seca e dos erros dos simulados | descanso no dia 20 |
+
+## Como dividir um dia de estudo
+
+Um dia de 3 horas que funciona bem para este edital:
+
+1. **1h30 de um Específico** (teoria + lei seca do tópico);
+2. **1h de questões** do mesmo tópico, de preferência da FGV;
+3. **30 minutos de um Básico**, alternando Português e Fluência em Dados.
+
+Aos sábados, troque a teoria por um bloco de questões misturadas e, a partir da semana 4, por uma discursiva de 20 a 30 linhas sobre Direito Tributário ou Previdenciário.
+
+## Três erros que custam caro neste concurso
+
+- **Estudar a reforma tributária só pelas manchetes.** A Legislação Tributária cobra a CBS e o Imposto Seletivo da LC 214/2025, cuja cobrança começa em 1º de março de 2027. Estude pela lei.
+- **Deixar a Aduaneira para depois.** São 44 pontos de um conteúdo que exige leitura do Regulamento Aduaneiro. Começar na semana 5 é o limite.
+- **Não treinar a discursiva.** Ela elimina quem faz menos de 15 dos 30 pontos.
+
+## O que fazer nas últimas duas semanas
+
+Sem conteúdo novo a partir de 7 de março. Faça um simulado completo de 140 questões no horário da prova, revise apenas os assuntos em que errou e releia os artigos de lei mais cobrados (CTN, LC 214/2025, Regulamento Aduaneiro). Confira o local de prova no site da FGV assim que for divulgado.
+
+Veja [o que cai em cada disciplina](/artigos/concurso-receita-federal-2027-analista-tributario-o-que-cai/), [quantos acertos você precisa](/artigos/concurso-receita-federal-2027-quantos-acertos-para-passar-analista-tributario/) e como fazer a [inscrição até 4 de fevereiro](/artigos/concurso-receita-federal-2027-inscricoes-isencao-taxa-requisitos/). A [apostila de Analista-Tributário](/receita-federal/) segue o edital disciplina por disciplina.
+
+## Perguntas frequentes
+
+**Dá para passar na Receita Federal estudando 80 dias?** Depende da sua base e do tempo diário. Com 80 dias, o mais importante é concentrar o estudo nas quatro disciplinas de peso 2, que valem 73% da objetiva.
+
+**Quando é a prova da Receita Federal 2027?** As provas objetiva e discursiva estão marcadas para 21 de março de 2027, em todas as capitais e no Distrito Federal.
+
+**Qual matéria estudar primeiro para Analista-Tributário?** Direito Tributário (CTN), porque é a base da Legislação Tributária e da discursiva.
+
+**Quantas horas por dia estudar para a Receita Federal?** Não há número certo. Com 3 horas por dia, 6 dias por semana, você terá cerca de 200 horas até a prova, o suficiente para cobrir o edital com prioridade nos Específicos.
+"""),
+
+dict(slug="prova-bnb-2027-fgv-portugues-raciocinio-logico-como-cobra",
+titulo="Prova BNB 2027 pela FGV: como cobra Português e Raciocínio Lógico, com questões",
+desc="Prova BNB 2027 para Analista Bancário com a FGV: como a banca cobra Português e Raciocínio Lógico e Quantitativo, com 5 questões resolvidas no estilo dela.",
+data="2026-12-29", produto="bnb", tag="Banco do Nordeste", corpo="""
+O concurso do **Banco do Nordeste (BNB) 2027** para **Analista Bancário** terá a **FGV** como banca, contratada em dezembro de 2026, e o **edital ainda não foi publicado**. Pelo termo de referência divulgado pela imprensa especializada, a prova objetiva deve ter **Língua Portuguesa**, **Raciocínio Lógico e Quantitativo**, **Tecnologia da Informação e Competências Digitais** e **Conhecimentos Bancários**. Este artigo mostra como a FGV costuma cobrar as duas primeiras, com cinco questões que escrevemos no estilo da banca.
+
+## Por que isso importa no BNB
+
+O último concurso, de 2024, foi da **Cesgranrio**, com 10 questões de Português, 10 de Matemática e 40 de Conhecimentos Bancários. Quem estudou por aquela prova vai encontrar uma banca diferente. As principais mudanças esperadas:
+
+| Ponto | Cesgranrio (BNB 2024) | FGV (BNB 2027, previsão) |
+|---|---|---|
+| Textos de Português | mais curtos | mais longos, com perguntas de sentido |
+| Matemática | "Matemática" | "Raciocínio Lógico e Quantitativo", com lógica |
+| Enunciados | diretos | situações práticas, alternativas parecidas |
+
+O número de questões e os pesos de 2027 **ainda não foram divulgados**. A tabela da direita é a previsão com base no termo de referência; só o edital confirma.
+
+## Como a FGV cobra Português
+
+- **Sentido no contexto:** o que uma palavra ou expressão significa naquele texto, e não no dicionário.
+- **Coesão:** a que termo um pronome ou expressão retoma.
+- **Conectivos:** se a troca de "mas" por "embora" mantém o sentido e a correção.
+- **Reescrita:** qual versão de uma frase preserva o significado original.
+- **Pontuação com efeito de sentido:** o que muda quando a vírgula sai.
+
+## Como a FGV cobra Raciocínio Lógico e Quantitativo
+
+- **Lógica proposicional:** negação, equivalência e "se... então".
+- **Porcentagem e variação** em situações de banco: tarifas, aumentos e descontos.
+- **Juros simples e compostos**, taxas equivalentes e amortização.
+- **Contagem e probabilidade** em problemas curtos.
+
+## Cinco questões no estilo da FGV
+
+### Questão 1 (Português)
+
+"O cliente pediu o crédito, **mas** não apresentou as garantias." A reescrita que mantém o sentido e a correção é:
+
+A) O cliente pediu o crédito, porque não apresentou as garantias.
+B) Embora tenha pedido o crédito, o cliente não apresentou as garantias.
+C) O cliente pediu o crédito, portanto não apresentou as garantias.
+D) Se pediu o crédito, o cliente não apresentou as garantias.
+E) O cliente pediu o crédito, logo não apresentou as garantias.
+
+**Resposta: B.** "Mas" indica oposição, e a oração concessiva com "embora" mantém essa relação. As outras criam causa (A), conclusão (C e E) ou condição (D).
+
+### Questão 2 (Português)
+
+"O banco ampliou o atendimento no interior. **A medida** reduziu filas nas agências da capital." A expressão destacada retoma:
+
+A) o banco B) o atendimento C) a ampliação do atendimento no interior D) as filas E) as agências
+
+**Resposta: C.** "A medida" resume toda a ação da frase anterior. A FGV gosta de expressões que retomam uma ideia inteira, e não uma só palavra.
+
+### Questão 3 (Raciocínio Quantitativo)
+
+Uma tarifa de R$ 40,00 teve aumento de 10% em janeiro e redução de 10% em julho. O valor final é:
+
+A) R$ 40,00 B) R$ 39,60 C) R$ 39,00 D) R$ 40,40 E) R$ 36,00
+
+**Resposta: B.** 40 × 1,10 = 44,00; 44 × 0,90 = 39,60. Aumento e desconto de mesma porcentagem **não se anulam**: o resultado é 1% abaixo do inicial (1,1 × 0,9 = 0,99).
+
+### Questão 4 (Raciocínio Quantitativo)
+
+Um empréstimo de R$ 2.000,00 a juros compostos de 2% ao mês será quitado em um único pagamento depois de 2 meses. O valor pago é:
+
+A) R$ 2.040,00 B) R$ 2.080,00 C) R$ 2.080,80 D) R$ 2.160,00 E) R$ 2.400,00
+
+**Resposta: C.** 2.000 × 1,02 × 1,02 = 2.000 × 1,0404 = 2.080,80. A alternativa B é a conta em juros simples.
+
+### Questão 5 (Raciocínio Lógico)
+
+A negação de "Se o cliente é adimplente, então recebe o limite" é:
+
+A) Se o cliente não é adimplente, então não recebe o limite.
+B) O cliente é adimplente e não recebe o limite.
+C) O cliente não é adimplente ou recebe o limite.
+D) Se o cliente recebe o limite, então é adimplente.
+E) O cliente não é adimplente e não recebe o limite.
+
+**Resposta: B.** A negação de "se P, então Q" é "P e não Q". A alternativa A é o erro mais comum: inverter as duas partes não nega a frase.
+
+## Como se preparar antes do edital
+
+1. **Conhecimentos Bancários continuam sendo a base.** Na prova de 2024 valeram 80% da nota. Veja [como a FGV cobra Conhecimentos Bancários](/artigos/concurso-bnb-2027-como-a-fgv-cobra-conhecimentos-bancarios-questoes/).
+2. **Português toda semana**, com textos longos e questões de reescrita.
+3. **Matemática financeira e lógica juntas**, porque a disciplina deve vir como Raciocínio Lógico e Quantitativo.
+4. **Acompanhe o edital.** Quando sair, confira número de questões e pesos e ajuste o plano.
+
+Veja o [resumo do concurso BNB 2027](/artigos/concurso-banco-do-nordeste-2027-analista-bancario/) e a [apostila de Analista Bancário do BNB](/bnb/), que cobre Português, Raciocínio Lógico e Conhecimentos Bancários.
+
+## Perguntas frequentes
+
+**Qual é a banca do concurso BNB 2027?** A FGV, contratada pelo Banco do Nordeste em dezembro de 2026.
+
+**O edital do BNB 2027 já saiu?** Não. A previsão anunciada pelo banco é realizar o concurso no primeiro semestre de 2027.
+
+**Quais matérias devem cair para Analista Bancário do BNB?** Pelo termo de referência, Língua Portuguesa, Raciocínio Lógico e Quantitativo, Tecnologia da Informação e Competências Digitais e Conhecimentos Bancários. O edital confirma a lista final.
+
+**Vale estudar pela prova de 2024 do BNB?** Vale para o conteúdo de Conhecimentos Bancários, mas a banca mudou de Cesgranrio para FGV. Para o estilo, treine com questões da FGV.
+"""),
+
+dict(slug="o-que-cai-na-prova-pm-al-soldado-cebraspe-conteudo-edital",
+titulo="O que cai na prova da PM AL para Soldado: conteúdo do edital Cebraspe",
+desc="O que cai na prova da PM AL Soldado em 17/01/2027: conteúdo de cada disciplina do edital Cebraspe, leis cobradas e o que priorizar nos últimos dias.",
+data="2026-12-29", produto="pm-al-soldado", tag="PM AL", corpo="""
+A prova de **Soldado da PM AL**, aplicada pelo **Cebraspe** em **17 de janeiro de 2027**, tem **120 itens Certo ou Errado**: **50 de conhecimentos básicos** (Português, Matemática, Informática e Alagoas) e **70 de conhecimentos específicos**, em que entram o Estatuto e o Regulamento da PM AL, o Código Penal, mais de uma dezena de leis especiais e seis outras disciplinas de Direito. Há ainda uma **redação de até 30 linhas sobre Atualidades**, valendo 30 pontos. O conteúdo abaixo segue os objetos de avaliação do **Edital nº 1 – PMAL, de 19 de março de 2026**, atualizado até o Edital nº 17.
+
+## Visão geral
+
+| Prova | Disciplinas | Itens |
+|---|---|---|
+| P1 – Básicos | Língua Portuguesa, Matemática, Noções de Informática, Conhecimentos do Estado de Alagoas | 50 |
+| P2 – Específicos | Legislação da PM AL e leis penais, Administrativo, Constitucional, Processual Penal, Penal Militar, Processual Penal Militar, Direitos Humanos | 70 |
+| P3 – Discursiva | Atualidades | 30 pontos |
+
+## P1 – Conhecimentos básicos
+
+**Língua Portuguesa:** compreensão e interpretação de textos, gêneros textuais, ortografia, coesão, estrutura do período, pontuação, concordância, regência, crase, colocação pronominal e reescrita de frases e parágrafos. No Cebraspe, reescrita e interpretação aparecem em quase todo bloco de itens.
+
+**Matemática:** números racionais, proporções, regra de três simples e composta, porcentagem, **juros simples e compostos**, capitalização, descontos e taxas de juros. Repare que o edital de Soldado puxa para a matemática financeira, e não para geometria.
+
+**Noções de Informática:** Windows, Microsoft Office, internet e intranet, navegadores, Outlook, sites de busca, redes sociais, computação em nuvem, organização de arquivos, segurança da informação, malware, antivírus e backup.
+
+**Conhecimentos do Estado de Alagoas:** formação histórica, **Quilombo dos Palmares e Zumbi**, aspectos geográficos, organização político-administrativa, economia, cultura e patrimônio.
+
+## P2 – Conhecimentos específicos
+
+### Legislação pertinente ao PM de Alagoas
+
+É o maior item do edital. Inclui:
+
+| Norma | Tema |
+|---|---|
+| Lei estadual 5.346/1992 | Estatuto dos Policiais Militares de AL |
+| Decreto estadual 37.042/1996 | Regulamento Disciplinar |
+| Lei 14.751/2023 | Lei Orgânica Nacional das Polícias Militares |
+| Código Penal (títulos I a III, como indica o edital) | crimes em espécie |
+| Lei 7.716/1989 | crimes de preconceito (racismo) |
+| Leis 8.072/1990 e 8.930/1994 | crimes hediondos |
+| Lei 12.850/2013 | organizações criminosas |
+| Lei 9.455/1997 | tortura |
+| Lei 9.605/1998 | crimes ambientais |
+| Lei 10.826/2003 | Estatuto do Desarmamento |
+| Lei 11.343/2006 | drogas |
+| Lei 11.340/2006 | Maria da Penha |
+| Lei 9.503/1997 | Código de Trânsito |
+| Lei 8.069/1990 | ECA |
+| Lei 13.869/2019 | abuso de autoridade |
+| Lei 7.960/1989 | prisão temporária |
+| Leis 9.099/1995 e 10.259/2001 | juizados especiais |
+
+### Os demais ramos do Direito
+
+- **Direito Administrativo:** princípios, regime jurídico, poderes, serviço público, atos, contratos e licitação, bens públicos, administração direta e indireta, controle e responsabilidade civil do Estado.
+- **Direito Constitucional:** direitos e garantias fundamentais, estrutura do Estado brasileiro e defesa do Estado e das instituições democráticas (onde está a segurança pública, art. 144).
+- **Direito Processual Penal:** inquérito policial e ação penal.
+- **Direito Penal Militar:** aplicação da lei penal militar, crime, imputabilidade, concurso de agentes, penas, efeitos da condenação, medidas de segurança, extinção da punibilidade e crimes militares.
+- **Direito Processual Penal Militar:** polícia judiciária militar, inquérito policial militar (IPM), prisão em flagrante e preventiva, menagem, liberdade provisória, deserção de praça, insubmissão e conselhos de justiça.
+- **Direitos Humanos:** conceito, evolução, sistemas de proteção e o **Pacto de São José da Costa Rica** (Decreto 678/1992).
+
+Um detalhe que confunde: o edital de Soldado **não traz um item separado de "Direito Penal" parte geral**. O Código Penal aparece dentro da legislação, limitado aos títulos indicados. Já o **Penal Militar** tem parte geral completa.
+
+## O que priorizar com poucas semanas
+
+| Prioridade | Assunto | Motivo |
+|---|---|---|
+| 1 | Estatuto e Regulamento Disciplinar da PM AL | conteúdo exclusivo, quase ninguém domina |
+| 2 | Leis penais especiais (drogas, desarmamento, tortura, abuso, Maria da Penha, hediondos) | muitos itens possíveis, leitura rápida |
+| 3 | Penal Militar e Processual Penal Militar | novidade para quem vem de outros concursos |
+| 4 | Português | maior bloco da P1 |
+| 5 | Matemática financeira e Informática | itens objetivos, bom retorno |
+| 6 | Alagoas | leitura dirigida na última semana |
+
+Como no Cebraspe **um item errado anula um certo**, estudar a letra da lei vale mais do que ter uma noção geral: o item costuma trocar uma palavra ("reclusão" por "detenção", "poderá" por "deverá").
+
+Veja [quantos acertos você precisa](/artigos/concurso-pm-al-soldado-quantos-acertos-para-passar-nota-minima-cebraspe/), o [plano para os últimos 20 dias](/artigos/concurso-pm-al-soldado-como-estudar-20-dias-antes-da-prova/) e resumos como [crimes militares próprios e impróprios](/artigos/crimes-militares-proprios-improprios-art-9-codigo-penal-militar/) e a [Lei 14.751/2023](/artigos/lei-14751-2023-lei-organica-nacional-policias-militares-resumo/). A [apostila de Soldado PM AL](/pm-al-soldado/) segue este conteúdo.
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova da PM AL para Soldado?** São 120 itens Certo ou Errado (50 básicos e 70 específicos) e uma redação de até 30 linhas.
+
+**Cai Direito Penal Militar na PM AL?** Sim. Penal Militar e Processual Penal Militar estão nos conhecimentos específicos do edital de Soldado.
+
+**Qual é o tema da redação da PM AL?** Atualidades. A redação vale 30 pontos e exige no mínimo 15.
+
+**Cai história de Alagoas na prova?** Sim, em Conhecimentos do Estado de Alagoas, com formação histórica, Quilombo dos Palmares, geografia, economia e cultura.
+"""),
+
+dict(slug="concurso-pc-to-oficial-investigador-como-estudar-cronograma-ate-a-prova",
+titulo="Concurso PC TO 2027: como estudar para Oficial Investigador até a prova de 25/04",
+desc="Como estudar para o concurso PC TO 2027 de Oficial Investigador: cronograma de 16 semanas até 25/04, horas por matéria e foco em Informática.",
+data="2026-12-29", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+Até a prova do **concurso PC TO para Oficial Investigador**, em **25 de abril de 2027**, são cerca de **16 semanas**. A prova do **Cebraspe** (Edital nº 1 – PCTO/2026) tem **80 questões de A a E**, com mínimo de **40 pontos**, e uma **redação de até 15 linhas**. O plano abaixo divide esse tempo pelo peso real de cada matéria, a começar por **Informática, que tem 17 questões**, mais que qualquer outra.
+
+## A conta que orienta o plano
+
+| Grupo | Questões | % da prova |
+|---|---|---|
+| Informática | 17 | 21% |
+| Português + Matemática e RLM | 20 | 25% |
+| Direito (Constitucional, Administrativo, Penal, Processual Penal) | 20 | 25% |
+| Direitos Humanos | 5 | 6% |
+| Estatística + Contabilidade | 10 | 13% |
+| Legislação especial + Tocantins | 8 | 10% |
+
+Erro **não desconta**, ao contrário do Certo ou Errado que o Cebraspe usa em outros concursos. Isso muda a estratégia: aqui vale responder todas as questões.
+
+## Quantas horas por matéria
+
+Com **2h30 por dia, 6 dias por semana**, você terá perto de **220 horas** até a prova, já reservando a última semana para revisão. Uma divisão possível:
+
+| Matéria | Horas | Observação |
+|---|---|---|
+| Informática | 45 | inclui evidência digital, OSINT, crimes cibernéticos e LGPD |
+| Português | 25 | interpretação e reescrita, em todas as semanas |
+| Matemática e RLM | 25 | lógica, porcentagem, contagem e probabilidade |
+| Penal e Processual Penal | 35 | leis especiais e inquérito |
+| Constitucional e Administrativo | 25 | art. 5º, art. 144, atos e agentes |
+| Direitos Humanos | 12 | uso da força, tortura, pessoa presa |
+| Estatística | 15 | média, mediana, desvio-padrão, probabilidade |
+| Contabilidade | 15 | patrimônio, balanço e DRE |
+| Legislação especial e Tocantins | 13 | leitura dirigida |
+| Redação | 10 | uma por semana a partir de março |
+
+## Cronograma de 16 semanas
+
+| Semanas | Período | Foco |
+|---|---|---|
+| 1 a 4 | 29/12 a 25/01 | Informática (Windows, Microsoft 365, redes, segurança) + Português |
+| 5 a 8 | 26/01 a 22/02 | Penal e Processual Penal + Matemática e RLM |
+| 9 a 11 | 23/02 a 15/03 | Informática investigativa (OSINT, evidências digitais, criptoativos, Marco Civil, LGPD) + Constitucional e Administrativo |
+| 12 e 13 | 16/03 a 29/03 | Estatística, Contabilidade e Direitos Humanos |
+| 14 e 15 | 30/03 a 12/04 | Legislação da PC TO (Lei 3.461/2019), Lei Orgânica Nacional das Polícias Civis e Tocantins; dois simulados |
+| 16 | 13/04 a 24/04 | revisão dos erros, redação e um simulado no horário da prova |
+
+Não esqueça os prazos do caminho: as **inscrições vão de 11/01 a 1º/02/2027** e o último dia para pagar a taxa é **26/02**. O edital com os locais de prova sai em **12/04**.
+
+## Por que Informática primeiro
+
+Informática vale mais que Português e cobra temas que quase nenhum outro edital policial pede no mesmo nível: **preservação de evidências digitais**, **investigação em fontes abertas (OSINT)**, **dispositivos móveis**, **criptoativos** e a **Convenção de Budapeste**. Começar por ela dá tempo de voltar ao conteúdo na semana 9, já com questões.
+
+## A redação de 15 linhas
+
+A discursiva vale **20 pontos** e trata de tema ligado às atribuições do cargo. Ela só é corrigida para quem fica dentro do número de classificados da objetiva (1.130 na ampla concorrência). Em 15 linhas, treine um formato fixo:
+
+1. **Linhas 1 a 3:** a tese, já respondendo ao tema.
+2. **Linhas 4 a 12:** dois argumentos, cada um com um exemplo da atividade policial.
+3. **Linhas 13 a 15:** conclusão objetiva.
+
+## Como medir se está no caminho
+
+A partir da semana 8, faça um simulado de 80 questões a cada 15 dias e acompanhe dois números: **pontos totais** (o mínimo é 40) e **acertos em Informática** (meta de 12 ou mais das 17). Se Informática ficar abaixo de 10, ela volta para o topo do plano na semana seguinte.
+
+Veja [o que cai em cada matéria](/artigos/o-que-cai-prova-pc-to-oficial-investigador-conteudo-edital/), o [resumo do edital](/artigos/concurso-pc-to-2027-oficial-investigador-edital-vagas-salario-datas/) e os [índices do TAF](/artigos/taf-pc-to-oficial-investigador-indices-edital-cebraspe/), que vale começar a treinar agora. A [apostila de Oficial Investigador da PC TO](/pc-to-oficial-investigador/) segue o edital.
+
+## Perguntas frequentes
+
+**Quando é a prova da PC TO 2027?** As provas objetiva e discursiva estão previstas para 25 de abril de 2027, de manhã, em Araguaína, Gurupi e Palmas.
+
+**Qual matéria mais cai na prova de Oficial Investigador?** Informática, com 17 das 80 questões.
+
+**Erro desconta na prova da PC TO?** Não. A objetiva é de múltipla escolha (A a E) e erro não tira ponto.
+
+**Quanto preciso para passar na objetiva da PC TO?** No mínimo 40 dos 80 pontos. Para ter a redação corrigida, é preciso estar entre os classificados previstos no edital.
+"""),
+
+dict(slug="concurso-pm-pe-soldado-quantos-acertos-para-passar-nota-minima-aocp",
+titulo="Concurso PM PE Soldado: quantos acertos para passar na prova do Instituto AOCP",
+desc="Quantos acertos para passar no concurso PM PE Soldado 2027: mínimo de 6 por bloco e 18 no total, regra de não zerar disciplina e simulações de nota.",
+data="2026-12-29", produto="pm-pe-soldado", tag="PM PE", corpo="""
+Para não ser eliminado na prova objetiva de **Soldado da PM PE** (Instituto AOCP, **21 de fevereiro de 2027**), você precisa acertar **pelo menos 6 das 20 questões de cada bloco**, **18 das 60 no total** e **não zerar nenhuma das seis disciplinas**. Esses são os cortes de 30% do **Edital 001/2026**. Com **1.250 vagas** de Soldado em disputa, porém, quem fica perto do mínimo não chega à classificação. Veja a conta.
+
+## Como a prova está dividida
+
+| Bloco | Disciplinas | Questões | Mínimo no bloco |
+|---|---|---|---|
+| I | Língua Portuguesa (10) e História de Pernambuco (10) | 20 | 6 |
+| II | Raciocínio Lógico (10) e Informática (10) | 20 | 6 |
+| III | Direito Constitucional (10) e Direitos Humanos e Legislação Extravagante (10) | 20 | 6 |
+| **Total** | 6 disciplinas | **60** | **18** |
+
+Cada questão vale 1 ponto, tem cinco alternativas e **erro não desconta**. A redação, de 15 a 20 linhas, vale **40 pontos**, distribuídos em quatro critérios de 10.
+
+## Os três cortes ao mesmo tempo
+
+Os cortes funcionam juntos. Passar em um não salva o outro:
+
+1. **Por bloco:** 6 acertos em cada um dos três blocos.
+2. **No total:** 18 acertos. Como 6 + 6 + 6 = 18, quem faz exatamente o mínimo em cada bloco passa raspando no total.
+3. **Por disciplina:** pelo menos 1 acerto em cada uma das seis.
+
+## Simulações de nota
+
+| Candidato | Bloco I | Bloco II | Bloco III | Total | Situação |
+|---|---|---|---|---|---|
+| A | 6 | 6 | 6 | 18 | no limite do mínimo |
+| B | 15 | 5 | 14 | 34 | **eliminado**: bloco II abaixo de 6 |
+| C | 14 | 12 | 13 | 39 | aprovado na objetiva |
+| D | 16 | 15 | 17 | 48 | competitivo |
+| E | 19 (Português 10, História 9) | 10 (Lógica 0, Informática 10) | 15 | 44 | **eliminado**: zerou Raciocínio Lógico |
+
+O candidato B acertou 34 questões e está fora porque tirou 5 no bloco II. O candidato E fez 44, mais que o C, e também está fora: passou no bloco II, mas **zerou uma disciplina**. São os dois erros típicos de quem abandona Raciocínio Lógico ou Informática por achar que compensa nas outras matérias.
+
+## Por que mirar bem acima do mínimo
+
+Os 30% do edital servem para eliminar, não para classificar. A ordem de classificação considera a nota, e há **1.250 vagas** de Soldado para um número de inscritos muito maior. Como **todas as disciplinas têm o mesmo número de questões**, cada acerto vale o mesmo, seja em Português, seja em História de Pernambuco. Isso torna as disciplinas "específicas da PM PE" uma boa fonte de pontos: História de Pernambuco e a legislação estadual são assuntos que muitos candidatos estudam pouco.
+
+Uma meta de trabalho para os simulados: **42 acertos ou mais (70%)**, com pelo menos **6 em cada disciplina**. É uma referência para medir o estudo, não uma nota de corte: a nota de corte só será conhecida depois do resultado oficial.
+
+## A redação também pesa
+
+A redação vale **40 pontos** em quatro critérios (desenvolvimento do tema e argumentação, coesão e coerência, estrutura e gramática), e fuga ao tema ou tipo de texto errado zeram a nota. Ela vale tanto quanto 40 questões objetivas, então uma redação por semana até a prova é investimento, não luxo.
+
+## Como usar essa conta no estudo
+
+Depois de cada simulado de 60 questões, anote três coisas: o **total**, o **pior bloco** e a **pior disciplina**. A semana seguinte começa pela pior disciplina, porque é ela que ameaça o corte, e só depois volta ao que você já domina.
+
+Veja [o que cai em cada disciplina](/artigos/o-que-cai-na-prova-pm-pe-soldado-instituto-aocp/), o [cronograma de 55 dias](/artigos/concurso-pm-pe-soldado-como-estudar-55-dias-cronograma/) e o [resumo do edital](/artigos/concurso-pm-pe-2027-soldado-edital-vagas-salario-datas/). A [apostila de Soldado PM PE](/pm-pe-soldado/) segue o Edital 001/2026.
+
+## Perguntas frequentes
+
+**Quantos acertos preciso para passar na PM PE?** O mínimo para não ser eliminado é 6 acertos em cada bloco de 20 questões, 18 no total e pelo menos 1 em cada disciplina.
+
+**Erro desconta na prova da PM PE?** Não. A prova é de múltipla escolha com cinco alternativas, e erro não tira ponto.
+
+**Zerar uma matéria elimina na PM PE?** Sim. Zerar qualquer uma das seis disciplinas elimina, mesmo com nota alta nas outras.
+
+**Qual é a nota de corte da PM PE Soldado 2027?** Ainda não existe. Ela só será conhecida depois da prova de 21 de fevereiro de 2027 e do resultado oficial.
+"""),
+
+dict(slug="concurso-pc-pe-agente-escrivao-como-estudar-cronograma-ate-7-de-marco",
+titulo="Concurso PC PE 2027: como estudar para Agente e Escrivão até a prova de 7 de março",
+desc="Como estudar para o concurso PC PE 2027 de Agente e Escrivão: cronograma de 10 semanas até 07/03, prioridades do edital Cebraspe e treino de redação.",
+data="2026-12-29", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+Até a prova do **concurso PC PE** para **Agente e Escrivão**, em **7 de março de 2027**, são cerca de **10 semanas**. A prova do **Cebraspe** (Edital nº 1 – PCPE/2026) tem **20 questões de Noções de Direito (P1)**, **40 de Conhecimentos Específicos (P2)**, mínimo de **30 dos 60 pontos** nas objetivas e uma **redação de 30 pontos** sobre segurança pública. O plano abaixo usa essa estrutura para decidir o que estudar primeiro.
+
+## Onde estão as questões
+
+| Prova | Conteúdo | Questões |
+|---|---|---|
+| P1 | Legislação de PE, Constitucional, Administrativo, Penal, Processual Penal | 20 |
+| P2 | Português, Informática, Raciocínio Lógico e Estatística, e Contabilidade (Agente) ou Arquivologia (Escrivão) | 40 |
+| P3 | Redação de até 30 linhas | 30 pontos |
+
+A P2 tem **o dobro de questões da P1**. Quem passa semanas só em Direito e deixa Português e Raciocínio Lógico para o fim está estudando na ordem errada para este edital. As questões são de **A a E e erro não desconta**.
+
+## Cronograma de 10 semanas
+
+| Semana | Período | Foco principal | Em paralelo |
+|---|---|---|---|
+| 1 | 29/12 a 04/01 | diagnóstico: uma prova anterior do Cebraspe em A a E | Português |
+| 2 e 3 | 05/01 a 18/01 | Português (interpretação, reescrita, pontuação) | Penal: crimes em espécie |
+| 4 e 5 | 19/01 a 01/02 | Raciocínio Lógico e Estatística | Processual Penal: inquérito, prisões, provas |
+| 6 | 02/02 a 08/02 | Informática | leis especiais (hediondos, tortura, drogas, abuso de autoridade) |
+| 7 | 09/02 a 15/02 | Contabilidade (Agente) ou Arquivologia (Escrivão) | Constitucional: art. 5º e art. 144 |
+| 8 | 16/02 a 22/02 | Legislação de Pernambuco | Administrativo: atos, poderes, agentes |
+| 9 | 23/02 a 01/03 | simulado completo + revisão dos erros | redação |
+| 10 | 02/03 a 06/03 | revisão de lei seca e dos pontos fracos | descanso no dia 6 |
+
+A **redação entra toda semana a partir da semana 3**: uma por semana, com tema de segurança pública e tempo cronometrado.
+
+## Agente e Escrivão: o que muda no plano
+
+| Ponto | Agente | Escrivão |
+|---|---|---|
+| Disciplina própria na P2 | Contabilidade Geral | Arquivologia |
+| Horário da prova | tarde | manhã |
+| Redação corrigida para | 7.200 classificados | 420 classificados |
+| Etapa extra | não | prova de digitação, prevista para 6/11/2027 |
+
+Para Escrivão, a redação é corrigida para um grupo bem menor de classificados, então a nota da objetiva precisa ser mais alta. E a **digitação** é eliminatória: comece a treinar já, medindo toques líquidos (a fórmula do edital desconta três toques por erro).
+
+## Como dividir um dia de estudo
+
+Para quem tem **3 horas por dia**:
+
+1. **1h20 de uma matéria da P2** (Português, Raciocínio Lógico, Informática ou a específica do cargo);
+2. **1h de Direito**, com leitura da lei e questões no mesmo dia;
+3. **40 minutos de questões misturadas** do Cebraspe, corrigindo na hora.
+
+## Três cuidados nas últimas semanas
+
+- **Leis atualizadas:** várias leis penais mudaram em 2026. Estude pelo texto compilado do Planalto, não por resumo antigo. Temos resumos como [crimes hediondos](/artigos/crimes-hediondos-lei-8072-rol-atualizado-resumo-concursos/) e [prisão temporária](/artigos/prisao-temporaria-lei-7960-prazos-cabimento-requisitos-stf/).
+- **Formato A a E:** não deixe questão em branco. O mínimo é sobre o total das objetivas (30 de 60), não por disciplina.
+- **TAF em paralelo:** o teste físico vem depois, mas o condicionamento não se faz em poucas semanas. Veja os [índices do TAF da PC PE](/artigos/taf-pc-pe-agente-escrivao-indices-do-edital/).
+
+Veja [como é a prova, a redação e a digitação](/artigos/prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao/) e o [resumo do edital](/artigos/concurso-pc-pe-2027-agente-escrivao-edital-vagas-salario-datas/). A [apostila de Agente e Escrivão da PC PE](/pc-pe-agente-escrivao/) segue o edital.
+
+## Perguntas frequentes
+
+**Quando é a prova da PC PE 2027?** Em 7 de março de 2027: Escrivão de manhã e Agente à tarde, com 4 horas de duração.
+
+**Qual matéria estudar primeiro para a PC PE?** Português, porque está na P2, que tem o dobro de questões da P1, e conta para Agente e Escrivão.
+
+**Quanto preciso para passar na objetiva da PC PE?** Pelo menos 30 dos 60 pontos das duas provas objetivas somadas.
+
+**Escrivão da PC PE tem prova de digitação?** Sim. É eliminatória, com 10 minutos para copiar um texto, e está prevista para 6 de novembro de 2027.
+"""),
+
+dict(slug="concurso-sedf-2026-edital-quadrix-10604-vagas-inscricoes",
+titulo="Concurso SEDF: edital publicado com 10.604 vagas; inscrições de 26/01 a 08/03",
+desc="Concurso SEDF: edital do Instituto Quadrix tem 10.604 vagas na Educação do DF, salário de até R$ 6.749,10, isenção em 07 e 08/01 e inscrições a partir de 26/01.",
+data="2026-12-29", produto="portugues", tag="Notícia", corpo="""
+O **concurso da Secretaria de Educação do Distrito Federal (SEEDF)** tem edital publicado: o **Edital nº 50, de 21 de dezembro de 2026**, organizado pelo **Instituto Quadrix**, oferece **10.604 vagas** (2.650 imediatas e 7.954 de cadastro de reserva) para professor, orientador educacional, gestor e analistas, todos de **nível superior**. As inscrições vão de **26 de janeiro a 8 de março de 2027**, e o pedido de isenção da taxa tem só dois dias: **7 e 8 de janeiro**.
+
+## Resumo do edital
+
+| Item | Informação |
+|---|---|
+| Órgão | Secretaria de Estado de Educação do DF |
+| Banca | Instituto Quadrix |
+| Vagas | 10.604 (2.650 imediatas + 7.954 cadastro) |
+| Escolaridade | nível superior |
+| Salários iniciais | de R$ 4.037,17 a R$ 6.749,10 |
+| Pedido de isenção | 07 e 08/01/2027 |
+| Inscrições | 26/01 a 08/03/2027 |
+| Pagamento da taxa | até 09/03/2027 |
+| Taxas | R$ 80, R$ 100 ou R$ 190, conforme o cargo |
+
+## Vagas e salários por cargo
+
+| Cargo | Imediatas | Cadastro | Salário inicial |
+|---|---|---|---|
+| Professor de Educação Básica | 1.879 | 5.638 | R$ 6.749,10 (40h) |
+| Pedagogo – Orientador Educacional | 50 | 150 | R$ 6.749,10 (40h) |
+| Gestor em Políticas Públicas e Gestão Educacional | 171 | 516 | R$ 6.108,54 (40h) |
+| Analista – Apoio Administrativo | 300 | 900 | R$ 5.382,91 |
+| Analista – Monitor em Gestão Educacional | 250 | 750 | R$ 4.037,17 (30h) |
+
+Nos cargos da carreira de gestão, o valor inclui vencimento e gratificação. As taxas são de **R$ 80** para monitor, **R$ 100** para apoio administrativo e gestor e **R$ 190** para professor e orientador educacional.
+
+## Datas das provas
+
+| Etapa | Magistério (professor e orientador) | Gestão (gestor e analistas) |
+|---|---|---|
+| Prova objetiva | 16/05/2027 | 06/06/2027 |
+| Discursiva | 01/08/2027 | 06/06/2027 (analistas) e 22/08/2027 (gestor) |
+
+O edital avisa que as datas podem ser alteradas pela SEEDF e pelo Quadrix, com comunicação oficial.
+
+## Como é a prova
+
+A objetiva tem **120 itens no formato Certo ou Errado**, divididos em Conhecimentos Básicos, Complementares e Específicos. Nesse modelo, cada item errado anula um certo, por isso vale treinar quando deixar em branco. Os Básicos incluem **Língua Portuguesa**, realidade do DF, legislação e o sistema SEI. A discursiva vale **40 pontos** e, conforme o cargo, inclui redação e estudo de caso. Há ainda prova prática para algumas áreas do magistério e avaliação de títulos.
+
+## O que fazer agora
+
+1. **Veja se tem direito à isenção** e peça nos dias **7 e 8 de janeiro**. Entre os critérios estão doadores de sangue ou de medula óssea e inscritos no CadÚnico que atendam às condições do edital.
+2. **Escolha o cargo pela área de formação**: o magistério tem dezenas de componentes curriculares, e a vaga é por área.
+3. **Comece por Língua Portuguesa**, que está nos Básicos de todos os cargos e na correção da discursiva. Treine no formato Certo ou Errado.
+
+Confira o edital completo e as retificações no site do Instituto Quadrix. Para a base de Português, veja os resumos de [crase](/artigos/crase-regras-e-pegadinhas-concursos/), [uso da vírgula](/artigos/uso-da-virgula-regras-concursos/) e [concordância verbal](/artigos/concordancia-verbal-haver-fazer-existir/), e a [apostila de Língua Portuguesa para concursos](/portugues/).
+
+## Perguntas frequentes
+
+**Quando abrem as inscrições do concurso SEDF?** Em 26 de janeiro de 2027, no site do Instituto Quadrix, e vão até 8 de março de 2027.
+
+**Qual é a banca do concurso SEDF?** O Instituto Quadrix.
+
+**Quanto ganha um professor da SEEDF no concurso?** R$ 6.749,10 iniciais, para 40 horas semanais.
+
+**Até quando pedir isenção da taxa do concurso SEDF?** O pedido é feito em 7 e 8 de janeiro de 2027.
 """),
 ]

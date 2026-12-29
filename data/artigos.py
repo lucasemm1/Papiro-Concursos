@@ -4,7 +4,7 @@ dict(
 slug="concurso-receita-federal-2027-analista-tributario-o-que-cai",
 titulo="Concurso Receita Federal 2027: o que cai na prova de Analista-Tributário",
 desc="Edital nº 1/2026 da Receita Federal (FGV): 116 vagas de Analista-Tributário, prova em 21/03/2027. Veja as disciplinas, o número de questões, os pesos e como estudar.",
-data="2026-12-20", produto="receita-federal", tag="Receita Federal",
+data="2026-12-20", atualizado="2026-12-29", produto="receita-federal", tag="Receita Federal",
 corpo="""
 O **Edital nº 1/2026** da Receita Federal foi publicado no Diário Oficial da União em **18 de dezembro de 2026**, com organização da **Fundação Getulio Vargas (FGV)**. São **146 vagas** na Carreira Tributária e Aduaneira: **116 para Analista-Tributário** e 30 para Auditor-Fiscal. O cargo de Analista exige **nível superior em qualquer área** e paga **R$ 12.735,99** de remuneração inicial.
 
@@ -48,12 +48,21 @@ Os Conhecimentos Específicos valem **160 dos 220 pontos**. Só Legislação Tri
 - **Código de Defesa do Contribuinte (LC 225/2026):** novidade em Direito Tributário, com direitos e deveres do contribuinte e o regime do devedor contumaz.
 - **Fluência em Dados:** disciplina nova, com SQL, Python, R, governança e qualidade de dados, Big Data, nuvem, inteligência artificial generativa e a Política de IA da Receita (Portaria RFB nº 647/2026).
 
-## Como estudar em 90 dias
+## Como estudar até a prova
 
-1. **Semanas 1 a 4:** Direito Tributário (CTN), Legislação Tributária e Contabilidade, alternando com Português.
-2. **Semanas 5 a 8:** Legislação Aduaneira (Regulamento Aduaneiro) e Direito Previdenciário (custeio), mais Fluência em Dados e Estatística.
-3. **Semanas 9 a 11:** Constitucional, Administrativo, AGP e Inglês, com uma discursiva por semana.
-4. **Semana 12:** revisão, simulado completo cronometrado e lei seca.
+Com cerca de 80 dias até 21 de março, a prioridade são as quatro disciplinas de peso 2, que valem 73% da objetiva. Montamos um [plano semana a semana de 80 dias](/artigos/concurso-receita-federal-2027-analista-tributario-como-estudar-80-dias/), com horas por matéria. Veja também [quantos acertos você precisa para passar](/artigos/concurso-receita-federal-2027-quantos-acertos-para-passar-analista-tributario/) e como fazer a [inscrição até 4 de fevereiro](/artigos/concurso-receita-federal-2027-inscricoes-isencao-taxa-requisitos/). A [apostila de Analista-Tributário](/receita-federal/) segue o edital disciplina por disciplina.
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova de Analista-Tributário da Receita Federal?** São 140 questões objetivas de múltipla escolha (60 de Conhecimentos Básicos e 80 de Específicos) e uma discursiva de Direito Tributário e Previdenciário.
+
+**Qual disciplina mais pesa na prova da Receita Federal?** Legislação Tributária e Legislação Aduaneira, com 22 questões de peso 2 cada, somando 88 dos 220 pontos.
+
+**Precisa de formação específica para Analista-Tributário?** Não. O cargo exige nível superior em qualquer área.
+
+**Cai reforma tributária na prova da Receita Federal 2027?** Sim. Legislação Tributária cobra a CBS e o Imposto Seletivo da LC 214/2025.
+
+**Qual é a nota mínima da Receita Federal?** 50% nos Conhecimentos Básicos e 50% nos Específicos, sem zerar disciplina, e 15 dos 30 pontos na discursiva.
 """),
 dict(
 slug="reforma-tributaria-concursos-cbs-ibs-imposto-seletivo",
