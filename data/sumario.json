@@ -103,10 +103,10 @@
  ],
  "bnb": [
   {
-   "t": "Como é a prova do BNB",
+   "t": "Como é o concurso do Banco do Nordeste",
    "i": [
-    "O que se sabe do próximo concurso",
-    "A estrutura da prova (edital de 2024)",
+    "O que já se sabe do próximo concurso",
+    "As disciplinas previstas para o Analista Bancário",
     "Como esta apostila está organizada",
     "Quanto tempo dedicar a cada parte"
    ]
@@ -117,9 +117,8 @@
     "O que é o Sistema Financeiro Nacional",
     "Conselho Monetário Nacional (CMN)",
     "Banco Central do Brasil (BCB)",
-    "Comissão de Valores Mobiliários (CVM)",
-    "Susep e Previc",
-    "Os operadores: tipos de instituições",
+    "CVM, Susep, Previc e seus conselhos",
+    "As instituições operadoras: tipos, finalidades e atuação",
     "Instituições financeiras oficiais federais"
    ]
   },
@@ -133,30 +132,35 @@
     "Variáveis relacionadas ao risco de crédito",
     "Tipos de operações de crédito bancário",
     "Operações de crédito geral",
-    "Operações de crédito especializado",
-    "Recursos utilizados na contratação de financiamentos",
+    "Crédito rural",
+    "Pronaf: Programa Nacional de Fortalecimento da Agricultura Familiar",
+    "Crédito industrial, agroindustrial, para o comércio e para a prestação de serviços",
+    "Fundo Constitucional de Financiamento do Nordeste (FNE)",
+    "BNDES/Finame",
+    "Fundo de Amparo ao Trabalhador (FAT)",
     "Microfinanças"
    ]
   },
   {
-   "t": "Serviços bancários e financeiros",
+   "t": "Serviços Bancários e Financeiros",
    "i": [
-    "Conta corrente",
+    "Conta corrente (conta de depósitos à vista)",
+    "Cheque: pagamento, devolução e CCF",
     "Depósitos à vista",
     "Depósitos a prazo: CDB e RDB",
     "Fundos de investimento",
     "Caderneta de poupança",
     "Títulos de capitalização",
-    "Planos de aposentadoria e previdência privada",
+    "Planos de aposentadoria e previdência privados",
     "Seguros",
     "Convênios de arrecadação e pagamentos",
-    "Serviço de compensação de cheques e outros papéis",
+    "Compensação de cheques e outros papéis",
     "Cobrança",
     "Sistema de Pagamentos Brasileiro (SPB)"
    ]
   },
   {
-   "t": "Aspectos jurídicos das operações de crédito",
+   "t": "Aspectos Jurídicos das Operações de Crédito",
    "i": [
     "Sujeito e objeto do direito",
     "Fato e ato jurídico",
@@ -167,17 +171,19 @@
    ]
   },
   {
-   "t": "O Banco do Nordeste, ética, PRSAC e ASG",
+   "t": "O Banco do Nordeste, Ética, PRSAC e Estratégia ASG",
    "i": [
     "O Banco do Nordeste do Brasil S.A.",
+    "O FNE: o principal instrumento do BNB",
+    "Programas e frentes de atuação",
     "Ética aplicada",
-    "Código de Conduta Ética e Integridade do Banco do Nordeste",
+    "Código de Conduta Ética e Integridade do BNB",
     "Política de Responsabilidade Social, Ambiental e Climática (PRSAC)",
-    "Estratégia ASG (Ambiental, Social e Governança)"
+    "Estratégia ASG: a estratégia de sustentabilidade do BNB"
    ]
   },
   {
-   "t": "Atualidades do mercado financeiro",
+   "t": "Atualidades do Mercado Financeiro",
    "i": [
     "Os bancos na era digital: atualidade, tendências e desafios",
     "Internet banking e mobile banking",
@@ -186,56 +192,82 @@
     "Fintechs, startups e big techs",
     "Sistema de bancos sombra (shadow banking)",
     "Funções da moeda",
-    "O dinheiro na era digital: blockchain, bitcoin e criptomoedas",
+    "O dinheiro na era digital: blockchain, bitcoin e criptoativos",
     "Marketplace",
     "Correspondentes bancários",
-    "Arranjos de pagamentos",
-    "Sistema de pagamentos instantâneos (Pix)",
+    "Arranjos de pagamentos (Lei nº 12.865/2013)",
+    "Sistema de pagamentos instantâneos: o Pix",
     "Segmentação e interações digitais",
-    "Transformação digital no sistema financeiro",
-    "Lei Geral de Proteção de Dados (LGPD) – Lei nº 13.709/2018",
+    "Transformação digital no Sistema Financeiro",
+    "Lei Geral de Proteção de Dados (LGPD): Lei nº 13.709/2018",
     "Legislação anticorrupção: Lei nº 12.846/2013 e Decreto nº 11.129/2022",
     "Segurança cibernética: Resolução CMN nº 4.893/2021"
    ]
   },
   {
-   "t": "Matemática e Matemática Financeira",
-   "i": [
-    "Números reais e operações",
-    "Proporcionalidade",
-    "Funções, equações e inequações",
-    "Sistemas lineares",
-    "Análise combinatória e probabilidade",
-    "Matemática financeira"
-   ]
-  },
-  {
    "t": "Língua Portuguesa",
    "i": [
-    "Compreensão e interpretação de texto",
-    "Tipologia e gêneros textuais",
-    "Coesão e coerência",
-    "Substantivo, adjetivo, artigo e numeral",
-    "Pronomes",
-    "Verbos",
-    "Advérbio, preposição, conjunção e interjeição",
-    "Ortografia e acentuação",
-    "Crase",
-    "Pontuação",
+    "Compreensão e interpretação de textos",
+    "Tipos e gêneros textuais",
+    "Coesão textual: referenciação, substituição, repetição e sequenciação",
+    "Ortografia oficial",
+    "Tempos e modos verbais",
+    "Emprego das classes de palavras",
+    "Termos da oração, coordenação e subordinação",
+    "Emprego dos sinais de pontuação",
     "Concordância verbal e nominal",
     "Regência verbal e nominal",
-    "Colocação pronominal",
-    "Vozes verbais e sintaxe essencial",
-    "Semântica",
-    "Como a banca cobra reescrita",
-    "Checklist da reescrita",
-    "Significação das palavras e substituição",
-    "Reorganização de orações e períodos",
-    "Níveis de formalidade e gêneros"
+    "Emprego do sinal indicativo de crase",
+    "Colocação dos pronomes átonos",
+    "Significação das palavras",
+    "Reescrita: substituição de palavras e reorganização de períodos",
+    "Reescrita de textos de diferentes gêneros e níveis de formalidade"
    ]
   },
   {
-   "t": "Simulado completo · BNB",
+   "t": "Raciocínio Lógico e Quantitativo e Matemática Financeira",
+   "i": [
+    "Proposições e conectivos",
+    "Equivalências e negações",
+    "Diagramas lógicos e silogismos",
+    "Argumentação e validade",
+    "Problemas de raciocínio",
+    "Conjuntos",
+    "Números reais e operações",
+    "Proporcionalidade, médias, regra de três e porcentagem",
+    "Funções, equações e inequações de 1º e de 2º graus",
+    "Funções exponenciais e logarítmicas",
+    "Sistemas lineares",
+    "Análise combinatória e binômio de Newton",
+    "Probabilidade",
+    "Juros simples e compostos",
+    "Descontos",
+    "Taxas de juros",
+    "Sistemas de amortização",
+    "Custo efetivo e taxas de retorno"
+   ]
+  },
+  {
+   "t": "Noções de Tecnologia da Informação e Competências Digitais",
+   "i": [
+    "Sistemas operacionais",
+    "Organização de arquivos e pastas",
+    "Microsoft 365 e Office",
+    "Google Workspace",
+    "Internet, intranet e redes",
+    "Navegadores e busca na web",
+    "Correio eletrônico",
+    "Computação em nuvem",
+    "Segurança da informação",
+    "Dados e inteligência artificial",
+    "Colaboração e trabalho remoto",
+    "Cidadania digital e gov.br",
+    "Competências digitais (DigComp)",
+    "Acessibilidade digital"
+   ]
+  },
+  {
+   "t": "Simulado completo · Banco do Nordeste – Analista Bancário",
    "i": []
   }
  ],
