@@ -44,7 +44,7 @@ Os Conhecimentos Específicos valem **160 dos 220 pontos**. Só Legislação Tri
 
 ## O que mudou no conteúdo
 
-- **Reforma tributária:** a Legislação Tributária cobra a **CBS** e o **Imposto Seletivo** (LC 214/2025), que entram em cobrança plena em 2027, além de IR, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis e Simples Nacional.
+- **Reforma tributária:** a Legislação Tributária cobra a **CBS** e o **Imposto Seletivo** (LC 214/2025), cuja cobrança começa em 1º de março de 2027 (o STF homologou em 21/12/2026 o acordo que adiou o início, antes previsto para 1º de janeiro), além de IR, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis e Simples Nacional.
 - **Código de Defesa do Contribuinte (LC 225/2026):** novidade em Direito Tributário, com direitos e deveres do contribuinte e o regime do devedor contumaz.
 - **Fluência em Dados:** disciplina nova, com SQL, Python, R, governança e qualidade de dados, Big Data, nuvem, inteligência artificial generativa e a Política de IA da Receita (Portaria RFB nº 647/2026).
 
