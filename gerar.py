@@ -205,7 +205,7 @@ def home():
     faqh = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in faq)
     return head("Papiro Concursos — apostilas em PDF feitas em cima do edital",
                 "Apostilas em PDF para concursos 2027: Receita Federal, Banco Central, INSS, Banco do Brasil, BNB, IBGE, PM e Polícia Civil. Teoria do zero, questões comentadas e simulados, a partir de R$ 29,90, com 7 dias de garantia.",
-                ld({"@context":"https://schema.org","@type":"Organization","name":"Papiro Concursos","url":DOM + "/","logo":DOM + "/logo.svg","description":"Apostilas em PDF para concursos públicos brasileiros, montadas a partir do edital. Projeto independente criado por um casal de professores licenciados.","areaServed":"BR","sameAs":[site["instagram"], "https://www.youtube.com/channel/UCHhIok5_C18rkrN7s5-ZpCg"]}) + ld_faq(faq) + ld({"@context":"https://schema.org","@type":"WebSite","name":"Papiro Concursos","url":DOM + "/","potentialAction":{"@type":"SearchAction","target":DOM + "/?q={search_term_string}","query-input":"required name=search_term_string"}})) + f"""<body>
+                ld({"@context":"https://schema.org","@type":"Organization","name":"Papiro Concursos","url":DOM + "/","logo":DOM + "/logo.svg","description":"Apostilas em PDF para concursos públicos brasileiros, montadas a partir do edital. Projeto independente criado por um casal de professores licenciados.","areaServed":"BR","hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","@id":DOM + "/#politica-reembolso","merchantReturnLink":DOM + "/sobre/#garantia"},"sameAs":[site["instagram"], "https://www.youtube.com/channel/UCHhIok5_C18rkrN7s5-ZpCg"]}) + ld_faq(faq) + ld({"@context":"https://schema.org","@type":"WebSite","name":"Papiro Concursos","url":DOM + "/","potentialAction":{"@type":"SearchAction","target":DOM + "/?q={search_term_string}","query-input":"required name=search_term_string"}})) + f"""<body>
 {header()}
 <section class="hero"><div class="w"><div>
 <span class="k">Apostilas em PDF · acesso imediato</span>
@@ -295,7 +295,7 @@ def produto(p):
         "image":[DOM + f"/img/{p['img']}/capa.webp"] + [DOM + f"/img/{p['img']}/pagina-{n}.webp" for n in p["paginas"]],"brand":{"@type":"Brand","name":"Papiro Concursos"},
         "additionalProperty":[{"@type":"PropertyValue","name":a,"value":b} for a, b in fx["linhas"] if a not in ("Preço", "Garantia")],
         "offers":{"@type":"Offer","price":p["preco"].replace(",", "."),"priceCurrency":"BRL","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","url":url,"seller":{"@type":"Organization","name":"Papiro Concursos","url":DOM + "/"},
-            "hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"BR","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":7,"returnFees":"https://schema.org/FreeReturn"}}})
+            "hasMerchantReturnPolicy":{"@id":DOM + "/#politica-reembolso"}}})
     faq_ld = ld_faq(perguntas)
     bc_ld = ld_mig([("Início", "/"), ("Apostilas", "/apostilas/"), ("Apostila " + p["titulo"], f"/{p['pasta']}/")])
     return head(p["seo_titulo"], p["seo_desc"], prod_ld + faq_ld + bc_ld, f"/{p['pasta']}/", f"/img/{p['img']}/capa.webp", "product") + f"""<body>
@@ -406,7 +406,7 @@ def pagina_sobre():
 <h2>Questões no estilo da banca</h2><p>As questões de treino são escritas no formato que a banca costuma usar, como múltipla escolha ou Certo/Errado, e trazem comentário para você entender o porquê da resposta. No fim, há simulado para treinar tempo e estratégia.</p>
 <h2>O que mostramos antes da compra</h2><p>Cada página de produto traz o sumário completo, imagens de páginas reais, o número de páginas e de questões, a estrutura da prova e o preço. Compare tudo na <a href="/apostilas/">tabela de apostilas</a>.</p>
 <h2>Encontrou um erro?</h2><p>Mande a página e o trecho pela <a href="{e(site['instagram_dm'])}" target="_blank" rel="noopener">mensagem direta do Instagram</a>. Nenhum material está livre de falhas, e editais e leis mudam: em caso de dúvida, vale sempre o texto oficial.</p>
-<h2>Garantia e pagamento</h2><p>O pagamento é processado pela Kiwify, por Pix, cartão ou boleto. Você tem 7 dias para pedir o reembolso.</p>
+<h2 id="garantia">Garantia e pagamento</h2><p>O pagamento é processado pela Kiwify, por Pix, cartão ou boleto. Se não gostar, peça o reembolso pela Kiwify em até 7 dias e receba 100% do valor. Como a apostila é um PDF, não há nada para enviar de volta.</p>
 <h2>Independência</h2><p>A Papiro não tem vínculo com bancas, órgãos públicos ou cursinhos e não promete aprovação. O conteúdo gratuito está nos <a href="/artigos/">artigos</a> e no <a href="https://www.youtube.com/channel/UCHhIok5_C18rkrN7s5-ZpCg" target="_blank" rel="noopener">canal do YouTube</a>.</p>
 </div></article></div>
 <section class="sec t0"><div class="w"><span class="k">Editais com prova marcada</span><h2 class="h2">Qual é o seu concurso?</h2><div class="pg">{prox}</div><p class="nb"><a class="hl" href="/apostilas/">Ver e comparar todas as apostilas →</a></p></div></section>
