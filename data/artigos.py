@@ -174,7 +174,7 @@ dict(
 slug="ibge-recenseador-2027-como-e-a-prova",
 titulo="IBGE Recenseador 2027: como é a prova do 12º Censo Agropecuário",
 desc="Prova do IBGE Recenseador em 31/01/2027 (Cesgranrio): 27.279 vagas, 60 questões. Veja o conteúdo de Conhecimentos Técnicos, Português e Matemática e como estudar até a prova.",
-data="2026-12-20", atualizado="2026-12-28", produto="ibge-recenseador", tag="IBGE",
+data="2026-12-20", atualizado="2026-12-30", produto="ibge-recenseador", tag="IBGE",
 corpo="""
 O **IBGE** abriu **27.279 vagas** temporárias de **Recenseador** para o **12º Censo Agropecuário**, pelo **Edital nº 03/2026**, com organização da **Fundação Cesgranrio**. A prova está marcada para **31 de janeiro de 2027**.
 
@@ -195,6 +195,18 @@ O **IBGE** abriu **27.279 vagas** temporárias de **Recenseador** para o **12º 
 O calendário completo, do gabarito ao resultado final, está em [datas do IBGE Recenseador 2027](/artigos/concurso-ibge-recenseador-2027-datas-cronograma-cci-gabarito-resultado/), e a remuneração em [salário do Recenseador](/artigos/concurso-ibge-recenseador-2027-salario-auxilio-alimentacao-contrato/).
 
 Com cerca de cinco semanas até a prova, dá para cobrir todo o edital estudando de uma a duas horas por dia, desde que o foco esteja nos Conhecimentos Técnicos.
+
+Para organizar as próximas semanas, siga o [cronograma de 30 dias até a prova](/artigos/concurso-ibge-recenseador-2027-como-estudar-30-dias-cronograma/).
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova do IBGE Recenseador?** São 60 questões objetivas: 15 de Língua Portuguesa, 15 de Matemática e 30 de Conhecimentos Técnicos.
+
+**Qual é a nota mínima do IBGE Recenseador?** 18 pontos no total, com pelo menos 1 ponto em cada disciplina.
+
+**Qual é o horário da prova do IBGE Recenseador?** Das 13h às 17h, horário de Brasília, em 31 de janeiro de 2027.
+
+**De onde saem os Conhecimentos Técnicos?** Do material oficial do IBGE sobre o 12º Censo Agropecuário, indicado no edital.
 """),
 dict(
 slug="concurso-banco-do-nordeste-2027-analista-bancario",

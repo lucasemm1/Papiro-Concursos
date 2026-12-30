@@ -1,6 +1,6 @@
 # Lote 3 de artigos do blog (cauda longa), cada um ligado a uma apostila.
 ARTIGOS3 = [
-dict(slug="concurso-pm-sp-2027-soldado-edital-vagas-salario",
+dict(slug="concurso-pm-sp-2027-soldado-edital-vagas-salario", atualizado="2026-12-30",
 titulo="Concurso PM SP 2027: edital de Soldado, vagas, salário, requisitos e datas",
 desc="Concurso PM SP 2027 para Soldado: 2.000 vagas, salário de R$ 5.482,51, requisitos, taxa, etapas e prova em 28/02/2027. Tudo do edital DP-4/321/26.",
 data="2026-12-22", produto="pm-sp-soldado", tag="PM SP", corpo="""
@@ -80,6 +80,18 @@ O edital informa remuneração básica inicial de **R$ 5.482,51** para o Aluno-S
 - Mínimo de 30 pontos na objetiva e 20 na redação; 12.000 vão para o TAF.
 
 Sempre confira as informações no edital oficial e nos comunicados da Vunesp, que podem trazer retificações.
+
+## Perguntas frequentes
+
+**Até quando vão as inscrições da PM SP Soldado?** Até as 23h59 de 7 de janeiro de 2027, no site da Vunesp, com pagamento da taxa de R$ 110,00 até 8 de janeiro.
+
+**Qual é o salário do Soldado PM SP?** A remuneração básica inicial do Aluno-Soldado é de R$ 5.482,51, segundo o edital DP-4/321/26.
+
+**Qual é a idade máxima para Soldado PM SP?** 30 anos, verificados no período de inscrição. A idade mínima é de 17 anos.
+
+**Quantos acertos preciso na PM SP?** No mínimo 30 pontos na objetiva e 20 na redação. Veja as simulações em [quantos acertos para passar na PM SP](/artigos/concurso-pm-sp-soldado-quantos-acertos-para-passar-nota-minima-vunesp/).
+
+**Quantas vagas são para pessoas com deficiência?** 100 das 2.000 vagas, incluídas pela retificação do edital.
 """),
 dict(slug="taf-pm-sp-soldado-2027-indices-do-edital",
 titulo="TAF PM SP Soldado 2027: índices do edital e como é cada teste",
@@ -4033,7 +4045,7 @@ O SE não é só apassivador ou índice de indeterminação. As principais funç
 - Teste rápido: dá para passar para "são vendidas"? Então é apassivador.
 - Preposição depois do verbo é sinal de índice de indeterminação.
 """),
-dict(slug="concurso-pc-pe-2027-agente-escrivao-edital-vagas-salario-datas",
+dict(slug="concurso-pc-pe-2027-agente-escrivao-edital-vagas-salario-datas", atualizado="2026-12-30",
 titulo="Concurso PC PE 2027: edital de Agente e Escrivão, vagas, salário, requisitos e datas",
 desc="Concurso PC PE 2027: 1.270 vagas de Agente e Escrivão, salário de R$ 5.667,92, nível superior, prova Cebraspe em 07/03/2027. Veja datas, etapas e cidades.",
 data="2026-12-25", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
@@ -4124,6 +4136,18 @@ Em caso de empate na primeira etapa, o edital dá preferência, nesta ordem, a q
 ## Resumo final
 
 PC PE 2027: 1.270 vagas (1.200 Agente e 70 Escrivão), R$ 5.667,92, nível superior e CNH B, prova Cebraspe em 07/03/2027 com 60 questões de A a E e redação de 30 pontos. Com pouco mais de dois meses até a prova, o melhor uso do tempo é fechar a teoria do edital e treinar muitas questões no formato da banca.
+
+## Perguntas frequentes
+
+**Quando é a prova da PC PE 2027?** Em 7 de março de 2027: Escrivão de manhã e Agente à tarde, em Recife, Caruaru, Arcoverde e Petrolina.
+
+**Qual é o salário de Agente e Escrivão da PC PE?** R$ 5.667,92 para os dois cargos, conforme a Lei Complementar estadual nº 551/2024.
+
+**Precisa de faculdade para Agente da PC PE?** Sim. Agente e Escrivão exigem nível superior em qualquer área e CNH categoria B, no mínimo.
+
+**Quando sai o local de prova da PC PE?** O edital de consulta aos locais está previsto para 22 de fevereiro de 2027.
+
+**Quantos acertos preciso na PC PE?** Pelo menos 30 dos 60 pontos nas objetivas e 15 na redação. Veja [quantos acertos para passar na PC PE](/artigos/concurso-pc-pe-agente-escrivao-quantos-acertos-para-passar-nota-minima/).
 """),
 
 dict(slug="taf-pc-pe-agente-escrivao-indices-do-edital",
@@ -4212,7 +4236,7 @@ Antes de intensificar os treinos, faça uma avaliação médica.
 TAF PC PE: barra (3 repetições para homens, 15 s de isometria para mulheres), impulsão (1,65 m e 1,35 m), natação de 50 m (70 s e 80 s) e corrida de 12 minutos (2.200 m e 1.800 m). Previsto para 30/07 a 11/08/2027, em Recife, com atestado médico de até 15 dias.
 """),
 
-dict(slug="prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao",
+dict(slug="prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao", atualizado="2026-12-30",
 titulo="Prova PC PE Agente e Escrivão: o que cai, nota mínima, redação e digitação",
 desc="Prova PC PE 2027 (Cebraspe): o que cai em P1 e P2, nota de corte de 30 pontos, como é corrigida a redação, a fórmula da digitação do Escrivão e como estudar.",
 data="2026-12-25", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
@@ -4297,6 +4321,18 @@ Em termos práticos: sem erros, 100 toques líquidos equivalem a cerca de 1.000 
 ## Resumo final
 
 PC PE: 20 questões de Direito, 40 de conhecimentos específicos, mínimo de 30 pontos nas objetivas, redação de 30 pontos com mínimo de 15 e, para Escrivão, digitação com pelo menos 100 toques líquidos. A P2 pesa o dobro da P1 em número de questões.
+
+## Perguntas frequentes
+
+**A prova da PC PE é Certo ou Errado?** Não. Neste concurso o Cebraspe usa questões de múltipla escolha, de A a E, sem desconto por erro.
+
+**Quantas questões tem a prova da PC PE?** São 60 questões objetivas (20 de Noções de Direito e 40 de Conhecimentos Específicos) e uma redação de até 30 linhas.
+
+**Qual é a nota mínima da redação da PC PE?** 15 dos 30 pontos.
+
+**Quantos toques precisa na digitação do Escrivão PC PE?** Pelo menos 100 toques líquidos em 10 minutos, e nota mínima de 5 na prova de digitação.
+
+**Qual disciplina muda entre Agente e Escrivão?** Contabilidade Geral cai só para Agente, e Arquivologia só para Escrivão.
 """),
 dict(slug="crimes-hediondos-lei-8072-rol-atualizado-resumo-concursos",
 titulo="Crimes hediondos (Lei 8.072/1990): rol atualizado, equiparados e o que cai na prova",
@@ -4940,7 +4976,7 @@ O acento em **fôrma** (molde) é **facultativo**.
 - Novo Acordo: some o acento de éi/ói em paroxítonas, de ee/oo, do trema e de para/pelo/polo.
 - Ficam: pôr, pôde, têm, vêm.
 """),
-dict(slug="concurso-pm-pe-2027-soldado-edital-vagas-salario-datas",
+dict(slug="concurso-pm-pe-2027-soldado-edital-vagas-salario-datas", atualizado="2026-12-30",
 titulo="Concurso PM PE 2027 Soldado: edital, vagas, salário, requisitos e datas",
 desc="Concurso PM PE para Soldado: 1.250 vagas, soldo de R$ 5.617,92, requisitos, prova em 21/02/2027 e cronograma de todas as etapas do Edital 001/2026.",
 data="2026-12-26", produto="pm-pe-soldado", tag="PM PE", corpo="""
@@ -5043,6 +5079,18 @@ As datas são as do Anexo I do edital e podem mudar por retificação. A última
 - Prova em **21/02/2027**: 60 questões em 3 blocos + redação de 40 pontos.
 - Corte: 30% por bloco, 30% no total, nada zerado e 12 pontos na redação.
 - Classificação final prevista para **14/10/2027**.
+
+## Perguntas frequentes
+
+**Quando é a prova da PM PE Soldado?** Em 21 de fevereiro de 2027, pela manhã. O local e o horário saem em 2 de fevereiro de 2027.
+
+**Qual é o salário do Soldado PM PE?** O soldo previsto no edital é de R$ 5.617,92.
+
+**Qual é a altura mínima para Soldado PM PE?** 1,65 m para homens e 1,60 m para mulheres.
+
+**Qual é a idade máxima para a PM PE?** 30 anos na data da inscrição, com mínimo de 18 anos na data de ingresso.
+
+**Quantos acertos preciso na PM PE?** Pelo menos 30% de cada bloco e do total, sem zerar disciplina, e 12 pontos na redação. Veja [quantos acertos para passar na PM PE](/artigos/concurso-pm-pe-soldado-quantos-acertos-para-passar-nota-minima-aocp/).
 """),
 dict(slug="taf-pm-pe-soldado-2027-indices-do-edital",
 titulo="TAF PM PE Soldado 2027: índices do edital, exercícios e regras de execução",
@@ -8856,5 +8904,751 @@ Confira o edital completo e as retificações no site do Instituto Quadrix. Para
 **Quanto ganha um professor da SEEDF no concurso?** R$ 6.749,10 iniciais, para 40 horas semanais.
 
 **Até quando pedir isenção da taxa do concurso SEDF?** O pedido é feito em 7 e 8 de janeiro de 2027.
+"""),
+dict(slug="prova-banco-central-tecnico-2027-redacao-criterios-fgv-nota-minima",
+titulo="Redação Banco Central Técnico 2027: critérios da FGV, descontos por erro e nota mínima",
+desc="Redação do Banco Central Técnico 2027: 60 pontos, 20 a 30 linhas, mínimo de 30. Veja os critérios da FGV, quanto custa cada erro e simulações de nota.",
+data="2026-12-30", produto="bacen-tecnico", tag="Banco Central", corpo="""
+A **redação do concurso Banco Central 2027 para Técnico** é um texto **dissertativo-argumentativo de 20 a 30 linhas** que vale **60 pontos**, aplicado pela **FGV** no mesmo dia da objetiva, **11 de abril de 2027**. Quem tira **menos de 30 pontos** é eliminado, e só têm o texto corrigido os **155 mais bem classificados na objetiva em cada modalidade de vaga**. Cada erro de norma culta tira **1,2 ponto**, o mesmo valor de uma questão de Conhecimentos Específicos.
+
+Tudo abaixo segue o **Edital nº 2/2026 do Banco Central**, publicado no Diário Oficial da União em 28 de dezembro de 2026 e disponível na [página do concurso na FGV](https://conhecimento.fgv.br/concursos/bcb26).
+
+## Como a redação é pontuada
+
+A nota é dividida em duas partes. A primeira avalia o que você diz e como organiza o texto. A segunda avalia a língua.
+
+| Parte | Quesito | Pontos | Como perde ponto |
+|---|---|---|---|
+| 1 | Abordagem do tema | 21 | fugir do recorte, tratar o tema de forma parcial |
+| 1 | Progressão textual | 21 | repetir ideias, saltos de raciocínio, falta de conclusão |
+| 2 | Seleção vocabular | 6 | **0,6 ponto por erro** |
+| 2 | Norma culta | 12 | **1,2 ponto por erro** |
+| | **Total** | **60** | mínimo de 30 |
+
+Repare que **70% da nota (42 pontos) está no conteúdo e na organização**. Gramática perfeita não salva um texto que não responde ao tema.
+
+## Quanto custa cada erro
+
+Na Parte 2, a conta é direta:
+
+| Erros | Seleção vocabular (6) | Norma culta (12) |
+|---|---|---|
+| 0 | 6,0 | 12,0 |
+| 3 | 4,2 | 8,4 |
+| 5 | 3,0 | 6,0 |
+| 8 | 1,2 | 2,4 |
+| 10 | 0 | 0 |
+
+Com **10 erros de norma culta**, o quesito inteiro vai a zero. Uma comparação ajuda a dar a dimensão: na objetiva, cada questão de Conhecimentos Específicos tem peso 1,2. **Um erro de crase ou de concordância na redação custa o mesmo que errar uma questão de Gestão Pública.** Revisar o texto nos últimos dez minutos vale pontos de verdade.
+
+## Simulações de nota
+
+| Candidato | Tema (21) | Progressão (21) | Erros de vocabulário | Erros de norma | Nota | Situação |
+|---|---|---|---|---|---|---|
+| A | 15 | 14 | 4 (3,6) | 6 (4,8) | **37,4** | aprovado |
+| B | 12 | 11 | 3 (4,2) | 5 (6,0) | **33,2** | aprovado no limite |
+| C | 10 | 9 | 5 (3,0) | 9 (1,2) | **23,2** | eliminado |
+| D | 18 | 17 | 1 (5,4) | 2 (9,6) | **50,0** | competitivo |
+
+O candidato C não foi eliminado pela gramática sozinha: o problema começou no conteúdo raso (19 de 42). Já o B passa com folga pequena porque errou pouco na língua. A lição é treinar as duas partes, nessa ordem.
+
+## O que zera ou elimina
+
+O edital prevê **nota zero** para texto:
+
+- escrito fora do formato exigido, no todo ou em parte;
+- em branco ou com letra ilegível;
+- que foge do tema;
+- com erro de preenchimento ou identificação em local indevido.
+
+E vai além: **assinar, rubricar ou fazer qualquer marca** que identifique o candidato na folha definitiva **anula a prova e elimina**. Não escreva seu nome, nem uma "assinatura" no fim do texto.
+
+## Quem tem a redação corrigida
+
+A redação só é corrigida para os **155 primeiros da objetiva em cada modalidade** (ampla concorrência, pessoas com deficiência, pretos e pardos, indígenas e quilombolas), mais as candidatas incluídas pela **regra de equalização de gênero** do edital. Ou seja, primeiro você precisa estar bem na objetiva. Veja [quantos acertos são necessários](/artigos/concurso-banco-central-2027-tecnico-quantos-acertos-para-passar/).
+
+## Peso da redação na nota final
+
+A objetiva vale 90 pontos (30 dos Gerais e 60 dos Específicos). Somada à redação, a nota chega a **150 pontos**, e a redação representa **40%** desse total. É a maior "disciplina" do concurso.
+
+## Como treinar até 11 de abril
+
+1. **Uma redação por semana a partir de janeiro**, cronometrada em 50 minutos, sempre com 25 a 30 linhas.
+2. **Temas ligados ao Banco Central:** inflação e política monetária, Pix e pagamentos digitais, inclusão financeira, golpes digitais, segurança da informação, inteligência artificial no setor público, endividamento das famílias.
+3. **Estrutura em quatro parágrafos:** introdução com a tese, dois parágrafos de argumento com exemplo concreto, conclusão que retoma a tese.
+4. **Lista pessoal de erros:** anote cada erro que aparecer na correção. Em poucas semanas, os mesmos três ou quatro tipos se repetem.
+5. **Revisão final de 10 minutos** na prova: crase, concordância, vírgula entre sujeito e verbo, repetição de palavras.
+
+Lembre que a prova inteira vai das **8h às 13h30**. Se a redação levar 60 minutos, sobram 4h30 para 80 questões, cerca de 3 minutos e 20 segundos por questão. O [cronograma até a prova](/artigos/concurso-banco-central-2027-tecnico-cronograma-de-estudo/) e a [apostila de Técnico do Banco Central](/bacen-tecnico/) ajudam a encaixar o treino de escrita no estudo das matérias.
+
+## Perguntas frequentes
+
+**Quantas linhas tem a redação do Banco Central para Técnico?** De 20 a 30 linhas, em texto dissertativo-argumentativo.
+
+**Qual é a nota mínima da redação do Banco Central?** 30 dos 60 pontos. Abaixo disso, o candidato é eliminado.
+
+**Quanto desconta cada erro de português na redação do Banco Central?** 1,2 ponto por erro de norma culta e 0,6 ponto por erro de seleção vocabular.
+
+**Todos os candidatos têm a redação corrigida?** Não. São corrigidas as redações dos 155 mais bem classificados na objetiva em cada modalidade, mais as incluídas pela equalização de gênero.
+
+**Posso assinar a redação?** Não. Assinar, rubricar ou marcar a folha definitiva anula a prova e elimina o candidato.
+"""),
+
+dict(slug="concurso-banco-central-2027-tecnico-requisitos-lotacao-quem-pode",
+titulo="Concurso Banco Central 2027 Técnico: requisitos, idade, lotação e quem pode se inscrever",
+desc="Requisitos do concurso Banco Central 2027 para Técnico: ensino médio, 18 anos na posse, sem idade máxima. Veja a lotação em 10 cidades e as cotas das 50 vagas.",
+data="2026-12-30", produto="bacen-tecnico", tag="Banco Central", corpo="""
+Para ser **Técnico do Banco Central** no concurso de 2027, o principal requisito é ter **ensino médio completo**. O **Edital nº 2/2026**, organizado pela **FGV**, exige também **18 anos completos na data da posse**, nacionalidade brasileira (ou portuguesa com igualdade de direitos) e aprovação na **sindicância da vida pregressa**. Não há idade máxima, e a lotação pode ser em **qualquer uma das 10 cidades** com unidade do Banco Central.
+
+As inscrições vão de **4 de janeiro a 4 de fevereiro de 2027**, e a prova é em **11 de abril de 2027**.
+
+## Requisitos do edital
+
+O item 3.4 do edital lista o que o aprovado precisa comprovar para tomar posse:
+
+| Requisito | Detalhe |
+|---|---|
+| Escolaridade | certificado de conclusão do ensino médio ou equivalente, registrado |
+| Idade | 18 anos completos na data da posse |
+| Nacionalidade | brasileira, ou portuguesa com as condições do art. 12, § 1º, da Constituição |
+| Direitos políticos | estar em gozo deles |
+| Obrigações eleitorais | estar quite |
+| Obrigações militares | estar quite (candidatos do sexo masculino) |
+| Saúde | aptidão física e mental, comprovada em inspeção médica oficial |
+| Vida pregressa | aprovação na sindicância, etapa eliminatória |
+
+## O que o edital não exige
+
+Muita gente desiste antes de ler o edital. Pelo texto do item 3.4, **não estão entre os requisitos**:
+
+- **faculdade**: nível médio basta, mesmo que você tenha superior;
+- **idade máxima**: não há limite;
+- **experiência profissional** ou curso técnico;
+- **carteira de habilitação**.
+
+Os requisitos são comprovados **na posse**, não na inscrição. Quem termina o ensino médio antes da nomeação pode se inscrever, mas precisa ter o certificado registrado quando for chamado.
+
+## Onde o Técnico pode trabalhar
+
+O edital é claro: o aprovado pode ser lotado **em qualquer unidade do Banco Central no país**, **sem direito de escolha**. O Anexo IV lista as cidades com unidade, em caráter informativo:
+
+| Região | Cidades |
+|---|---|
+| Norte | Belém |
+| Nordeste | Fortaleza, Recife, Salvador |
+| Centro-Oeste | Brasília (sede) |
+| Sudeste | Belo Horizonte, Rio de Janeiro, São Paulo |
+| Sul | Curitiba, Porto Alegre |
+
+A **prova** é feita em **todas as capitais**, na cidade que você escolhe na inscrição. Morar em Manaus, por exemplo, permite fazer a prova em Manaus, mas a vaga será em uma das 10 cidades acima. Pese isso antes de pagar a taxa de R$ 70,00.
+
+## Jornada e salário
+
+O cargo tem **40 horas semanais** e remuneração inicial de **R$ 8.300,00**, segundo o item 3.7 do edital. Em conta simples, são cerca de R$ 48 por hora trabalhada (40 horas × 4,33 semanas ≈ 173 horas por mês).
+
+## Como estão divididas as 50 vagas
+
+| Modalidade | Vagas | Fatia |
+|---|---|---|
+| Ampla concorrência | 31 | 62% |
+| Pretos e pardos | 13 | 26% |
+| Pessoas com deficiência | 3 | 6% |
+| Indígenas | 2 | 4% |
+| Quilombolas | 1 | 2% |
+
+A opção por reserva de vagas é feita **na inscrição**. Depois do prazo, não dá para mudar.
+
+## Sindicância da vida pregressa
+
+É a última etapa e **elimina**. Ela verifica antecedentes e conduta do candidato. Preencha os formulários com atenção, sem omitir informações, e guarde os documentos pedidos.
+
+## Próximos passos
+
+1. Se tem direito à isenção, peça entre **4 e 6 de janeiro**. Veja [quem tem direito e como pedir](/artigos/concurso-banco-central-2027-inscricao-isencao-taxa-tecnico/).
+2. Confira o [resumo do edital com datas](/artigos/concurso-banco-central-2027-tecnico-edital-vagas-salario/).
+3. Comece pelo maior bloco da prova, Gestão, seguindo [o que cai na prova](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/). A [apostila de Técnico do Banco Central](/bacen-tecnico/) segue o edital item por item.
+
+## Perguntas frequentes
+
+**Precisa de faculdade para Técnico do Banco Central?** Não. O edital pede certificado de conclusão do ensino médio ou equivalente.
+
+**Tem idade máxima para o concurso do Banco Central?** Não. O edital exige apenas 18 anos completos na data da posse.
+
+**Posso escolher a cidade de trabalho no Banco Central?** Não. A lotação pode ser em qualquer unidade do país, sem direito de escolha.
+
+**Precisa de CNH para Técnico do Banco Central?** Não. A carteira de habilitação não está entre os requisitos do item 3.4 do edital.
+
+**Os requisitos são comprovados na inscrição?** Não. São exigidos na posse, depois da aprovação.
+"""),
+
+dict(slug="concurso-bnb-2027-salario-beneficios-analista-bancario",
+titulo="Concurso BNB 2027: salário de R$ 4.381,78 e benefícios do Analista Bancário",
+desc="Salário do Analista Bancário no concurso BNB 2027: R$ 4.381,78 iniciais, 15,7% acima do último edital. Veja os benefícios, a PLR e a conta por hora.",
+data="2026-12-30", produto="bnb", tag="Banco do Nordeste", corpo="""
+O **Analista Bancário do concurso Banco do Nordeste (BNB) 2027** terá salário inicial de **R$ 4.381,78**, somando vencimento e gratificação mensal, segundo o anúncio do banco feito em 24 de dezembro de 2026, quando a **FGV** foi confirmada como banca. É um cargo de **nível médio**, e o valor fica **R$ 593,62 acima** do que pagava o último edital, de 2024. Além do salário, o banco oferece auxílio-alimentação, auxílio-refeição, PLR e outros benefícios. O edital ainda não saiu, e os valores finais serão confirmados nele.
+
+## Salário: 2024 x 2027
+
+| Item | Edital 2024 (Cesgranrio) | Anúncio 2027 (FGV) |
+|---|---|---|
+| Vencimento inicial | R$ 2.577,32 | composição ainda não detalhada |
+| Ajuste de piso (acordo coletivo) | R$ 263,80 | |
+| Gratificação | R$ 947,04 | |
+| **Total mensal** | **R$ 3.788,16** | **R$ 4.381,78** |
+
+A diferença é de **R$ 593,62 por mês, um aumento de 15,7%**. Em um ano, com 13º salário, são cerca de R$ 7,7 mil a mais (593,62 × 13), sem contar benefícios.
+
+## Conta por hora
+
+No edital de 2024, a jornada do Analista Bancário era de **30 horas semanais**. Mantida essa jornada, a conta fica assim:
+
+| Base | Cálculo | Resultado |
+|---|---|---|
+| Horas por mês | 30 h × 4,33 semanas | cerca de 130 h |
+| Valor por hora | R$ 4.381,78 ÷ 130 | cerca de **R$ 33,70** |
+
+A jornada de 2027 ainda precisa ser confirmada no edital.
+
+## Benefícios anunciados
+
+O banco lista, sem valores no anúncio:
+
+- **auxílio-alimentação** e **auxílio-refeição**;
+- **13ª cesta-alimentação**;
+- **auxílio-creche ou babá**;
+- auxílio para **dependente com deficiência**;
+- **vale-transporte**;
+- **participação nos lucros ou resultados (PLR)**;
+- **seguro de vida em grupo**;
+- acesso à **previdência complementar**, com adesão contributiva.
+
+Como os auxílios são pagos à parte, o valor que cai na conta por mês é maior que o salário-base. Valores exatos de benefícios dependem do acordo coletivo vigente; desconfie de números muito precisos que circulam sem fonte.
+
+## Analista Bancário x especialistas
+
+| Cargo | Escolaridade | Salário inicial |
+|---|---|---|
+| Analista Bancário | nível médio | R$ 4.381,78 |
+| Especialista Técnico (Sistemas, Advocacia, Engenharias, Medicina do Trabalho, Serviço Social) | superior na área | a partir de R$ 7.584,43 |
+
+O Analista Bancário tem **240 das 744 oportunidades** (60 imediatas e 180 de cadastro de reserva). É o cargo de entrada para quem não tem formação específica, e o que atende diretamente os clientes nas agências.
+
+## Vale a pena?
+
+Para um cargo de nível médio, o pacote é competitivo: salário de R$ 4,4 mil, jornada que no último edital era de 30 horas, auxílios pagos à parte e PLR. O lado de pesar é a lotação: o BNB atua no Nordeste e no norte de Minas Gerais e do Espírito Santo, e a vaga pode ser em cidade do interior.
+
+## O que estudar enquanto o edital não sai
+
+A prova deve cobrar **Língua Portuguesa, Raciocínio Lógico e Quantitativo, Tecnologia da Informação e Conhecimentos Bancários**, segundo o termo de referência divulgado pelos portais. Veja o [resumo do concurso BNB 2027](/artigos/concurso-banco-do-nordeste-2027-analista-bancario/) e [como a FGV cobra Conhecimentos Bancários](/artigos/concurso-bnb-2027-como-a-fgv-cobra-conhecimentos-bancarios-questoes/). A [apostila do Banco do Nordeste](/bnb/) já segue o formato da FGV.
+
+## Perguntas frequentes
+
+**Qual é o salário do Analista Bancário do BNB em 2027?** R$ 4.381,78 iniciais, somando vencimento e gratificação mensal, segundo o anúncio do banco.
+
+**Quanto pagava o último concurso do BNB?** O edital de 2024 pagava R$ 3.788,16 ao Analista Bancário 1, para 30 horas semanais.
+
+**O BNB paga PLR?** Sim. A participação nos lucros ou resultados está entre os benefícios anunciados pelo banco.
+
+**Precisa de faculdade para ganhar esse salário no BNB?** Não. Analista Bancário é cargo de nível médio.
+
+**Quando sai o edital do BNB 2027?** Ainda não há data. O banco prevê o concurso para o primeiro semestre de 2027.
+"""),
+
+dict(slug="prova-receita-federal-2027-horarios-discursiva-analista-tributario",
+titulo="Prova Receita Federal 2027: horários, tempo por questão e como é corrigida a discursiva",
+desc="Prova da Receita Federal em 21/03/2027: horários dos dois turnos, tempo por questão, como a FGV corrige a discursiva e um exemplo resolvido.",
+data="2026-12-30", produto="receita-federal", tag="Receita Federal", corpo="""
+A **prova do concurso Receita Federal 2027 para Analista-Tributário** acontece em **21 de março de 2027**, em dois turnos: **das 8h às 12h**, a objetiva de **Conhecimentos Básicos** (60 questões) e a **discursiva**; **das 15h às 19h**, a objetiva de **Conhecimentos Específicos** (80 questões). Os portões fecham às **7h30** e às **14h30**. A discursiva tem **20 a 30 linhas**, vale **30 pontos** e só é corrigida para **464 candidatos**, mais 174 correções adicionais para candidatas mulheres.
+
+As regras são do **Edital nº 1/2026**, organizado pela **FGV**. A consulta ao local de prova abre **a partir de 15 de março de 2027**, na [página do concurso na FGV](https://conhecimento.fgv.br/concursos/rfb26).
+
+## O dia da prova, hora a hora
+
+| Horário | O que acontece |
+|---|---|
+| 6h30 | chegada recomendada (o edital pede 1h30 de antecedência) |
+| 7h30 | portões fechados |
+| 8h às 12h | Conhecimentos Básicos (60 questões) + discursiva |
+| 13h30 | chegada recomendada para a tarde |
+| 14h30 | portões fechados |
+| 15h às 19h | Conhecimentos Específicos (80 questões) |
+
+O edital exige **permanência mínima de 3 horas** na sala. Planeje o almoço perto do local: o intervalo é de três horas, mas o portão fecha às 14h30.
+
+## Quanto tempo por questão
+
+| Turno | Tempo | Conteúdo | Tempo médio |
+|---|---|---|---|
+| Manhã | 240 min | 60 questões + discursiva (reserve 50 min) | cerca de **3 min 10 s** por questão |
+| Tarde | 240 min | 80 questões | **3 min** por questão |
+
+A tarde é mais apertada, e é nela que estão as questões de peso 2. Treine simulados de Específicos com o relógio de 3 minutos por questão, deixando 15 minutos para o cartão-resposta.
+
+## Como a discursiva é corrigida
+
+É **uma questão de Direito Tributário e Previdenciário**, com resposta de **20 a 30 linhas**. O edital avalia:
+
+- **acerto das respostas**;
+- **grau de conhecimento do tema**;
+- **fluência e coerência** da exposição.
+
+Há **desconto proporcional** para resposta tangencial, parcial ou diluída em divagações, e para cópia de textos da própria prova. Recebe **zero** a resposta fora do formato, em branco ou ilegível. **Assinar ou marcar a folha definitiva anula a prova e elimina.** Quem faz **menos de 15 pontos** está fora.
+
+## Quantas discursivas são corrigidas
+
+| Modalidade | Correções |
+|---|---|
+| Ampla concorrência | 304 |
+| Negros | 116 |
+| Pessoas com deficiência | 24 |
+| Indígenas | 12 |
+| Quilombolas | 8 |
+| **Total** | **464** |
+| Adicionais para candidatas mulheres | 174 |
+
+São **4 correções por vaga** (116 × 4 = 464). Se a sua objetiva não estiver nesse grupo, a discursiva não é lida, mesmo com 50% em cada bloco. Veja as simulações em [quantos acertos para passar](/artigos/concurso-receita-federal-2027-quantos-acertos-para-passar-analista-tributario/).
+
+## Exemplo resolvido de discursiva
+
+**Enunciado (no estilo da banca):** *Uma empresa sujeita a tributo lançado por homologação deixou de declarar e de pagar o tributo cujo fato gerador ocorreu em março de 2021. Em fevereiro de 2027, o Fisco lavrou auto de infração. Analise se o crédito pode ser constituído, indicando o prazo decadencial aplicável e seu termo inicial.*
+
+**Roteiro de resposta (o que a banca espera ver):**
+
+1. **Conceito:** decadência é a perda do direito de o Fisco constituir o crédito pelo lançamento, no prazo de cinco anos.
+2. **Regra do art. 150, § 4º, do CTN:** no lançamento por homologação, havendo pagamento antecipado, o prazo de cinco anos conta **do fato gerador**, salvo dolo, fraude ou simulação.
+3. **Regra do art. 173, I, do CTN:** sem pagamento, conta-se do **primeiro dia do exercício seguinte** àquele em que o lançamento poderia ter sido efetuado. É o que diz a **Súmula 555 do STJ** quando não há declaração do débito.
+4. **Aplicação ao caso:** fato gerador em março de 2021, sem declaração nem pagamento → termo inicial em **1º/01/2022** → prazo final em **31/12/2026**.
+5. **Conclusão:** o auto de fevereiro de 2027 foi lavrado **depois da decadência**. O crédito está extinto (art. 156, V, do CTN) e não pode ser constituído.
+
+**Conta de contraprova:** se a empresa tivesse **pago parte** do tributo, valeria o art. 150, § 4º: cinco anos de março de 2021, ou seja, março de 2026. O auto também seria tardio, mas por outro fundamento. Mostrar as duas regras e escolher a certa para o caso é o que separa a nota alta da média.
+
+Esse tema aparece no resumo de [decadência e prescrição tributária](/artigos/decadencia-e-prescricao-tributaria-diferenca/). O conteúdo completo da prova está em [o que cai para Analista-Tributário](/artigos/concurso-receita-federal-2027-analista-tributario-o-que-cai/), e a [apostila de Analista-Tributário](/receita-federal/) traz a discursiva comentada.
+
+## Perguntas frequentes
+
+**Qual é o horário da prova da Receita Federal 2027?** Das 8h às 12h (Conhecimentos Básicos e discursiva) e das 15h às 19h (Conhecimentos Específicos), no horário de Brasília, em 21 de março de 2027.
+
+**A discursiva da Receita Federal é de manhã ou à tarde?** De manhã, junto com a objetiva de Conhecimentos Básicos.
+
+**Quantas linhas tem a discursiva de Analista-Tributário?** De 20 a 30 linhas, com uma questão de Direito Tributário e Previdenciário valendo 30 pontos.
+
+**Quantas discursivas são corrigidas na Receita Federal?** 464 para Analista-Tributário, distribuídas entre as modalidades, mais 174 correções adicionais para candidatas mulheres.
+
+**Quando sai o local de prova da Receita Federal?** A partir de 15 de março de 2027, no site da FGV.
+"""),
+
+dict(slug="concurso-pc-pe-agente-escrivao-quantos-acertos-para-passar-nota-minima",
+titulo="PC PE Agente e Escrivão: quantos acertos para passar e nota mínima do Cebraspe",
+desc="Quantos acertos para passar na PC PE 2027: mínimo de 30 das 60 questões, sem desconto por erro. Veja simulações, a conta da redação e quantos são corrigidos.",
+data="2026-12-30", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+Para não ser eliminado na prova da **Polícia Civil de Pernambuco (PC PE)** para **Agente e Escrivão**, você precisa de **pelo menos 30 dos 60 pontos nas objetivas** e de **15 dos 30 pontos na redação**. A prova do **Cebraspe** é em **7 de março de 2027**, com questões de **múltipla escolha (A a E)**, em que o **erro não desconta**. Mas só tem a redação corrigida quem fica entre os **7.200 primeiros para Agente** ou os **420 para Escrivão**, seis vezes o número de vagas.
+
+As regras são do **Edital nº 1 – PCPE, de 2 de outubro de 2026**, atualizado até o Edital nº 3.
+
+## A conta dos mínimos
+
+| Prova | Questões | Pontos | Mínimo |
+|---|---|---|---|
+| P1 – Noções de Direito | 20 | 20 | (não há mínimo separado) |
+| P2 – Conhecimentos Específicos | 40 | 40 | (não há mínimo separado) |
+| **Objetivas** | **60** | **60** | **30 pontos** |
+| P3 – Redação | 1 | 30 | 15 pontos |
+| **Total** | | **90** | |
+
+O mínimo é sobre o **total das objetivas**. Ao contrário de outros editais, não há corte por disciplina nem por prova.
+
+## Erro não desconta
+
+Neste concurso, o Cebraspe usa **cinco alternativas**, e não o Certo ou Errado. A nota é o número de acertos, **sem desconto por erro**. Então **nunca deixe questão em branco**: no chute, a chance de acerto é de 20%. Em 10 questões chutadas, isso dá cerca de 2 pontos a mais, em média.
+
+## O mínimo de verdade: entrar no grupo da redação
+
+| Cargo | Vagas | Redações corrigidas | Por vaga |
+|---|---|---|---|
+| Agente | 1.200 | 7.200 | 6 |
+| Escrivão | 70 | 420 | 6 |
+
+O número é dividido entre as cotas e inclui os empatados na última posição. Quem fez 30 pontos, mas ficou em 8.000º lugar para Agente, está aprovado na objetiva e **mesmo assim fora** do concurso, porque a redação não é corrigida.
+
+Não existe nota de corte oficial deste concurso para comparar, e qualquer número divulgado agora é estimativa. A conta segura é mirar bem acima dos 30 pontos.
+
+## Simulações
+
+| Candidato | P1 (20) | P2 (40) | Objetivas | Redação | Total | Situação |
+|---|---|---|---|---|---|---|
+| A | 9 | 21 | 30 | 15 | 45 | aprovado no mínimo, mas dificilmente entre os corrigidos |
+| B | 14 | 24 | 38 | 13 | — | eliminado na redação |
+| C | 15 | 30 | 45 | 21 | 66 | competitivo |
+| D | 17 | 34 | 51 | 24 | 75 | forte |
+
+O candidato B foi bem nas objetivas e caiu na redação. Ela tem mínimo próprio e precisa de treino separado.
+
+## A conta da redação
+
+A nota segue a fórmula do Cebraspe:
+
+**Nota = NC − 6 × NE ÷ TL**
+
+NC é a nota de conteúdo (até 30), NE o número de erros de língua e TL o total de linhas escritas. Veja quanto custa errar em textos de tamanhos diferentes:
+
+| Linhas escritas | Custo de cada erro | 5 erros tiram |
+|---|---|---|
+| 30 | 0,20 | 1,00 |
+| 25 | 0,24 | 1,20 |
+| 20 | 0,30 | 1,50 |
+| 15 | 0,40 | 2,00 |
+
+**Exemplo:** conteúdo 22, 5 erros, 28 linhas → 22 − (6 × 5 ÷ 28) = 22 − 1,07 = **20,93**. O mesmo texto em 15 linhas, com os mesmos erros, cairia para 20. Escrever perto do limite de 30 linhas reduz o peso de cada erro.
+
+## Onde ganhar pontos
+
+A P2 tem o dobro de questões da P1. Dentro dela, **Português** e **Raciocínio Lógico e Estatística** são comuns aos dois cargos e costumam decidir a classificação. Na P1, os temas policiais de Penal e Processo Penal rendem mais por hora estudada. Veja [o que cai em cada prova](/artigos/prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao/) e o [cronograma até 7 de março](/artigos/concurso-pc-pe-agente-escrivao-como-estudar-cronograma-ate-7-de-marco/). A [apostila de Agente e Escrivão da PC PE](/pc-pe-agente-escrivao/) segue o edital.
+
+## Perguntas frequentes
+
+**Quantos acertos preciso na PC PE?** No mínimo 30 das 60 questões objetivas, somando as duas provas, e 15 dos 30 pontos na redação.
+
+**Na PC PE um errado anula um certo?** Não. Neste concurso as questões são de múltipla escolha, de A a E, e o erro não desconta pontos.
+
+**Quantas redações são corrigidas na PC PE?** 7.200 para Agente e 420 para Escrivão, divididas entre as cotas e com os empatados na última posição.
+
+**Tem nota mínima por disciplina na PC PE?** Não. O mínimo de 30 pontos é sobre o total das objetivas.
+
+**Qual é a nota máxima da primeira etapa da PC PE?** 90 pontos: 60 das objetivas e 30 da redação.
+"""),
+
+dict(slug="concurso-pm-sp-soldado-quantos-acertos-para-passar-nota-minima-vunesp",
+titulo="PM SP Soldado 2027: quantos acertos para passar e nota mínima da Vunesp",
+desc="Quantos acertos para passar na PM SP Soldado: 30 de 60 na objetiva e 20 de 40 na redação. Veja simulações e por que só os 12.000 melhores seguem no concurso.",
+data="2026-12-30", produto="pm-sp-soldado", tag="PM SP", corpo="""
+Para passar na prova de **Aluno-Soldado da PM SP**, você precisa de **pelo menos 30 acertos nas 60 questões objetivas** e de **20 dos 40 pontos na redação**. A prova da **Vunesp** é em **28 de fevereiro de 2027**. Só que o mínimo não basta: seguem para as próximas etapas apenas os **12.000 mais bem classificados** na soma das duas provas, seis candidatos por vaga, para **2.000 vagas**.
+
+As regras são do **Edital DP-4/321/26** e da retificação que prorrogou as inscrições até **7 de janeiro de 2027**.
+
+## A conta dos mínimos
+
+| Prova | Questões | Pontos | Mínimo |
+|---|---|---|---|
+| Objetiva (Parte I) | 60 | 60 | **30 pontos** |
+| Redação (Parte II) | 1 | 40 | **20 pontos** |
+| **Exames de Conhecimentos** | | **100** | |
+
+A redação é corrigida para **todos os que fizerem 30 pontos ou mais** na objetiva. Não há mínimo por disciplina: o corte é sobre o total.
+
+## Os 12.000 que continuam
+
+A classificação é feita pela **soma das notas da objetiva e da redação**. Depois disso, o edital convoca os **12.000 primeiros** para as demais etapas, começando pelo TAF. A retificação dividiu esse número em **11.400 da lista geral** e **600 da lista de pessoas com deficiência**.
+
+| Vagas | Convocados | Convocados por vaga |
+|---|---|---|
+| 2.000 | 12.000 | 6 |
+
+Na prática, a pergunta "quantos acertos para passar" tem duas respostas: **30 para não ser eliminado** e **o suficiente para ficar entre os 12.000**. Esse segundo número só aparece no resultado; não existe nota de corte oficial deste edital para usar como referência.
+
+## Simulações
+
+| Candidato | Objetiva (60) | Redação (40) | Total (100) | Situação |
+|---|---|---|---|---|
+| A | 30 | 20 | 50 | habilitado no mínimo, risco alto de ficar fora dos 12.000 |
+| B | 42 | 18 | — | eliminado na redação |
+| C | 40 | 26 | 66 | competitivo |
+| D | 46 | 30 | 76 | forte |
+
+O candidato B tem uma objetiva melhor que a do C e está fora. **A redação vale 40% da nota e tem mínimo próprio**: tratá-la como detalhe é o erro mais caro desta prova.
+
+## Onde estão os pontos
+
+| Disciplina | Questões | Peso na nota de 100 |
+|---|---|---|
+| Redação | — | 40% |
+| Língua Portuguesa | 20 | 20% |
+| Matemática | 15 | 15% |
+| Conhecimentos Gerais | 15 | 15% |
+| Informática | 5 | 5% |
+| Administração Pública | 5 | 5% |
+
+Somando redação e Português, a **língua portuguesa responde por 60% da nota**. Matemática vem em seguida. Por isso, o caminho mais curto para subir na classificação é escrever melhor e errar menos interpretação de texto.
+
+## Como a redação é avaliada
+
+A Vunesp avalia **Tema, Estrutura, Língua e Coesão**. Uma **fuga completa ao tema ou ao gênero** (texto dissertativo-argumentativo) **zera** a redação. O texto tem até 30 linhas; textos curtos perdem nota em linguagem e coesão. Veja os detalhes em [como a redação da PM SP é corrigida](/artigos/redacao-pm-sp-vunesp-como-e-corrigida/).
+
+## Errar tira ponto?
+
+Não. A objetiva da Vunesp tem cinco alternativas e conta só os acertos. **Marque todas as questões**, mesmo as que você não sabe.
+
+## Plano para subir de 30 para 40 acertos
+
+1. **Português:** 20 questões de interpretação e gramática por dia. Sair de 12 para 16 acertos já soma 4 pontos.
+2. **Matemática:** porcentagem, regra de três, equações e gráficos são o grosso do Anexo B. Treine com cronômetro.
+3. **Conhecimentos Gerais:** foque em Era Vargas, período militar, Guerra Fria e atualidades dos seis meses anteriores ao edital.
+4. **Redação semanal**, com correção pelos quatro critérios.
+
+O [cronograma de 60 dias](/artigos/concurso-pm-sp-soldado-como-estudar-60-dias-cronograma/) organiza isso semana a semana, e [o que cai na prova](/artigos/o-que-cai-na-prova-da-pm-sp-soldado-vunesp/) detalha cada matéria. A [apostila de Soldado PM SP](/pm-sp-soldado/) segue o edital DP-4/321/26.
+
+## Perguntas frequentes
+
+**Quantos acertos preciso na PM SP Soldado?** No mínimo 30 das 60 questões objetivas e 20 dos 40 pontos na redação.
+
+**Todos têm a redação corrigida na PM SP?** Sim, todos os que fizerem pelo menos 30 pontos na objetiva.
+
+**Quantos candidatos vão para o TAF da PM SP?** Os 12.000 mais bem classificados nos Exames de Conhecimentos: 11.400 da lista geral e 600 da lista de pessoas com deficiência.
+
+**Na PM SP um errado anula um certo?** Não. A Vunesp conta apenas os acertos, sem desconto por erro.
+
+**Qual é a nota máxima da prova da PM SP?** 100 pontos: 60 da objetiva e 40 da redação.
+"""),
+
+dict(slug="concurso-ibge-recenseador-2027-como-estudar-30-dias-cronograma",
+titulo="IBGE Recenseador 2027: como estudar em 30 dias até a prova de 31 de janeiro",
+desc="Cronograma de 30 dias para o IBGE Recenseador 2027: plano semana a semana até 31/01, com metade do tempo nos Conhecimentos Técnicos que valem 30 das 60 questões.",
+data="2026-12-30", produto="ibge-recenseador", tag="IBGE", corpo="""
+Faltam cerca de **30 dias** para a prova do **IBGE Recenseador 2027**, marcada pela **Cesgranrio** para **31 de janeiro de 2027**, das 13h às 17h. Dá tempo de cobrir todo o edital estudando **1h30 por dia**, desde que **metade do tempo vá para os Conhecimentos Técnicos**, que valem **30 das 60 questões**. Para não ser eliminado, você precisa de **18 pontos** e de **pelo menos 1 acerto em cada disciplina**.
+
+O plano abaixo segue o **Edital nº 03/2026** do IBGE, que abriu **27.279 vagas** temporárias para o **12º Censo Agropecuário**.
+
+## Por que os Conhecimentos Técnicos vêm primeiro
+
+| Disciplina | Questões | Peso na prova | Tempo de estudo sugerido |
+|---|---|---|---|
+| Conhecimentos Técnicos | 30 | 50% | 50% |
+| Língua Portuguesa | 15 | 25% | 25% |
+| Matemática | 15 | 25% | 25% |
+
+Além de valer metade da prova, os Conhecimentos Técnicos são cobrados a partir do **material oficial do IBGE** sobre o Censo Agropecuário. É conteúdo novo para quase todo mundo, então quem lê com atenção sai na frente. E eles também pesam no **desempate**, logo depois da idade.
+
+## Cronograma semana a semana
+
+Conta com 1h30 por dia, seis dias por semana.
+
+| Semana | Datas | Conhecimentos Técnicos (45 min) | Português ou Matemática (45 min, alternando) |
+|---|---|---|---|
+| 1 | 31/12 a 06/01 | 1ª leitura do material: estabelecimento agropecuário, produtor, condição legal das terras | Português: interpretação de texto e ortografia / Matemática: frações e porcentagem |
+| 2 | 07/01 a 13/01 | uso das terras, lavouras e efetivos de animais; montar um glossário próprio | Português: pontuação e concordância / Matemática: razão, proporção e regra de três |
+| 3 | 14/01 a 20/01 | rotina do recenseador e coleta de dados; 2ª leitura com marca-texto | Português: regência e crase / Matemática: problemas do dia a dia e tabelas |
+| 4 | 21/01 a 27/01 | questões sobre o material; revisar o glossário | simulado de 60 questões no sábado, com 4 horas |
+| Final | 28/01 a 30/01 | revisão só do glossário e das questões erradas | descanso no dia 30 |
+
+No dia **26 de janeiro**, consulte o **Cartão de Confirmação de Inscrição**, com o local de prova.
+
+## A conta do mínimo
+
+O mínimo é baixo: **18 de 60 pontos**, ou 30%. A armadilha é a regra de **pelo menos 1 ponto em cada disciplina**. Quem acerta 30 questões de Conhecimentos Técnicos e zera Matemática está eliminado. Por isso, mesmo com o foco no material técnico, **Português e Matemática entram em todas as semanas**.
+
+| Candidato | Técnicos (30) | Português (15) | Matemática (15) | Total | Situação |
+|---|---|---|---|---|---|
+| A | 12 | 5 | 1 | 18 | aprovado no mínimo |
+| B | 25 | 10 | 0 | 35 | **eliminado** (zerou Matemática) |
+| C | 24 | 10 | 8 | 42 | competitivo |
+
+As vagas são por área de trabalho, e a classificação depende de quantos candidatos disputam a mesma área. Veja as simulações completas em [quantos acertos para passar no IBGE](/artigos/concurso-ibge-recenseador-2027-quantos-acertos-para-passar-nota-minima/).
+
+## Como estudar o material técnico
+
+1. **Leia com o edital ao lado:** marque cada conceito que aparece nos dois.
+2. **Monte um glossário** de uma linha por termo: estabelecimento, produtor, área, efetivo, lavoura temporária e permanente.
+3. **Faça perguntas ao texto:** "quem é o informante?", "o que conta como um estabelecimento?". As questões da Cesgranrio costumam testar exatamente essas definições.
+4. **Releia na semana 3.** A segunda leitura é rápida e fixa o que a primeira deixou solto.
+
+## No dia da prova
+
+- A prova começa às **13h, horário de Brasília**. Em estados com fuso diferente, confira o horário local.
+- Leve documento oficial com foto e caneta de tinta preta, e confira no edital a lista do que é permitido na sala.
+- Comece pelos Conhecimentos Técnicos, onde você estudou mais, e deixe 15 minutos para o cartão-resposta.
+
+O calendário completo, do gabarito ao resultado, está em [datas do IBGE Recenseador 2027](/artigos/concurso-ibge-recenseador-2027-datas-cronograma-cci-gabarito-resultado/). A [apostila do IBGE Recenseador](/ibge/) traz o material técnico organizado com questões.
+
+## Perguntas frequentes
+
+**Dá para passar no IBGE estudando 30 dias?** Dá, porque o mínimo é de 18 pontos e metade da prova vem do material oficial do IBGE. Estude todos os dias e não zere nenhuma disciplina.
+
+**Qual matéria mais cai no IBGE Recenseador?** Conhecimentos Técnicos, com 30 das 60 questões.
+
+**Quantas horas por dia estudar para o IBGE Recenseador?** Cerca de 1h30 por dia é suficiente para cobrir o edital até 31 de janeiro, com metade do tempo no material técnico.
+
+**Quando sai o local de prova do IBGE?** No Cartão de Confirmação de Inscrição, a partir de 26 de janeiro de 2027.
+
+**Qual é o horário da prova do IBGE Recenseador?** Das 13h às 17h, horário de Brasília, em 31 de janeiro de 2027.
+"""),
+
+dict(slug="prova-pm-al-soldado-cebraspe-questoes-comentadas-certo-errado",
+titulo="Prova PM AL Soldado: questões comentadas no estilo Cebraspe (Certo ou Errado)",
+desc="Questões comentadas no estilo Cebraspe para a prova da PM AL Soldado em 17/01/2027: 10 itens de Certo ou Errado de leis penais, Constituição, Português e Matemática.",
+data="2026-12-30", produto="pm-al-soldado", tag="PM AL", corpo="""
+A prova de **Soldado da PM AL**, aplicada pelo **Cebraspe** em **17 de janeiro de 2027**, tem **120 itens de Certo ou Errado**, e **cada item errado desconta um ponto**. Por isso, entender **como a banca troca uma palavra para tornar o item errado** vale tanto quanto saber a matéria. Abaixo estão **10 itens no estilo do Cebraspe**, feitos sobre o conteúdo do **Edital nº 1 – PMAL/2026**, com gabarito e a "pegadinha" de cada um.
+
+Para passar, o edital exige **10 pontos na P1**, **21 na P2** e **36 no total**. Veja a conta em [quantos acertos para passar na PM AL](/artigos/concurso-pm-al-soldado-quantos-acertos-para-passar-nota-minima-cebraspe/).
+
+## Como o Cebraspe constrói um item errado
+
+São quatro truques que se repetem:
+
+| Truque | Exemplo |
+|---|---|
+| Trocar um termo da lei | "furto" no lugar de "roubo" |
+| Generalizar | "sempre", "em qualquer caso", "exclusivamente" |
+| Trocar a consequência | pena de prisão onde a lei prevê advertência |
+| Misturar dois institutos | posse no lugar de porte |
+
+## Itens de legislação e Direito
+
+**1.** Quem subtrai coisa alheia móvel, para si ou para outrem, mediante grave ameaça à vítima, pratica o crime de furto qualificado.
+
+**Gabarito: ERRADO.** Subtração **mediante grave ameaça ou violência** à pessoa é **roubo** (art. 157 do Código Penal). O furto (art. 155) é a subtração sem violência ou grave ameaça, e suas qualificadoras são outras, como o rompimento de obstáculo e o abuso de confiança.
+
+**2.** Nos termos da Lei 11.343/2006, quem adquire droga para consumo pessoal fica sujeito a pena de detenção de seis meses a um ano.
+
+**Gabarito: ERRADO.** O art. 28 prevê **advertência** sobre os efeitos das drogas, **prestação de serviços à comunidade** e **medida educativa** de comparecimento a programa ou curso. Não há pena de prisão para o usuário. É o truque de trocar a consequência.
+
+**3.** Possuir arma de fogo de uso permitido no interior da própria residência, sem registro, configura o crime de porte ilegal previsto no art. 14 do Estatuto do Desarmamento.
+
+**Gabarito: ERRADO.** Manter a arma em casa ou no local de trabalho (sendo o titular ou responsável) é **posse irregular**, do **art. 12**. O **porte**, do art. 14, envolve trazer a arma consigo fora desses lugares. Misturar posse e porte é das trocas mais cobradas.
+
+**4.** O crime de tortura é inafiançável e insuscetível de graça ou anistia.
+
+**Gabarito: CERTO.** Está no art. 1º, § 6º, da Lei 9.455/1997, e na Constituição, art. 5º, XLIII.
+
+**5.** A casa é asilo inviolável do indivíduo, mas nela se pode penetrar sem consentimento do morador, em caso de flagrante delito, somente durante o dia.
+
+**Gabarito: ERRADO.** Pelo art. 5º, XI, da Constituição, em **flagrante delito** (e em desastre ou para prestar socorro) a entrada é permitida **a qualquer hora**. O que exige o período diurno é a entrada por **determinação judicial**.
+
+**6.** A autoridade policial pode mandar arquivar os autos de inquérito policial quando concluir que não há indícios de autoria.
+
+**Gabarito: ERRADO.** O art. 17 do Código de Processo Penal proíbe: "a autoridade policial não poderá mandar arquivar autos de inquérito".
+
+**7.** Para os efeitos do ECA, considera-se adolescente a pessoa entre doze e dezoito anos de idade.
+
+**Gabarito: CERTO.** É o art. 2º da Lei 8.069/1990. Criança é a pessoa até doze anos incompletos.
+
+**8.** As relações pessoais enunciadas na Lei Maria da Penha independem de orientação sexual.
+
+**Gabarito: CERTO.** É o parágrafo único do art. 5º da Lei 11.340/2006.
+
+## Itens de Português e Matemática
+
+**9.** Na frase "Refiro-me a esta situação", o "a" poderia receber acento grave, por se tratar de regência do verbo "referir-se".
+
+**Gabarito: ERRADO.** O verbo pede a preposição "a", mas o pronome demonstrativo **"esta"** não admite artigo. Sem artigo, não há crase. Veja mais casos no resumo de [crase](/artigos/crase-regras-e-pegadinhas-concursos/).
+
+**10.** Uma aplicação de R$ 1.000,00 a juros compostos de 10% ao mês gera, ao fim de dois meses, montante superior a R$ 1.200,00.
+
+**Gabarito: CERTO.** 1.000 × 1,1 = 1.100 no primeiro mês; 1.100 × 1,1 = **1.210** no segundo. A juros simples seriam exatamente R$ 1.200,00, e aí o item estaria errado. O edital da PM AL puxa para matemática financeira, então esse contraste simples x composto é provável.
+
+## Corrija seu desempenho como o Cebraspe
+
+Conte seus acertos (C) e erros (E) e faça **C − E**. Quem acerta 7 e erra 3 fica com **4 pontos**, não 7. Quem acerta 7, erra 1 e deixa 2 em branco fica com **6**. Por isso o branco tem lugar na estratégia, mas só quando a dúvida é real. Leia mais em [como funciona a prova Certo ou Errado](/artigos/prova-cebraspe-certo-ou-errado-como-funciona-um-erro-anula-um-acerto/).
+
+## Como usar os 18 dias que faltam
+
+Treine **blocos de 20 itens por dia**, sempre corrigindo pelo saldo C − E, e anote o truque que derrubou cada erro. Em duas semanas você passa a reconhecer as trocas antes de ler o item inteiro. O [plano dos últimos 20 dias](/artigos/concurso-pm-al-soldado-como-estudar-20-dias-antes-da-prova/) e a [apostila de Soldado PM AL](/pm-al-soldado/), com questões no formato Certo ou Errado, seguem o edital.
+
+## Perguntas frequentes
+
+**Como são as questões da prova da PM AL?** São 120 itens de Certo ou Errado do Cebraspe, 50 de conhecimentos básicos e 70 de específicos, mais uma redação de Atualidades.
+
+**Na PM AL, um errado anula um certo?** Sim. Cada item errado desconta um ponto, e o item em branco não soma nem desconta.
+
+**Qual é a pegadinha mais comum do Cebraspe em legislação?** Trocar um termo da lei, como chamar de furto o que é roubo, ou confundir institutos parecidos, como posse e porte de arma.
+
+**Vale a pena deixar item em branco na PM AL?** Só quando a dúvida é real. Um erro tira um ponto; o branco apenas deixa de somar.
+"""),
+
+dict(slug="prova-pm-pe-soldado-instituto-aocp-questoes-comentadas",
+titulo="Prova PM PE Soldado: questões comentadas no estilo do Instituto AOCP",
+desc="Questões comentadas no estilo AOCP para a prova da PM PE Soldado em 21/02/2027: Constituição, Direitos Humanos, Lei de Tortura e Raciocínio Lógico, com gabarito.",
+data="2026-12-30", produto="pm-pe-soldado", tag="PM PE", corpo="""
+A prova de **Soldado da PM PE**, aplicada pelo **Instituto AOCP** em **21 de fevereiro de 2027**, tem **60 questões de múltipla escolha com cinco alternativas**, 10 por disciplina. A banca costuma pedir **"assinale a alternativa correta"** e montar as erradas com **trocas de órgão, de prazo ou de pena** tiradas da própria lei. Abaixo estão **6 questões no estilo do AOCP**, sobre o conteúdo do **Edital 001/2026 – PMPE**, com gabarito e o motivo de cada alternativa errada.
+
+O edital exige **30% em cada bloco**, **30% do total** e **nenhuma disciplina zerada**. Veja a conta em [quantos acertos para passar na PM PE](/artigos/concurso-pm-pe-soldado-quantos-acertos-para-passar-nota-minima-aocp/).
+
+## Direito Constitucional
+
+**Questão 1.** Conforme o art. 144 da Constituição Federal, às polícias militares cabem:
+
+A) a apuração de infrações penais, exceto as militares.
+B) a polícia ostensiva e a preservação da ordem pública.
+C) as funções de polícia judiciária da União.
+D) o patrulhamento ostensivo das rodovias federais.
+E) a execução de atividades de defesa civil, com exclusividade.
+
+**Gabarito: B** (art. 144, § 5º). A é das polícias civis (§ 4º); C, da Polícia Federal; D, da Polícia Rodoviária Federal. E erra duas vezes: defesa civil é atribuição dos **corpos de bombeiros militares**, além de outras atividades definidas em lei, e não há exclusividade.
+
+**Questão 2.** Os tratados e convenções internacionais sobre direitos humanos serão equivalentes às emendas constitucionais se forem aprovados:
+
+A) pelo Senado Federal, em turno único, por maioria absoluta.
+B) em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros.
+C) pelo Congresso Nacional em sessão conjunta, por dois terços.
+D) pelo Presidente da República, por decreto.
+E) em cada Casa do Congresso, em turno único, por maioria simples.
+
+**Gabarito: B** (art. 5º, § 3º). É o mesmo rito das emendas constitucionais. A banca troca o número de turnos, o quórum ou o órgão.
+
+## Direitos Humanos e Legislação Extravagante
+
+**Questão 3.** Sobre a Declaração Universal dos Direitos Humanos, é correto afirmar que:
+
+A) foi aprovada pela Organização dos Estados Americanos em 1969.
+B) seu art. 1º afirma que todos os seres humanos nascem livres e iguais em dignidade e direitos.
+C) é um tratado que o Brasil aprovou com força de emenda constitucional.
+D) admite a pena de tortura em casos excepcionais de guerra.
+E) foi adotada em 1988, junto com a Constituição brasileira.
+
+**Gabarito: B.** A Declaração foi proclamada pela **Assembleia Geral da ONU em 10 de dezembro de 1948**. A troca com 1969 e OEA (alternativa A) mistura a DUDH com o **Pacto de São José da Costa Rica**. O art. 5º da Declaração proíbe a tortura sem exceção. Veja o [resumo da DUDH](/artigos/declaracao-universal-dos-direitos-humanos-resumo-artigos-concursos/).
+
+**Questão 4.** De acordo com a Lei 9.455/1997 (Lei de Tortura), aquele que se omite em face das condutas de tortura, quando tinha o dever de evitá-las ou apurá-las:
+
+A) não comete crime, por ausência de conduta.
+B) incorre na pena de detenção de um a quatro anos.
+C) incorre na mesma pena da tortura, de reclusão de dois a oito anos.
+D) responde apenas administrativamente.
+E) tem a pena aumentada de metade.
+
+**Gabarito: B** (art. 1º, § 2º). A pena da tortura em si é de **reclusão de dois a oito anos** (alternativa C, a troca clássica). Se o crime é cometido por **agente público**, a pena aumenta de **um sexto até um terço** (§ 4º, I), e a condenação gera a **perda do cargo** (§ 5º).
+
+**Questão 5.** Segundo o Pacto de São José da Costa Rica e a jurisprudência do STF, a prisão civil por dívida:
+
+A) é permitida para o depositário infiel e para o devedor de alimentos.
+B) é proibida em qualquer caso.
+C) é permitida apenas para o devedor de alimentos.
+D) é permitida apenas para o depositário infiel.
+E) depende de previsão em lei estadual.
+
+**Gabarito: C.** O art. 7.7 do Pacto proíbe a prisão por dívidas, salvo a do **inadimplemento de obrigação alimentar**. A **Súmula Vinculante 25** do STF declara ilícita a prisão civil do depositário infiel. Veja o [resumo do Pacto](/artigos/pacto-de-sao-jose-da-costa-rica-resumo-artigos-concursos-policiais/).
+
+## Raciocínio Lógico
+
+**Questão 6.** A negação de "Se chove, então a rua fica molhada" é:
+
+A) Se não chove, então a rua não fica molhada.
+B) Chove e a rua não fica molhada.
+C) Não chove ou a rua fica molhada.
+D) Se a rua fica molhada, então chove.
+E) Não chove e a rua não fica molhada.
+
+**Gabarito: B.** A negação de "se P, então Q" é "**P e não Q**". A alternativa A é a armadilha mais marcada: inverter os dois lados não nega a condicional. C é uma equivalência da própria frase, não sua negação.
+
+## O padrão das pegadinhas do AOCP
+
+| Truque | Onde apareceu |
+|---|---|
+| Trocar o órgão | questões 1 e 3 |
+| Trocar quórum ou turno | questão 2 |
+| Trocar a pena | questão 4 |
+| Exceção que vira regra | questão 5 |
+| Inverter em vez de negar | questão 6 |
+
+Ao revisar, anote **qual troca** derrubou cada erro. Como as seis disciplinas têm o mesmo peso, uma questão de Raciocínio Lógico vale tanto quanto uma de Constituição.
+
+Siga o [cronograma de 55 dias](/artigos/concurso-pm-pe-soldado-como-estudar-55-dias-cronograma/) e veja [o que cai em cada disciplina](/artigos/o-que-cai-na-prova-pm-pe-soldado-instituto-aocp/). A [apostila de Soldado PM PE](/pm-pe-soldado/) traz questões nesse formato.
+
+## Perguntas frequentes
+
+**Como são as questões da prova da PM PE?** São 60 questões de múltipla escolha com cinco alternativas, 10 em cada uma das seis disciplinas, cada uma valendo 1 ponto.
+
+**Na PM PE um errado anula um certo?** Não. A prova do Instituto AOCP conta apenas os acertos.
+
+**Qual é a pegadinha mais comum do AOCP em legislação?** Trocar órgãos, penas ou quóruns da própria lei, como reclusão de dois a oito anos no lugar de detenção de um a quatro anos na omissão diante da tortura.
+
+**Cai Pacto de São José da Costa Rica na PM PE?** Sim. Ele está no bloco de Direitos Humanos e Legislação Extravagante do edital.
 """),
 ]
