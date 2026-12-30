@@ -243,7 +243,7 @@ PRODUTOS = {
         ["A Papiro tem vínculo com a Seduc ou com a Cesgranrio?","Não. É um material de estudo independente, sem vínculo com a Secretaria de Educação do Amazonas ou com a Fundação Cesgranrio."]]),
  "bacen-tecnico": dict(
     catalogo="bacen-tecnico", pasta="bacen-tecnico", img="bacen-tecnico", sumario="bacen-tecnico",
-    titulo="Banco Central Técnico", preco="49,90", checkout="https://pay.kiwify.com.br/kAboQuA",
+    titulo="Banco Central Técnico", preco="49,90", checkout="https://pay.kiwify.com.br/zJLHgyp",
     seo_titulo="Apostila Bacen 2027: Técnico do Banco Central em PDF (FGV) | Papiro",
     seo_desc="Apostila completa para Técnico do Banco Central, Edital nº 2/2026 (FGV, 50 vagas, nível médio, R$ 8.300, prova em 11/04/2027): Português, RLM, Letramento em Tecnologia, Direito, Gestão Pública, Orçamento, Segurança e Redação. 655 questões comentadas. R$ 49,90.",
     chips=[["g","Edital publicado"],["","Edital nº 2/2026"],["","FGV"],["y","Prova em 11/04/2027"]],
@@ -271,7 +271,7 @@ PRODUTOS = {
         ["Precisa de faculdade?","Não. O cargo de Técnico do Banco Central pede ensino médio completo. A apostila é só para esse cargo, não para o de Auditor."],
         ["Por que 2 volumes?","Para o arquivo ficar leve e abrir bem no celular. O Volume 1 traz Português, RLM e Matemática Financeira, Letramento em Tecnologia, Cidadania e Direito; o Volume 2 traz as quatro disciplinas de Gestão, Segurança Institucional, Redação e o simulado. Você recebe os dois."],
         ["Tem a redação?","Tem um módulo com as regras do edital, os critérios de correção da FGV, 12 temas prováveis e 5 redações-modelo comentadas."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com os links dos dois PDFs. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, abre a página de acesso com os links dos dois PDFs. O acesso também chega no e-mail da compra, enviado pela Kiwify: se pagou no Pix e fechou a página, é só abrir o e-mail (confira o spam)."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."],
         ["A Papiro tem vínculo com o Banco Central?","Não. É um material de estudo independente, sem vínculo com o Banco Central do Brasil ou com a FGV."]]),
  "receita-federal": dict(
