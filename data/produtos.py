@@ -1,7 +1,7 @@
 """Dados das páginas de produto (usados pelo gerar.py)."""
 
 FAQ_BASE = [
-    ("Como recebo o material?", "Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Salve essa página nos favoritos para baixar de novo quando quiser."),
+    ("Como recebo o material?", "Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."),
     ("Posso imprimir?", "Pode. O PDF foi diagramado em A4, pronto para imprimir."),
     ("Tem garantia?", "Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."),
 ]
@@ -66,7 +66,7 @@ PRODUTOS = {
         ["A apostila cobre todo o edital?","Cobre. Os seis assuntos da objetiva, a redação e todas as leis do conteúdo de Direitos Humanos e Legislação Extravagante, incluindo o Estatuto dos Policiais Militares de Pernambuco."],
         ["As leis estão atualizadas?","Estão. A legislação foi conferida no texto compilado do Planalto e da ALEPE em dezembro de 2026, com as alterações recentes, como a EC nº 142/2026 no art. 144 da Constituição."],
         ["Tem o TAF?","Tem um capítulo com os índices do edital para homens e mulheres, dicas de treino, exame médico, avaliação psicológica e investigação social."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."],
         ["A Papiro tem vínculo com a PM?","Não. É um material de estudo independente, sem vínculo com a Polícia Militar de Pernambuco, o Governo de Pernambuco ou o Instituto AOCP."]]),
  "pc-to-oficial-investigador": dict(
@@ -102,7 +102,7 @@ PRODUTOS = {
         ["As questões são Certo/Errado?","Não. Nesta prova o Cebraspe usa múltipla escolha com cinco opções (A a E), sem desconto por erro. Por isso todas as 665 questões da apostila seguem esse formato."],
         ["A legislação está atualizada?","Sim. O edital cobra as alterações em vigor até 17/12/2026, e a apostila já traz as Emendas Constitucionais 140 a 143/2026 (inclusive a PEC da Segurança Pública no art. 144) e as leis penais de 2026."],
         ["Por que 2 volumes?","Para o arquivo ficar leve e abrir bem no celular. O Volume 1 traz apresentação, etapas, Legislação da PC TO, Constitucional, Direitos Humanos, Administrativo, Penal, leis especiais e Processo Penal; o Volume 2 traz Português, Informática, Matemática e RLM, Estatística, Contabilidade, História e Geografia do TO, redação e o simulado. Você recebe os dois."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com os links dos dois PDFs. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com os links dos dois PDFs. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."],
         ["A Papiro tem vínculo com a Polícia Civil?","Não. É um material de estudo independente, sem vínculo com a Polícia Civil do Tocantins, a SSP/TO ou o Cebraspe."]]),
  "pc-pe-agente-escrivao": dict(
@@ -136,7 +136,7 @@ PRODUTOS = {
         ["As questões são Certo/Errado?","Não. Nesta prova o Cebraspe usa múltipla escolha com cinco opções (A a E), sem desconto por erro. Por isso todas as 612 questões da apostila seguem esse formato."],
         ["Por que 2 volumes?","Para o arquivo ficar leve e abrir bem no celular. O Volume 1 traz apresentação, etapas, Legislação de PE, Constitucional, Administrativo, Penal e Legislação Penal Especial; o Volume 2 traz Processo Penal, Português, Informática, RLM, Estatística, Contabilidade, Arquivologia, redação e os 2 simulados. Você recebe os dois."],
         ["Tem o TAF?","Tem um capítulo com os índices do edital, como cada teste é executado e o que elimina, além de exames médicos, investigação social, prova de digitação do Escrivão e avaliação psicológica."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com os links dos dois PDFs. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com os links dos dois PDFs. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."],
         ["A Papiro tem vínculo com a Polícia Civil?","Não. É um material de estudo independente, sem vínculo com a Polícia Civil de Pernambuco, a Secretaria de Defesa Social ou o Cebraspe."]]),
  "pm-al-soldado": dict(
@@ -169,7 +169,7 @@ PRODUTOS = {
         ["Por que 2 volumes?","Para o arquivo ficar leve e abrir bem no celular. O Volume 1 traz apresentação, etapas, Português, Matemática, Informática, Alagoas, Administrativo, Constitucional e redação; o Volume 2 traz a legislação da PMAL, Penal, leis especiais, Processo Penal, Penal Militar, Processo Penal Militar, Direitos Humanos e o simulado. Você recebe os dois."],
         ["As questões são Certo/Errado?","Sim. Todos os 1.344 itens são no formato Certo/Errado do Cebraspe, com comentário de cada um, e o simulado tem os 120 itens da prova (50 de básicos e 70 de específicos)."],
         ["Tem o TAF?","Tem um capítulo com os índices do edital (abdominal, barra, shuttle run, corrida e natação), como cada teste é executado e as regras que eliminam, além de avaliação médica, psicológica, investigação social e toxicológico."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com os links dos dois PDFs. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com os links dos dois PDFs. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."],
         ["A Papiro tem vínculo com a PM?","Não. É um material de estudo independente, sem vínculo com a Polícia Militar de Alagoas, a SEPLAG/AL ou o Cebraspe."]]),
  "pm-sp-soldado": dict(
@@ -201,7 +201,7 @@ PRODUTOS = {
     faq=[["O edital já saiu?","Saiu. O Edital DP-4/321/26 tem 2.000 vagas, inscrições prorrogadas até 07/01/2027 no site da Vunesp (100 vagas reservadas a PcD) e prova mantida em 28/02/2027. A apostila segue esse edital, item por item."],
         ["Tem Direito Penal?","Não, porque o edital de Soldado PM SP não cobra. A apostila segue exatamente as disciplinas do edital: Português, Matemática, Conhecimentos Gerais, Informática e Administração Pública (CF, Constituição Paulista e LAI), mais Redação."],
         ["Tem o TAF?","Tem um módulo com os índices mínimos do edital, como cada teste é executado e um plano de treino, além de saúde, psicológico e investigação social."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."],
         ["Posso imprimir?","Pode. O PDF foi diagramado em A4, pronto para imprimir."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."],
         ["A Papiro tem vínculo com a PM?","Não. É um material de estudo independente, sem vínculo com a Polícia Militar do Estado de São Paulo ou com a Fundação Vunesp."]]),
@@ -238,7 +238,7 @@ PRODUTOS = {
         ["Serve para Pedagogo ou cargo de apoio?","Não é o foco. Esses cargos têm outra prova: 30 questões de Conhecimentos Específicos e nenhuma do bloco pedagógico do Professor."],
         ["Quanto vale a parte comum?","40 dos 80 pontos da objetiva. Os Conhecimentos Pedagógicos sozinhos valem 20 pontos, porque têm peso 2."],
         ["Qual é a data da prova?","21 de março de 2027, de manhã, segundo o cronograma do edital. As inscrições vão até 25 de janeiro no site da Fundação Cesgranrio."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."],
         ["A Papiro tem vínculo com a Seduc ou com a Cesgranrio?","Não. É um material de estudo independente, sem vínculo com a Secretaria de Educação do Amazonas ou com a Fundação Cesgranrio."]]),
  "bacen-tecnico": dict(
@@ -276,7 +276,7 @@ PRODUTOS = {
         ["A Papiro tem vínculo com o Banco Central?","Não. É um material de estudo independente, sem vínculo com o Banco Central do Brasil ou com a FGV."]]),
  "receita-federal": dict(
     catalogo="receita-federal", pasta="receita-federal", img="receita-federal", sumario="receita-federal",
-    titulo="Receita Federal Analista-Tributário", preco="49,90", checkout="https://pay.kiwify.com.br/EUz0ftg",
+    titulo="Receita Federal Analista-Tributário", preco="49,90", checkout="https://pay.kiwify.com.br/GnBdHxd",
     seo_titulo="Apostila Receita Federal 2027: Analista-Tributário em PDF (FGV) | Papiro",
     seo_desc="Apostila para Analista-Tributário da Receita Federal, Edital nº 1/2026 (FGV, prova em 21/03/2027): Contabilidade, Direito Tributário e Previdenciário, Legislação Tributária com CBS e Imposto Seletivo, Legislação Aduaneira, Básicos e discursiva. Cobre todo o conteúdo programático, com 451 questões comentadas. R$ 49,90.",
     chips=[["g","Edital aberto"],["","Edital nº 1/2026"],["","FGV"],["y","Prova em 21/03/2027"]],
@@ -304,7 +304,7 @@ PRODUTOS = {
         ["Tem a reforma tributária?","Tem: CBS, IBS e Imposto Seletivo pela LC 214/2025, com o que muda em 2027 e o adiamento da cobrança para 1º/03/2027 homologado pelo STF em 21/12/2026, além do Código de Defesa do Contribuinte (LC 225/2026) e das mudanças da LC 236/2026 no CTN. A versão revisada em 29/12/2026 sai pelo mesmo link de quem já comprou."],
         ["Cobre todo o edital?","Cobre. Na revisão de 29/12/2026 conferimos os 766 itens do conteúdo programático do Edital nº 1/2026, um por um, e o Módulo 14 completou os que estavam só de passagem, com remissão ao módulo de origem. Quem já comprou recebe a versão nova pelo mesmo link."],
         ["Tem a discursiva?","Tem um módulo com o método de resposta, a tabela dos temas mais prováveis e respostas-modelo comentadas."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, abre a página de acesso com o link do PDF. O acesso também chega no e-mail da compra, enviado pela Kiwify: se pagou no Pix e fechou a página, é só abrir o e-mail (confira o spam)."],
         ["Posso imprimir?","Pode. O PDF foi diagramado em A4, pronto para imprimir."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."]]),
  "bb": dict(
@@ -336,7 +336,7 @@ PRODUTOS = {
     faq=[["O edital já saiu?","Ainda não. Os aprovados do último concurso para Agente Comercial já foram convocados, e o novo edital é esperado. A apostila segue o último edital (2022, Cesgranrio), para você chegar ao edital com a teoria pronta."],
         ["Tem Vendas e Negociação e Informática?","Tem, completas: as duas somam 30 das 70 questões e recebem o mesmo cuidado que Bancários, com CDC, Estatuto da Pessoa com Deficiência e as resoluções do CMN."],
         ["Tem redação?","Tem um módulo de redação com estrutura, temas prováveis, repertório e um modelo comentado."],
-        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Salve essa página nos favoritos para baixar de novo quando quiser."],
+        ["Como recebo o material?","Logo depois do pagamento aprovado, você é levado para a página de acesso com o link do PDF. Se pagou no Pix e fechou a página, chame a gente no Instagram (@papiroconcursosofc) que reenviamos o acesso."],
         ["Posso imprimir?","Pode. O PDF foi diagramado em A4, pronto para imprimir."],
         ["Tem garantia?","Tem. São 7 dias de garantia pela Kiwify: se não gostar, pede o reembolso e recebe 100% do valor."]]),
  "inss": dict(
