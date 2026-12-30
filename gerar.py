@@ -70,7 +70,7 @@ def capa(c): return c.get("capa") or c.get("imagem", "")
 
 def header():
     itens = "".join(f'<a href="{e(c["url"])}"><img src="{e(capa(c))}" alt="" loading="lazy"><div><b>{e(c["titulo"])}</b><small>{e(c.get("orgao",""))} · R$ {e(c["a_partir_de"])}</small></div></a>' for c in abertos)
-    return f"""<div class="tb"><b>Editais abertos:</b> <a href="/bacen-tecnico/">Banco Central, nível médio</a> e <a href="/receita-federal/">Receita Federal</a></div>
+    return f"""<div class="tb"><b>Editais abertos:</b> <a href="/bacen-tecnico/">Banco Central</a>, <a href="/receita-federal/">Receita Federal</a> e <a href="/seduc-am-professor/">Seduc AM</a></div>
 <header class="hd"><div class="w">
 <a class="lg" href="/" aria-label="Papiro Concursos"><i>P</i><span>PAPIRO<small>CONCURSOS</small></span></a>
 <form class="hs" action="/" role="search">{ic('busca')}<input name="q" type="search" placeholder="Busque concurso, cargo ou matéria" aria-label="Buscar"></form>
@@ -125,6 +125,7 @@ def ficha(p):
     linhas = [("Para qual concurso", f"{c['titulo']} · {c.get('orgao','')}"), ("Situação", sit), ("Banca", p.get("resumo_banca") or c.get("banca", "")), ("Vagas", vag), ("Data da prova", prova),
               ("Formato", "PDF em A4, para ler no celular, no computador ou imprimir"), ("Tamanho", f"{pg} páginas"), ("Questões", f"{qt} {unid} com comentário"),
               ("Preço", f"R$ {p['preco']}, pagamento único (Pix, cartão ou boleto)"), ("Entrega", "Link do PDF liberado após a aprovação do pagamento"), ("Garantia", "7 dias, com reembolso pela Kiwify")]
+    if p.get("aviso"): frase += " " + p["aviso"]
     return dict(c=c, pg=pg, qt=qt, unid=unid, sit=sit, prova=prova, frase=frase, linhas=[(a, b) for a, b in linhas if b])
 def faq_de(p):
     f = ficha(p); t = p["titulo"]; xs = list(p["faq"])
@@ -307,10 +308,10 @@ def produto(p):
 <div class="kp">{kp}</div><p class="cdn" data-prova="{e(prova)}"></p></div>
 {caixa('bx-m')}
 {resumo}
-<nav class="tn" id="tn"><a href="#prova" class="on">A prova</a><a href="#conteudo">Conteúdo completo</a><a href="#dentro">Por dentro</a><a href="#bonus">O que vem junto</a><a href="#faq">Dúvidas</a></nav>
+<nav class="tn" id="tn"><a href="#prova" class="on">A prova</a><a href="#conteudo">{"Conteúdo" if p.get("aviso") else "Conteúdo completo"}</a><a href="#dentro">Por dentro</a><a href="#bonus">O que vem junto</a><a href="#faq">Dúvidas</a></nav>
 <section class="sec" id="prova" style="padding-top:56px"><span class="k">{e(p['prova_k'])}</span><h2 class="h2">{e(p['prova_t'])}</h2><p class="lead">{p['prova_d']}</p>
 <table class="tbl"><thead><tr>{ths}</tr></thead><tbody>{linhas}</tbody></table><p class="nb">{p['tabela']['nota']}</p></section>
-<section class="sec t0" id="conteudo"><span class="k">Conteúdo completo</span><h2 class="h2">Tudo o que está na apostila</h2><p class="lead">O sumário real, módulo por módulo. Abra cada um para ver os tópicos.</p><div class="ac">{acc}</div></section>
+<section class="sec t0" id="conteudo"><span class="k">{"Conteúdo" if p.get("aviso") else "Conteúdo completo"}</span><h2 class="h2">Tudo o que está na apostila</h2><p class="lead">O sumário real, módulo por módulo. Abra cada um para ver os tópicos.</p><div class="ac">{acc}</div></section>
 <section class="sec t0" id="dentro"><span class="k">Por dentro</span><h2 class="h2">Veja as páginas antes de comprar</h2><p class="lead">Quadros de atenção, tabelas, exemplos resolvidos e questões com gabarito comentado.</p><div class="pv2">{pv}</div></section>
 <section class="sec t0" id="bonus"><span class="k">O que vem junto</span><h2 class="h2">Muito além da teoria</h2><div class="bo">{bo}</div></section>
 <section class="sec t0 fq" id="faq" style="grid-template-columns:1fr;gap:10px"><div><span class="k">Dúvidas</span><h2 class="h2">Perguntas frequentes</h2></div><div>{faq}</div></section>

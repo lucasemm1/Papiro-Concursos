@@ -305,6 +305,32 @@
       "busca": "banco central bacen bcb tecnico suporte tecnico administrativo fgv federal banco nivel medio"
     },
     {
+      "id": "seduc-am-professor",
+      "status": "aberto",
+      "destaque": true,
+      "tag": "Edital aberto",
+      "tag_cor": "g",
+      "titulo": "Seduc AM",
+      "uf": "AM",
+      "orgao": "Professor, parte comum",
+      "edital": "Edital nº 01/2026 · Cesgranrio",
+      "banca": "Cesgranrio",
+      "vagas": 7862,
+      "cargos": 1,
+      "inscricoes_ate": "2027-01-25",
+      "prova": "2027-03-21",
+      "questoes": 559,
+      "cats": [
+        "prova"
+      ],
+      "ordem": 0.3,
+      "a_partir_de": "39,90",
+      "url": "/seduc-am-professor/",
+      "capa": "/img/seduc-am-professor/capa.webp",
+      "imagem": "/img/seduc-am-professor/capa.webp",
+      "busca": "seduc am amazonas professor secretaria de educacao cesgranrio manaus magisterio pedagogicos nivel superior"
+    },
+    {
       "id": "receita-federal",
       "status": "aberto",
       "destaque": true,

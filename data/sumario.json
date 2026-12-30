@@ -2488,5 +2488,160 @@
     "Gabarito e correção"
    ]
   }
+ ],
+ "seduc-am-professor": [
+  {
+   "t": "Como é o concurso de Professor da Seduc AM",
+   "i": [
+    "O concurso em números",
+    "A prova do Professor",
+    "Como esta apostila está organizada",
+    "Quanto tempo dedicar a cada parte"
+   ]
+  },
+  {
+   "t": "MÓDULO 1 · Língua Portuguesa",
+   "i": [
+    "Leitura e compreensão",
+    "Estruturação do texto e dos parágrafos",
+    "Articulação do texto: pronomes e expressões referenciais, nexos, operadores sequenciais",
+    "Significação contextual de palavras e expressões",
+    "Equivalência e transformação de estruturas",
+    "Sintaxe: processos de coordenação e subordinação",
+    "Emprego de tempos e modos verbais",
+    "Pontuação",
+    "Estrutura e formação de palavras",
+    "Pronomes: emprego, formas de tratamento e colocação",
+    "Concordância nominal e verbal",
+    "Regência nominal e verbal",
+    "Ortografia oficial",
+    "Acentuação gráfica"
+   ]
+  },
+  {
+   "t": "MÓDULO 2 · Matemática e Raciocínio Lógico",
+   "i": [
+    "Estruturas lógicas",
+    "Lógica de argumentação, negação e implicação lógica",
+    "Diagramas lógicos",
+    "Lógica das situações por meio de raciocínio matemático",
+    "Quatro operações com frações e decimais",
+    "Grandezas proporcionais, razão, proporção e divisão proporcional",
+    "Regra de três simples e composta",
+    "Porcentagem",
+    "Sistemas de medidas",
+    "Princípios de contagem e noção de probabilidade",
+    "Equações do primeiro e do segundo graus",
+    "Geometria básica",
+    "Noções de estatística, médias e leitura de gráficos"
+   ]
+  },
+  {
+   "t": "MÓDULO 3 · Geo-história do Amazonas",
+   "i": [
+    "Povos indígenas e ocupação pré-colonial da Amazônia",
+    "Conquista e colonização portuguesa",
+    "Missões religiosas e aldeamentos",
+    "Capitania de São José do Rio Negro",
+    "Adesão à Independência",
+    "Cabanagem",
+    "Criação da Província do Amazonas (1850)",
+    "Ciclo da borracha e Belle Époque manauara",
+    "Migração nordestina",
+    "Declínio da economia gomífera",
+    "Batalha da Borracha",
+    "Zona Franca de Manaus e Polo Industrial de Manaus",
+    "O Amazonas contemporâneo",
+    "Localização, limites e divisão político-administrativa",
+    "Relevo, clima, hidrografia e vegetação",
+    "População",
+    "Urbanização e rede urbana",
+    "Economia",
+    "Transporte fluvial e integração regional",
+    "Questões socioambientais",
+    "Cultura amazonense"
+   ]
+  },
+  {
+   "t": "MÓDULO 4 · Noções de Informática",
+   "i": [
+    "Conceitos de hardware e de software",
+    "Sistemas operacionais Windows e Linux: arquivos, pastas e programas",
+    "Editores de texto, planilhas e apresentações (Microsoft 365 e LibreOffice)",
+    "Internet e intranet",
+    "Computação em nuvem e armazenamento de arquivos",
+    "Segurança da informação",
+    "Noções de proteção de dados pessoais (LGPD)",
+    "Sistemas de processo eletrônico e assinatura digital",
+    "Tecnologias digitais da informação e da comunicação e a Educação"
+   ]
+  },
+  {
+   "t": "MÓDULO 5 · Legislação Educacional e do Servidor Público do Amazonas",
+   "i": [
+    "Constituição Federal: a educação nos arts. 205 a 214",
+    "Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996)",
+    "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+    "Plano Nacional de Educação 2026-2036 (Lei nº 15.388/2026)",
+    "Constituição do Estado do Amazonas: a educação (arts. 198 a 204)",
+    "Estatuto do Magistério do Estado do Amazonas (Lei nº 1.778, de 8 de janeiro de 1987)",
+    "Plano de Cargos, Carreiras e Remuneração da Seduc (Lei nº 3.951, de 4 de novembro de 2013, e alterações)",
+    "Resolução nº 138/2012 – CEE/AM (Educação Especial)",
+    "Administração pública e servidores: CF (arts. 37 a 41) e Constituição do Amazonas",
+    "Estatuto dos Funcionários Públicos Civis do Amazonas (Lei nº 1.762, de 14 de novembro de 1986, e alterações)",
+    "Normas gerais de concurso público no Amazonas (Lei nº 4.605, de 28 de maio de 2018): noções",
+    "Lei Geral de Proteção de Dados Pessoais na escola (Lei nº 13.709/2018): noções"
+   ]
+  },
+  {
+   "t": "MÓDULO 6 · Conhecimentos Pedagógicos",
+   "i": [
+    "Fundamentos históricos, filosóficos e sociológicos da educação",
+    "Concepções e tendências pedagógicas",
+    "O pensamento pedagógico brasileiro",
+    "Didática e organização do trabalho pedagógico",
+    "Currículo",
+    "BNCC, DCN Gerais e Referencial Curricular Amazonense",
+    "Projeto político-pedagógico e gestão democrática da escola",
+    "Planejamento participativo e a participação como princípio",
+    "Educação inclusiva: políticas e legislação",
+    "Educação para as relações étnico-raciais (Leis nº 10.639/2003 e nº 11.645/2008)",
+    "Educação em direitos humanos (Resolução CNE/CP nº 1/2012)",
+    "Combate à intimidação sistemática (Leis nº 13.185/2015 e nº 14.811/2024)",
+    "Educação digital e tecnologias na prática pedagógica",
+    "Uso de aparelhos eletrônicos portáteis pessoais nas escolas (Lei nº 15.100/2025)"
+   ]
+  },
+  {
+   "t": "MÓDULO 7 · Redação (prova discursiva)",
+   "i": [
+    "A redação no edital: regras que você precisa saber de cor",
+    "Como a banca avalia: os cinco critérios do item 11.4",
+    "A estrutura do texto dissertativo-argumentativo",
+    "Tese e argumentos: como planejar em 15 minutos",
+    "Repertório sobre educação: dados conferidos",
+    "Coesão e conectivos",
+    "Norma-padrão: os erros que mais tiram ponto",
+    "Erros que derrubam a nota, do mais grave ao mais leve",
+    "Checklist final (antes de entregar)",
+    "Oito propostas de tema no estilo Cesgranrio",
+    "Redações-modelo comentadas",
+    "Redação com problemas comentada"
+   ]
+  },
+  {
+   "t": "Simulado 1 · Parte comum – Professor Seduc AM",
+   "i": [
+    "Simulado 1",
+    "Proposta de redação"
+   ]
+  },
+  {
+   "t": "Simulado 2 · Parte comum – Professor Seduc AM",
+   "i": [
+    "Simulado 2",
+    "Proposta de redação"
+   ]
+  }
  ]
 }

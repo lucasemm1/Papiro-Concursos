@@ -9651,4 +9651,267 @@ Siga o [cronograma de 55 dias](/artigos/concurso-pm-pe-soldado-como-estudar-55-d
 
 **Cai Pacto de São José da Costa Rica na PM PE?** Sim. Ele está no bloco de Direitos Humanos e Legislação Extravagante do edital.
 """),
+dict(slug="concurso-seduc-am-2027-professor-edital-vagas-salario",
+titulo="Concurso Seduc AM 2027: edital, vagas, salário de professor e datas",
+desc="Concurso Seduc AM 2027: 7.862 vagas em dois editais, salário de professor de R$ 2.932,18 a R$ 5.864,31, inscrições até 25/01 e prova em 21/03. Veja o resumo.",
+data="2026-12-30", produto="seduc-am-professor", tag="Seduc AM", corpo="""
+O **concurso da Seduc AM 2027** tem edital publicado e soma **7.862 vagas** em dois editais organizados pela **Fundação Cesgranrio**. Para **professor**, a remuneração inicial é de **R$ 2.932,18** (20 horas) ou **R$ 5.864,31** (40 horas). As inscrições vão de **29 de dezembro de 2026 a 25 de janeiro de 2027**, e a prova está marcada para **21 de março de 2027**.
+
+## Resumo do concurso
+
+| Item | Informação |
+|---|---|
+| Órgão | Secretaria de Educação do Amazonas (Seduc/AM) |
+| Banca | Fundação Cesgranrio |
+| Edital nº 01/2026 | 6.608 vagas |
+| Edital nº 02/2026 (área indígena) | 1.254 vagas |
+| Cargos | Professor, Pedagogo, apoio de nível superior, Assistente Técnico e Merendeiro |
+| Professor 20 horas | R$ 2.932,18 |
+| Professor 40 horas | R$ 5.864,31 |
+| Taxa para professor | R$ 73,30 (20h) ou R$ 146,60 (40h) |
+| Prova de nível superior | 21/03/2027, de manhã |
+
+## Datas para anotar
+
+| Etapa | Data |
+|---|---|
+| Inscrições | 29/12/2026 a 25/01/2027 |
+| Pedido de isenção da taxa | até **08/01/2027** |
+| Resultado final da isenção | 22/01/2027 |
+| Pagamento da taxa | até 27/01/2027 |
+| Cartão de confirmação | 03/03/2027 |
+| Prova objetiva e redação | 21/03/2027 |
+| Gabaritos | 22/03/2027 |
+| Notas da objetiva | 23/04/2027 |
+| Resultado final | 16/08/2027 |
+
+O prazo que vence primeiro é o da isenção. Veja [quem tem direito e como pedir](/artigos/concurso-seduc-am-2027-inscricao-isencao-taxa/).
+
+## Etapas para professor
+
+1. **Prova objetiva**, com 50 questões.
+2. **Redação**, na mesma manhã, valendo 100 pontos.
+3. **Avaliação de títulos**, só classificatória, com até 10 pontos.
+
+São corrigidas as redações dos aprovados na objetiva até o limite de **seis vezes o número de vagas** da ampla concorrência na opção escolhida, com os empatados na última posição. Entenda [o que cai na prova e o mínimo para passar](/artigos/concurso-seduc-am-2027-professor-o-que-cai-na-prova/).
+
+## Onde são as provas
+
+O edital prevê provas em **Manaus** e em outros **61 municípios** do Amazonas.
+
+## Perguntas frequentes
+
+**Até quando vão as inscrições do concurso da Seduc AM?** Até 25 de janeiro de 2027, no site da Fundação Cesgranrio.
+
+**Quanto ganha um professor da Seduc AM?** A remuneração inicial do edital é de R$ 2.932,18 para 20 horas e de R$ 5.864,31 para 40 horas.
+
+**Qual é a validade do concurso?** Dois anos a partir da homologação, com possibilidade de uma prorrogação por igual período.
+
+**Tem prova de títulos?** Tem, para Professor e Pedagogo aprovados na redação. Vale até 10 pontos e só classifica.
+
+Datas podem mudar por retificação. Confirme sempre no site da Fundação Cesgranrio.
+"""),
+dict(slug="concurso-seduc-am-2027-inscricao-isencao-taxa",
+titulo="Isenção da taxa do concurso Seduc AM 2027: quem tem direito e até quando pedir",
+desc="Isenção da taxa do concurso Seduc AM 2027: pedido até 8 de janeiro. Veja quem tem direito, valores por cargo e as datas de inscrição e pagamento.",
+data="2026-12-30", produto="seduc-am-professor", tag="Seduc AM", corpo="""
+O pedido de **isenção da taxa do concurso da Seduc AM** pode ser feito de **29 de dezembro de 2026 a 8 de janeiro de 2027**, no site da Fundação Cesgranrio. Têm direito, entre outros, inscritos no CadÚnico, desempregados, doadores de sangue e pessoas com deficiência. Para professor, a taxa é de **R$ 73,30** (20 horas) ou **R$ 146,60** (40 horas).
+
+## Quem pode pedir
+
+O edital lista estes grupos:
+
+- membro de família de baixa renda inscrita no **CadÚnico**;
+- pessoa **desempregada**;
+- **doador de sangue**, com pelo menos três doações em 12 meses, e doador de órgãos ou de medula;
+- quem **trabalhou em eleições**, em pelo menos dois pleitos;
+- **jurado** que atuou em pelo menos duas sessões do Tribunal do Júri no Amazonas;
+- **doadora de leite materno**, com pelo menos três doações em 12 meses;
+- **pessoa com deficiência**, com laudo que comprove a condição.
+
+Cada caso tem um documento próprio. Leia o item 7 do edital antes de enviar, porque pedido com documento errado é indeferido.
+
+## Calendário da isenção
+
+| Etapa | Data |
+|---|---|
+| Pedido | 29/12/2026 a 08/01/2027 |
+| Resultado preliminar | 15/01/2027 |
+| Recurso | 18 a 20/01/2027 |
+| Situação final | 22/01/2027 |
+| Último dia para pagar, se for negado | 27/01/2027 |
+
+Repare na folga: quem tiver o pedido negado ainda tem alguns dias para pagar e continuar no concurso.
+
+## Quanto custa a inscrição
+
+| Cargo | Taxa |
+|---|---|
+| Professor ou Pedagogo 40 horas | R$ 146,60 |
+| Professor ou Pedagogo 20 horas | R$ 73,30 |
+| Apoio de nível superior | R$ 62,05 |
+| Assistente Técnico | R$ 50,50 |
+| Merendeiro | R$ 38,89 |
+
+O pagamento é por boleto gerado no sistema ou pelo Pix do QR Code impresso nesse boleto.
+
+## Depois de se inscrever
+
+Com a inscrição feita, comece pela parte da prova que é igual para todas as disciplinas: veja o [cronograma de estudo até 21 de março](/artigos/concurso-seduc-am-2027-professor-cronograma-de-estudo/) e o [resumo do edital](/artigos/concurso-seduc-am-2027-professor-edital-vagas-salario/).
+
+## Perguntas frequentes
+
+**Até quando posso pedir isenção no concurso da Seduc AM?** Até 8 de janeiro de 2027.
+
+**Doador de sangue tem isenção?** Tem, com pelo menos três doações no período de 12 meses, comprovadas como o edital pede.
+
+**Posso pagar por Pix?** Pode, mas só pelo QR Code impresso no boleto da inscrição.
+
+**Se a isenção for negada, perco a inscrição?** Não. Você pode recorrer de 18 a 20 de janeiro e, se não der certo, pagar a taxa até 27 de janeiro de 2027.
+"""),
+dict(slug="concurso-seduc-am-2027-professor-o-que-cai-na-prova",
+titulo="O que cai na prova de professor da Seduc AM 2027: matérias, pesos e mínimo",
+desc="Prova de professor da Seduc AM 2027: 50 questões, 80 pontos e redação. Veja quantas questões por matéria, os pesos e quanto fazer para ser aprovado.",
+data="2026-12-30", produto="seduc-am-professor", tag="Seduc AM", corpo="""
+A **prova de professor da Seduc AM 2027** tem **50 questões** de múltipla escolha, com cinco alternativas, que somam **80 pontos**, e uma **redação** de 100 pontos. Para passar na objetiva é preciso fazer **pelo menos 40 pontos** e **não zerar nenhum bloco**. A banca é a **Fundação Cesgranrio**, e tudo acontece na manhã de 21 de março de 2027, em 4 horas.
+
+## Questões e pesos por matéria
+
+| Matéria | Questões | Peso | Pontos |
+|---|---|---|---|
+| Língua Portuguesa | 8 | 1 | 8 |
+| Matemática e Raciocínio Lógico | 3 | 1 | 3 |
+| Geo-história do Amazonas | 3 | 1 | 3 |
+| Noções de Informática | 2 | 1 | 2 |
+| Legislação Educacional e do Servidor do AM | 4 | 1 | 4 |
+| Conhecimentos Pedagógicos | 10 | 2 | **20** |
+| Conhecimentos Específicos da disciplina | 20 | 2 | **40** |
+| **Total** | **50** | | **80** |
+
+## O que a conta mostra
+
+- A **parte comum**, igual para todas as disciplinas, tem 30 questões e vale **40 pontos**, metade da prova.
+- Os **Conhecimentos Pedagógicos** valem 20 pontos, o mesmo que **todas as cinco matérias de Conhecimentos Gerais juntas**.
+- Uma questão de Pedagógicos rende o dobro de uma de Português.
+
+Exemplo: quem acerta 14 das 20 de Gerais (14 pontos), 8 das 10 de Pedagógicos (16 pontos) e 10 das 20 de Específicos (20 pontos) soma **50 pontos** e passa do mínimo com folga, mesmo com metade dos Específicos.
+
+## O que estudar em cada matéria comum
+
+- **Português:** leitura, reescrita de frases, pronomes, concordância, regência, pontuação e ortografia.
+- **Matemática e RL:** estruturas lógicas, porcentagem, regra de três, medidas, contagem e leitura de gráficos.
+- **Geo-história do Amazonas:** povos indígenas, Cabanagem, ciclo da borracha, Zona Franca, relevo, rios e economia.
+- **Informática:** Windows e Linux, editores de texto e planilhas, internet, nuvem, segurança e LGPD.
+- **Legislação:** Constituição, LDB, ECA, Plano Nacional de Educação, Estatuto do Magistério e plano de carreira da Seduc.
+- **Pedagógicos:** tendências pedagógicas, didática, currículo, BNCC, gestão democrática, inclusão e relações étnico-raciais.
+
+## A redação
+
+É um texto **dissertativo-argumentativo** que vale 100 pontos, com **mínimo de 50**. Só são corrigidas as redações de quem passou na objetiva, até seis vezes o número de vagas da opção.
+
+Organize as semanas com o [cronograma de estudo até a prova](/artigos/concurso-seduc-am-2027-professor-cronograma-de-estudo/).
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova de professor da Seduc AM?** São 50 questões objetivas, com cinco alternativas, e uma redação.
+
+**Quantos pontos preciso fazer para passar?** Pelo menos 40 dos 80 pontos da objetiva, sem zerar nenhum bloco, e no mínimo 50 dos 100 pontos da redação.
+
+**A prova muda conforme a disciplina?** Só nas 20 questões de Conhecimentos Específicos. As outras 30 seguem o mesmo programa para todas as disciplinas.
+
+**Cai Geografia e História do Amazonas?** Cai. São 3 questões de Geo-história do Amazonas.
+"""),
+dict(slug="concurso-seduc-am-2027-professor-cronograma-de-estudo",
+titulo="Cronograma de estudo Seduc AM 2027: 11 semanas até a prova de professor",
+desc="Cronograma de estudo para professor da Seduc AM 2027: 11 semanas, de 4 de janeiro a 21 de março, com a divisão do tempo por peso de cada matéria.",
+data="2026-12-30", produto="seduc-am-professor", tag="Seduc AM", corpo="""
+Do dia **4 de janeiro ao dia 21 de março de 2027** são **11 semanas** até a prova de professor da Seduc AM. A melhor divisão segue os pontos: metade do tempo para os **Conhecimentos Específicos** da sua disciplina, um quarto para os **Pedagógicos** e um quarto para os **Conhecimentos Gerais**, com uma redação por semana.
+
+## Por que dividir assim
+
+| Bloco | Pontos | Parte da prova | Em 12 horas por semana |
+|---|---|---|---|
+| Conhecimentos Específicos | 40 | 50% | 6 horas |
+| Conhecimentos Pedagógicos | 20 | 25% | 3 horas |
+| Conhecimentos Gerais | 20 | 25% | 3 horas |
+
+Tem menos tempo? Mantenha a proporção. O que não pode é deixar um bloco de lado, porque quem zera qualquer um deles está fora.
+
+## Semana a semana (parte comum)
+
+| Semana | Pedagógicos | Gerais |
+|---|---|---|
+| 1 (04 a 10/01) | Fundamentos da educação | Português: leitura e coesão |
+| 2 (11 a 17/01) | Tendências pedagógicas | Legislação: Constituição e LDB |
+| 3 (18 a 24/01) | Pensamento pedagógico brasileiro | Português: sintaxe e verbos |
+| 4 (25 a 31/01) | Didática e avaliação | Legislação: ECA e PNE |
+| 5 (01 a 07/02) | Currículo e BNCC | Geo-história: da colonização à borracha |
+| 6 (08 a 14/02) | Projeto pedagógico e gestão | Geo-história: Zona Franca e geografia |
+| 7 (15 a 21/02) | Educação inclusiva | Legislação: Estatuto do Magistério e carreira |
+| 8 (22 a 28/02) | Relações étnico-raciais e direitos humanos | Matemática e Raciocínio Lógico |
+| 9 (01 a 07/03) | Bullying, educação digital e celular na escola | Informática e LGPD |
+| 10 (08 a 14/03) | Simulado e revisão dos erros | Português: norma-padrão e revisão |
+| 11 (15 a 20/03) | Revisão curta | Resumos de leis e datas |
+
+## Redação: uma por semana
+
+Escreva sobre temas de educação, à mão e com tempo marcado. São 4 horas para tudo no dia, então treine terminar o texto em cerca de 1 hora.
+
+## Datas que não podem passar
+
+- **08/01:** fim do pedido de isenção.
+- **25/01:** fim das inscrições.
+- **27/01:** último dia para pagar.
+- **03/03:** cartão de confirmação com o local de prova.
+
+Confira também [o que cai e o mínimo para passar](/artigos/concurso-seduc-am-2027-professor-o-que-cai-na-prova/) e [quem tem direito à isenção](/artigos/concurso-seduc-am-2027-inscricao-isencao-taxa/).
+
+## Perguntas frequentes
+
+**Dá tempo de estudar para a Seduc AM a partir de janeiro?** São 11 semanas completas entre 4 de janeiro e a prova. Dá para passar por todo o programa se você mantiver um ritmo semanal e priorizar o que vale mais pontos.
+
+**Por onde começar?** Pelos Conhecimentos Específicos da sua disciplina e pelos Pedagógicos, que têm peso 2 e somam 60 dos 80 pontos.
+
+**Vale a pena estudar Informática?** Vale, mas com pouco tempo: são 2 questões de peso 1.
+"""),
+dict(slug="apostila-seduc-am-professor-2027-como-escolher",
+titulo="Apostila Seduc AM 2027 para professor: o que conferir antes de comprar",
+desc="Vai comprar apostila para professor da Seduc AM 2027? Veja o que conferir: edital, banca, parte comum, Específicos da disciplina, leis atualizadas e redação.",
+data="2026-12-30", produto="seduc-am-professor", tag="Seduc AM", corpo="""
+Antes de comprar uma **apostila para professor da Seduc AM 2027**, confira três pontos: se ela segue o **Edital nº 01/2026**, se foi feita para a **Fundação Cesgranrio** e se diz com clareza se inclui ou não os **Conhecimentos Específicos** da sua disciplina, que são 20 das 50 questões. Esse último ponto é o que mais gera confusão.
+
+## Parte comum e parte específica
+
+| | Parte comum | Específicos |
+|---|---|---|
+| Questões | 30 | 20 |
+| Pontos | 40 | 40 |
+| Igual para todas as disciplinas? | Sim | Não |
+
+Uma apostila só com a parte comum serve para qualquer disciplina, mas precisa ser completada com o conteúdo da sua área. Uma apostila anunciada como completa precisa dizer **para qual disciplina** ela é.
+
+## Lista do que conferir
+
+1. **O edital certo.** O programa está no Anexo III do Edital nº 01/2026. Material de concurso antigo da Seduc não serve.
+2. **A banca.** A Cesgranrio usa cinco alternativas. Treinar com Certo ou Errado não ajuda.
+3. **Leis atualizadas.** O Plano Nacional de Educação é de 2026, e a LDB e o ECA tiveram mudanças recentes.
+4. **Leis do Amazonas.** Estatuto do Magistério, plano de carreira da Seduc e Estatuto dos Funcionários Públicos caem no bloco de Legislação.
+5. **Geo-história do Amazonas.** É matéria própria desse concurso e quase nunca aparece em apostila genérica.
+6. **Redação.** Vale 100 pontos e elimina quem faz menos de 50.
+7. **Amostra.** Veja páginas e sumário antes de pagar.
+
+## Sobre a nossa apostila
+
+A [apostila Seduc AM Professor](/seduc-am-professor/) da Papiro cobre **só a parte comum e a redação**, em 436 páginas, com 559 questões comentadas e 2 simulados. Ela **não inclui os Conhecimentos Específicos**. O sumário completo e páginas de amostra estão na página dela, para você comparar.
+
+Se ainda está decidindo, comece pelo [resumo do edital](/artigos/concurso-seduc-am-2027-professor-edital-vagas-salario/).
+
+## Perguntas frequentes
+
+**A mesma apostila serve para todas as disciplinas?** A parte comum serve. As 20 questões de Conhecimentos Específicos mudam conforme a disciplina.
+
+**Serve para Professor de 20 e de 40 horas?** Serve. A estrutura da prova é a mesma nos dois casos.
+
+**Posso usar apostila de outro estado?** Para Português, Matemática e Pedagógicos, ajuda. Para Geo-história do Amazonas e leis estaduais, não.
+"""),
 ]
