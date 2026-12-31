@@ -96,7 +96,7 @@ Sempre confira as informações no edital oficial e nos comunicados da Vunesp, q
 dict(slug="taf-pm-sp-soldado-2027-indices-do-edital",
 titulo="TAF PM SP Soldado 2027: índices do edital e como é cada teste",
 desc="TAF PM SP 2027: índices mínimos do edital para homens e mulheres na barra, abdominal remador, 50 m e 2.400 m, com regras de repetição e dicas de treino.",
-data="2026-12-22", produto="pm-sp-soldado", tag="PM SP", corpo="""
+data="2026-12-22", atualizado="2026-12-31", produto="pm-sp-soldado", tag="PM SP", corpo="""
 O **TAF da PM SP** (Exames de Aptidão Física) é a segunda etapa do concurso de **Aluno-Soldado**, Edital DP-4/321/26. Ele é **eliminatório**: não dá pontos, mas quem não atinge o índice mínimo em qualquer teste está fora. São convocados os **12.000 candidatos** mais bem classificados na prova escrita.
 
 Abaixo estão os índices que constam no **Anexo D do edital**, chamado de Índice de Suficiência Física (ISF).
@@ -164,6 +164,16 @@ Procure um médico antes de começar a treinar forte e, se puder, um profissiona
 - Altura mínima: 1,60 m (H) e 1,55 m (M).
 
 Confira sempre o edital e o edital de convocação para o TAF, que trazem local, horário e eventuais retificações.
+
+## Perguntas frequentes
+
+**Quais são os testes do TAF da PM SP?** Barra fixa (flexão para homens e isometria para mulheres), abdominal remador, corrida de 50 metros e corrida de 2.400 metros.
+
+**Qual é o tempo da corrida de 2.400 m na PM SP?** Até 13 minutos para homens e até 15 minutos para mulheres, sem direito a repetição.
+
+**O índice do TAF da PM SP muda com a idade?** Não. O Anexo D do edital traz um índice único para cada sexo, igual para todas as idades.
+
+**Quantos candidatos vão para o TAF da PM SP?** Os 12.000 mais bem classificados nos Exames de Conhecimentos, além dos empatados na nota de corte.
 """),
 dict(slug="o-que-cai-na-prova-da-pm-sp-soldado-vunesp",
 titulo="O que cai na prova da PM SP Soldado: conteúdo do edital e peso de cada matéria",
@@ -2982,7 +2992,7 @@ Regras dessa delegação:
 dict(slug="concurso-pm-al-soldado-edital-vagas-salario-requisitos",
 titulo="Concurso PM AL Soldado: edital, vagas, salário, requisitos e data da prova",
 desc="Concurso PM AL Soldado: 1.000 vagas, R$ 6.067,51 após o curso, requisitos, etapas e prova Cebraspe em 17/01/2027. O resumo do Edital nº 1 – PMAL.",
-data="2026-12-24", atualizado="2026-12-29", produto="pm-al-soldado", tag="PM AL", corpo="""
+data="2026-12-24", atualizado="2026-12-31", produto="pm-al-soldado", tag="PM AL", corpo="""
 O **concurso PM AL** para **Soldado** está na reta final: as provas objetivas e a discursiva estão marcadas para **17 de janeiro de 2027**, aplicadas pelo **Cebraspe** em **Maceió e Arapiraca**. O certame é regido pelo **Edital nº 1 – PMAL, de 19 de março de 2026**, que já recebeu várias retificações (entre elas a que incluiu vagas para pessoas com deficiência e reabriu as inscrições). Este resumo junta o que mais se pergunta sobre o edital.
 
 ## Resumo do edital de Soldado
@@ -2995,10 +3005,10 @@ O **concurso PM AL** para **Soldado** está na reta final: as provas objetivas e
 | Vagas imediatas por grupo | 375 ampla concorrência, 25 PcD e 100 pessoas pretas, pardas, indígenas e quilombolas |
 | Remuneração | R$ 2.354,67 como Soldado-Aluno no curso de formação e R$ 6.067,51 após o CFP |
 | Escolaridade | ensino médio completo |
-| Provas objetivas e discursiva | 17/01/2027, à tarde, com 4h30 de duração |
+| Provas objetivas e discursiva | 17/01/2027, das 15h30 às 20h (portões das 14h às 15h) |
 | Locais de prova | Maceió e Arapiraca |
 
-As inscrições já terminaram (o prazo reaberto foi de 14/09 a 16/10/2026). Quem se inscreveu deve acompanhar no site do Cebraspe a convocação com o local de prova, que sai perto da data.
+As inscrições já terminaram (o prazo reaberto foi de 14/09 a 16/10/2026). O **Edital nº 19 – PMAL**, de 29/12/2026, definiu os horários: para Soldado, os **portões abrem às 14h e fecham às 15h**, e a prova começa às **15h30** (horário de Brasília). O local de prova pode ser consultado no site do Cebraspe **a partir de 8 de janeiro de 2027**. Veja [o que levar e as regras do dia da prova](/artigos/prova-pm-al-soldado-17-de-janeiro-horario-local-o-que-levar/).
 
 ## Requisitos para ser Soldado PM AL
 
@@ -3040,6 +3050,7 @@ Quem passa em tudo é convocado para o **Curso de Formação de Praças (CFP)**,
 
 | Evento | Data |
 |---|---|
+| Consulta ao local de prova | a partir de 08/01/2027 |
 | Provas objetivas e discursiva | 17/01/2027 |
 | Gabaritos preliminares (consulta) | 19 a 26/01/2027 |
 | Divulgação dos gabaritos | 27/01/2027 |
@@ -3073,7 +3084,7 @@ Veja [o que cai em cada disciplina](/artigos/o-que-cai-na-prova-pm-al-soldado-ce
 
 ## Perguntas frequentes
 
-**Quando é a prova da PM AL para Soldado?** As provas objetivas e a discursiva são em 17 de janeiro de 2027, à tarde, em Maceió e Arapiraca.
+**Quando é a prova da PM AL para Soldado?** Em 17 de janeiro de 2027, em Maceió e Arapiraca. Os portões fecham às 15h e a prova começa às 15h30; o local sai em 8 de janeiro.
 
 **Quanto ganha um Soldado da PM AL?** R$ 2.354,67 como Soldado-Aluno no curso de formação e R$ 6.067,51 depois do curso.
 
@@ -3087,7 +3098,7 @@ Veja [o que cai em cada disciplina](/artigos/o-que-cai-na-prova-pm-al-soldado-ce
 dict(slug="taf-pm-al-soldado-indices-edital-cebraspe",
 titulo="TAF PM AL Soldado: índices do edital e como é cada teste",
 desc="TAF PM AL Soldado: índices mínimos de barra, isometria, abdominal, shuttle run, corrida e natação, como cada teste é executado e o que elimina.",
-data="2026-12-24", produto="pm-al-soldado", tag="PM AL", corpo="""
+data="2026-12-24", atualizado="2026-12-31", produto="pm-al-soldado", tag="PM AL", corpo="""
 O **TAF da PM AL** é a primeira etapa depois das provas escritas e elimina quem não atingir o índice mínimo em **qualquer** um dos testes. Não há nota para quem vai além do mínimo: o teste é de apto ou inapto. Por isso, a pergunta certa não é "quanto eu faço", e sim "eu chego no índice com folga, mesmo nervoso e no dia que a banca escolher?". Abaixo estão os índices e as regras do Edital nº 1 – PMAL (Cebraspe).
 
 ## Índices mínimos do TAF PM AL
@@ -3167,6 +3178,16 @@ Se você tem algum problema de saúde, passe por avaliação médica antes de in
 - Índices femininos: 30 abdominais, 10 s de isometria, 13 s no shuttle run, 1.800 m em 13 min e 50 m em 1min05.
 - Só o shuttle run tem duas tentativas; o resto é tentativa única.
 - É apto ou inapto: o objetivo é passar com folga, sem surpresas técnicas.
+
+## Perguntas frequentes
+
+**Quantas barras o homem precisa fazer no TAF da PM AL?** Quatro repetições, com o queixo acima da barra e volta à extensão completa dos braços, em uma tentativa.
+
+**Qual é o tempo da corrida no TAF da PM AL?** Homens precisam correr 2.000 m em até 11 minutos; mulheres, 1.800 m em até 13 minutos.
+
+**Tem natação no TAF da PM AL?** Sim. São 50 metros em até 1min05, em qualquer estilo, para homens e mulheres, no terceiro dia de testes.
+
+**Posso repetir algum teste do TAF da PM AL?** Só o shuttle run tem duas tentativas. Os demais testes são de tentativa única.
 """),
 
 dict(slug="prova-cebraspe-certo-ou-errado-como-funciona-um-erro-anula-um-acerto",
@@ -4153,7 +4174,7 @@ PC PE 2027: 1.270 vagas (1.200 Agente e 70 Escrivão), R$ 5.667,92, nível super
 dict(slug="taf-pc-pe-agente-escrivao-indices-do-edital",
 titulo="TAF PC PE Agente e Escrivão: índices do edital e como é cada teste",
 desc="TAF PC PE: índices mínimos de barra, impulsão horizontal, natação de 50 m e corrida de 12 minutos para homens e mulheres, regras de execução e o que elimina.",
-data="2026-12-25", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+data="2026-12-25", atualizado="2026-12-31", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
 A **prova de capacidade física (TAF) da PC PE** é eliminatória: quem não atinge o mínimo em **qualquer** teste está fora, não importa a nota da prova objetiva. Pelo cronograma do Edital nº 1 – PCPE/2026 (Cebraspe), o TAF de Agente e Escrivão está previsto para **30 de julho a 11 de agosto de 2027**, em **Recife**. Parece longe, mas quem nada mal ou não faz barra precisa de meses de treino. Veja os índices e as regras.
 
 ## Índices mínimos do TAF PC PE
@@ -4234,6 +4255,16 @@ Antes de intensificar os treinos, faça uma avaliação médica.
 ## Resumo final
 
 TAF PC PE: barra (3 repetições para homens, 15 s de isometria para mulheres), impulsão (1,65 m e 1,35 m), natação de 50 m (70 s e 80 s) e corrida de 12 minutos (2.200 m e 1.800 m). Previsto para 30/07 a 11/08/2027, em Recife, com atestado médico de até 15 dias.
+
+## Perguntas frequentes
+
+**Quando é o TAF da PC PE?** O cronograma prevê a prova de capacidade física de 30 de julho a 11 de agosto de 2027, em Recife.
+
+**Quais são os testes do TAF da PC PE?** Barra (dinâmica para homens e estática para mulheres), impulsão horizontal, natação de 50 metros e corrida de 12 minutos.
+
+**Quanto preciso correr no TAF da PC PE?** 2.200 metros em 12 minutos para homens e 1.800 metros para mulheres, em tentativa única.
+
+**O atestado médico do TAF da PC PE tem prazo?** Sim. Deve ter sido emitido há no máximo 15 dias e declarar que o candidato está apto, sem restrições, para os testes.
 """),
 
 dict(slug="prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao", atualizado="2026-12-30",
@@ -5095,7 +5126,7 @@ As datas são as do Anexo I do edital e podem mudar por retificação. A última
 dict(slug="taf-pm-pe-soldado-2027-indices-do-edital",
 titulo="TAF PM PE Soldado 2027: índices do edital, exercícios e regras de execução",
 desc="TAF da PM PE para Soldado: barra, salto, natação de 50 m, abdominal remador e corrida de 2.400 m com os índices mínimos do edital para homens e mulheres.",
-data="2026-12-26", produto="pm-pe-soldado", tag="PM PE", corpo="""
+data="2026-12-26", atualizado="2026-12-31", produto="pm-pe-soldado", tag="PM PE", corpo="""
 O **TAF da PM PE** (no edital, **Exame de Aptidão Física**) é eliminatório: ou você atinge o índice mínimo em todos os testes, ou está fora, não importa a nota da prova escrita. Pelo cronograma do **Edital 001/2026 – PMPE**, o teste está previsto para **23 de julho a 1º de agosto de 2027**. Parece longe, mas quem começa a treinar só depois do resultado da objetiva costuma chegar no limite.
 
 Aqui estão os cinco testes, os índices exatos para homens e mulheres e as regras que mais eliminam candidatos.
@@ -5177,6 +5208,16 @@ Se você tem algum problema de saúde, passe por avaliação médica antes de au
 - Mulheres: 25 s na barra, 2,80 m, 50 m em 1 min 10 s, 36 abdominais, 2.400 m em 13 min 30 s.
 - Uma tentativa em tudo, menos no salto (até 3).
 - Previsto para 23/07 a 01/08/2027.
+
+## Perguntas frequentes
+
+**Quando é o TAF da PM PE?** O cronograma do Edital 001/2026 prevê o Exame de Aptidão Física de 23 de julho a 1º de agosto de 2027.
+
+**Quantas barras o homem precisa fazer na PM PE?** Cinco repetições dinâmicas, sem balanço do corpo e sem impulso com as pernas. Mulheres fazem 25 segundos de isometria.
+
+**Qual é o tempo da corrida de 2.400 m na PM PE?** Até 11 min 30 s para homens e até 13 min 30 s para mulheres.
+
+**Qual teste do TAF da PM PE tem mais de uma tentativa?** Só o salto em distância parado, com até três tentativas. Os outros quatro testes têm tentativa única.
 """),
 dict(slug="o-que-cai-na-prova-pm-pe-soldado-instituto-aocp",
 titulo="O que cai na prova da PM PE Soldado: conteúdo do edital e como estudar",
@@ -6102,7 +6143,7 @@ Veja [o que cai em cada matéria](/artigos/o-que-cai-prova-pc-to-oficial-investi
 dict(slug="taf-pc-to-oficial-investigador-indices-edital-cebraspe",
 titulo="TAF PC TO Oficial Investigador: índices do edital e como é cada teste",
 desc="TAF PC TO 2027: flexão, abdominal, shuttle run e corrida de 12 minutos com os índices mínimos do edital para homens e mulheres, regras e dicas de treino.",
-data="2026-12-27", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+data="2026-12-27", atualizado="2026-12-31", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
 O **TAF da PC TO** é a etapa física do concurso de **Oficial Investigador** da Polícia Civil do Tocantins (Edital nº 1 – PCTO/2026, Cebraspe). Ele é **eliminatório**: não dá nota, mas quem não atinge o mínimo em qualquer teste está fora. A boa notícia é que os índices são conhecidos desde já, então dá para treinar com meta clara enquanto estuda para a prova de abril.
 
 ## Os quatro testes e os índices mínimos
@@ -6166,6 +6207,16 @@ Para flexão e abdominal, faça séries até perto da falha, 3 vezes por semana,
 ## Resumo final
 
 TAF PC TO Oficial Investigador: flexão (25 H / 20 M), abdominal (35 H / 28 M), shuttle run (12 s H / 14 s M) e corrida de 12 minutos (2.200 m H / 1.800 m M), nessa ordem, com segunda tentativa só nos três primeiros testes. Comece agora com treino de corrida, que é o teste que mais reprova.
+
+## Perguntas frequentes
+
+**Quais são os testes do TAF da PC TO?** Flexão de braços, flexão abdominal, shuttle run e corrida de 12 minutos, nessa ordem.
+
+**Quantas flexões preciso fazer no TAF da PC TO?** 25 em um minuto para homens, em quatro apoios, e 20 para mulheres, em seis apoios.
+
+**Quanto preciso correr no TAF da PC TO?** 2.200 metros em 12 minutos para homens e 1.800 metros para mulheres, sem segunda tentativa.
+
+**Tem exame toxicológico no TAF da PC TO?** Sim. Há coleta de urina logo depois dos testes, e resultado positivo elimina.
 """),
 dict(slug="o-que-cai-prova-pc-to-oficial-investigador-conteudo-edital",
 titulo="O que cai na prova da PC TO Oficial Investigador: matérias, questões e como estudar",
@@ -9913,5 +9964,730 @@ Se ainda está decidindo, comece pelo [resumo do edital](/artigos/concurso-seduc
 **Serve para Professor de 20 e de 40 horas?** Serve. A estrutura da prova é a mesma nos dois casos.
 
 **Posso usar apostila de outro estado?** Para Português, Matemática e Pedagógicos, ajuda. Para Geo-história do Amazonas e leis estaduais, não.
+"""),
+dict(slug="prova-pm-al-soldado-17-de-janeiro-horario-local-o-que-levar",
+titulo="Prova PM AL Soldado 2027: horário, local de prova e o que levar em 17/01",
+desc="Prova PM AL Soldado em 17/01/2027: portões das 14h às 15h, início às 15h30, local a partir de 08/01 e a lista do que levar e do que é proibido.",
+data="2026-12-31", produto="pm-al-soldado", tag="PM AL", corpo="""
+A prova de **Soldado da PM AL** é no domingo, **17 de janeiro de 2027**, à tarde, em **Maceió e Arapiraca**. Os **portões abrem às 14h e fecham às 15h**, e a prova começa às **15h30**, com **4h30 de duração** (termina às 20h, horário de Brasília). O local de cada candidato pode ser consultado no site do **Cebraspe a partir de 8 de janeiro de 2027**, conforme o Edital nº 19 – PMAL, publicado no Diário Oficial do Estado em 29/12/2026.
+
+## Horários do dia 17 de janeiro
+
+| Momento | Horário (Brasília) |
+|---|---|
+| Abertura dos portões | 14h |
+| Fechamento dos portões | 15h |
+| Início das provas | 15h30 |
+| Saída liberada (sem levar o caderno) | a partir das 16h30 |
+| Saída levando o caderno de provas | a partir das 19h45 |
+| Fim da prova | 20h |
+
+Os dois últimos horários são a conta das regras do edital: o candidato precisa ficar **pelo menos uma hora** no local depois do início (item 18.15) e só pode levar o caderno nos **últimos 15 minutos** (item 18.18). Os candidatos a **Oficial** fazem a prova de manhã, então não estranhe o movimento no local se você chegar cedo.
+
+O edital pede chegada com **pelo menos uma hora de antecedência** do início (item 18.9) e não admite ninguém depois do horário fixado (item 18.14). Na prática, quem chega às 15h01 perdeu o concurso: não há segunda chamada (item 18.20).
+
+## Onde consultar o local de prova
+
+A partir de **8 de janeiro**, a consulta é individual, na página do concurso no site do Cebraspe, com CPF e senha da inscrição. Faça três coisas assim que ver o endereço:
+
+1. salve um print da tela de consulta no celular e imprima uma cópia;
+2. veja o trajeto num domingo à tarde, com o trânsito e o transporte que você vai usar;
+3. confirme se o local é em **Maceió ou Arapiraca**, conforme a cidade escolhida na inscrição.
+
+## O que levar
+
+O item 18.9.1 do edital permite só três coisas:
+
+- **caneta esferográfica de tinta preta, de material transparente** (leve duas);
+- **comprovante de inscrição** ou de pagamento da taxa;
+- **documento de identidade original com foto**.
+
+São aceitos, entre outros, carteiras de identidade civil e militar, carteiras de conselhos profissionais, passaporte brasileiro, certificado de reservista e **CNH no modelo com foto**. Documentos digitais só valem abertos no aplicativo oficial.
+
+**Não valem:** certidão de nascimento, CPF, título de eleitor, carteira de estudante e **cópia de documento, mesmo autenticada** (item 18.10.1). Se perdeu o documento, o edital aceita boletim de ocorrência emitido há no máximo **90 dias**, com identificação especial (item 18.12).
+
+## O que é proibido
+
+| Proibido | Observação |
+|---|---|
+| Celular, relógio (inclusive inteligente), fone e calculadora | vão desligados num envelope porta-objetos lacrado, embaixo da cadeira |
+| Lápis, lapiseira, borracha e marca-texto | o rascunho é feito com a caneta |
+| Óculos escuros, protetor auricular, boné e chapéu | |
+| Garrafa ou embalagem que não seja transparente | leve água e lanche em embalagem transparente |
+| Arma branca | |
+
+Desligue o celular antes de entrar na sala, não deixe só no silencioso: o edital exige o aparelho desligado dentro do envelope.
+
+## Como dividir as 4h30
+
+São **120 itens Certo ou Errado** (50 da P1 e 70 da P2) e uma **redação de até 30 linhas**, tudo no mesmo tempo. Uma divisão que fecha a conta:
+
+| Bloco | Tempo | Faixa de horário |
+|---|---|---|
+| P2 – Conhecimentos específicos (70 itens) | 1h35 | 15h30 a 17h05 |
+| P1 – Conhecimentos básicos (50 itens) | 1h10 | 17h05 a 18h15 |
+| Redação: rascunho | 40 min | 18h15 a 18h55 |
+| Redação: texto definitivo | 25 min | 18h55 a 19h20 |
+| Folha de respostas | 25 min | 19h20 a 19h45 |
+| Margem | 15 min | 19h45 a 20h |
+
+Começar pela P2 é uma escolha consciente: ela tem mais itens e decide o desempate. Se preferir começar pela redação, mantenha os mesmos tempos por bloco. O que não pode é deixar a folha de respostas para os últimos cinco minutos. Lembre que, no Cebraspe, **um erro anula um acerto**: veja [quantos acertos você precisa](/artigos/concurso-pm-al-soldado-quantos-acertos-para-passar-nota-minima-cebraspe/) para decidir quando deixar em branco.
+
+## O que acontece depois da prova
+
+| Evento | Data |
+|---|---|
+| Gabaritos preliminares (consulta individual) | a partir das 19h de 19/01/2027 até 26/01/2027 |
+| Padrão preliminar de resposta da redação | 19/01/2027 |
+| Recursos | 20 a 26/01/2027, das 10h às 18h |
+| Gabaritos oficiais preliminares | 27/01/2027 |
+| Resultado final das objetivas e provisório da discursiva | 19/02/2027 |
+
+## Checklist da última semana
+
+- **8/01:** consultar o local e salvar o comprovante.
+- **Semana da prova:** revisar os itens que mais caíram nos seus simulados, sem conteúdo novo; treinar mais uma redação de 30 linhas com o relógio.
+- **Sábado, 16/01:** separar documento, duas canetas transparentes, comprovante, água e lanche em embalagem transparente.
+- **Domingo, 17/01:** almoçar cedo e sair de casa para chegar até 14h30.
+
+Para a última revisão, use as [questões comentadas no estilo do Cebraspe](/artigos/prova-pm-al-soldado-cebraspe-questoes-comentadas-certo-errado/) e o [resumo do edital](/artigos/concurso-pm-al-soldado-edital-vagas-salario-requisitos/). A [apostila de Soldado PM AL](/pm-al-soldado/) traz o conteúdo do edital com questões no formato Certo ou Errado.
+
+Fonte: [Edital nº 1 – PMAL/2026 e retificações](https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/E9893125CFE998A94D9456EBF6B6E1179573D04F929C018DF980F59DC0571E11.pdf), no site do Cebraspe, e Edital nº 19 – PMAL (DOE/AL de 29/12/2026). Confira sempre a página do concurso, porque horários podem ser retificados.
+
+## Perguntas frequentes
+
+**Que horas fecham os portões da prova da PM AL para Soldado?** Às 15h de 17 de janeiro de 2027, horário de Brasília. Os portões abrem às 14h e a prova começa às 15h30.
+
+**Quando sai o local de prova da PM AL?** A consulta individual fica disponível no site do Cebraspe a partir de 8 de janeiro de 2027.
+
+**Posso levar lápis e borracha na prova da PM AL?** Não. O edital só permite caneta esferográfica preta de material transparente, o comprovante de inscrição e o documento original com foto.
+
+**A CNH digital vale como documento na prova?** Documento digital só é aceito aberto no aplicativo oficial. Para evitar problema, leve a CNH ou a identidade física com foto.
+
+**A que horas posso sair levando o caderno de provas?** Só nos últimos 15 minutos, a partir das 19h45. Sem o caderno, a saída é liberada uma hora depois do início, às 16h30.
+"""),
+
+dict(slug="concurso-pm-sp-2027-inscricao-passo-a-passo-prazo-7-de-janeiro",
+titulo="Concurso PM SP 2027 inscrições: passo a passo para Soldado até 7 de janeiro",
+desc="Concurso PM SP 2027 inscrições até 07/01, 23h59, na Vunesp, com taxa de R$ 110 paga até 08/01. Veja o passo a passo, o que conferir antes e os erros que anulam.",
+data="2026-12-31", produto="pm-sp-soldado", tag="PM SP", corpo="""
+As inscrições do **concurso PM SP 2027 para Aluno-Soldado** terminam em **7 de janeiro de 2027, às 23h59**, no site da **Fundação Vunesp**. A taxa é de **R$ 110,00** e precisa ser paga até **8 de janeiro**; sem pagamento, a inscrição não vale. São **2.000 vagas** (100 para pessoas com deficiência) pelo **Edital DP-4/321/26**, com prova em **28 de fevereiro de 2027**.
+
+## As datas que importam agora
+
+| Etapa | Prazo |
+|---|---|
+| Inscrição no site da Vunesp | até 07/01/2027, 23h59 |
+| Pagamento da taxa de R$ 110,00 | até 08/01/2027 |
+| Pedido de isenção ou redução da taxa | encerrado (último prazo foi até 01/12/2026) |
+| Prova objetiva e redação | 28/02/2027, à tarde |
+
+Contando a partir de 8 de janeiro, sobram **51 dias** até a prova. É tempo para fechar o edital, desde que o estudo comece na mesma semana da inscrição.
+
+## Antes de pagar: confira se você cumpre os requisitos
+
+A taxa não é devolvida a quem desiste ou descobre depois que não pode concorrer. Confira estes pontos do Capítulo II do edital:
+
+| Requisito | Exigência | Quando é verificado |
+|---|---|---|
+| Idade | de 17 a 30 anos | no período de inscrição |
+| Escolaridade | ensino médio completo | na comprovação de documentos |
+| Altura | 1,60 m (homens) e 1,55 m (mulheres), descalço | no início do TAF |
+| CNH | categorias B a E | conforme o edital |
+| Nacionalidade | brasileiro | na comprovação de documentos |
+
+A regra da idade costuma confundir: quem completa 31 anos **depois** do fim das inscrições ainda pode concorrer, porque o edital olha o período de inscrição, não a data da posse.
+
+## Passo a passo da inscrição
+
+1. **Entre no site da Vunesp** (vunesp.com.br) e abra a página do concurso de Aluno-Soldado PM 2026.
+2. **Faça login ou cadastro na Área do Candidato**, com CPF. Use um e-mail que você acessa todo dia: os comunicados chegam por ele.
+3. **Preencha a ficha de inscrição.** Confira nome, data de nascimento e documento, exatamente como estão no RG ou na CNH que você vai levar no dia da prova.
+4. **Indique se concorre às vagas para pessoas com deficiência** e se precisa de condição especial na prova. Os laudos são enviados pela própria Área do Candidato, no prazo do comunicado da Vunesp.
+5. **Gere o boleto** e pague até 8 de janeiro.
+6. **Volte ao site em alguns dias** e confira se o pagamento foi confirmado. Se aparecer pendência, você ainda tem tempo de resolver.
+
+**Quem já se inscreveu não precisa refazer nada.** A prorrogação só abriu prazo para quem ainda não tinha feito a inscrição.
+
+## Erros que custam a inscrição
+
+- **Pagar boleto agendado para depois do prazo.** O que vale é o pagamento feito até 8 de janeiro.
+- **Deixar para a última noite.** O site fica lento perto do encerramento, e problema de cadastro não se resolve às 23h50.
+- **Pagar boleto de outra pessoa** ou de outro concurso da Vunesp aberto ao mesmo tempo. Confira o nome do concurso no boleto.
+- **Errar o nome ou a data de nascimento.** O documento do dia da prova precisa bater com a ficha.
+
+## Inscrito? O que fazer com os 51 dias
+
+A prova tem **60 questões** (20 de Português, 15 de Matemática, 15 de Conhecimentos Gerais, 5 de Informática e 5 de Administração Pública) e uma **redação de 40 pontos**. Para não ser eliminado, é preciso fazer **30 pontos na objetiva** e **20 na redação**. Uma divisão simples para as sete semanas:
+
+| Semanas | Foco |
+|---|---|
+| 1 a 2 | Português (gramática e interpretação) e Matemática básica |
+| 3 a 4 | Conhecimentos Gerais, Informática e Administração Pública (CF, Constituição Paulista e Lei de Acesso à Informação) |
+| 5 a 6 | questões no estilo Vunesp e uma redação por semana |
+| 7 | simulado completo de 5 horas e revisão |
+
+O plano detalhado, com horas por matéria, está em [como estudar para a PM SP em 60 dias](/artigos/concurso-pm-sp-soldado-como-estudar-60-dias-cronograma/). Veja também [quantos acertos você precisa](/artigos/concurso-pm-sp-soldado-quantos-acertos-para-passar-nota-minima-vunesp/) e o [resumo completo do edital](/artigos/concurso-pm-sp-2027-soldado-edital-vagas-salario/). A [apostila de Soldado PM SP](/pm-sp-soldado/) segue as disciplinas do edital DP-4/321/26.
+
+Fonte: Edital DP-4/321/26 e comunicados da [Fundação Vunesp](https://www.vunesp.com.br). Confira sempre a página oficial antes de pagar.
+
+## Perguntas frequentes
+
+**Até quando posso me inscrever na PM SP 2027?** Até as 23h59 de 7 de janeiro de 2027, no site da Vunesp. A taxa de R$ 110,00 pode ser paga até 8 de janeiro.
+
+**Ainda dá para pedir isenção da taxa da PM SP?** Não. O último período de pedidos de isenção ou redução terminou em 1º de dezembro de 2026.
+
+**Quem já se inscreveu precisa refazer a inscrição?** Não. A prorrogação vale só para quem ainda não tinha se inscrito.
+
+**Com 30 anos ainda posso me inscrever na PM SP?** Sim. O edital exige idade de 17 a 30 anos no período de inscrição.
+
+**A data da prova da PM SP mudou com a prorrogação?** Não. A prova continua marcada para 28 de fevereiro de 2027.
+"""),
+
+dict(slug="prova-pc-pe-agente-escrivao-cebraspe-questoes-comentadas-multipla-escolha",
+titulo="Prova PC PE Agente e Escrivão: questões comentadas no estilo Cebraspe (A a E)",
+desc="Prova PC PE 2027 (Cebraspe, 07/03): 7 questões de múltipla escolha no estilo da banca, com gabarito e o erro de cada alternativa, sobre o conteúdo do edital.",
+data="2026-12-31", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+A prova de **Agente e Escrivão da PC PE**, aplicada pelo **Cebraspe** em **7 de março de 2027**, tem **60 questões de múltipla escolha com cinco alternativas (A a E)**, e não o formato Certo ou Errado que a banca usa na maioria dos concursos policiais. Para passar, é preciso fazer **pelo menos 30 dos 60 pontos**. Abaixo estão **7 questões no estilo da banca**, sobre o conteúdo do **Edital nº 1 – PCPE/2026**, com gabarito e o motivo de cada alternativa errada.
+
+## Como o Cebraspe monta uma questão de A a E
+
+Quem está acostumado ao Certo ou Errado precisa ajustar duas coisas:
+
+- **Erro não anula acerto.** Não existe motivo para deixar questão em branco: elimine alternativas e marque a mais provável.
+- **As alternativas erradas costumam ser itens de Certo ou Errado reaproveitados.** Cada uma traz uma troca pequena: um prazo, uma exceção esquecida, uma palavra como "sempre" ou "somente". Ler as cinco como cinco itens independentes ajuda.
+
+As questões abaixo são autorais, feitas para treino. A P1 (Noções de Direito) tem 20 questões e a P2 (Conhecimentos Específicos) tem 40.
+
+## Direito Constitucional
+
+**Questão 1.** Segundo o art. 5º, XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, e nela ninguém pode entrar sem consentimento do morador, salvo:
+
+A) por determinação judicial, a qualquer hora do dia ou da noite.
+B) em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.
+C) por ordem escrita do delegado de polícia, durante o dia.
+D) em caso de flagrante delito, somente durante o dia.
+E) para cumprimento de mandado de prisão, apenas durante a noite.
+
+**Gabarito: B.** Flagrante, desastre e socorro autorizam a entrada **a qualquer hora**; a ordem judicial, **só durante o dia**. A troca A estende a ordem judicial para a noite; C cria uma autorização do delegado que a Constituição não prevê; D limita o flagrante ao dia.
+
+## Direito Penal
+
+**Questão 2.** João inicia a execução de um furto, mas, arrependido, desiste de prosseguir quando ainda podia consumar o crime. Já havia, porém, quebrado a janela da casa. Segundo o Código Penal, João:
+
+A) responde por tentativa de furto, com pena reduzida de um a dois terços.
+B) não responde por nenhum crime, porque desistiu.
+C) responde apenas pelos atos já praticados, no caso, o dano.
+D) responde por furto consumado, com atenuante.
+E) tem a pena reduzida de um a dois terços, por arrependimento posterior.
+
+**Gabarito: C.** É a **desistência voluntária** do art. 15: o agente só responde pelos atos já praticados. A tentativa (A) exige que o crime não se consume **por circunstâncias alheias à vontade** do agente (art. 14, II). O arrependimento posterior (E) é do art. 16 e pressupõe crime já cometido, sem violência, com reparação do dano. Revise o tema em [tentativa, desistência e arrependimento](/artigos/tentativa-desistencia-voluntaria-arrependimento-eficaz-posterior-crime-impossivel/).
+
+## Direito Processual Penal
+
+**Questão 3.** Sobre o inquérito policial, assinale a alternativa correta.
+
+A) Concluídas as investigações, a autoridade policial pode mandar arquivar os autos se não houver indícios de autoria.
+B) Com o indiciado preso, o inquérito deve terminar em 10 dias, contados da execução da ordem de prisão.
+C) Com o indiciado solto, o prazo é de 10 dias, prorrogável uma única vez.
+D) O inquérito é indispensável para o oferecimento da denúncia.
+E) O inquérito só pode ser instaurado mediante requisição do Ministério Público.
+
+**Gabarito: B** (art. 10 do CPP). Com o indiciado solto, o prazo é de **30 dias** (C). A alternativa A contraria o art. 17: a autoridade policial **não pode** mandar arquivar autos de inquérito. O inquérito é **dispensável** quando o Ministério Público já tem elementos para a denúncia (D), e pode começar de ofício (E).
+
+## Direito Administrativo
+
+**Questão 4.** O atributo do ato administrativo que permite à Administração executar suas próprias decisões, sem precisar de ordem judicial prévia, é a:
+
+A) presunção de legitimidade.
+B) imperatividade.
+C) autoexecutoriedade.
+D) tipicidade.
+E) discricionariedade.
+
+**Gabarito: C.** Imperatividade (B) é impor obrigações a terceiros independentemente da concordância deles; presunção de legitimidade (A) é a presunção de que o ato foi praticado conforme a lei; tipicidade (D) é corresponder a figuras definidas em lei. Discricionariedade (E) não é atributo: é uma característica de certos atos, ligada à margem de escolha do administrador.
+
+## Raciocínio Lógico e Estatística
+
+**Questão 5.** Em cinco plantões, uma delegacia registrou 4, 7, 7, 9 e 13 ocorrências. A média, a mediana e a moda desse conjunto são, respectivamente:
+
+A) 8, 7 e 7.
+B) 7, 8 e 7.
+C) 8, 9 e 7.
+D) 7, 7 e 8.
+E) 8, 7 e 13.
+
+**Gabarito: A.** A soma é 40, e 40 ÷ 5 = **8** (média). Em ordem, o valor do meio é **7** (mediana). O valor que mais se repete também é **7** (moda). A banca gosta de trocar a ordem dos três conceitos, como em B e D.
+
+## Língua Portuguesa
+
+**Questão 6.** Assinale a frase em que o sinal indicativo de crase está empregado corretamente.
+
+A) O escrivão começou à digitar o termo.
+B) A equipe chegou à delegacia antes das 8h.
+C) O depoimento foi tomado à partir das 14h.
+D) O agente se referiu à uma testemunha nova.
+E) A ocorrência foi registrada à pedido da vítima.
+
+**Gabarito: B.** "Chegar **a**" + "**a** delegacia" = **à**. Não há crase antes de verbo (A), na expressão "a partir de" (C), antes de artigo indefinido (D) nem antes de palavra masculina (E).
+
+## Informática
+
+**Questão 7.** Um policial recebe um e-mail que imita a página do banco e pede que ele "confirme" a senha num link. Essa técnica é chamada de:
+
+A) ransomware.
+B) phishing.
+C) firewall.
+D) backdoor.
+E) worm.
+
+**Gabarito: B.** Phishing é a fraude que imita uma fonte confiável para obter dados. Ransomware (A) sequestra arquivos e pede resgate; worm (E) se espalha sozinho pela rede; backdoor (D) é uma porta de acesso escondida; firewall (C) é uma proteção, não um ataque.
+
+## Como usar estas questões
+
+Se errou mais de duas, volte à teoria antes de continuar fazendo questões. A prova tem 60 questões em 4 horas, junto com a redação, então treine também o tempo: cerca de **2 minutos por questão** deixa 2 horas para a redação e a folha de respostas. Veja [quantos acertos você precisa](/artigos/concurso-pc-pe-agente-escrivao-quantos-acertos-para-passar-nota-minima/), o [cronograma até 7 de março](/artigos/concurso-pc-pe-agente-escrivao-como-estudar-cronograma-ate-7-de-marco/) e [como é a redação](/artigos/prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao/). A [apostila PC PE Agente e Escrivão](/pc-pe-agente-escrivao/) traz o conteúdo do edital com questões de múltipla escolha.
+
+Fonte: Edital nº 1 – PCPE/2026 (Cebraspe), Constituição Federal, Código Penal e Código de Processo Penal, no [Planalto](https://www.planalto.gov.br).
+
+## Perguntas frequentes
+
+**A prova da PC PE é Certo ou Errado?** Não. São 60 questões de múltipla escolha com cinco alternativas (A a E), e erro não desconta ponto.
+
+**Vale a pena chutar na prova da PC PE?** Vale. Como a questão errada não anula a certa, não há vantagem em deixar em branco.
+
+**Quantas questões de Direito caem na PC PE?** A P1, de Noções de Direito, tem 20 questões. As outras 40 são de Conhecimentos Específicos, como Português, Informática e Raciocínio Lógico.
+
+**Qual é a nota mínima da PC PE?** 30 dos 60 pontos nas objetivas e 15 dos 30 pontos na redação.
+"""),
+
+dict(slug="prova-pc-to-oficial-investigador-cebraspe-questoes-comentadas",
+titulo="Prova PC TO Oficial Investigador: questões comentadas no estilo Cebraspe",
+desc="Prova PC TO 2027 (Cebraspe, 25/04): 7 questões de A a E no estilo da banca, com gabarito comentado, priorizando Informática, que tem 17 das 80 questões.",
+data="2026-12-31", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+A prova de **Oficial Investigador da PC TO**, aplicada pelo **Cebraspe** em **25 de abril de 2027**, tem **80 questões de múltipla escolha (A a E)**, em que **erro não desconta**, e uma redação de até 15 linhas. A nota mínima na objetiva é de **40 pontos**. Como **Informática tem 17 questões**, mais que qualquer outra matéria, três das 7 questões comentadas abaixo são dessa disciplina; as demais seguem o peso do **Edital nº 1 – PCTO/2026**.
+
+## O que observar no estilo da banca
+
+- **Enunciado com situação policial.** O Cebraspe costuma partir de um caso (uma apreensão, uma diligência, um dispositivo encontrado) e pedir a regra aplicável.
+- **Alternativas erradas com uma troca só.** Um verbo, um prazo, um conceito vizinho. Leia cada alternativa como se fosse um item de Certo ou Errado.
+- **Sem desconto por erro.** Não deixe nada em branco.
+
+As questões a seguir são autorais, feitas para treino.
+
+## Informática (17 questões na prova)
+
+**Questão 1.** Durante uma investigação, a equipe precisa garantir que a cópia de um disco rígido apreendido seja idêntica ao original. Para comprovar a integridade da cópia, o procedimento adequado é:
+
+A) comparar a data de modificação dos arquivos.
+B) calcular e comparar o hash do original e da cópia.
+C) abrir os arquivos da cópia para conferir o conteúdo.
+D) compactar a cópia em formato ZIP.
+E) converter os arquivos para PDF.
+
+**Gabarito: B.** O **hash** (como SHA-256) é uma "impressão digital" do conteúdo: qualquer alteração gera outro valor. Abrir os arquivos (C) pode até alterar metadados, e datas (A) não provam integridade. O tema aparece no edital em **preservação de evidências digitais**.
+
+**Questão 2.** De acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018), dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, saúde ou vida sexual, dado genético ou biométrico é classificado como:
+
+A) dado anonimizado.
+B) dado pessoal sensível.
+C) dado público.
+D) metadado.
+E) dado de tratamento livre.
+
+**Gabarito: B** (art. 5º, II, da LGPD). O dado **anonimizado** (A) é o que não permite identificar o titular (art. 5º, III). A LGPD dá tratamento mais restrito aos dados sensíveis (art. 11), o oposto de E.
+
+**Questão 3.** Na investigação em fontes abertas (OSINT), o investigador:
+
+A) acessa sistemas protegidos por senha sem autorização.
+B) usa informações disponíveis publicamente, como redes sociais e registros abertos.
+C) depende sempre de quebra de sigilo telemático.
+D) trabalha apenas com documentos sigilosos do Estado.
+E) instala programas espiões no aparelho do investigado.
+
+**Gabarito: B.** OSINT é o uso de **informação de acesso público**. A alternativa A descreve conduta que pode configurar o crime de **invasão de dispositivo informático** (art. 154-A do Código Penal, incluído pela Lei 12.737/2012). Quebra de sigilo (C) é outra ferramenta, que depende de ordem judicial.
+
+## Direito Processual Penal
+
+**Questão 4.** Segundo a Lei 12.830/2013, o inquérito policial em curso:
+
+A) pode ser avocado ou redistribuído livremente pelo superior hierárquico.
+B) somente pode ser avocado ou redistribuído por superior hierárquico mediante despacho fundamentado, por motivo de interesse público ou descumprimento de procedimentos que prejudique a eficácia da investigação.
+C) só pode ser redistribuído por ordem do juiz.
+D) não pode, em nenhuma hipótese, ser redistribuído.
+E) pode ser avocado pelo Ministério Público.
+
+**Gabarito: B** (art. 2º, § 4º). A lei protege a condução da investigação pelo delegado: a troca exige **despacho fundamentado** e um dos motivos previstos. Veja o [resumo da Lei 12.830/2013](/artigos/lei-12830-2013-investigacao-criminal-delegado-resumo/).
+
+## Direito Constitucional
+
+**Questão 5.** Segundo a Constituição Federal, ninguém será preso senão:
+
+A) em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei.
+B) por ordem escrita de qualquer autoridade policial.
+C) em flagrante delito, somente durante o dia.
+D) após o trânsito em julgado de sentença condenatória, sem exceção.
+E) por ordem verbal do juiz, confirmada em 24 horas.
+
+**Gabarito: A** (art. 5º, LXI). B troca o juiz pela autoridade policial; D confunde prisão com a presunção de inocência do inciso LVII, já que as prisões cautelares existem.
+
+## Estatística
+
+**Questão 6.** As idades de quatro suspeitos são 20, 24, 26 e 30 anos. A variância populacional desse conjunto é:
+
+A) 13.
+B) 25.
+C) 26.
+D) 52.
+E) 100.
+
+**Gabarito: A.** A média é 100 ÷ 4 = 25. Os desvios são −5, −1, 1 e 5; os quadrados, 25, 1, 1 e 25, que somam 52. Dividindo por 4, a variância é **13**. Quem divide por 3 (variância amostral) encontra cerca de 17,3, que não está nas opções; quem esquece de dividir marca 52 (D).
+
+## Língua Portuguesa
+
+**Questão 7.** Assinale a reescrita que mantém o sentido e a correção de "Embora a equipe tenha chegado cedo, o suspeito já havia fugido."
+
+A) Porque a equipe chegou cedo, o suspeito já havia fugido.
+B) A equipe chegou cedo; no entanto, o suspeito já havia fugido.
+C) A equipe chegou cedo, portanto o suspeito já havia fugido.
+D) Se a equipe tivesse chegado cedo, o suspeito já havia fugido.
+E) A equipe chegou cedo, pois o suspeito já havia fugido.
+
+**Gabarito: B.** "Embora" indica **concessão**, que pode ser reescrita com uma adversativa ("no entanto"). A muda para causa, C e E para conclusão e explicação, e D cria uma condição. Reescrita de frases é presença constante em provas do Cebraspe.
+
+## Como usar estas questões
+
+Se você errou alguma das três primeiras, comece por Informática: são **17 pontos**, mais que o dobro de qualquer matéria de Direito. Veja [o que cai em cada disciplina](/artigos/o-que-cai-prova-pc-to-oficial-investigador-conteudo-edital/) e o [cronograma até a prova](/artigos/concurso-pc-to-oficial-investigador-como-estudar-cronograma-ate-a-prova/). As inscrições vão de 11/01 a 1º/02/2027: detalhes no [resumo do edital](/artigos/concurso-pc-to-2027-oficial-investigador-edital-vagas-salario-datas/). A [apostila PC TO Oficial Investigador](/pc-to-oficial-investigador/) segue o edital com questões de A a E.
+
+Fonte: Edital nº 1 – PCTO/2026 (Cebraspe); Constituição Federal, Lei 13.709/2018, Lei 12.830/2013 e Código Penal, no [Planalto](https://www.planalto.gov.br).
+
+## Perguntas frequentes
+
+**A prova da PC TO é Certo ou Errado?** Não. São 80 questões de múltipla escolha de A a E, e o erro não desconta ponto.
+
+**Qual matéria tem mais questões na PC TO?** Informática, com 17 das 80 questões, seguida de Língua Portuguesa e Matemática e Raciocínio Lógico, com 10 cada.
+
+**Qual é a nota mínima na prova objetiva da PC TO?** 40 dos 80 pontos, além de estar entre os classificados para ter a redação corrigida.
+
+**Quantas linhas tem a redação da PC TO?** Até 15 linhas, valendo 20 pontos, sobre tema ligado às atribuições do cargo.
+"""),
+
+dict(slug="concurso-receita-federal-analista-tributario-salario-beneficios-o-que-faz",
+titulo="Concurso Receita Federal Analista-Tributário: salário, benefícios e o que faz",
+desc="Analista-Tributário da Receita Federal 2027: vencimento inicial de R$ 12.735,99, bônus, auxílios, o que o cargo faz por lei e a conta do ganho anual bruto.",
+data="2026-12-31", produto="receita-federal", tag="Receita Federal", corpo="""
+O **Analista-Tributário da Receita Federal** começa com vencimento básico de **R$ 12.735,99**, valor informado no **Edital nº 1/2026**, organizado pela **FGV**, com **116 vagas** e prova em **21 de março de 2027**. Além do vencimento, o servidor recebe o **Bônus de Eficiência e Produtividade** e os auxílios comuns ao serviço público federal. O cargo exige **nível superior em qualquer área** e tem atribuições definidas na **Lei 10.593/2002**.
+
+## Quanto ganha um Analista-Tributário
+
+| Parcela | O que é | Valor |
+|---|---|---|
+| Vencimento básico inicial | valor fixo do cargo no padrão de ingresso | R$ 12.735,99 (edital) |
+| Bônus de Eficiência e Produtividade | parcela variável criada pela Lei 13.464/2017, ligada a metas da Receita | varia; não é um valor fixo |
+| Auxílio-alimentação | pago a todo servidor federal ativo | valor definido pelo governo federal |
+| Assistência à saúde suplementar | ressarcimento de parte do plano de saúde | depende da faixa de idade e da renda |
+| Assistência pré-escolar | para quem tem filhos pequenos | conforme as regras federais |
+
+Por isso os números divulgados variam tanto. Os R$ 12.735,99 são o único valor que consta no edital; somas com bônus e auxílios dependem de regras que mudam ao longo do tempo. Desconfie de "salário" muito acima disso sem explicação de cada parcela.
+
+## A conta do ganho anual bruto
+
+Só com o vencimento básico, sem bônus e sem auxílios, o primeiro ano completo fica assim:
+
+| Item | Cálculo | Valor |
+|---|---|---|
+| 12 vencimentos | 12 × R$ 12.735,99 | R$ 152.831,88 |
+| 13º salário | 1 × R$ 12.735,99 | R$ 12.735,99 |
+| 1/3 de férias | R$ 12.735,99 ÷ 3 | R$ 4.245,33 |
+| **Total bruto no ano** | | **R$ 169.813,20** |
+
+Na jornada de 40 horas semanais (cerca de 200 horas por mês), o vencimento básico equivale a uns **R$ 63,68 por hora**. Desses valores saem a contribuição previdenciária e o Imposto de Renda.
+
+## O que o Analista-Tributário faz
+
+A Lei 10.593/2002 (art. 6º, § 2º) diz que, resguardadas as atribuições privativas do Auditor-Fiscal, cabe ao Analista-Tributário:
+
+- exercer **atividades de natureza técnica, acessórias ou preparatórias** às atribuições privativas dos Auditores-Fiscais;
+- **atuar no exame de matérias e processos administrativos**, com a ressalva das atribuições privativas do Auditor;
+- exercer, em caráter **geral e concorrente**, as demais atividades inerentes às competências da Receita Federal.
+
+Na prática, o Analista trabalha em atendimento ao contribuinte, análise de processos, controle aduaneiro em portos, aeroportos e fronteiras, gestão de dados e sistemas, vigilância e repressão ao contrabando, entre outras frentes. O lançamento do crédito tributário e a fiscalização como autoridade são do **Auditor-Fiscal**.
+
+## Analista ou Auditor?
+
+| | Analista-Tributário | Auditor-Fiscal |
+|---|---|---|
+| Vagas no Edital nº 1/2026 | 116 | 30 |
+| Escolaridade | nível superior em qualquer área | nível superior em qualquer área |
+| Prova | 140 questões + discursiva | prova própria, com mais disciplinas |
+| Papel | técnico e de apoio, com atribuições próprias | autoridade tributária, lança o crédito |
+
+Para quem está decidindo, a diferença de vagas pesa: o Analista tem quase **quatro vezes mais vagas** que o Auditor neste edital, com um programa menor.
+
+## Como entrar
+
+A prova de Analista tem **140 questões** (60 de Básicos com peso 1 e 80 de Específicos com peso 2) e uma discursiva de Direito Tributário e Previdenciário. As inscrições vão até **4 de fevereiro de 2027**, no site da FGV. Veja [o que cai e os pesos](/artigos/concurso-receita-federal-2027-analista-tributario-o-que-cai/), [quantos acertos para passar](/artigos/concurso-receita-federal-2027-quantos-acertos-para-passar-analista-tributario/) e [como fazer a inscrição](/artigos/concurso-receita-federal-2027-inscricoes-isencao-taxa-requisitos/). A [apostila de Analista-Tributário](/receita-federal/) segue o edital disciplina por disciplina.
+
+Fontes: Edital nº 1/2026 da Receita Federal (FGV Conhecimento); [Lei 10.593/2002](https://www.planalto.gov.br/ccivil_03/leis/2002/l10593.htm) e [Lei 13.464/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13464.htm), no Planalto.
+
+## Perguntas frequentes
+
+**Qual é o salário inicial do Analista-Tributário da Receita Federal?** O vencimento básico inicial é de R$ 12.735,99, segundo o Edital nº 1/2026. O bônus de eficiência e os auxílios são pagos à parte.
+
+**O Analista-Tributário recebe bônus de eficiência?** Sim. O Bônus de Eficiência e Produtividade, criado pela Lei 13.464/2017, é pago aos Analistas e Auditores, com valor variável.
+
+**Precisa de faculdade específica para Analista-Tributário?** Não. O edital exige nível superior em qualquer área.
+
+**O que faz o Analista-Tributário da Receita Federal?** Atividades técnicas, acessórias ou preparatórias às do Auditor-Fiscal, exame de processos administrativos e as demais atividades da Receita, conforme o art. 6º da Lei 10.593/2002.
+
+**Quanto o Analista ganha por ano?** Só com o vencimento básico, cerca de R$ 169,8 mil brutos no primeiro ano completo, somando 13º e um terço de férias, sem contar bônus e auxílios.
+"""),
+
+dict(slug="prova-receita-federal-analista-tributario-fgv-questoes-comentadas",
+titulo="Prova Receita Federal Analista-Tributário: questões comentadas no estilo FGV",
+desc="Prova da Receita Federal 2027 (FGV, 21/03): 6 questões no estilo da banca, de Tributário, Contabilidade, Lógica e Fluência em Dados, com gabarito comentado.",
+data="2026-12-31", produto="receita-federal", tag="Receita Federal", corpo="""
+A prova de **Analista-Tributário da Receita Federal**, aplicada pela **FGV** em **21 de março de 2027**, tem **140 questões de múltipla escolha com cinco alternativas** e uma discursiva. A FGV costuma partir de **casos práticos** ("a sociedade empresária X...") e pedir a alternativa correta, com erradas que trocam um prazo, uma exceção ou um conceito vizinho. Abaixo estão **6 questões autorais no estilo da banca**, sobre o conteúdo do **Edital nº 1/2026**, com gabarito e comentário.
+
+Lembre a regra de aprovação: **50% dos Conhecimentos Básicos e 50% dos Específicos**, sem zerar disciplina. Os Específicos têm peso 2.
+
+## Direito Tributário (20 questões, peso 2)
+
+**Questão 1.** A União concedeu, por lei, perdão das multas aplicadas a contribuintes de determinado setor por infrações cometidas antes da vigência da lei. Segundo o Código Tributário Nacional, esse benefício é hipótese de:
+
+A) remissão, que extingue o crédito tributário.
+B) anistia, que exclui o crédito tributário.
+C) isenção, que suspende a exigibilidade do crédito.
+D) moratória, que suspende a exigibilidade do crédito.
+E) transação, que exclui o crédito tributário.
+
+**Gabarito: B.** Perdão de **infrações** anteriores à lei é **anistia** (art. 180 do CTN), que, junto com a isenção, **exclui** o crédito (art. 175). A remissão (A) é perdão do crédito já constituído e **extingue** (art. 156, IV). Moratória (D) suspende (art. 151, I). Transação (E) extingue. Isenção (C) exclui, não suspende. Treine o tema com a [lista de suspensão, extinção e exclusão](/artigos/suspensao-extincao-exclusao-credito-tributario-lista/).
+
+**Questão 2.** O fato gerador de um tributo sujeito a lançamento por homologação ocorreu em 10/03/2025, e o contribuinte não declarou nem pagou nada. Sem dolo, fraude ou simulação, o prazo decadencial para o lançamento de ofício:
+
+A) começa em 10/03/2025 e termina em 10/03/2030.
+B) começa em 1º/01/2026 e termina ao fim de 2030.
+C) começa em 1º/01/2025 e termina ao fim de 2029.
+D) é de 10 anos, porque não houve pagamento.
+E) não corre enquanto o contribuinte não for notificado.
+
+**Gabarito: B.** Sem pagamento antecipado, não há o que homologar, e vale a regra geral do **art. 173, I**: cinco anos contados do **primeiro dia do exercício seguinte** àquele em que o lançamento poderia ter sido feito. O prazo do art. 150, § 4º (A), contado do fato gerador, vale quando há pagamento. Revise em [decadência e prescrição tributária](/artigos/decadencia-e-prescricao-tributaria-diferenca/).
+
+**Questão 3.** Uma lei publicada em 15 de outubro aumenta a alíquota do Imposto de Renda. Considerando as regras de anterioridade da Constituição, o aumento pode ser cobrado a partir de:
+
+A) 15 de outubro, data da publicação.
+B) 13 de janeiro do ano seguinte, após 90 dias.
+C) 1º de janeiro do ano seguinte.
+D) 15 de janeiro do ano seguinte.
+E) 1º de janeiro do segundo ano seguinte.
+
+**Gabarito: C.** O IR segue a **anterioridade anual** (art. 150, III, b), mas é **exceção à noventena** (art. 150, § 1º). Por isso vale em 1º de janeiro, mesmo sem completar 90 dias. Com o **IPI** seria o contrário: exceção à anual, mas sujeito à noventena. Veja a [tabela de exceções da anterioridade](/artigos/anterioridade-tributaria-excecoes-tabela/).
+
+## Contabilidade Geral (16 questões, peso 2)
+
+**Questão 4.** Uma empresa tem Ativo de R$ 500 mil e Passivo exigível de R$ 300 mil. Em seguida, compra um equipamento de R$ 50 mil para pagar em 90 dias. Após a compra, o Patrimônio Líquido é de:
+
+A) R$ 150 mil.
+B) R$ 200 mil.
+C) R$ 250 mil.
+D) R$ 550 mil.
+E) R$ 350 mil.
+
+**Gabarito: B.** Antes: PL = 500 − 300 = 200. A compra a prazo aumenta o Ativo (550) e o Passivo (350) no mesmo valor: é um **fato permutativo**, e o PL continua em **R$ 200 mil**. As erradas somam ou subtraem o equipamento de um lado só.
+
+## Raciocínio Lógico (8 questões, peso 1)
+
+**Questão 5.** A negação de "Todos os contribuintes do setor entregaram a declaração" é:
+
+A) Nenhum contribuinte do setor entregou a declaração.
+B) Algum contribuinte do setor não entregou a declaração.
+C) Todos os contribuintes do setor não entregaram a declaração.
+D) Algum contribuinte do setor entregou a declaração.
+E) Se o contribuinte é do setor, então não entregou a declaração.
+
+**Gabarito: B.** Nega-se "todo" com "algum... não". A alternativa A é o erro clássico: "nenhum" é o contrário, não a negação. Veja mais em [negação de proposições](/artigos/negacao-de-proposicoes-raciocinio-logico/).
+
+## Fluência em Dados (10 questões, peso 1)
+
+**Questão 6.** Considere a tabela `declaracoes`, com uma linha por declaração e a coluna `uf`. O comando que retorna **quantas declarações** vieram de Pernambuco é:
+
+A) `SELECT * FROM declaracoes WHERE uf = 'PE';`
+B) `SELECT COUNT(*) FROM declaracoes WHERE uf = 'PE';`
+C) `SELECT SUM(uf) FROM declaracoes WHERE uf = 'PE';`
+D) `SELECT COUNT(*) FROM declaracoes GROUP BY 'PE';`
+E) `COUNT declaracoes WHERE uf = 'PE';`
+
+**Gabarito: B.** `COUNT(*)` conta as linhas que passam pelo filtro do `WHERE`. A alternativa A lista as linhas em vez de contar; C tenta somar um texto; D agrupa por uma constante e não filtra; E não é um comando SQL válido. Fluência em Dados é disciplina nova e cobra SQL, Python e governança de dados.
+
+## O que estas questões mostram
+
+As três de Direito Tributário e a de Contabilidade valem **peso 2**: cada acerto ali vale o mesmo que dois acertos em Lógica ou Fluência em Dados. Se errou alguma delas, priorize a teoria antes do volume de questões. Use o [plano de 80 dias](/artigos/concurso-receita-federal-2027-analista-tributario-como-estudar-80-dias/) e veja [o que cai com os pesos](/artigos/concurso-receita-federal-2027-analista-tributario-o-que-cai/). A [apostila de Analista-Tributário](/receita-federal/) segue as 11 disciplinas do edital.
+
+Fontes: Edital nº 1/2026 da Receita Federal (FGV); [Código Tributário Nacional](https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm) e [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), no Planalto.
+
+## Perguntas frequentes
+
+**Quantas alternativas tem cada questão da prova da Receita Federal?** Cinco. São 140 questões de múltipla escolha, mais uma discursiva de Direito Tributário e Previdenciário.
+
+**Como a FGV cobra Direito Tributário?** Em geral, com um caso prático e alternativas que trocam prazos, exceções ou a classificação do instituto, como anistia e remissão.
+
+**Fluência em Dados cobra programação?** Cobra noções de SQL, Python e R, além de governança, qualidade de dados, nuvem e inteligência artificial, segundo o edital.
+
+**Quais matérias têm peso 2 na prova de Analista-Tributário?** Contabilidade Geral, Direito Tributário e Previdenciário, Legislação Tributária e Legislação Aduaneira.
+"""),
+
+dict(slug="concurso-bnb-2027-como-estudar-cronograma-antes-do-edital",
+titulo="Concurso BNB 2027: como estudar antes do edital, com cronograma de 12 semanas",
+desc="Concurso BNB 2027 para Analista Bancário (FGV): cronograma de 12 semanas antes do edital, com horas por matéria calculadas pelo peso da última prova.",
+data="2026-12-31", produto="bnb", tag="Banco do Nordeste", corpo="""
+O **concurso do Banco do Nordeste (BNB) 2027** para **Analista Bancário**, de nível médio, já tem banca contratada, a **FGV**, mas o **edital ainda não foi publicado**; a previsão do banco é o **primeiro semestre de 2027**. Dá para estudar desde já: as matérias previstas são Português, Raciocínio Lógico e Quantitativo, Tecnologia da Informação e Competências Digitais e **Conhecimentos Bancários**, que valeram **80% da nota** na última prova. Este cronograma de **12 semanas** distribui as horas por esse peso.
+
+**Atenção:** o conteúdo e os pesos abaixo são **previsão**, baseada no termo de referência divulgado por portais especializados e no edital de 2024. Quando o edital sair, ajuste o plano.
+
+## Por que Conhecimentos Bancários fica com metade do tempo
+
+Na última prova (Edital nº 1 – BNB/2024, Cesgranrio), a conta foi esta:
+
+| Disciplina | Questões | Peso | Pontos | % da nota |
+|---|---|---|---|---|
+| Língua Portuguesa | 10 | 1 | 10 | 10% |
+| Matemática | 10 | 1 | 10 | 10% |
+| Conhecimentos Bancários | 40 | 2 | 80 | 80% |
+| **Total** | **60** | | **100** | |
+
+A banca mudou e a prova de 2027 deve ganhar Tecnologia da Informação, então não dá para copiar esse peso. Mas a lógica se mantém: o maior bloco é o de Conhecimentos Bancários. Por isso a divisão sugerida é **50% do tempo para Bancários**, 20% para Português, 20% para Raciocínio Lógico e Matemática Financeira e 10% para TI.
+
+## Quantas horas por semana
+
+| Ritmo | Bancários | Português | RL e Mat. Financeira | TI | Total |
+|---|---|---|---|---|---|
+| Leve (10 h) | 5 h | 2 h | 2 h | 1 h | 10 h |
+| Médio (15 h) | 7,5 h | 3 h | 3 h | 1,5 h | 15 h |
+| Forte (20 h) | 10 h | 4 h | 4 h | 2 h | 20 h |
+
+No ritmo médio, as 12 semanas somam **180 horas**, sendo **90 de Conhecimentos Bancários**.
+
+## Cronograma de 12 semanas
+
+| Semana | Conhecimentos Bancários | Português | RL e Matemática Financeira | TI |
+|---|---|---|---|---|
+| 1 | Sistema Financeiro Nacional: CMN, Banco Central, CVM | interpretação de texto | porcentagem | conceitos de internet e navegadores |
+| 2 | Copom, Selic e política monetária | classes de palavras | juros simples | correio eletrônico e segurança |
+| 3 | produtos bancários: contas, cheque, cartões | concordância | juros compostos | planilhas (fórmulas básicas) |
+| 4 | operações de crédito e garantias (aval, fiança, hipoteca, alienação fiduciária) | regência e crase | taxas nominal, efetiva e equivalente | revisão + questões |
+| 5 | FGC, mercado de capitais e câmbio | pontuação | descontos | segurança da informação e golpes digitais |
+| 6 | **revisão das semanas 1 a 5 + 60 questões** | questões | questões | questões |
+| 7 | FNE e Crediamigo | coesão e coerência | sistemas SAC e Price | LGPD |
+| 8 | Agroamigo e Pronaf | reescrita de frases | lógica proposicional | computação em nuvem |
+| 9 | lavagem de dinheiro e prevenção | semântica e sentido das palavras | análise combinatória | noções de dados e IA |
+| 10 | ética, compliance e atendimento | interpretação de textos longos | probabilidade | revisão |
+| 11 | **simulado completo + correção** | questões FGV | questões FGV | questões FGV |
+| 12 | revisão dos erros dos simulados | revisão | revisão | revisão |
+
+As semanas 7 e 8 são as que separam candidatos: os **programas do próprio BNB** (FNE, Crediamigo, Agroamigo e Pronaf) quase não aparecem em material genérico de banco. Comece pelo [resumo do FNE](/artigos/fne-fundo-constitucional-de-financiamento-do-nordeste-resumo-concurso-bnb/).
+
+## Como adaptar ao estilo da FGV
+
+A FGV costuma usar **textos mais longos** em Português e enunciados com **situações práticas** nas outras matérias. Duas mudanças no estudo ajudam:
+
+- em Português, faça pelo menos uma interpretação de texto longo **em toda sessão**;
+- em Bancários, pratique questões que descrevem um cliente e pedem o produto ou a regra adequada, e não só definições.
+
+Veja exemplos em [como a FGV cobra Conhecimentos Bancários](/artigos/concurso-bnb-2027-como-a-fgv-cobra-conhecimentos-bancarios-questoes/) e em [Português e Raciocínio Lógico na FGV](/artigos/prova-bnb-2027-fgv-portugues-raciocinio-logico-como-cobra/).
+
+## Quando o edital sair
+
+Se o edital sair antes de você terminar as 12 semanas, faça três coisas no mesmo dia: compare o conteúdo programático com esta tabela, ajuste as horas aos pesos oficiais e passe a revisar o que já estudou enquanto cobre o que faltar. Quem chega ao edital com a base de Bancários pronta usa o período de inscrição para revisar, não para começar.
+
+A [apostila BNB Analista Bancário](/bnb/) cobre as quatro matérias previstas, com foco em Conhecimentos Bancários e nos programas do banco. Veja também o [resumo do concurso](/artigos/concurso-banco-do-nordeste-2027-analista-bancario/) e o [salário do Analista Bancário](/artigos/concurso-bnb-2027-salario-beneficios-analista-bancario/).
+
+## Perguntas frequentes
+
+**Vale a pena estudar para o BNB antes do edital?** Vale. Conhecimentos Bancários é uma matéria extensa e foi 80% da nota na última prova. Começar antes dá tempo de cobrir os programas do próprio banco.
+
+**Quais matérias devem cair no BNB 2027?** A previsão é Língua Portuguesa, Raciocínio Lógico e Quantitativo, Tecnologia da Informação e Competências Digitais e Conhecimentos Bancários. Só o edital confirma.
+
+**Quantas horas por dia preciso estudar para o BNB?** Com 2 horas por dia, cerca de 15 horas por semana, as 12 semanas somam 180 horas, suficientes para cobrir o conteúdo previsto e fazer simulados.
+
+**Quando sai o edital do BNB 2027?** Ainda não há data. A FGV foi contratada em 23/12/2026 e o banco prevê o concurso para o primeiro semestre de 2027.
+"""),
+
+dict(slug="o-que-cai-banco-central-tecnico-seguranca-institucional-letramento-tecnologia-cidadania",
+titulo="O que cai em Segurança Institucional, Letramento em Tecnologia e Cidadania no Bacen Técnico",
+desc="Concurso Banco Central Técnico 2027 (FGV): o que cai em Segurança Institucional, Letramento em Tecnologia e Cidadania, quanto vale cada uma e o que priorizar.",
+data="2026-12-31", produto="bacen-tecnico", tag="Banco Central", corpo="""
+No **concurso do Banco Central para Técnico** (Edital nº 2/2026, **FGV**, prova em **11 de abril de 2027**), três disciplinas quase não aparecem em outros concursos de nível médio: **Segurança Institucional** (8 questões, peso 1,2), **Letramento em Tecnologia** (10 questões, peso 1) e **Cidadania** (4 questões, peso 1). Juntas, valem **23,6 dos 90 pontos** da objetiva, mais de um quarto da prova. Abaixo está o que o edital pede em cada uma e como estudar.
+
+## Quanto essas disciplinas valem
+
+| Disciplina | Bloco | Questões | Peso | Pontos |
+|---|---|---|---|---|
+| Letramento em Tecnologia | Gerais | 10 | 1,0 | 10 |
+| Cidadania | Gerais | 4 | 1,0 | 4 |
+| Segurança Institucional | Específicos | 8 | 1,2 | 9,6 |
+| **Total** | | **22** | | **23,6** |
+
+Lembre os mínimos do edital: **15 acertos nos Gerais** e **25 nos Específicos**. Letramento e Cidadania somam 14 das 30 questões de Gerais, quase metade do bloco. Quem for mal nelas fica dependendo de Português e Raciocínio Lógico para não ser eliminado.
+
+## Letramento em Tecnologia (10 questões)
+
+O edital divide a disciplina em três partes:
+
+| Tema | O que o edital cita |
+|---|---|
+| Banco de dados | SGBD, tabelas, registros e campos, relacionamentos, modelagem, chave primária e estrangeira, SQL básico, integridade referencial, normalização, bancos relacionais e NoSQL |
+| Segurança da informação | tríade confidencialidade, integridade e disponibilidade; autenticação e autorização; malware, ransomware, phishing e engenharia social; medidas de proteção; LGPD; gestão de incidentes |
+| Inteligência artificial | IA, aprendizado de máquina e aprendizado profundo; aprendizado supervisionado, não supervisionado e por reforço; dados de treino, validação e teste; IA generativa e LLMs; prompts; limitações (alucinação, viés, qualidade dos dados); ética, transparência e supervisão humana |
+
+**Não é Windows nem Word.** Quem estuda "informática básica" tradicional vai encontrar outra prova. A prioridade é **SQL básico** (SELECT, WHERE, JOIN, COUNT) e os conceitos de **chave primária e estrangeira**, que rendem questões objetivas.
+
+**Exemplo do tipo de cobrança:** numa tabela de servidores, a coluna `cpf` não pode se repetir e identifica cada linha. Ela é a **chave primária**. Se a tabela de férias tem uma coluna `cpf` que aponta para a tabela de servidores, ali ela é **chave estrangeira**. A integridade referencial impede registrar férias para um CPF que não existe.
+
+## Segurança Institucional (8 questões, peso 1,2)
+
+O conteúdo do edital:
+
+- **gestão de riscos de segurança:** identificação e classificação de ativos, vulnerabilidades, ameaças, probabilidade, impacto e opções de tratamento;
+- **continuidade de negócios e gestão de crises** aplicadas à segurança;
+- **prevenção de fraudes** e de desvios de conduta internos;
+- **inteligência competitiva** aplicada à segurança corporativa;
+- **segurança da informação e comunicações:** comportamento seguro do usuário, gestão de riscos e ameaças digitais comuns.
+
+A base de quase todas as questões é a conta de risco. Guarde a relação: **risco depende da probabilidade de uma ameaça explorar uma vulnerabilidade e do impacto que isso causa**. As opções de tratamento costumam aparecer como **evitar, mitigar (reduzir), transferir ou aceitar** o risco.
+
+**Exemplo:** contratar seguro para o prédio é **transferir** o risco; instalar controle de acesso é **mitigar**; deixar de usar um sistema vulnerável é **evitar**. Questões desse tipo descrevem a medida e pedem a classificação.
+
+Há uma sobreposição útil: a última parte de Segurança Institucional repete temas de Letramento em Tecnologia (phishing, engenharia social, comportamento seguro). Estude uma vez e use nas duas.
+
+## Cidadania (4 questões)
+
+O edital pede ética no serviço público e três normas:
+
+| Norma | O que estudar |
+|---|---|
+| Decreto 1.171/1994 | Código de Ética do servidor federal: regras deontológicas, deveres, vedações e comissões de ética |
+| Lei 8.112/1990 | regime disciplinar: deveres, proibições, acumulação de cargos, responsabilidades e penalidades |
+| Lei 8.429/1992 | improbidade administrativa, com as mudanças da Lei 14.230/2021, que passou a exigir **dolo** |
+
+São só 4 questões, mas o conteúdo é pequeno e cabe em poucas horas de estudo. A Lei 8.112/1990 também aparece em Direito Administrativo e em Gestão de Pessoas, o que aumenta o retorno do estudo.
+
+## Ordem sugerida de estudo
+
+1. **Letramento em Tecnologia:** 10 pontos e conteúdo novo para a maioria. Comece por banco de dados e SQL.
+2. **Segurança Institucional:** peso 1,2 e conteúdo curto. Com a lógica de risco bem entendida, a disciplina rende rápido.
+3. **Cidadania:** deixe para revisões frequentes de lei seca, junto com a Lei 8.112 de Direito Administrativo.
+
+Com cerca de 100 dias até a prova, reserve umas **20 horas** para as três disciplinas juntas: 10 para Letramento, 7 para Segurança Institucional e 3 para Cidadania, mais as questões. O plano completo está no [cronograma de estudo do Técnico](/artigos/concurso-banco-central-2027-tecnico-cronograma-de-estudo/), e a divisão de todas as matérias em [o que cai na prova](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/). Veja também [como a FGV cobra](/artigos/prova-banco-central-tecnico-fgv-como-a-banca-cobra-questoes/). A [apostila Técnico do Banco Central](/bacen-tecnico/) cobre as 10 disciplinas do edital.
+
+Fonte: [Edital nº 2/2026 – Técnico do Banco Central](https://conhecimento.fgv.br/sites/default/files/concursos/edital-tecnico_bcn-2026.pdf), FGV Conhecimento.
+
+## Perguntas frequentes
+
+**Quantas questões de Segurança Institucional caem no Banco Central?** Oito questões, com peso 1,2, no bloco de Conhecimentos Específicos, valendo 9,6 pontos.
+
+**Letramento em Tecnologia é a mesma coisa que informática?** Não. O edital cobra banco de dados e SQL, segurança da informação, LGPD e inteligência artificial, e não pacote Office.
+
+**Quais leis caem em Cidadania no concurso do Bacen?** O Decreto 1.171/1994 (Código de Ética), o regime disciplinar da Lei 8.112/1990 e a Lei de Improbidade, Lei 8.429/1992.
+
+**Qual é a nota mínima nos Conhecimentos Gerais do Bacen Técnico?** 15 acertos das 30 questões. Letramento em Tecnologia e Cidadania somam 14 delas.
 """),
 ]
