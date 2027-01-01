@@ -175,7 +175,7 @@ Confira sempre o edital e o edital de convocação para o TAF, que trazem local,
 
 **Quantos candidatos vão para o TAF da PM SP?** Os 12.000 mais bem classificados nos Exames de Conhecimentos, além dos empatados na nota de corte.
 """),
-dict(slug="o-que-cai-na-prova-da-pm-sp-soldado-vunesp",
+dict(slug="o-que-cai-na-prova-da-pm-sp-soldado-vunesp", atualizado="2027-01-01",
 titulo="O que cai na prova da PM SP Soldado: conteúdo do edital e peso de cada matéria",
 desc="O que cai na prova da PM SP Soldado (Vunesp): as 60 questões por disciplina, os temas de cada matéria no edital e como dividir o estudo até 28/02.",
 data="2026-12-22", produto="pm-sp-soldado", tag="PM SP", corpo="""
@@ -199,7 +199,7 @@ Repare que **Português e Matemática juntos são 35 das 60 questões**. Somando
 
 ### Língua Portuguesa
 
-Interpretação de texto, tipologia e gêneros, coesão e coerência, classes de palavras, ortografia e acentuação, **crase**, **pontuação**, **concordância**, **regência**, **colocação pronominal**, vozes verbais, semântica, sinônimos e antônimos, sentido próprio e figurado. A Vunesp costuma partir de um texto e fazer perguntas de gramática em cima dele.
+O Anexo B do edital lista nove itens: **leitura e interpretação de texto**, **sinônimos e antônimos**, **sentido próprio e figurado** das palavras, **pontuação**, **classes de palavras**, **concordância** verbal e nominal, **regência** verbal e nominal, **colocação pronominal** e **crase**. Ortografia, acentuação e vozes verbais não aparecem como itens próprios, então não vale gastar tempo extra com eles. A Vunesp costuma partir de um texto e fazer perguntas de gramática em cima dele.
 
 ### Matemática
 
@@ -5007,7 +5007,7 @@ O acento em **fôrma** (molde) é **facultativo**.
 - Novo Acordo: some o acento de éi/ói em paroxítonas, de ee/oo, do trema e de para/pelo/polo.
 - Ficam: pôr, pôde, têm, vêm.
 """),
-dict(slug="concurso-pm-pe-2027-soldado-edital-vagas-salario-datas", atualizado="2026-12-30",
+dict(slug="concurso-pm-pe-2027-soldado-edital-vagas-salario-datas", atualizado="2027-01-01",
 titulo="Concurso PM PE 2027 Soldado: edital, vagas, salário, requisitos e datas",
 desc="Concurso PM PE para Soldado: 1.250 vagas, soldo de R$ 5.617,92, requisitos, prova em 21/02/2027 e cronograma de todas as etapas do Edital 001/2026.",
 data="2026-12-26", produto="pm-pe-soldado", tag="PM PE", corpo="""
@@ -5050,7 +5050,7 @@ A soma fecha exatamente em 1.250. Quem concorre por reserva passa por procedimen
 Os requisitos mais cobrados nas dúvidas dos candidatos são estes:
 
 - **Idade:** mínimo de **18 anos** na data de ingresso e máximo de **30 anos** na data da inscrição;
-- **Altura mínima:** **1,65 m para homens** e **1,60 m para mulheres**;
+- **Altura mínima:** **1,60 m para homens** e **1,55 m para mulheres** (valores da 1ª retificação, Portaria Conjunta SAD/SDS nº 310, de 14/10/2026, que reduziu a exigência original de 1,65 m e 1,60 m);
 - **Escolaridade:** ensino médio completo, comprovado na matrícula do curso de formação;
 - **CNH:** no mínimo **categoria B**.
 
@@ -5094,7 +5094,7 @@ Os índices do TAF estão no artigo [TAF da PM PE para Soldado](/artigos/taf-pm-
 | Avaliação psicológica (presencial) | 29/08/2027 |
 | Classificação final | 14/10/2027 |
 
-As datas são as do Anexo I do edital e podem mudar por retificação. A última retificação, de novembro, mexeu apenas na análise dos laudos de candidatos com deficiência e manteve a prova em 21 de fevereiro. Confira sempre as publicações no site do Instituto AOCP.
+As datas são as do Anexo I do edital e podem mudar por retificação. A 1ª retificação (Portaria Conjunta SAD/SDS nº 310, de 14/10/2026) reduziu a altura mínima e ajustou a redação; a de novembro mexeu na análise dos laudos de candidatos com deficiência. Nenhuma delas mudou a prova, que segue em 21 de fevereiro. Confira sempre as publicações no site do Instituto AOCP.
 
 ## Pegadinhas e dúvidas comuns
 
@@ -5106,7 +5106,7 @@ As datas são as do Anexo I do edital e podem mudar por retificação. A última
 ## Resumo final
 
 - Edital 001/2026 – PMPE, Instituto AOCP, **1.250 vagas** de Soldado QPMG.
-- Soldo de **R$ 5.617,92**, ensino médio, CNH B, 18 a 30 anos, altura 1,65 m (H) e 1,60 m (M).
+- Soldo de **R$ 5.617,92**, ensino médio, CNH B, 18 a 30 anos, altura 1,60 m (H) e 1,55 m (M).
 - Prova em **21/02/2027**: 60 questões em 3 blocos + redação de 40 pontos.
 - Corte: 30% por bloco, 30% no total, nada zerado e 12 pontos na redação.
 - Classificação final prevista para **14/10/2027**.
@@ -5117,7 +5117,7 @@ As datas são as do Anexo I do edital e podem mudar por retificação. A última
 
 **Qual é o salário do Soldado PM PE?** O soldo previsto no edital é de R$ 5.617,92.
 
-**Qual é a altura mínima para Soldado PM PE?** 1,65 m para homens e 1,60 m para mulheres.
+**Qual é a altura mínima para Soldado PM PE?** 1,60 m para homens e 1,55 m para mulheres, segundo a 1ª retificação do edital (Portaria Conjunta SAD/SDS nº 310/2026).
 
 **Qual é a idade máxima para a PM PE?** 30 anos na data da inscrição, com mínimo de 18 anos na data de ingresso.
 
@@ -10689,5 +10689,1145 @@ Fonte: [Edital nº 2/2026 – Técnico do Banco Central](https://conhecimento.fg
 **Quais leis caem em Cidadania no concurso do Bacen?** O Decreto 1.171/1994 (Código de Ética), o regime disciplinar da Lei 8.112/1990 e a Lei de Improbidade, Lei 8.429/1992.
 
 **Qual é a nota mínima nos Conhecimentos Gerais do Bacen Técnico?** 15 acertos das 30 questões. Letramento em Tecnologia e Cidadania somam 14 delas.
+"""),
+dict(slug="concurso-banco-central-2027-tecnico-datas-locais-de-prova",
+titulo="Concurso Banco Central Técnico 2027: datas do edital e cidades de prova",
+desc="Bacen Técnico 2027 (FGV): todas as datas do Edital nº 2/2026, da isenção à prova de 11/04/2027, e as 27 cidades de prova. Veja também o que ainda não tem data.",
+data="2027-01-01", produto="bacen-tecnico", tag="Banco Central", corpo="""
+O **concurso do Banco Central para Técnico** (Edital nº 2/2026, **FGV**) tem prova marcada para **domingo, 11 de abril de 2027**, das **8h às 13h30**, em **todas as capitais do país e em Brasília**. As inscrições vão das **16h de 4 de janeiro às 18h de 4 de fevereiro de 2027**. O edital não traz um anexo de cronograma: as datas estão espalhadas pelo texto, e várias etapas (gabarito, resultados) ainda não têm dia marcado. Juntamos tudo abaixo.
+
+## Datas que o edital já fixou
+
+| Etapa | Data e horário | Item do edital |
+|---|---|---|
+| Abertura das inscrições e do pedido de isenção | 04/01/2027 (segunda), às 16h | 4.1 e 5.2 |
+| **Fim do pedido de isenção** | **06/01/2027 (quarta), às 18h** | 5.2 |
+| Fim das inscrições | 04/02/2027 (quinta), às 18h | 4.1 |
+| Envio de laudo (PcD e atendimento especial) e pedido de nome social | até 04/02/2027, às 18h | 6.1.4, 7.1 e 7.6 |
+| Pagamento da GRU de R$ 70,00 | até 05/02/2027 (sexta) | 4.2, "e" |
+| Reimpressão da GRU | até 05/02/2027, às 23h59 | 4.6 |
+| Divulgação dos locais de prova | a partir de 05/04/2027 (segunda) | 9.1.1 |
+| **Prova objetiva e redação** | **11/04/2027 (domingo), das 8h às 13h30** | 9.1 |
+
+Todos os horários seguem o **horário de Brasília**. Quem mora em estado com fuso diferente precisa fazer a conta: em Manaus, por exemplo, as 18h de Brasília são 17h.
+
+## O que ainda não tem data
+
+O edital diz que estes atos serão publicados no site da FGV, mas não marca o dia:
+
+- resultado preliminar e definitivo da **isenção**;
+- resultado preliminar das **inscrições** e dos pedidos de atendimento especial e de reserva de vagas;
+- **gabarito preliminar** da objetiva;
+- resultado preliminar da **objetiva** e da **redação**;
+- convocação para a **sindicância da vida pregressa** e resultado final.
+
+A regra de prazo, porém, já está definida: contra cada um desses atos cabe **recurso em 2 dias úteis**, contados do primeiro dia útil depois da publicação (item 15.2). Se o gabarito sair numa terça, por exemplo, o recurso vai de quarta a quinta. Quem não acompanha o site perde o prazo.
+
+## Em quais cidades há prova
+
+A prova é aplicada nas **26 capitais e em Brasília**, 27 cidades no total. A cidade é escolhida **na inscrição** (item 4.2, "c").
+
+| Região | Cidades de prova |
+|---|---|
+| Norte | Belém, Boa Vista, Macapá, Manaus, Palmas, Porto Velho, Rio Branco |
+| Nordeste | Aracaju, Fortaleza, João Pessoa, Maceió, Natal, Recife, Salvador, São Luís, Teresina |
+| Centro-Oeste | Brasília, Campo Grande, Cuiabá, Goiânia |
+| Sudeste | Belo Horizonte, Rio de Janeiro, São Paulo, Vitória |
+| Sul | Curitiba, Florianópolis, Porto Alegre |
+
+Três regras do edital sobre o local:
+
+1. **Cidades próximas:** se faltar espaço numa capital, a FGV pode alocar candidatos em **cidades próximas** (item 2.5).
+2. **Sem ajuda de custo:** deslocamento e hospedagem ficam por conta do candidato (item 2.6).
+3. **Mesma cidade para as cotas:** quem concorre às vagas reservadas faz a **avaliação biopsicossocial** ou a **confirmação complementar da autodeclaração**, quando presenciais, na mesma cidade escolhida para a prova (item 2.4).
+
+**Cidade de prova não é cidade de trabalho.** O item 3.8 deixa isso claro: a lotação pode ser em qualquer uma das **10 cidades** com unidade do Banco Central, sem direito de escolha. Veja a lista em [requisitos e lotação](/artigos/concurso-banco-central-2027-tecnico-requisitos-lotacao-quem-pode/).
+
+## O dia da prova, hora a hora
+
+| Horário (Brasília) | O que acontece |
+|---|---|
+| até 6h30 | horário recomendado de chegada: o edital pede **1h30 de antecedência** |
+| 7h30 | **portões fechados** |
+| 8h | início da objetiva (80 questões) e da redação |
+| 11h | a partir daqui o candidato pode sair (mínimo de **3 horas** na sala) |
+| 13h | a partir daqui pode levar o **caderno de questões** |
+| 13h30 | fim da prova |
+
+São **5h30** para 80 questões e uma redação de 20 a 30 linhas. Se reservar 1 hora para a redação, sobram cerca de 3 minutos e meio por questão.
+
+**Leve:** documento de identidade **original** (o digital vale só no aplicativo oficial, sem print), **caneta esferográfica azul ou preta de corpo transparente** e o comprovante de inscrição ou de pagamento.
+
+**Não leve:** o item 12.12 elimina quem for surpreendido com celular ou outro eletrônico, **relógio de qualquer tipo**, carteira, boné, óculos escuros, lápis, lapiseira, borracha ou corretor. Não há segunda chamada.
+
+## Calendário até a prova
+
+De hoje, 1º de janeiro, até 11 de abril são **100 dias**. Uma divisão possível:
+
+- **até 6/1:** decidir sobre a isenção. Veja [quem tem direito e como pedir](/artigos/concurso-banco-central-2027-inscricao-isencao-taxa-tecnico/);
+- **até 4/2:** inscrição, escolha da cidade de prova e da modalidade de vaga;
+- **até 5/2:** pagar a GRU, se não tiver isenção;
+- **5/4:** conferir o local exato e planejar o trajeto;
+- **11/4:** prova.
+
+Para o estudo, use o [cronograma de 14 semanas](/artigos/concurso-banco-central-2027-tecnico-cronograma-de-estudo/) e veja [o que cai na prova](/artigos/concurso-banco-central-2027-tecnico-o-que-cai-na-prova/). A [apostila de Técnico do Banco Central](/bacen-tecnico/) segue o Anexo I do edital item por item.
+
+Fonte: [Edital nº 2/2026 – Técnico do Banco Central](https://conhecimento.fgv.br/sites/default/files/concursos/edital-tecnico_bcn-2026.pdf), FGV Conhecimento. Datas podem mudar por retificação; confira sempre na [página do concurso](https://conhecimento.fgv.br/concursos/bcb26).
+
+## Perguntas frequentes
+
+**Quando é a prova do Banco Central para Técnico?** Domingo, 11 de abril de 2027, das 8h às 13h30 (horário de Brasília). O edital chama a data de provável.
+
+**Em quais cidades é a prova do Bacen Técnico?** Nas 26 capitais e em Brasília. A cidade é escolhida na inscrição.
+
+**Quando sai o local de prova do Banco Central?** A partir de 5 de abril de 2027, no site da FGV.
+
+**Quando sai o gabarito do Bacen Técnico?** O edital não marca a data. Ele só prevê que o gabarito preliminar será publicado no site da FGV, com 2 dias úteis para recurso.
+
+**Fazer a prova em uma capital garante a vaga nessa cidade?** Não. A lotação pode ser em qualquer uma das 10 cidades com unidade do Banco Central, sem direito de escolha.
+
+**A que horas fecham os portões?** Às 7h30, horário de Brasília, meia hora antes do início.
+"""),
+dict(slug="concurso-bnb-2027-requisitos-analista-bancario-quem-pode-fazer",
+titulo="Concurso BNB 2027: requisitos para Analista Bancário e quem pode fazer",
+desc="Requisitos do concurso BNB 2027 para Analista Bancário: ensino médio, 18 anos na admissão, sem idade máxima. Veja o que o edital de 2024 exigia e o que pode mudar.",
+data="2027-01-01", produto="bnb", tag="Banco do Nordeste", corpo="""
+Para ser **Analista Bancário do Banco do Nordeste (BNB)**, o principal requisito é ter **ensino médio completo**. No último edital, de **2024**, o banco também exigia **18 anos completos na data de admissão**, nacionalidade brasileira (ou portuguesa com igualdade de direitos) e aptidão no **exame médico admissional**. Não havia **idade máxima**, nem exigência de faculdade ou experiência.
+
+**Atenção:** o **edital de 2027 ainda não saiu**. O BNB contratou a **FGV** em 23 de dezembro de 2026 e, no dia 24, anunciou **744 oportunidades**, 240 delas para Analista Bancário. A previsão do banco é realizar o concurso **no primeiro semestre de 2027**, sem data de edital. Os requisitos abaixo são os do **Edital nº 1/2024 (Cesgranrio)** e devem ser conferidos no novo texto.
+
+## Requisitos do último edital
+
+O item 3 do edital de 2024 listava o que o aprovado precisava cumprir para ser contratado:
+
+| Requisito | O que o edital de 2024 dizia |
+|---|---|
+| Escolaridade | certificado registrado de conclusão do **ensino médio**, de instituição reconhecida pelo MEC ou pelas secretarias e conselhos estaduais de educação |
+| Idade | **18 anos completos na data de admissão** |
+| Nacionalidade | brasileira, ou portuguesa amparada pelo estatuto de igualdade |
+| Obrigações eleitorais | estar em dia |
+| Obrigações militares | estar em dia (candidatos brasileiros do sexo masculino) |
+| Direitos políticos | estar em gozo deles |
+| Saúde | aptidão física e mental e resultado **apto** no exame médico admissional |
+| Cargo público | não estar em exercício remunerado de cargo, emprego ou função pública, nem receber aposentadoria não acumulável |
+| Conduta | aderir ao **Código de Ética e Normas de Conduta** do BNB |
+
+Dois detalhes do texto que costumam passar batido:
+
+- **Recuperação e dependência não contam.** O item 3.7 dizia que o ensino médio em recuperação ou dependência não é considerado concluído.
+- **Os requisitos são cobrados na contratação, não na inscrição.** Quem está no 3º ano pode fazer a prova, mas precisa ter o certificado quando for chamado.
+
+## Quem pode fazer
+
+| Situação | Pode? |
+|---|---|
+| Tenho só o ensino médio | **sim**, é o requisito do cargo |
+| Tenho faculdade | **sim**, a formação superior não impede |
+| Tenho 17 anos | pode se inscrever, mas só é contratado com 18 anos completos |
+| Tenho mais de 50 anos | **sim**, não há idade máxima |
+| Nunca trabalhei em banco | **sim**, não se exige experiência |
+| Não moro no Nordeste | **sim**, mas a vaga será na área de atuação do banco |
+| Sou servidor público | pode fazer a prova, mas precisa deixar o cargo para ser contratado, salvo acumulação permitida em lei |
+| Trabalho em outro banco | pode fazer a prova, mas precisa se desligar antes da admissão |
+
+O último ponto está no item 11.7.1: quem tem vínculo de emprego com **organização bancária ou empresa concorrente** do BNB, ou participa de conselho de administração de uma delas, só é admitido depois de se desligar.
+
+## Onde o Analista Bancário trabalha
+
+A lotação é definida pelo banco, conforme a necessidade. O Anexo II do edital de 2024 listava as cidades com unidades do BNB em **11 estados**: Alagoas, Bahia, Ceará, Espírito Santo, Maranhão, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe. No Espírito Santo e em Minas, as cidades ficam no norte desses estados (Linhares, São Mateus, Montes Claros e Teófilo Otoni, entre outras).
+
+Três regras do edital de 2024 que pesam na decisão:
+
+1. **Recusar a cidade tem custo.** Quem não aceitava a lotação indicada ia para o **fim da fila** do cadastro de reserva. Isso podia ser feito **uma única vez**; a segunda recusa eliminava o candidato.
+2. **Dois anos sem transferência.** O contratado assinava termo para ficar **pelo menos 2 anos** na unidade de lotação, salvo necessidade do banco.
+3. **Cidade de prova não é cidade de trabalho.** Fazer a prova em Fortaleza não garante vaga em Fortaleza.
+
+## Regime de contratação
+
+O BNB é um banco público, mas contrata pela **CLT**, não pela Lei 8.112. No edital de 2024:
+
+- o contrato começava com **90 dias de experiência**, com avaliação de desempenho e de adaptação ao trabalho;
+- quem não atendesse às expectativas nesse período podia ter o contrato rescindido;
+- depois disso, o contrato passava a prazo indeterminado, no Plano de Carreira e Remuneração.
+
+Na prática, não existe a estabilidade do servidor estatutário. Em troca, há os direitos da CLT e da categoria bancária, como FGTS e jornada de **30 horas semanais** (6 por dia), que era a do edital de 2024. O salário anunciado para 2027 é de **R$ 4.381,78**; veja a composição em [salário e benefícios](/artigos/concurso-bnb-2027-salario-beneficios-analista-bancario/).
+
+## Cidades de prova
+
+Em 2024, a prova foi aplicada em **33 cidades de 11 estados**: as capitais Maceió, Salvador, Fortaleza, João Pessoa, São Luís, Belo Horizonte, Recife, Teresina, Natal e Aracaju, mais 23 cidades do interior, entre elas Mossoró, Juazeiro do Norte, Sobral, Campina Grande, Caruaru, Petrolina, Imperatriz, Feira de Santana e Montes Claros. O Espírito Santo entrava com **Linhares**.
+
+Para 2027, o Estratégia Concursos informou, a partir de documentos do planejamento do concurso, a mesma lista de **33 cidades**. A confirmação sai no edital.
+
+## O que pode mudar no edital de 2027
+
+- **A banca:** sai a Cesgranrio, entra a FGV. As regras de inscrição, isenção e recurso passam a seguir o padrão da nova banca.
+- **As cotas:** o edital de 2024 reservava vagas para pessoas com deficiência e negros. A Lei 15.142/2025 passou a prever também vagas para **indígenas e quilombolas** nos concursos federais, e os editais de 2026 da FGV, como o do Banco Central, já trazem essas modalidades.
+- **As disciplinas:** o termo de referência divulgado pelos portais inclui Tecnologia da Informação e Competências Digitais, que não tinha disciplina própria em 2024. Veja o [resumo do concurso BNB 2027](/artigos/concurso-banco-do-nordeste-2027-analista-bancario/).
+
+Enquanto o edital não sai, dá para adiantar o estudo com o [cronograma de 12 semanas](/artigos/concurso-bnb-2027-como-estudar-cronograma-antes-do-edital/). A [apostila do Banco do Nordeste](/bnb/) já segue o formato da FGV.
+
+Fonte: [Edital nº 1/2024 – BNB, Analista Bancário 1](https://dhg1h5j42swfq.cloudfront.net/2024/01/26083401/concurso-bnb-2024.pdf) (Fundação Cesgranrio); anúncio do BNB de 24/12/2026, publicado pelo [O Povo](https://www.opovo.com.br/noticias/economia/2026/12/24/banco-do-nordeste-tera-concurso-com-744-vagas-em-2027.html).
+
+## Perguntas frequentes
+
+**Precisa de faculdade para Analista Bancário do BNB?** Não. O cargo exige ensino médio completo.
+
+**Qual é a idade mínima para o concurso do BNB?** No edital de 2024, 18 anos completos na data de admissão. Não havia idade máxima.
+
+**Posso fazer o concurso do BNB se moro fora do Nordeste?** Pode. Mas a lotação é em cidades com unidade do banco, nos estados do Nordeste e no norte de Minas Gerais e do Espírito Santo.
+
+**Funcionário de outro banco pode ser contratado pelo BNB?** Só depois de se desligar do outro banco. O edital de 2024 proibia a admissão de quem mantinha vínculo com organização bancária concorrente.
+
+**O BNB contrata por CLT ou é estatutário?** Por CLT, com contrato de experiência de 90 dias no início.
+
+**O edital do BNB 2027 já saiu?** Não. A FGV foi contratada em 23/12/2026 e a previsão do banco é realizar o concurso no primeiro semestre de 2027.
+"""),
+dict(slug="concurso-receita-federal-2027-curso-de-formacao-lotacao-etapas-analista-tributario",
+titulo="Receita Federal 2027: curso de formação em São Paulo, lotação e etapas do Analista",
+desc="Concurso Receita Federal 2027: etapas do Analista-Tributário, curso de formação de 160 horas em São Paulo, vida pregressa, lotação e cronograma até julho.",
+data="2027-01-01", produto="receita-federal", tag="Receita Federal", corpo="""
+Passar na prova de **21 de março de 2027** não basta para virar **Analista-Tributário da Receita Federal**. O **Edital nº 1/2026 (FGV)** divide o concurso em **duas etapas**: a primeira tem prova objetiva, discursiva e **Pesquisa de Vida Pregressa**; a segunda tem um **Curso de Formação Profissional de 160 horas, presencial, em São Paulo**, e a **Investigação Social**. Só são chamados para o curso os **116 primeiros** colocados, o mesmo número de vagas. E o edital **não traz vagas por cidade ou região**: a lotação será divulgada pela Receita depois.
+
+## As duas etapas
+
+| Etapa | Fase | Caráter | Quem aplica |
+|---|---|---|---|
+| 1ª | Prova objetiva | eliminatório e classificatório | FGV |
+| 1ª | Prova discursiva | eliminatório e classificatório | FGV |
+| 1ª | Pesquisa de Vida Pregressa | eliminatório | Receita Federal |
+| 2ª | Curso de Formação Profissional | eliminatório | FGV |
+| 2ª | Investigação Social | eliminatório | Receita Federal |
+
+A nota final soma só a objetiva e a discursiva, até **250 pontos**. O curso de formação **elimina, mas não muda a classificação**: quem é aprovado nele mantém a posição da primeira etapa (item 16.7).
+
+## Onde é cada fase
+
+| Fase | Local |
+|---|---|
+| Provas objetiva e discursiva | **todas as capitais e o Distrito Federal**, à escolha do candidato na inscrição |
+| Pesquisa de Vida Pregressa e Investigação Social | **online**, com envio de documentos no sistema da FGV |
+| Curso de Formação Profissional | **presencial, em São Paulo (SP)** |
+
+Se faltar espaço numa capital, a FGV pode levar candidatos a **municípios próximos** (item 2.4). O endereço exato da prova sai em **15 de março**.
+
+## Pesquisa de Vida Pregressa
+
+São convocados os aprovados na discursiva. O candidato paga e envia, no prazo do edital de convocação:
+
+- certidões dos **distribuidores criminais** das Justiças Federal, Estadual e Eleitoral dos lugares onde morou nos **últimos 5 anos**;
+- **folha de antecedentes** da polícia de cada estado onde morou nesse período, emitida há no máximo 6 meses;
+- declaração de que não sofreu condenação definitiva por crime ou contravenção, nem demissão ou destituição no serviço público;
+- declaração do órgão público a que está vinculado, se for servidor, de que não foi punido por improbidade;
+- lista de todos os **endereços** dos últimos 5 anos, com cidade, estado e período.
+
+**Omitir informação elimina**, mesmo que o fato omitido seja pequeno (item 11.9). Certidão vencida ou rasurada também elimina. Se você morou em várias cidades, comece a levantar as certidões antes de julho.
+
+## Curso de Formação Profissional
+
+O que o edital já define (item 12):
+
+- **quem vai:** os **116** mais bem classificados, na divisão de cotas do edital: 76 de ampla concorrência, 29 para pessoas negras, 6 PcD, 3 indígenas e 2 quilombolas;
+- **carga horária:** **160 horas** para Analista (o curso do Auditor tem 240 horas, começa antes e termina no mesmo dia);
+- **local:** uma única localidade, em **São Paulo**, com aulas, integração e avaliação;
+- **avaliação:** **prova objetiva presencial** no fim do curso, eliminatória.
+
+Datas, frequência mínima e nota de aprovação do curso ficam para um edital específico de convocação.
+
+**Quem fica fora dos 116** não é reprovado de imediato, mas a aprovação fica **condicionada a um novo curso de formação**, que a Receita pode abrir durante a validade do concurso, a seu critério (item 16.3). Na prática, a classificação da primeira etapa é que decide quem entra logo.
+
+**E quanto custa?** O edital não fixa ajuda de custo para o curso. A regra federal para cursos de formação (Lei 9.624/1998) prevê auxílio financeiro de **50% da remuneração inicial** do cargo durante o programa. Com os R$ 12.735,99 do edital, seriam cerca de R$ 6,4 mil. Os valores e as regras de deslocamento para São Paulo devem aparecer no edital de convocação. Reserve tempo: se o curso for em tempo integral, 160 horas dão cerca de quatro semanas fora de casa para quem não mora na cidade.
+
+## Investigação Social
+
+Aprofunda e confirma o que foi declarado na vida pregressa. É feita só com quem está **matriculado no curso** e pode correr ao mesmo tempo que ele. Para agilizar, a Receita pede os documentos já na divulgação do resultado definitivo da discursiva, a **1,5 vez o número de vagas** de cada cota, cerca de 174 candidatos no caso do Analista. Ser chamado para enviar documentos **não garante vaga no curso**.
+
+## Vagas por região e lotação
+
+O edital não distribui as 116 vagas por estado, região fiscal ou cidade. O item 1.3 diz que as vagas serão distribuídas entre as unidades da Receita **conforme quadro de lotações a ser expedido pelo órgão**. E o item 16.10 completa: a classificação **não dá direito de escolher a unidade**, e a lotação e o tempo de permanência dependem do interesse da Administração.
+
+Mais duas regras:
+
+- quem **recusa a vaga oferecida na posse** é considerado desistente e excluído do concurso (item 16.14);
+- a mudança para a cidade da posse é **por conta do nomeado** (item 16.11).
+
+A Receita tem unidades em todos os estados, inclusive portos, aeroportos e postos de fronteira. Quem faz a prova pensando em ficar na própria cidade precisa contar com a chance de ir para outra.
+
+## Cronograma até julho
+
+O Anexo IV traz as datas previstas até a convocação para a vida pregressa:
+
+| Evento | Data |
+|---|---|
+| Resultado definitivo das inscrições e das reservas de vagas | 03/03/2027 |
+| Locais de prova | 15/03/2027 |
+| Provas objetiva e discursiva | 21/03/2027 |
+| Gabarito preliminar | 23/03/2027 |
+| Recursos contra o gabarito | 24 e 25/03/2027 |
+| Gabarito definitivo e resultado preliminar da objetiva | 30/04/2027 |
+| Resultado definitivo da objetiva | 17/05/2027 |
+| Resultado preliminar da discursiva | 14/06/2027 |
+| Recursos contra a discursiva | 15 e 16/06/2027 |
+| Resultado definitivo da discursiva e convocação para vida pregressa e Investigação Social | 21/07/2027 |
+
+Datas do curso de formação, do resultado final e das nomeações ainda não foram divulgadas. Entre a prova e a convocação para a vida pregressa são **4 meses**.
+
+## Próximos passos
+
+1. Inscreva-se até as **16h de 4 de fevereiro**. Veja [inscrição, isenção e requisitos](/artigos/concurso-receita-federal-2027-inscricoes-isencao-taxa-requisitos/).
+2. Como a classificação decide quem vai ao curso, mire acima do mínimo. Veja [quantos acertos para passar](/artigos/concurso-receita-federal-2027-quantos-acertos-para-passar-analista-tributario/).
+3. Estude pelo peso das disciplinas com o [plano de 80 dias](/artigos/concurso-receita-federal-2027-analista-tributario-como-estudar-80-dias/). A [apostila de Analista-Tributário](/receita-federal/) cobre todo o conteúdo do edital.
+
+Fonte: [Edital nº 1/2026 – RFB](https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf), página do concurso na [FGV Conhecimento](https://conhecimento.fgv.br/concursos/rfb26). Datas podem mudar por retificação.
+
+## Perguntas frequentes
+
+**O concurso da Receita Federal 2027 tem curso de formação?** Tem. É a segunda etapa, eliminatória, com 160 horas para Analista-Tributário, presencial em São Paulo.
+
+**Quantos candidatos vão para o curso de formação de Analista-Tributário?** 116, o mesmo número de vagas, pela ordem de classificação em cada modalidade de concorrência.
+
+**O edital da Receita Federal tem vagas por estado?** Não. As localidades de lotação serão divulgadas depois pela Receita, e o candidato não escolhe a unidade.
+
+**Onde é a prova da Receita Federal 2027?** Em todas as capitais e no Distrito Federal, em 21 de março de 2027. O local exato sai em 15 de março.
+
+**O curso de formação conta pontos?** Não. Ele é eliminatório; a classificação final vem da soma da objetiva com a discursiva.
+
+**Quando sai o resultado da discursiva da Receita Federal?** O preliminar está previsto para 14 de junho e o definitivo para 21 de julho de 2027.
+"""),
+
+dict(slug="prova-pm-sp-soldado-vunesp-questoes-comentadas",
+titulo="Prova PM SP Soldado Vunesp: questões comentadas no estilo da banca (2027)",
+desc="Prova PM SP Soldado 2027: 10 questões no estilo Vunesp, com 5 alternativas e gabarito comentado, cobrindo as 5 matérias do edital DP-4/321/26.",
+data="2027-01-01", produto="pm-sp-soldado", tag="PM SP", corpo="""
+A **prova da PM SP para Aluno-Soldado**, organizada pela **Fundação Vunesp** no **Edital DP-4/321/26**, será aplicada em **28 de fevereiro de 2027** e tem **60 questões de múltipla escolha com cinco alternativas (A a E)**, além da redação. Abaixo estão **10 questões elaboradas pela equipe da Papiro no estilo da Vunesp**, cobrindo as cinco matérias do edital, cada uma com gabarito e comentário.
+
+**Aviso:** estas questões **não foram aplicadas pela Vunesp**. São um treino escrito pela Papiro com base no Anexo B do edital.
+
+## Como a prova objetiva é dividida
+
+| Disciplina | Questões no edital | Questões neste treino |
+|---|---|---|
+| Língua Portuguesa e Interpretação de Texto | 20 | 3 |
+| Matemática | 15 | 3 |
+| Conhecimentos Gerais | 15 | 2 |
+| Noções Básicas de Informática | 5 | 1 |
+| Noções de Administração Pública | 5 | 1 |
+| **Total** | **60** | **10** |
+
+Resolva todas antes de ler os comentários e marque o tempo: na prova, são 5 horas para as 60 questões e a redação.
+
+## Língua Portuguesa
+
+**Questão 1.** Assinale a alternativa em que o acento indicativo de crase está empregado corretamente.
+
+A) O policial começou à patrulhar o bairro às seis horas.
+B) A viatura chegou à delegacia pouco antes das 14h.
+C) O sargento entregou o relatório à ela.
+D) Os alunos foram à pé até o batalhão.
+E) O delegado referiu-se à uma testemunha do caso.
+
+**Gabarito: B.** "Chegar" pede a preposição "a" e "delegacia" aceita o artigo "a": a + a = à. Nas demais, não há crase antes de verbo (A), de pronome pessoal (C), de palavra masculina (D, "pé") nem de artigo indefinido (E, "uma").
+
+**Questão 2.** Assinale a alternativa que está de acordo com a norma-padrão quanto à concordância verbal.
+
+A) Fazem dois anos que ele ingressou na corporação.
+B) Houveram muitas ocorrências durante o feriado.
+C) Existe várias razões para o atraso da escala.
+D) Devem haver vagas remanescentes no próximo curso.
+E) Faltam três semanas para a aplicação da prova.
+
+**Gabarito: E.** "Faltar" concorda com o sujeito "três semanas". "Fazer" indicando tempo e "haver" no sentido de existir são impessoais e ficam no singular (A e B), e o auxiliar ao lado deles também fica no singular: "deve haver" (D). Já "existir" é pessoal e deveria concordar com "várias razões": "existem" (C).
+
+Leia o trecho para responder à questão 3.
+
+*O bairro dormia quando a sirene rasgou o silêncio da madrugada. Em poucos minutos, janelas se acenderam e a rua, antes vazia, ganhou curiosos.*
+
+**Questão 3.** No trecho, a expressão "rasgou o silêncio" foi empregada em sentido
+
+A) próprio, indicando que algo foi cortado fisicamente.
+B) próprio, indicando dano material causado pela sirene.
+C) figurado, sugerindo lentidão no atendimento da ocorrência.
+D) figurado, sugerindo uma interrupção brusca e intensa.
+E) técnico, referindo-se ao funcionamento do equipamento.
+
+**Gabarito: D.** Silêncio não se rasga de verdade. O verbo foi usado em sentido figurado para mostrar que o som interrompeu a quietude de forma repentina.
+
+## Matemática
+
+**Questão 4.** Um par de tênis custava R$ 250,00. O preço subiu 20% e, no mês seguinte, o novo preço teve desconto de 20%. O preço final foi
+
+A) R$ 240,00.
+B) R$ 250,00.
+C) R$ 245,00.
+D) R$ 260,00.
+E) R$ 230,00.
+
+**Gabarito: A.** 250 × 1,20 = 300; 300 × 0,80 = 240. Aumento e desconto de mesmo percentual **não se anulam**, porque o desconto incide sobre um valor maior. A alternativa B é a armadilha clássica.
+
+**Questão 5.** Quatro viaturas, trabalhando no mesmo ritmo, cobrem a ronda de um setor em 6 horas. Com 6 viaturas, no mesmo ritmo, a ronda seria concluída em
+
+A) 3 horas.
+B) 9 horas.
+C) 4 horas.
+D) 5 horas.
+E) 3 horas e 30 minutos.
+
+**Gabarito: C.** Mais viaturas, menos tempo: grandezas inversamente proporcionais. 4 × 6 = 6 × t, logo t = 24 ÷ 6 = 4 horas. Quem monta a regra de três como direta chega a 9 horas (B).
+
+**Questão 6.** Um terreno retangular mede 12 m por 16 m. A medida da diagonal desse terreno é
+
+A) 18 m.
+B) 22 m.
+C) 24 m.
+D) 28 m.
+E) 20 m.
+
+**Gabarito: E.** Pelo teorema de Pitágoras: d² = 12² + 16² = 144 + 256 = 400, então d = 20 m.
+
+## Conhecimentos Gerais
+
+**Questão 7.** Sobre a Era Vargas, é correto afirmar que
+
+A) a Consolidação das Leis do Trabalho (CLT) foi aprovada em 1943, durante o Estado Novo.
+B) o Estado Novo começou em 1945, após o fim da Segunda Guerra Mundial.
+C) Getúlio Vargas chegou ao poder em 1930 por meio de eleições diretas.
+D) a Constituição de 1937 ampliou a autonomia dos estados e fortaleceu o Legislativo.
+E) o voto feminino só foi instituído no Brasil com a Constituição de 1988.
+
+**Gabarito: A.** A CLT é de 1943. O Estado Novo vai de 1937 a 1945 (B está errada); Vargas assumiu pela Revolução de 1930, não por eleição (C); a Carta de 1937 concentrou poder no Executivo (D); e o voto feminino veio com o Código Eleitoral de 1932 (E).
+
+**Questão 8.** A respeito da Guerra Fria, assinale a alternativa correta.
+
+A) Estados Unidos e União Soviética entraram em guerra direta em 1962.
+B) O Plano Marshall foi um programa soviético de ajuda aos países do Leste Europeu.
+C) A OTAN foi criada em 1949, reunindo países alinhados aos Estados Unidos.
+D) O Pacto de Varsóvia reunia os Estados Unidos e a Europa Ocidental.
+E) A Guerra Fria terminou com a construção do Muro de Berlim, em 1961.
+
+**Gabarito: C.** A OTAN nasceu em 1949. A crise de 1962 (mísseis em Cuba) não virou guerra direta (A); o Plano Marshall foi americano, para a Europa Ocidental (B); o Pacto de Varsóvia era o bloco soviético (D); e o Muro foi erguido em 1961 e derrubado em 1989, marco do fim do conflito, não do começo (E).
+
+## Noções Básicas de Informática
+
+**Questão 9.** Em uma planilha do MS-Excel 2016, as células A1, A2 e A3 contêm, respectivamente, 10, 20 e 30. Ao digitar na célula A4 a fórmula =MÉDIA(A1:A3), o resultado exibido será
+
+A) 60.
+B) 20.
+C) 30.
+D) 3.
+E) 10.
+
+**Gabarito: B.** A função MÉDIA soma os valores do intervalo e divide pela quantidade de células com números: (10 + 20 + 30) ÷ 3 = 20. O valor 60 seria o resultado de =SOMA(A1:A3), e 3 o de =CONT.NÚM(A1:A3).
+
+## Noções de Administração Pública
+
+**Questão 10.** De acordo com a Lei Federal nº 12.527/2011 (Lei de Acesso à Informação), quando não for possível conceder o acesso imediato à informação solicitada, o órgão deverá atender ao pedido em prazo não superior a
+
+A) 10 dias, prorrogáveis por mais 5 dias.
+B) 15 dias, improrrogáveis.
+C) 30 dias, prorrogáveis por mais 30 dias.
+D) 20 dias, prorrogáveis por mais 10 dias, mediante justificativa expressa.
+E) 5 dias úteis, improrrogáveis.
+
+**Gabarito: D.** É o que dizem os §§ 1º e 2º do art. 11 da [Lei 12.527/2011](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm): 20 dias, prorrogáveis por mais 10, com justificativa expressa ao requerente.
+
+## Confira seu resultado
+
+| Acertos neste treino | Leitura |
+|---|---|
+| 9 ou 10 | ritmo bom; passe a treinar com provas completas cronometradas |
+| 6 a 8 | revise os temas das questões que errou antes de seguir |
+| até 5 | volte à teoria de Português e Matemática, que somam 35 das 60 questões |
+
+Na prova de verdade, cada acerto vale 1 ponto e **não há desconto por erro**. Por isso, nenhuma questão deve ficar em branco. O mínimo para ter a redação corrigida é de **30 pontos** na objetiva; veja as simulações em [quantos acertos para passar na PM SP](/artigos/concurso-pm-sp-soldado-quantos-acertos-para-passar-nota-minima-vunesp/).
+
+O conteúdo completo de cada matéria está em [o que cai na prova da PM SP Soldado](/artigos/o-que-cai-na-prova-da-pm-sp-soldado-vunesp/), e a [apostila de Soldado PM SP](/pm-sp-soldado/) segue o Anexo B do edital, com teoria e exercícios.
+
+Fonte: [Edital DP-4/321/26](https://www.vunesp.com.br), da Diretoria de Pessoal da PMESP, publicado no Diário Oficial do Estado de São Paulo de 5 de novembro de 2026 (Capítulo da prova e Anexo B – Conteúdo Programático), disponível no site da Vunesp.
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova da PM SP Soldado?** São 60 questões objetivas com cinco alternativas: 20 de Língua Portuguesa, 15 de Matemática, 15 de Conhecimentos Gerais, 5 de Informática e 5 de Administração Pública, além da redação.
+
+**Estas questões caíram em alguma prova da Vunesp?** Não. Foram elaboradas pela Papiro no estilo da banca, com base no conteúdo programático do edital DP-4/321/26.
+
+**Na prova da PM SP, errar tira ponto?** Não. A Vunesp conta apenas os acertos, então vale marcar todas as questões.
+
+**Quanto tempo tenho para fazer a prova da PM SP?** A prova objetiva e a redação são feitas no mesmo dia, 28 de fevereiro de 2027, à tarde, com 5 horas de duração no total.
+"""),
+
+dict(slug="prova-pm-pe-soldado-21-de-fevereiro-cidades-local-horario-o-que-levar",
+titulo="Prova PM PE Soldado 2027: cidades, local de prova, horário e o que levar em 21/02",
+desc="Prova PM PE Soldado em 21/02/2027, pela manhã, em Recife/RMR, Arcoverde, Caruaru ou Petrolina. Datas do local, regras de chegada e o que levar.",
+data="2027-01-01", produto="pm-pe-soldado", tag="PM PE", corpo="""
+A prova do **concurso PM PE 2027 para Soldado QPMG**, organizado pelo **Instituto AOCP**, é no domingo, **21 de fevereiro de 2027**, **pela manhã**, nas cidades de **Recife/Região Metropolitana, Arcoverde, Caruaru e Petrolina**. O edital com **horário e local** sai em **2 de fevereiro de 2027**, e o **Cartão de Informação do Candidato**, com a sua sala, em **15 de fevereiro**. A prova objetiva e a redação duram **5 horas** no total.
+
+Tudo aqui está no **Edital de Abertura nº 001/2026 – PMPE** (Portaria Conjunta SAD/SDS nº 299, DOE-PE de 29/09/2026) e na primeira retificação (Portaria Conjunta SAD/SDS nº 310, de 14/10/2026), que manteve a data da prova.
+
+## As quatro cidades de prova
+
+| Cidade escolhida na inscrição | Onde a prova pode ser aplicada |
+|---|---|
+| Recife/Região Metropolitana | Recife ou outro município da Região Metropolitana |
+| Arcoverde | Arcoverde ou cidade vizinha, se faltar espaço |
+| Caruaru | Caruaru ou cidade vizinha, se faltar espaço |
+| Petrolina | Petrolina ou cidade vizinha, se faltar espaço |
+
+Três regras do edital sobre a cidade:
+
+- a cidade foi **escolhida na inscrição** (item 1.8.1) e **não pode ser alterada** (item 1.8.2);
+- se o número de inscritos passar da capacidade do município, a prova pode ser aplicada também em **cidades vizinhas** (item 11.1);
+- o local que aparece no Cartão de Informação **não muda a pedido do candidato** (item 11.4).
+
+Ou seja: quem escolheu Petrolina, por exemplo, pode ser alocado em um município próximo. Só confie no endereço que estiver no seu cartão.
+
+## Calendário até o dia da prova
+
+| Data | O que acontece |
+|---|---|
+| 02/02/2027 (terça) | edital com horário e local da prova |
+| 15/02/2027 (segunda) | Cartão de Informação do Candidato, no site do Instituto AOCP |
+| 21/02/2027 (domingo) | prova objetiva e redação, pela manhã |
+| 21/02/2027 | gabarito preliminar e caderno de questões, depois do encerramento da aplicação |
+| 22 a 24/02/2027 | prazo de recurso contra o gabarito preliminar |
+
+O horário de início é **o mesmo em todas as cidades** (item 11.2.1). O edital de abertura diz apenas que a prova de Soldado é no turno da manhã; a hora exata só será conhecida em 2 de fevereiro.
+
+## A que horas chegar
+
+O edital pede que o candidato chegue com **antecedência mínima de 45 minutos do horário de fechamento do portão** (item 11.5). Quem chega depois do fechamento não entra e não há segunda chamada (itens 11.6 e 11.8.3).
+
+Faça a conta assim que o horário sair. Um exemplo, só para ilustrar:
+
+| Se o portão fechar às | Chegue no local até | Saia de casa (trajeto de 1h) até |
+|---|---|---|
+| 8h | 7h15 | 6h15 |
+| 8h30 | 7h45 | 6h45 |
+
+Teste o trajeto antes, num domingo de manhã, com o transporte que você vai usar.
+
+## O que levar
+
+O item 11.5 exige três coisas:
+
+- **caneta esferográfica de material transparente, tinta azul ou preta** (leve duas);
+- **documento oficial de identificação original com foto**;
+- **Cartão de Informação do Candidato impresso**.
+
+Valem, entre outros, as carteiras de identidade das Secretarias de Segurança, das Forças Armadas e da Polícia Militar, carteiras de conselhos de classe, Carteira de Trabalho, **CNH com foto** e passaporte.
+
+**Atenção ao documento digital.** O edital **não aceita documento digital acessado on-line** e também **não aceita o documento digital impresso com QR Code**, porque o celular não pode ser usado no local de prova (itens 11.5.3, 11.5.3.1 e 11.5.3.2). Leve o documento físico. Também não valem certidão de nascimento ou casamento, título de eleitor, carteira de estudante e cópias, mesmo autenticadas.
+
+Se o documento foi perdido ou roubado, leve o boletim de ocorrência emitido há **no máximo 30 dias** da prova: você fará identificação especial, com coleta de digital (item 11.5.2).
+
+## O que é proibido
+
+| Item | Regra do edital |
+|---|---|
+| Celular, smartwatch, calculadora e outros eletrônicos | proibidos mesmo desligados; se levar, vão no envelope de guarda lacrado |
+| Relógio de qualquer tipo | proibido |
+| Bolsa, boné, chapéu, gorro, óculos escuros | proibidos durante a prova |
+| Livros, anotações e legislação | proibidos depois da abertura do pacote de provas |
+| Aparelho que tocar ou vibrar dentro do envelope | leva à eliminação |
+| Foto do local de prova | proibida |
+
+O Instituto AOCP recomenda **tirar a bateria do celular** antes de guardá-lo no envelope, porque um alarme tocando elimina o candidato (itens 11.9 e 18.1.5). A aplicação também usa detector de metais e coleta de digital.
+
+## Regras de saída
+
+- Sair da sala só **60 minutos depois do início**, e sempre acompanhado de fiscal (item 11.16).
+- Entregar a prova e ir embora também só depois de **60 minutos**, **sem o caderno de questões** (item 11.17).
+- Para **levar o caderno**, é preciso ficar até o fim das 5 horas (item 11.19).
+- Os **três últimos candidatos** saem juntos, depois de assinar o termo de fechamento do envelope (item 11.18).
+
+## Como dividir as 5 horas
+
+São 60 questões (três blocos de 20) e uma redação de 15 a 20 linhas. Uma divisão possível:
+
+| Bloco | Tempo |
+|---|---|
+| Bloco I – Português e História de Pernambuco | 55 min |
+| Bloco II – Raciocínio Lógico e Informática | 55 min |
+| Bloco III – Direito Constitucional, Direitos Humanos e Legislação | 50 min |
+| Redação: rascunho e versão definitiva | 1h10 |
+| Folha de respostas | 20 min |
+| Margem para revisão | 30 min |
+| **Total** | **5h** |
+
+A folha de respostas entra no tempo de prova e não há prorrogação (item 11.20). A redação só é corrigida para quem atinge o mínimo da objetiva e fica dentro do limite de classificados, por isso não deixe a objetiva para o fim. As notas mínimas estão em [quantos acertos para passar na PM PE](/artigos/concurso-pm-pe-soldado-quantos-acertos-para-passar-nota-minima-aocp/).
+
+## Depois da prova
+
+O gabarito preliminar e o caderno saem no próprio dia 21, depois do encerramento da aplicação. Os recursos vão de 0h de 22/02 até 23h59 de 24/02/2027. O espelho da sua folha de respostas fica disponível quando sai o resultado da prova objetiva.
+
+Para treinar o formato, use as [questões comentadas no estilo do Instituto AOCP](/artigos/prova-pm-pe-soldado-instituto-aocp-questoes-comentadas/) e revise o [resumo do edital da PM PE](/artigos/concurso-pm-pe-2027-soldado-edital-vagas-salario-datas/). A [apostila de Soldado PM PE](/pm-pe-soldado/) segue o conteúdo programático do edital.
+
+Fonte: Edital de Abertura nº 001/2026 – PMPE (Portaria Conjunta SAD/SDS nº 299, Diário Oficial do Estado de Pernambuco de 29/09/2026), itens 1.8, 11 e 18 e Anexo I, com o cronograma da Portaria Conjunta SAD/SDS nº 310/2026. Acompanhe as publicações em [www.institutoaocp.org.br](https://www.institutoaocp.org.br).
+
+## Perguntas frequentes
+
+**Quando sai o local de prova da PM PE Soldado?** O edital com horário e local está previsto para 2 de fevereiro de 2027, e o Cartão de Informação do Candidato, com o endereço, para 15 de fevereiro.
+
+**Em quais cidades é a prova da PM PE?** Em Recife/Região Metropolitana, Arcoverde, Caruaru e Petrolina, podendo usar cidades vizinhas se faltar espaço.
+
+**Posso mudar a cidade de prova da PM PE?** Não. O edital proíbe alterar a cidade escolhida na inscrição e o local informado no cartão.
+
+**Posso usar o RG ou a CNH digital na prova da PM PE?** Não. O edital não aceita documento digital on-line nem impresso com QR Code. Leve o documento físico original com foto.
+
+**Quanto tempo dura a prova da PM PE Soldado?** 5 horas, contando a prova objetiva, a redação e o preenchimento da folha de respostas, sem prorrogação.
+"""),
+
+dict(slug="concurso-pm-al-soldado-gabarito-resultado-datas-depois-da-prova",
+titulo="Concurso PM AL Soldado: gabarito, recursos, resultado e TAF — as datas depois da prova",
+desc="Concurso PM AL Soldado: gabarito a partir de 19/01/2027, recursos até 26/01, resultado das objetivas em 19/02 e o caminho até o TAF, pelo cronograma Cebraspe.",
+data="2027-01-01", produto="pm-al-soldado", tag="PM AL", corpo="""
+Depois da prova de **17 de janeiro de 2027**, o **concurso PM AL para Soldado do Quadro de Praças** (Cebraspe) segue este calendário: **consulta individual ao gabarito preliminar a partir das 19h de 19/01**, **recursos de 20 a 26/01**, **divulgação pública dos gabaritos preliminares em 27/01** e **resultado final nas objetivas com resultado provisório da redação em 19/02/2027**. A convocação para o **TAF** vem depois, em edital próprio, para quem for aprovado na redação.
+
+As datas são do Anexo I do **Edital nº 1 – PMAL, de 19 de março de 2026**, na versão atualizada até o Edital nº 18, e o dia 19/02 foi confirmado pelo **Edital nº 19 – PMAL, de 29 de dezembro de 2026**.
+
+## O calendário completo depois da prova
+
+| Data | Evento | Horário |
+|---|---|---|
+| 17/01/2027 (domingo) | provas objetivas e discursiva | à tarde |
+| 19/01/2027 (terça) | consulta individual aos gabaritos preliminares | a partir das 19h, até 18h de 26/01 |
+| 19/01/2027 (terça) | padrão preliminar de resposta da redação | a partir das 19h |
+| 20/01 a 26/01/2027 | recursos contra questões, gabaritos e padrão da redação | das 10h de 20/01 às 18h de 26/01 |
+| 27/01/2027 (quarta) | divulgação dos gabaritos oficiais preliminares | — |
+| 19/02/2027 (sexta) | resultado final nas objetivas e provisório na discursiva | — |
+| depois de 19/02 | recurso contra a nota da redação, resultado final da discursiva e convocação para o TAF | datas em editais futuros |
+
+Os horários são de Brasília. O próprio cronograma avisa que as datas podem mudar por edital e que as etapas seguintes serão marcadas em editais publicados no Diário Oficial de Alagoas e no site do Cebraspe.
+
+## Por que o gabarito aparece duas vezes
+
+Repare que o cronograma tem duas datas para o gabarito preliminar. Primeiro, a partir de **19/01**, cada candidato consulta o gabarito **de forma individual**, na página do concurso. O recurso é feito nesse período. Só em **27/01**, depois de fechado o prazo de recurso, os gabaritos preliminares são **divulgados publicamente**.
+
+O **gabarito definitivo** não tem data própria no cronograma: ele sai junto com o **resultado final nas objetivas, em 19/02**, já com as alterações e anulações decididas nos recursos. As justificativas da banca ficam disponíveis a partir dessa mesma publicação (item 15.7).
+
+## Como recorrer do gabarito
+
+O recurso é feito **só pelo Sistema Eletrônico de Interposição de Recurso**, no site do Cebraspe. Não vale e-mail, correio ou requerimento (item 15.1). Pontos que eliminam um recurso antes da análise:
+
+- **identificar-se** fora do campo próprio (item 8.12.5);
+- texto **inconsistente** ou enviado **fora do prazo** (item 15.3);
+- linguagem que **desrespeite a banca** (item 15.1, "e").
+
+Dois detalhes que poucos candidatos usam:
+
+1. você também pode enviar **razões para manter o gabarito** de um item que acertou e que outros vão contestar (item 8.12.3.1);
+2. **item anulado dá ponto a todos**, mesmo a quem não recorreu (item 8.12.6.1).
+
+Não existe recurso contra o gabarito definitivo nem pedido de revisão de recurso (item 15.1, "f"). Por isso, o prazo de 20 a 26/01 é a única chance.
+
+### A conta quando o gabarito muda
+
+O edital manda ajustar o valor dos itens quando há alteração de gabarito (itens 8.11.2 e 8.12.6.2). Na P2, que tem 70 itens, cada item vale 70 ÷ (70 − np2), em que np2 é o número de itens com gabarito alterado. Exemplo:
+
+| Itens alterados na P2 | Valor de cada item | Mínimo da P2 |
+|---|---|---|
+| 0 | 70 ÷ 70 = 1,00 | (70 − 0) × 0,3 = 21 |
+| 2 | 70 ÷ 68 ≈ 1,03 | (70 − 2) × 0,3 = 20,4 → 20 |
+| 4 | 70 ÷ 66 ≈ 1,06 | (70 − 4) × 0,3 = 19,8 → 19 |
+
+O mínimo usa só a parte inteira do número (item 8.11.4). Então, quanto mais itens mudarem, um pouco menor fica a exigência. A lógica do "um erro anula um acerto" está explicada em [quantos acertos para passar na PM AL](/artigos/concurso-pm-al-soldado-quantos-acertos-para-passar-nota-minima-cebraspe/).
+
+## A redação: padrão, nota e recurso
+
+O **padrão preliminar de resposta** da redação sai em **19/01**, a partir das 19h, e também pode ser contestado até 26/01. Depois disso, a banca fixa o padrão definitivo.
+
+Mas a redação só é corrigida para quem ficar entre os **aprovados nas objetivas** (item 9.7.1):
+
+| Lista | Soldados com a redação corrigida |
+|---|---|
+| Ampla concorrência | 1.500 |
+| Pessoas com deficiência | 100 |
+| Pretos, pardos, indígenas e quilombolas | 400 |
+| **Total** | **2.000** |
+
+O edital de 19/02 lista **só esses candidatos**, com a nota provisória da redação (item 9.7.3). Quem não aparece está eliminado. Para ser aprovado na discursiva, é preciso **pelo menos 15 dos 30 pontos** (item 9.7.6).
+
+Depois do resultado provisório, abre-se um **recurso contra a nota da redação**, com prazo fixado no próprio edital de resultado. Nesse recurso não dá para discutir o padrão de novo: só a correção do seu texto de acordo com o padrão definitivo (item 9.8.5).
+
+A imagem da sua folha de respostas fica disponível **em até cinco dias úteis a partir de 19/02** e pode ser consultada por até 60 dias depois do resultado final do concurso (item 8.10).
+
+## Quem vai para o TAF
+
+São convocados para o **teste de aptidão física todos os aprovados na prova discursiva** (item 10.1). Não há um número fixo de convocados nessa etapa: quem tirou 15 ou mais na redação, entre os 2.000 corrigidos, segue.
+
+O que já se sabe sobre o TAF:
+
+- são **cinco provas em três dias**, com 24 horas de descanso entre eles: abdominal, barra ou isometria e shuttle run no 1º dia, corrida no 2º e natação de 50 m no 3º;
+- data, local e horário serão definidos pela PMAL no **edital de convocação**;
+- é **obrigatório levar um atestado de médico cardiologista**, com RQE, no modelo do Anexo IV do edital, dizendo que você pode fazer as cinco provas (item 10.2.2). Sem ele, o candidato é eliminado (item 10.4, "b");
+- os testes são gravados em vídeo, e quem se recusar é eliminado (item 10.7.1).
+
+**Dica prática:** marque a consulta com o cardiologista assim que sair o resultado de 19/02. Consulta com especialista pode demorar para ser marcada. Os índices de cada prova estão no artigo [TAF da PM AL Soldado](/artigos/taf-pm-al-soldado-indices-edital-cebraspe/).
+
+## E depois do TAF
+
+Para avaliação médica, psicológica e investigação social, o edital chama apenas os **aptos no TAF mais bem classificados** na soma das notas de objetivas e redação: **825 da ampla concorrência, 55 PcD e 220 PPIQ** para Soldado (itens 11.1, 12.1 e 13.1.1). Então, a nota da prova continua contando depois do TAF.
+
+## Checklist entre 17/01 e 19/02
+
+- **17/01:** siga as regras do caderno; o edital elimina quem anota respostas em papel não permitido, como o comprovante de inscrição.
+- **19/01, após 19h:** consulte o gabarito individual e o padrão da redação.
+- **20 a 26/01:** recorra só com fundamento; use também as razões de manutenção.
+- **Até 19/02:** mantenha o treino físico e resolva o atestado do cardiologista.
+- **19/02:** confira se seu nome está na lista e a nota provisória da redação.
+
+Para revisar o dia da prova, veja [horário, local e o que levar em 17/01](/artigos/prova-pm-al-soldado-17-de-janeiro-horario-local-o-que-levar/). A [apostila de Soldado PM AL](/pm-al-soldado/) cobre o conteúdo do edital do Cebraspe.
+
+Fontes: [Edital nº 1 – PMAL/2026, versão atualizada até o Edital nº 18](https://cdn.cebraspe.org.br/concursos/pm_al_26/arquivos/E688593023689F1D37AA63ABA2D913FC7B9BA86134008EF9170ECEC2A937871F.pdf) e [Edital nº 19 – PMAL, de 29/12/2026](https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/20497320A7593A842E9CB7B8D9E84A4276FBBF8697480304A61737B190C0BE4B.pdf), publicados pela Seplag/AL e pelo Cebraspe.
+
+## Perguntas frequentes
+
+**Quando sai o gabarito da PM AL Soldado?** A consulta individual ao gabarito preliminar abre às 19h de 19 de janeiro de 2027, e a divulgação pública dos gabaritos preliminares está prevista para 27 de janeiro.
+
+**Qual é o prazo de recurso da prova da PM AL?** Das 10h de 20/01 às 18h de 26/01/2027, pelo sistema eletrônico do Cebraspe, contra questões, gabaritos e o padrão de resposta da redação.
+
+**Quando sai o resultado da prova da PM AL?** O resultado final nas objetivas e o resultado provisório na redação estão previstos para 19 de fevereiro de 2027.
+
+**Quando é o TAF da PM AL Soldado?** Ainda não há data. O TAF será marcado em edital de convocação publicado depois do resultado da redação e convoca todos os aprovados na discursiva.
+
+**Preciso de atestado médico para o TAF da PM AL?** Sim. O edital exige atestado de médico cardiologista, com RQE, no modelo do Anexo IV, e quem não apresentar é eliminado.
+"""),
+
+dict(slug="concurso-pc-to-oficial-investigador-quantos-acertos-para-passar-nota-minima",
+titulo="Concurso PC TO Oficial Investigador: quantos acertos para passar e nota mínima",
+desc="Quantos acertos para passar na PC TO 2027: 40 das 80 questões, sem desconto por erro, e 10 na redação. Veja as contas do edital e quantos são corrigidos.",
+data="2027-01-01", produto="pc-to-oficial-investigador", tag="PC TO", corpo="""
+No **concurso PC TO 2027 para Oficial Investigador**, organizado pelo **Cebraspe**, você precisa de **pelo menos 40 dos 80 pontos na prova objetiva** e de **10 dos 20 pontos na redação** para não ser eliminado. A prova é em **25 de abril de 2027**, com questões de **múltipla escolha (A a E)**: aqui **um errado não anula um certo**. Só que a redação só é corrigida para os **1.615 mais bem classificados** na objetiva, cinco por vaga em cada lista.
+
+As regras abaixo são do [Edital nº 1 – PCTO – Oficial Investigador, de 17 de dezembro de 2026](https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf), itens 8, 9, 14 e 17.
+
+## Os mínimos, em uma tabela
+
+| Prova | Questões | Pontos | Mínimo para não ser eliminado |
+|---|---|---|---|
+| P1 – Objetiva | 80 | 80 | 40 pontos (subitem 8.11.4) |
+| P2 – Discursiva (redação de até 15 linhas) | 1 | 20 | 10 pontos (subitem 9.7.6) |
+| **Nota da primeira etapa** | | **100** | soma das duas |
+
+O mínimo da objetiva vale para a **nota total**. O edital não fixa nota mínima por disciplina: você pode ir mal em uma matéria e compensar em outra.
+
+## Certo ou errado? Não: erro não desconta
+
+Quem já fez prova do Cebraspe costuma lembrar do formato Certo ou Errado, em que um item errado anula um certo. **Este edital não usa esse formato.** O subitem 8.11.2 diz que cada questão vale **1 ponto** se a resposta bater com o gabarito definitivo e **0 ponto** se estiver errada, em branco ou com mais de uma marcação.
+
+Na prática:
+
+- **Não existe desconto.** A nota é simplesmente o número de acertos.
+- **Deixar em branco só tira chance.** Numa questão de cinco alternativas, o chute tem 20% de probabilidade de acerto. Em 10 questões chutadas, isso dá, em média, 2 pontos a mais.
+- **Cuidado com a folha de respostas.** Marcação rasurada ou incompleta conta como erro, e não há troca da folha (subitens 8.4 e 8.5).
+
+## O mínimo de verdade: estar entre os corrigidos
+
+Fazer 40 pontos tira você da eliminação direta, mas não garante a correção da redação. O subitem 8.11.5 só considera aprovados na objetiva os mais bem classificados, nesta quantidade:
+
+| Lista | Vagas | Redações corrigidas | Por vaga |
+|---|---|---|---|
+| Ampla concorrência | 226 | 1.130 | 5 |
+| Pessoas com deficiência | 33 | 165 | 5 |
+| Negros | 32 | 160 | 5 |
+| Indígenas | 16 | 80 | 5 |
+| Quilombolas | 16 | 80 | 5 |
+| **Total** | **323** | **1.615** | **5** |
+
+Os empatados na última posição também entram. Quem não tem a redação corrigida é **eliminado** (subitem 9.7.2). Não há nota de corte oficial deste concurso para comparar: qualquer número que circular antes do resultado é estimativa. A conta segura é mirar bem acima dos 40 pontos.
+
+## Simulações
+
+| Candidato | Objetiva (80) | Redação (20) | Nota da 1ª etapa | Situação |
+|---|---|---|---|---|
+| A | 40 | 10 | 50 | passou nos dois mínimos, mas só segue se estiver entre os 1.615 |
+| B | 52 | 9 | — | eliminado na redação, apesar da boa objetiva |
+| C | 56 | 13 | 69 | competitivo |
+| D | 62 | 15 | 77 | forte |
+
+O caso B é o mais comum entre quem estuda só a teoria: a redação tem mínimo próprio e precisa de treino separado.
+
+## A conta da redação
+
+A fórmula do edital (subitem 9.7.5) é:
+
+**NPD = NC − (4 × NE ÷ TL)**
+
+NC é a nota de conteúdo (até 20), NE o número de erros de língua e TL o total de linhas efetivamente escritas. Como o limite é de **15 linhas**, cada erro pesa mais do que em redações longas:
+
+| Linhas escritas | Quanto custa cada erro |
+|---|---|
+| 15 | 0,27 |
+| 12 | 0,33 |
+| 10 | 0,40 |
+| 8 | 0,50 |
+
+**Exemplo resolvido 1:** conteúdo 15, 6 erros, 14 linhas → 4 × 6 ÷ 14 = 1,71 → NPD = **13,29**. O mesmo texto em 10 linhas, com os mesmos erros, cairia para 15 − 2,40 = **12,60**.
+
+**Exemplo resolvido 2:** quem tem conteúdo 12 e escreve as 15 linhas pode perder até 2 pontos para ficar nos 10. Como 4 × NE ÷ 15 ≤ 2, o limite é **7 erros**. No oitavo, a nota cai para 9,87 e o candidato é eliminado.
+
+Dois cuidados: texto fora do espaço ou além da 15ª linha é desconsiderado, e fuga ao tema dá **nota zero** (alíneas "d" e "g").
+
+## Um exemplo de meta por disciplina
+
+Não há mínimo por matéria, mas ajuda ter uma meta. Veja uma combinação que chega a **56 pontos (70%)**, respeitando o número de questões do edital:
+
+| Disciplina | Questões | Meta |
+|---|---|---|
+| Informática | 17 | 12 |
+| Língua Portuguesa | 10 | 7 |
+| Matemática e raciocínio lógico | 10 | 7 |
+| Direitos Humanos | 5 | 4 |
+| Direito Administrativo | 5 | 4 |
+| Direito Constitucional | 5 | 4 |
+| Direito Penal | 5 | 4 |
+| Direito Processual Penal | 5 | 3 |
+| Contabilidade geral | 5 | 3 |
+| Estatística | 5 | 3 |
+| Legislação especial | 4 | 3 |
+| História e geografia do Tocantins | 4 | 2 |
+| **Total** | **80** | **56** |
+
+Repare que Informática, Português e Matemática, juntas, valem 37 questões: quase a metade da prova. Veja o detalhamento em [o que cai na prova da PC TO](/artigos/o-que-cai-prova-pc-to-oficial-investigador-conteudo-edital/) e treine com as [questões comentadas no estilo Cebraspe](/artigos/prova-pc-to-oficial-investigador-cebraspe-questoes-comentadas/).
+
+## O que conta para a classificação final
+
+Este é um ponto que muita gente não percebe: segundo o subitem 17.1, **a nota final no concurso é a nota da primeira etapa**, ou seja, objetiva + redação. Exames médicos, TAF, avaliação psicológica e investigação social só eliminam, não somam pontos.
+
+Além disso, só são chamados para o curso de formação os classificados **dentro das 323 vagas** (subitem 15.2). Por isso, cada ponto na objetiva e na redação decide quem entra na ESPOL/TO e quem fica aguardando nova convocação.
+
+No curso de formação (mínimo de 450 horas-aula, em Palmas), o candidato é eliminado se tiver **média final abaixo de 70**, **nota abaixo de 50 em qualquer disciplina** ou **frequência menor que 90%** em cada disciplina (subitem 15.8).
+
+## Desempate
+
+Se houver empate na nota da primeira etapa, o edital (subitem 14.8.1) dá preferência, nesta ordem, a quem:
+
+1. tiver 60 anos ou mais até o último dia de inscrição;
+2. tiver a maior nota na objetiva;
+3. tiver exercido a função de jurado;
+4. for mais velho.
+
+Se ainda persistir o empate, o Cebraspe pede a certidão de nascimento para conferir até o horário de nascimento.
+
+Datas, vagas e as demais etapas estão no resumo completo do [edital de Oficial Investigador](/artigos/concurso-pc-to-2027-oficial-investigador-edital-vagas-salario-datas/). A [apostila PC TO Oficial Investigador](/pc-to-oficial-investigador/) segue o conteúdo do edital. Acompanhe as publicações na [página do concurso no Cebraspe](https://www.cebraspe.org.br/concursos/pc_to_26_oficial).
+
+## Perguntas frequentes
+
+**Quantos acertos preciso para passar na PC TO?** No mínimo 40 das 80 questões da objetiva e 10 dos 20 pontos na redação. Mesmo com 40, você precisa estar entre os 1.615 mais bem classificados para ter a redação corrigida.
+
+**Na prova da PC TO um errado anula um certo?** Não. As questões são de múltipla escolha, de A a E, e a questão errada ou em branco vale zero, sem desconto.
+
+**Tem nota mínima por disciplina na PC TO?** Não. O mínimo de 40 pontos é sobre o total da prova objetiva.
+
+**Quantas redações serão corrigidas na PC TO?** 1.615: 1.130 da ampla concorrência, 165 de pessoas com deficiência, 160 de negros, 80 de indígenas e 80 de quilombolas, mais os empatados na última posição.
+
+**O TAF e o curso de formação contam pontos na PC TO?** Não. A nota final é a soma da objetiva com a redação. As demais fases só eliminam.
+"""),
+dict(slug="concurso-pc-pe-agente-escrivao-salario-beneficios-o-que-faz",
+titulo="Concurso PC PE Agente e Escrivão: salário, tabela da carreira, benefícios e o que faz cada cargo",
+desc="Concurso PC PE 2027: salário inicial de R$ 5.667,92 para Agente e Escrivão, tabela até R$ 13.537,00, bolsa no curso de formação, jornada e atribuições.",
+data="2027-01-01", produto="pc-pe-agente-escrivao", tag="PC PE", corpo="""
+No **concurso PC PE 2027**, organizado pelo **Cebraspe**, **Agente de Polícia** e **Escrivão de Polícia** começam com o mesmo subsídio: **R$ 5.667,92**, para **40 horas semanais**, valor fixado pela **Lei Complementar estadual nº 551/2024**. A prova é em **7 de março de 2027**. Pela tabela da lei, o subsídio da carreira chega a **R$ 13.537,00** no topo, e durante o curso de formação o aluno recebe uma bolsa de **50% do inicial**.
+
+Os dados abaixo são do [Edital nº 1 – PCPE, de 2 de outubro de 2026](https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf) (versão atualizada até o Edital nº 3) e da [LC nº 551, de 26 de setembro de 2024](https://legis.alepe.pe.gov.br/texto.aspx?id=80314).
+
+## Salário inicial
+
+| Cargo | Subsídio inicial | Jornada | Base legal |
+|---|---|---|---|
+| Agente de Polícia | R$ 5.667,92 | 40 h semanais | LC 551/2024 |
+| Escrivão de Polícia | R$ 5.667,92 | 40 h semanais | LC 551/2024 |
+| Delegado de Polícia (comparação) | R$ 13.560,00 | 40 h semanais | LC 548/2024 |
+
+O valor de R$ 5.667,92 é a primeira posição da grade do **Anexo III da LC 551/2024**, válida desde **1º de junho de 2026**: classe I, faixa "a", linha de graduação. A remuneração é paga como **subsídio**. A mesma lei extinguiu, a partir de junho de 2026, a Parcela Autônoma de Vantagem Pessoal (PAVP) e a Gratificação de Localização, incorporando seus valores ao subsídio (art. 1º, § 1º).
+
+## A tabela da carreira (valores desde junho de 2026)
+
+A grade tem **quatro classes (I a IV)**, cada uma com **cinco faixas (a a e)**, e **quatro linhas de titulação**: graduação/nível médio e cursos de especialização de 160, 240 e 360 horas. Veja o início e o fim de cada classe:
+
+| Classe e faixa | Graduação | Especialização 160 h | Especialização 240 h | Especialização 360 h |
+|---|---|---|---|---|
+| I-a (início) | R$ 5.667,92 | R$ 6.008,00 | R$ 6.368,47 | R$ 6.750,58 |
+| I-e | R$ 5.944,92 | R$ 6.301,61 | R$ 6.679,71 | R$ 7.080,49 |
+| II-a | R$ 6.242,16 | R$ 6.616,69 | R$ 7.013,69 | R$ 7.434,52 |
+| III-a | R$ 7.234,69 | R$ 7.668,77 | R$ 8.128,90 | R$ 8.616,63 |
+| IV-a | R$ 8.549,84 | R$ 9.062,83 | R$ 9.606,60 | R$ 10.183,00 |
+| IV-e (topo) | R$ 10.195,84 | R$ 10.807,59 | R$ 11.456,05 | R$ 13.537,00 |
+
+**Conta feita:** o topo da linha de graduação (R$ 10.195,84) é cerca de **1,8 vez** o inicial; o topo absoluto da grade (R$ 13.537,00) é cerca de **2,4 vezes**. Cada linha de titulação fica **6% acima** da anterior: R$ 5.667,92 × 1,06 = R$ 6.008,00.
+
+A lei traz só os valores. Os critérios para mudar de faixa, de classe e de linha de titulação estão na legislação da carreira policial civil, e o edital não trata disso. Não conte com a progressão sem conferir as regras depois da posse.
+
+## Benefícios previstos
+
+| Benefício | Valor | Fonte |
+|---|---|---|
+| Auxílio para aquisição de uniforme | R$ 750,00 por ano, pago em junho | LC 551/2024, art. 3º |
+| Bolsa-Auxílio de Formação (durante o curso) | 50% do subsídio inicial: **R$ 2.833,96** | Edital, subitem 18.9, e Lei Federal 14.735/2023 |
+
+Os critérios do auxílio-uniforme são definidos em portaria da Secretaria de Defesa Social. O edital não lista outros auxílios (como alimentação ou transporte) para os cargos, por isso não os incluímos aqui.
+
+## Curso de formação: bolsa, regras e custos
+
+O curso de formação é a segunda etapa, eliminatória, feito pela SDS/PE por meio da Escola Superior da Polícia Civil (ESPC/PE) da ACIDES, em **Recife**. O que o edital diz:
+
+- **Bolsa:** R$ 2.833,96 por mês de curso, pela conta de 50% de R$ 5.667,92.
+- **Custos por sua conta:** o candidato não tem direito a alojamento, alimentação, transporte, enxoval ou ressarcimento de despesas (subitem 18.4). Quem mora no interior precisa planejar a estadia na capital.
+- **Enxoval:** a lista sai no edital de convocação. Quem não se apresentar com o material é desligado (subitem 18.5).
+- **Horários:** atividades de dia e à noite, inclusive em sábados, domingos e feriados.
+- **Aprovação:** o curso vale 100 pontos; é preciso média de **60 em cada matéria** e **média global de 60**, depois de eventuais punições disciplinares, além de frequência obrigatória (mínimo de 75% em caso de faltas justificadas).
+- **Lotação:** a ordem de escolha do local de trabalho segue a **nota final no curso de formação** (subitens 18.11 e 20.10). Ir bem no curso vale a cidade onde você vai trabalhar.
+
+## Jornada de trabalho
+
+Para os dois cargos, a jornada segue a **LC nº 155/2010**: **8 horas diárias ou 40 semanais**, ressalvadas as jornadas especiais em **regime de plantão**, que respeitam a proporção limite de **uma hora de trabalho para três de descanso**, conforme regulamento e a critério da Administração.
+
+## O que faz o Agente e o que faz o Escrivão
+
+As atribuições vêm do **Decreto estadual nº 44.469/2017**, transcrito no edital:
+
+| | Agente de Polícia | Escrivão de Polícia |
+|---|---|---|
+| Foco | atos de polícia judiciária na rua e na operação | formalização dos atos de polícia judiciária (cartório) |
+| Principais tarefas | cumprir mandados judiciais e custodiar presos; dirigir viaturas; operar equipamentos de informática, comunicação e armamentos | formalizar inquéritos, sindicâncias e processos disciplinares; expedir certidões; guardar bens, valores e instrumentos de crime; receber fianças; controlar prazos legais; manter estatísticas |
+| Comum aos dois | agir por determinação da autoridade policial e manter o sigilo das investigações | |
+| Etapa a mais no concurso | — | prova prática de digitação |
+| Matéria que muda na prova | Contabilidade Geral | Arquivologia |
+
+Os dois cargos exigem **nível superior em qualquer área** e **CNH categoria B**, no mínimo, comprovada na matrícula do curso de formação e na posse. A diferença de vagas é grande: **1.200 para Agente e 70 para Escrivão**. Como o salário é igual, a escolha costuma depender do perfil: operação e investigação de campo, no Agente; rotina cartorária e domínio de procedimentos, no Escrivão.
+
+Para planejar as etapas, veja [como é a prova, a redação e a digitação](/artigos/prova-pc-pe-agente-escrivao-cebraspe-como-e-redacao-digitacao/), os [índices do TAF](/artigos/taf-pc-pe-agente-escrivao-indices-do-edital/) e o [resumo do edital com vagas e datas](/artigos/concurso-pc-pe-2027-agente-escrivao-edital-vagas-salario-datas/). A [apostila PC PE Agente e Escrivão](/pc-pe-agente-escrivao/) segue o conteúdo do edital. Acompanhe as publicações na [página do concurso no Cebraspe](https://www.cebraspe.org.br/concursos/pc_pe_26).
+
+## Perguntas frequentes
+
+**Qual é o salário de Agente da PC PE em 2027?** O subsídio inicial é de R$ 5.667,92 para 40 horas semanais, o mesmo do Escrivão, conforme a LC estadual nº 551/2024.
+
+**Até quanto o salário de Agente e Escrivão da PC PE pode chegar?** Pela grade do Anexo III da LC 551/2024, o topo é R$ 10.195,84 na linha de graduação e R$ 13.537,00 na linha de especialização de 360 horas, na classe IV, faixa "e".
+
+**Quanto é a bolsa do curso de formação da PC PE?** 50% do subsídio inicial, ou seja, R$ 2.833,96. Alojamento, alimentação e transporte ficam por conta do candidato.
+
+**Qual é a diferença entre Agente e Escrivão da PC PE?** O Agente cumpre mandados, custodia presos, dirige viaturas e atua na operação; o Escrivão formaliza inquéritos e procedimentos, expede certidões, guarda bens apreendidos e controla prazos. Só o Escrivão faz prova de digitação.
+
+**Agente e Escrivão da PC PE trabalham em plantão?** Podem trabalhar. A regra é de 8 horas diárias ou 40 semanais, mas a LC 155/2010 admite plantão, na proporção de uma hora de trabalho para três de descanso.
+"""),
+
+dict(slug="concurso-extremoz-rn-2027-educacao-edital-vagas-salario",
+titulo="Concurso Educação Extremoz RN 2027: edital, vagas por cargo, salários e requisitos",
+desc="Concurso Educação Extremoz RN 2027: 474 vagas e 78 de cadastro reserva em 16 cargos, vencimento de R$ 5.130,63, requisitos por cargo e prova em 28/02/2027.",
+data="2027-01-01", produto="extremoz", tag="Extremoz RN", corpo="""
+O **concurso da Secretaria Municipal de Educação de Extremoz/RN** tem edital publicado: é o **Edital de Abertura nº 001/2026**, organizado pelo **Instituto Seleção**, com **474 vagas imediatas e 78 vagas de cadastro de reserva (552 no total)** em 16 cargos de nível superior. O vencimento inicial é de **R$ 5.130,63** para os professores e de R$ 1.836,78 para Psicólogo e Assistente Social. As inscrições vão **até 8 de janeiro de 2027** e a prova será em **28 de fevereiro de 2027**.
+
+## Resumo do edital
+
+| Item | O que diz o edital |
+|---|---|
+| Órgão | Prefeitura Municipal de Extremoz/RN, Secretaria Municipal de Educação |
+| Banca | Instituto de Seleção e Tecnologia (Instituto Seleção) |
+| Edital | Edital de Abertura nº 001/2026, de 08/12/2026, com a Retificação nº 01, de 15/12/2026 |
+| Vagas | 474 imediatas + 78 de cadastro de reserva |
+| Cargos | 16 (14 do magistério, além de Psicólogo e Assistente Social da Educação) |
+| Jornada | 30 horas semanais em todos os cargos |
+| Inscrições | 10/12/2026 (9h) a 08/01/2027 (23h59) |
+| Taxa | R$ 172,40 |
+| Provas objetiva e discursiva | 28/02/2027 |
+| Validade | 2 anos, prorrogável por mais 2 |
+
+## Afinal, são 474 ou 552 vagas?
+
+As duas contas aparecem por aí e as duas saem do edital. O quadro do item 2.1 traz **474 vagas imediatas**, e o item 2.3-A cria mais **78 vagas de cadastro de reserva**. Somando, dá 552. Quem entra no cadastro de reserva não tem nomeação garantida: só é chamado se surgirem vagas durante a validade do concurso.
+
+A notícia de que o concurso "foi retificado com 474 vagas" não significa que houve corte. A **Retificação nº 01, publicada em 15 de dezembro de 2026**, manteve as 474 vagas do edital original de 8 de dezembro. O que mudou foi a divisão entre as listas: a reserva para pessoas com deficiência subiu de 27 para 31 vagas, e a ampla concorrência caiu de 304 para 300. As vagas para pessoas pretas, pardas, indígenas e quilombolas continuam 143.
+
+## Vagas por cargo
+
+A tabela abaixo já está com a Retificação nº 01. AC é ampla concorrência, PcD são pessoas com deficiência e PPP são pessoas pretas, pardas, indígenas e quilombolas.
+
+| Cargo | AC | PcD | PPP | Vagas | Cadastro de reserva |
+|---|---|---|---|---|---|
+| Professor dos Anos Iniciais do Ensino Fundamental | 84 | 7 | 39 | 130 | 20 |
+| Professor de Educação Infantil | 65 | 5 | 30 | 100 | 15 |
+| Pedagogo – Apoio/AEE | 20 | 2 | 10 | 32 | 5 |
+| Professor de Língua Portuguesa | 16 | 2 | 8 | 26 | 4 |
+| Professor de Matemática | 15 | 2 | 8 | 25 | 4 |
+| Professor de História | 13 | 2 | 6 | 21 | 4 |
+| Professor de Ciências | 13 | 2 | 6 | 21 | 4 |
+| Professor Intérprete de Libras | 13 | 1 | 6 | 20 | 3 |
+| Professor de Língua Inglesa | 12 | 1 | 5 | 18 | 3 |
+| Psicólogo – da Educação | 10 | 1 | 5 | 16 | 3 |
+| Assistente Social – da Educação | 9 | 1 | 5 | 15 | 3 |
+| Professor de Ensino Religioso | 9 | 1 | 4 | 14 | 3 |
+| Professor de Geografia | 8 | 1 | 4 | 13 | 2 |
+| Professor de Educação Física | 7 | 1 | 4 | 12 | 2 |
+| Professor de Artes | 4 | 1 | 2 | 7 | 2 |
+| Professor de Informática | 2 | 1 | 1 | 4 | 1 |
+| **Total** | **300** | **31** | **143** | **474** | **78** |
+
+Os dois cargos de Pedagogia (Anos Iniciais e Educação Infantil) somam 230 vagas, quase metade do concurso. Para quem tem licenciatura em Pedagogia, vale lembrar que os dois fazem prova no turno da tarde, então não dá para disputar os dois ao mesmo tempo (o edital permite até duas inscrições, desde que em turnos diferentes).
+
+## Salários
+
+O edital fala em **vencimento inicial**, para 30 horas semanais:
+
+| Cargos | Vencimento inicial |
+|---|---|
+| Todos os 14 cargos do magistério, incluindo Pedagogo AEE e Intérprete de Libras | R$ 5.130,63 |
+| Psicólogo – da Educação e Assistente Social – da Educação | R$ 1.836,78 |
+
+Os professores seguem o plano de carreira da LC Municipal nº 933/2018, alterada pela LC nº 1.393/2026. Psicólogo e Assistente Social seguem a Lei Municipal nº 530/2008, alterada pela LC nº 1.318/2025. A Retificação nº 01 trocou a expressão "remuneração inicial" por "vencimento inicial". O edital não lista gratificações nem auxílios, então considere esses valores como o básico do cargo.
+
+Uma conta rápida ajuda a comparar: R$ 5.130,63 por 30 horas semanais dá cerca de R$ 171 por hora semanal de jornada. Já os R$ 1.836,78 da equipe multiprofissional dão cerca de R$ 61, quase três vezes menos para a mesma carga horária.
+
+## Requisitos de cada cargo
+
+Todos os cargos pedem curso superior. A comprovação é feita só na posse, mas quem não tiver a formação exigida é eliminado. Os requisitos abaixo já consideram a Retificação nº 01:
+
+| Cargo | Formação exigida |
+|---|---|
+| Anos Iniciais e Educação Infantil | Licenciatura plena em Pedagogia |
+| Pedagogo – Apoio/AEE | Licenciatura em Pedagogia ou graduação em Educação Especial, com especialização em Educação Especial, Educação Inclusiva, AEE ou Psicopedagogia |
+| Língua Portuguesa / Língua Inglesa | Licenciatura plena em Letras com habilitação em Português / em Inglês |
+| Matemática, História, Geografia, Educação Física | Licenciatura plena na disciplina |
+| Ciências | Licenciatura em Ciências Biológicas, Física, Química ou Ciências da Natureza |
+| Artes | Licenciatura plena em Educação Artística ou em Artes (Artes Visuais, Dança, Teatro ou Música) |
+| Ensino Religioso | Licenciatura em área afim (Teologia ou Ciências da Religião) |
+| Informática | Licenciatura em Informática ou Computação, ou curso superior em TI (bacharelado ou tecnólogo) com formação pedagógica |
+| Intérprete de Libras | Licenciatura em Letras-Libras (ou Letras-Libras/Língua Portuguesa como segunda língua), ou Pedagogia com especialização em Libras e certificação de proficiência em Libras |
+| Psicólogo | Bacharelado em Psicologia e registro no CRP |
+| Assistente Social | Bacharelado em Serviço Social e registro no CRESS |
+
+**Atenção:** a Retificação nº 01 tirou a Filosofia da lista de formações aceitas para Ensino Religioso e passou a aceitar Ciências da Natureza em Ciências e Educação Especial no cargo de AEE. Ela também abriu a possibilidade de alterar o cargo ou cancelar a inscrição ainda não paga, na Área do Candidato, até o fim das inscrições.
+
+Na posse, o edital também exige idade mínima de 18 anos, quitação eleitoral e militar (quando for o caso) e aptidão no exame médico admissional.
+
+## Datas principais
+
+| Etapa | Data |
+|---|---|
+| Inscrições, envio de títulos e pedidos de PcD, cotas e atendimento especial | 10/12/2026 a 08/01/2027 |
+| Relação definitiva de inscritos | 19/01/2027 |
+| Locais de prova | 19/02/2027 |
+| Provas objetiva e discursiva | 28/02/2027 |
+| Gabarito preliminar | 01/03/2027 |
+| Resultado final e homologação | 14/05/2027 |
+
+O número de questões, os pesos, a nota mínima e o passo a passo da inscrição estão em [o que cai na prova do concurso de Extremoz](/artigos/o-que-cai-concurso-extremoz-rn-2027-prova-professor/). Para estudar o conteúdo do Anexo III separado por cargo, veja a [apostila do concurso da Educação de Extremoz](/extremoz/).
+
+**Fontes oficiais:** [Edital nº 001/2026 consolidado com a Retificação nº 01 (PDF)](https://anexos-r2.selecao.net.br/uploads/772/concursos/39/anexos/3646db65-4670-4332-ba4c-21f3ebc07929.pdf), [Retificação nº 01, de 15/12/2026 (PDF)](https://anexos-r2.selecao.net.br/uploads/772/concursos/39/anexos/9eb718e0-0eb4-4ff3-8c8b-e17378ea28fe.pdf) e a página do concurso no [Instituto Seleção](https://institutoselecao.selecao.net.br/informacoes/39/).
+
+## Perguntas frequentes
+
+**Quantas vagas tem o concurso da Educação de Extremoz?** São 474 vagas imediatas e mais 78 de cadastro de reserva, 552 ao todo, distribuídas em 16 cargos. A Retificação nº 01, de 15/12/2026, não mudou esse total.
+
+**Qual o salário do professor em Extremoz no concurso 2027?** O vencimento inicial do magistério é de R$ 5.130,63 para 30 horas semanais. Psicólogo e Assistente Social da Educação têm vencimento de R$ 1.836,78.
+
+**Quem tem licenciatura em Filosofia pode concorrer a Ensino Religioso?** Depois da Retificação nº 01, o requisito passou a ser licenciatura em área afim, Teologia ou Ciências da Religião, e a Filosofia saiu do texto. A retificação permite alterar o cargo de uma inscrição ainda não paga na Área do Candidato até 08/01/2027; em outros casos, consulte o Instituto Seleção.
+
+**Posso me inscrever para Anos Iniciais e Educação Infantil ao mesmo tempo?** Não vale a pena: os dois cargos fazem prova à tarde, no mesmo horário, e o candidato só consegue fazer uma delas. O edital permite duas inscrições apenas para cargos de turnos diferentes.
+
+**Qual é a validade do concurso?** Dois anos a partir da homologação, que pode ser prorrogada por mais dois anos. Nesse período, o cadastro de reserva pode ser chamado se abrirem vagas.
+"""),
+
+dict(slug="o-que-cai-concurso-extremoz-rn-2027-prova-professor",
+titulo="O que cai no concurso Extremoz RN 2027: questões, pesos, discursiva e como se inscrever",
+desc="O que cai no concurso Extremoz RN 2027: 50 questões, pesos por matéria, discursiva de 20 pontos, nota mínima e passo a passo da inscrição até 08/01.",
+data="2027-01-01", produto="extremoz", tag="Extremoz RN", corpo="""
+A prova do **concurso da Educação de Extremoz/RN** (Edital nº 001/2026, **Instituto Seleção**) terá **50 questões objetivas valendo 80 pontos**, mais uma **prova discursiva de 20 pontos**, as duas no dia **28 de fevereiro de 2027**. A maior parte da nota está em Conhecimentos Específicos: 25 questões que valem 2 pontos cada. As inscrições vão até **8 de janeiro de 2027**, com taxa de **R$ 172,40**.
+
+## Como é a prova objetiva
+
+Todos os 16 cargos fazem a mesma estrutura de prova. Só muda o conteúdo específico:
+
+| Matéria | Questões | Pontos por questão | Total |
+|---|---|---|---|
+| Língua Portuguesa | 10 | 1,5 | 15 |
+| Noções de Informática | 5 | 1 | 5 |
+| Conhecimentos Gerais e do Município de Extremoz/RN | 10 | 1 | 10 |
+| Conhecimentos Específicos do Cargo | 25 | 2 | 50 |
+| **Total** | **50** | — | **80** |
+
+Repare no peso: **Conhecimentos Específicos valem 62,5% da objetiva** (50 de 80 pontos). Cada questão específica vale o dobro de uma de Informática ou de Conhecimentos Gerais. Português fica no meio, com 1,5 ponto por questão.
+
+## O que cai em cada matéria
+
+O conteúdo está no Anexo III do edital. Em resumo:
+
+- **Língua Portuguesa:** interpretação de textos verbais e multissemióticos, gêneros textuais, coesão e coerência, variação linguística, ortografia, acentuação, pontuação, classes de palavras, período composto, concordância, regência, crase, colocação pronominal e significação das palavras.
+- **Noções de Informática:** arquivos e pastas, editor de texto, planilhas (referências, fórmulas básicas, filtros e gráficos), apresentações, internet, e-mail, armazenamento e compartilhamento em nuvem e segurança do usuário (senhas, autenticação multifator, backup, phishing). Pela Retificação nº 01, quando uma questão depender de um programa específico, o enunciado vai dizer qual programa e qual versão.
+- **Conhecimentos Gerais e do Município:** história, geografia, economia e cultura de Extremoz, emancipação política, símbolos municipais, turismo, patrimônio, atualidades, ética e princípios da Administração Pública, **Lei Orgânica do Município** e o **Estatuto dos Servidores (Lei Municipal nº 305/1997)**. Também entram sustentabilidade, saneamento, resíduos sólidos e uso responsável dos meios digitais.
+- **Conhecimentos Específicos:** uma parte comum de educação pública, com a LDB (Lei nº 9.394/1996) e o ECA (Lei nº 8.069/1990) em recortes definidos, além de BNCC, planejamento, avaliação e inclusão. Depois vem o conteúdo próprio de cada cargo. Para Anos Iniciais, por exemplo, caem alfabetização e letramento, consciência fonológica, educação matemática dos anos iniciais e ensino de Ciências, História, Geografia e Arte.
+
+**Mudança importante para Educação Infantil:** a Retificação nº 01 tirou a BNCC do Ensino Fundamental desse cargo. Quem vai fazer Educação Infantil estuda a BNCC da etapa da Educação Infantil, com observação, registro e avaliação sem fins de promoção.
+
+## Nota mínima: a conta que elimina muita gente
+
+O edital elimina quem:
+
+1. fizer **menos de 40 pontos** na objetiva, que é metade dos 80;
+2. **zerar qualquer uma das quatro matérias**, ou seja, é preciso acertar pelo menos uma questão em cada;
+3. tirar **menos de 10 pontos** na discursiva;
+4. ficar fora do limite de correção da discursiva (veja abaixo).
+
+**Exemplo resolvido.** Um candidato acerta 6 de Português (6 × 1,5 = 9), 3 de Informática (3), 5 de Conhecimentos Gerais (5) e 12 de Específicos (12 × 2 = 24). Total: 9 + 3 + 5 + 24 = **41 pontos**. Passou do mínimo com 26 acertos de 50. Agora outro candidato com os mesmos 26 acertos, mas distribuídos assim: 9 de Português (13,5), 5 de Informática (5), 8 de Gerais (8) e só 4 de Específicos (8). Total: **34,5 pontos**, eliminado. Mesmo número de acertos, resultados opostos. Por isso o estudo da parte específica é o que mais pesa.
+
+## Discursiva: 20 pontos e limite de correção
+
+A discursiva é feita no mesmo dia e turno da objetiva. O tema é ligado aos conhecimentos específicos ou às atribuições do cargo, e o texto precisa ter **entre 15 e 25 linhas**. O que passar da 25ª linha não é lido. Cada prova é corrigida por dois examinadores, com estes critérios:
+
+| Critério | Pontos |
+|---|---|
+| Atendimento ao tema e ao comando | 4 |
+| Domínio do conteúdo | 7 |
+| Fundamentação e desenvolvimento | 4 |
+| Organização e coesão do texto | 3 |
+| Norma-padrão da Língua Portuguesa | 2 |
+| **Total** | **20** |
+
+Só têm a discursiva corrigida os habilitados na objetiva até **3 vezes o número de vagas do cargo**, mais os empatados na última posição. Na prática: em Anos Iniciais (130 vagas), são corrigidas cerca de 390 discursivas; em Educação Infantil (100 vagas), 300; em Informática (4 vagas), apenas 12.
+
+## Prova de títulos e nota final
+
+A prova de títulos é só classificatória, vale até 20 pontos e é feita com os documentos enviados **durante as inscrições**, até 08/01/2027 às 23h59:
+
+| Título | Pontos |
+|---|---|
+| Doutorado na área | 7 |
+| Mestrado na área | 5 |
+| Especialização de 360 horas ou mais na área | 3 |
+| Tempo de serviço nas atribuições do cargo | 1 por ano completo, até 5 |
+
+A Retificação nº 01 mudou a regra do tempo de serviço: agora só contam anos completos de 365 dias, sem pontuação proporcional. Títulos que já são requisito do cargo não pontuam. A **nota final** é a soma de objetiva, discursiva e títulos, no máximo 120 pontos.
+
+## Horários no dia 28/02/2027
+
+| Turno | Portões fecham | Prova | Cargos |
+|---|---|---|---|
+| Manhã | 7h45 | 8h às 12h30 | Todos os cargos, exceto os dois da tarde |
+| Tarde | 13h45 | 14h às 18h30 | Anos Iniciais e Educação Infantil |
+
+## Como se inscrever até 08/01: passo a passo
+
+1. Entre no site do **Instituto Seleção** e abra a área do concurso da Prefeitura de Extremoz/RN.
+2. Leia o edital consolidado e aceite as regras.
+3. Preencha o formulário e escolha o cargo. Se quiser dois cargos, um precisa ser da manhã e o outro da tarde.
+4. Marque, se for o caso, a reserva PcD (com laudo em PDF de até 2 MB), a reserva PPP (com autodeclaração do Anexo IV) e o atendimento especial.
+5. Envie os títulos em PDF de até 10 MB cada. Quem se inscrever em dois cargos precisa enviar os títulos nas duas inscrições.
+6. Gere o documento de pagamento da taxa de **R$ 172,40**. Ele vence em 2 dias corridos, e o que for emitido em 08/01 vence no mesmo dia. Esse é o último dia para pagar.
+7. Guarde o comprovante. A confirmação pode levar até 3 dias úteis. A lista preliminar de inscrições deferidas sai em 13/01/2027.
+
+O prazo para pedir isenção da taxa (CadÚnico ou doador de medula óssea) foi só em 10 e 11/12/2026 e já acabou.
+
+Vagas por cargo, salários e requisitos estão em [edital do concurso Educação Extremoz RN 2027](/artigos/concurso-extremoz-rn-2027-educacao-edital-vagas-salario/). Para estudar exatamente os tópicos do Anexo III, veja as [apostilas da Educação de Extremoz por cargo](/extremoz/).
+
+**Fontes oficiais:** [Edital nº 001/2026 consolidado (PDF)](https://anexos-r2.selecao.net.br/uploads/772/concursos/39/anexos/3646db65-4670-4332-ba4c-21f3ebc07929.pdf), [Retificação nº 01, de 15/12/2026 (PDF)](https://anexos-r2.selecao.net.br/uploads/772/concursos/39/anexos/9eb718e0-0eb4-4ff3-8c8b-e17378ea28fe.pdf) e a página do concurso no [Instituto Seleção](https://institutoselecao.selecao.net.br/informacoes/39/).
+
+## Perguntas frequentes
+
+**Quantas questões tem a prova do concurso de Extremoz?** São 50 questões objetivas: 10 de Português, 5 de Informática, 10 de Conhecimentos Gerais e do Município e 25 de Conhecimentos Específicos. A objetiva vale 80 pontos e ainda há uma discursiva de 20 pontos.
+
+**Qual a nota mínima para não ser eliminado?** É preciso fazer pelo menos 40 dos 80 pontos da objetiva, acertar ao menos uma questão de cada matéria e tirar no mínimo 10 dos 20 pontos da discursiva.
+
+**Qual o valor da taxa de inscrição?** R$ 172,40 para todos os cargos. O pagamento precisa ser feito até 08/01/2027, último dia das inscrições.
+
+**Quando devo enviar os títulos?** Durante as inscrições, pela Área do Candidato, até as 23h59 de 08/01/2027. Não há outro prazo, e quem não enviar fica com nota zero em títulos.
+
+**Cai a Lei Orgânica de Extremoz na prova?** Sim. A Lei Orgânica do Município e o Estatuto dos Servidores (Lei Municipal nº 305/1997) fazem parte de Conhecimentos Gerais e do Município, que tem 10 questões.
 """),
 ]

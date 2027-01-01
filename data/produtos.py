@@ -54,7 +54,7 @@ PRODUTOS = {
         ["Bloco III","Direito Constitucional (10) e Direitos Humanos e Legislação Extravagante (10)","<b>20</b>"],
         ["Redação","Dissertativo-argumentativa, 15 a 20 linhas, 40 pontos (mínimo 12)","<b>1</b>"],
         ["Demais etapas","Exame médico, TAF, avaliação psicológica, investigação social e curso de formação","—"]],
-        nota="Edital de Abertura nº 001/2026 – PMPE (Instituto AOCP), publicado no DOE-PE de 29/09/2026. Requisitos: ensino médio, CNH categoria B, 18 a 30 anos, altura mínima de 1,65 m (homens) e 1,60 m (mulheres). Taxa de R$ 180,00."),
+        nota="Edital de Abertura nº 001/2026 – PMPE (Instituto AOCP), publicado no DOE-PE de 29/09/2026. Requisitos: ensino médio, CNH categoria B, 18 a 30 anos, altura mínima de 1,60 m (homens) e 1,55 m (mulheres), conforme a 1ª retificação. Taxa de R$ 180,00."),
     paginas=[14,150,330,470],
     bonus=[["camadas","Simulado de 60","No formato exato da prova, com proposta de redação, gabarito comentado e folha de respostas."],
         ["alvo","734 questões comentadas","Inéditas, de 5 alternativas no estilo do Instituto AOCP, em todos os módulos."],
