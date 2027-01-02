@@ -3193,7 +3193,7 @@ Se você tem algum problema de saúde, passe por avaliação médica antes de in
 dict(slug="prova-cebraspe-certo-ou-errado-como-funciona-um-erro-anula-um-acerto",
 titulo="Prova Cebraspe Certo ou Errado: como funciona a nota e quando deixar em branco",
 desc="Prova Cebraspe Certo ou Errado: por que um erro anula um acerto, como calcular a nota líquida e quando vale chutar ou deixar o item em branco.",
-data="2026-12-24", produto="pm-al-soldado", tag="Estratégia", corpo="""
+data="2026-12-24", atualizado="2027-01-02", produto="pm-al-soldado", tag="Estratégia", corpo="""
 Quem vai fazer prova do **Cebraspe** pela primeira vez (como os candidatos da **PM AL** em 17 de janeiro) costuma ouvir duas frases: "um errado anula um certo" e "na dúvida, deixa em branco". As duas são verdade, mas a segunda precisa de ajuste. Entender como a nota é calculada muda a forma de fazer a prova e pode render vários pontos sem estudar nem um tópico a mais.
 
 ## Como é o item Certo ou Errado
@@ -3276,6 +3276,20 @@ Não deixe o preenchimento da folha para os últimos minutos: item sem marcaçã
 - Palpite fundamentado vale a pena se, nos seus treinos, você acerta mais do que erra.
 - Atenção às notas mínimas: medo demais também reprova.
 - Item incompleto, em regra, é certo; palavras como "sempre", "somente" e "nunca" merecem desconfiança.
+
+Nem toda prova do Cebraspe é Certo ou Errado. As provas da **PC TO** (Oficial Investigador) e da **PC PE** (Agente e Escrivão) são de **múltipla escolha**, e nelas o erro não desconta. Confira sempre o edital do seu concurso.
+
+## Perguntas frequentes
+
+**No Cebraspe, um erro anula um acerto?** Sim, nas provas de itens Certo ou Errado: cada acerto soma 1 ponto, cada erro desconta 1 ponto e o item em branco vale zero.
+
+**Vale a pena chutar na prova do Cebraspe?** Chute sem nenhuma pista tem saldo médio zero, então o branco é mais seguro. Palpite fundamentado compensa se, nos seus simulados, você acerta esses itens mais do que erra.
+
+**Quantos itens em branco posso deixar na PM AL?** Não há limite, mas é preciso atingir as notas mínimas: 10 pontos líquidos na P1, 21 na P2 e 36 no total, sem anulações. Deixar muita coisa em branco dificulta chegar à classificação.
+
+**Item incompleto é certo ou errado no Cebraspe?** Em regra, é considerado certo, desde que não apresente a parte como se fosse a regra inteira, com palavras como "somente" ou "apenas".
+
+**Toda prova do Cebraspe é Certo ou Errado?** Não. Alguns editais, como os da PC TO e da PC PE, usam múltipla escolha, em que o erro não desconta.
 """),
 dict(slug="crimes-militares-proprios-improprios-art-9-codigo-penal-militar",
 titulo="Crimes militares próprios e impróprios: o art. 9º do Código Penal Militar explicado",

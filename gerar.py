@@ -341,7 +341,7 @@ for f in ["extremoz/index.html"]:
 por_id_c = {c["id"]: c for c in dados["concursos"]}
 def pagina_artigo(a):
     c = por_id_c.get(a["produto"], {})
-    corpo = _md.markdown(a["corpo"], extensions=["tables"])
+    corpo = _md.markdown(re.sub(r"^(\(?[A-E]\) .*\S)$", r"\1  ", a["corpo"], flags=re.M), extensions=["tables"])  # alternativas de questão, uma por linha
     cta = f"""<div class="acta"><img src="{e(capa(c))}" alt=""><div><span class="k">Apostila Papiro</span><h3>{e(c.get('titulo',''))} · {e(c.get('orgao',''))}</h3><p>Teoria do zero, questões comentadas no estilo da banca e simulado completo. R$ {e(c.get('a_partir_de',''))}, acesso imediato e 7 dias de garantia.</p><a class="b b-y" href="{e(c.get('url','/'))}?utm_source=blog&utm_medium=artigo&utm_campaign={a['slug']}">Conhecer a apostila →</a></div></div>""" if c else ""
     rel = leia_tambem(a)
     chamada = f'<p class="atop">Está estudando para concurso? <a href="{e(c.get("url","/"))}?utm_source=blog&utm_medium=artigo-topo&utm_campaign={a["slug"]}">Veja a apostila {e(c["titulo"])} em PDF, por R$ {e(c["a_partir_de"])}</a></p>' if c else ""

@@ -111,10 +111,21 @@ As questões costumam testar **quem substitui o quê**, o **cronograma**, a **n�
 dict(
 slug="concurso-banco-do-brasil-2027-escriturario-o-que-estudar",
 titulo="Concurso Banco do Brasil 2027: o que estudar para Escriturário – Agente Comercial",
-desc="Como foi o último edital do Banco do Brasil (Cesgranrio) para Escriturário – Agente Comercial, as 70 questões por disciplina e o que estudar antes do novo edital.",
-data="2026-12-20", produto="bb", tag="Banco do Brasil",
+desc="Concurso Banco do Brasil 2027: edital previsto para 2027, banca não definida. Veja a prova de Escriturário – Agente Comercial (Cesgranrio) e o que estudar.",
+data="2026-12-20", atualizado="2027-01-02", produto="bb", tag="Banco do Brasil",
 corpo="""
-O último concurso do Banco do Brasil para nível médio foi o **Edital nº 01 – 2022/001 BB**, organizado pela **Fundação Cesgranrio**, com **6 mil vagas** de Escriturário divididas entre **Agente Comercial** e Agente de Tecnologia. Os aprovados de Agente Comercial já foram convocados, e a expectativa é de um novo edital. Quem começa antes chega com a base pronta.
+O **concurso Banco do Brasil 2027** ainda não tem edital nem banca definida. Em agosto de 2026, o banco informou às entidades dos funcionários que o novo edital ficaria para **2027**, por causa das restrições do período eleitoral; Cesgranrio, FGV e Cebraspe estão entre as bancas em análise. O último concurso para **Escriturário**, de nível médio, foi o **Edital nº 01 – 2022/001 BB**, da **Fundação Cesgranrio**, com **6 mil vagas** entre **Agente Comercial** e Agente de Tecnologia, e é o melhor guia para começar a estudar.
+
+## Situação em janeiro de 2027
+
+| Ponto | O que se sabe |
+|---|---|
+| Edital | não publicado; previsão de 2027 |
+| Banca | não definida (Cesgranrio, FGV e Cebraspe em análise) |
+| Vagas | sem número oficial; os funcionários pediram cerca de 5 mil |
+| Último concurso | Edital 2022/001, Cesgranrio, 6 mil vagas |
+
+Fontes: reunião de 14/08/2026 entre o BB e as representações dos funcionários, noticiada pelo [Direção Concursos](https://www.direcaoconcursos.com.br/noticias/concurso-banco-do-brasil-nao-tera-edital-em-2026) e pela [Nova Concursos](https://www.novaconcursos.com.br/portal/noticias/concurso-banco-do-brasil-novo-edital-fica-para-2027/). Até a publicação do edital, qualquer data é previsão.
 
 ## Como foi a prova de Agente Comercial
 
@@ -145,14 +156,40 @@ Sistema Financeiro Nacional, mercados e política monetária, produtos bancário
 ## Redação
 
 Texto dissertativo-argumentativo com nota mínima. Temas prováveis: educação financeira, inclusão digital, transformação dos bancos, golpes e segurança de dados, sustentabilidade.
+
+Para treinar os cálculos que mais caem, veja [juros simples e compostos](/artigos/juros-simples-e-compostos-concursos/) e [SAC e Tabela Price com exemplo resolvido](/artigos/sistema-sac-e-tabela-price-diferenca-exemplo-resolvido/). A [apostila do Banco do Brasil](/bb/) segue o conteúdo do último edital.
+
+## Perguntas frequentes
+
+**Quando sai o edital do concurso Banco do Brasil 2027?** Não há data oficial. Em agosto de 2026, o banco informou às entidades dos funcionários que o novo edital ficaria para 2027.
+
+**Qual será a banca do concurso do Banco do Brasil?** Ainda não foi definida. Segundo as entidades dos funcionários, Cesgranrio, FGV e Cebraspe estão em análise. O último concurso foi da Cesgranrio.
+
+**Quantas questões teve a última prova de Agente Comercial?** Foram 70 questões objetivas, mais a redação: 25 de Conhecimentos Básicos e 45 de Conhecimentos Específicos.
+
+**Quais matérias têm mais peso na prova do Banco do Brasil?** No último edital, Informática e Vendas e Negociação somaram 30 das 70 questões, com 15 cada.
+
+**Precisa de faculdade para ser Escriturário do Banco do Brasil?** Não. O cargo de Escriturário é de nível médio.
 """),
 dict(
 slug="concurso-inss-2027-tecnico-do-seguro-social-o-que-se-sabe",
 titulo="Concurso INSS 2027: o que se sabe sobre a prova de Técnico do Seguro Social",
-desc="O INSS pediu 10 mil vagas para 2027, sendo 8.501 para Técnico do Seguro Social. Veja como foi o último edital (Cebraspe, 2022) e o que estudar desde já.",
-data="2026-12-20", produto="inss", tag="INSS",
+desc="Concurso INSS 2027: governo fala em autorizar nível superior em 2027, sem vagas de Técnico confirmadas. Veja a situação, a prova de 2022 (Cebraspe) e o que estudar.",
+data="2026-12-20", atualizado="2027-01-02", produto="inss", tag="INSS",
 corpo="""
-O INSS pediu ao governo federal **10 mil vagas** para 2027, sendo **8.501 para Técnico do Seguro Social** e 1.499 para Analista. Enquanto o edital não sai, o melhor guia é o último concurso, de **2022**, organizado pelo **Cebraspe**.
+O **concurso INSS 2027** ainda não foi autorizado. O pedido do INSS ao Ministério da Gestão é de **10 mil vagas**, sendo **8.501 para Técnico do Seguro Social** e 1.499 para Analista. Em novembro de 2026, a ministra da Gestão, Esther Dweck, disse que o governo deve autorizar em **2027** um concurso de **nível superior**, sem detalhar cargos nem vagas; a entrevista **não confirmou vagas para Técnico**. O último concurso de Técnico foi o de **2022**, organizado pelo **Cebraspe**.
+
+## Situação em janeiro de 2027
+
+| Ponto | O que se sabe |
+|---|---|
+| Pedido do INSS | 10 mil vagas: 8.501 de Técnico e 1.499 de Analista |
+| Autorização | ainda não publicada |
+| Previsão do governo | concurso de nível superior autorizado em 2027, segundo a ministra da Gestão (novembro de 2026), sem cargos definidos |
+| Técnico do Seguro Social | sem confirmação de vagas até agora |
+| Último concurso de Técnico | 2022, Cebraspe, 1.000 vagas imediatas |
+
+**O que isso significa:** quem mira o cargo de Técnico deve estudar sabendo que não há previsão oficial de edital. A boa notícia é que o núcleo do conteúdo, a legislação previdenciária, é o mesmo para Técnico e Analista e cai em vários outros concursos. Fontes: entrevista da ministra noticiada pelo [JC Concursos](https://jcconcursos.com.br/noticia/concursos/concurso-inss-ministra-dweck-confirma-nova-autorizacao-em-2027-para-nivel-superior-146538) e pelo [Focus Concursos](https://noticias.focusconcursos.com.br/noticias/concurso-inss-2027-nova-selecao-de-nivel-superior-preve-ministra); o concurso só existe de fato com a portaria de autorização no Diário Oficial da União.
 
 ## Como foi a última prova de Técnico
 
@@ -169,6 +206,20 @@ O INSS pediu ao governo federal **10 mil vagas** para 2027, sendo **8.501 para T
 ## Dica para o formato Certo/Errado
 
 Treine com itens, e não só com múltipla escolha. A banca troca uma palavra ("sempre", "somente", "independentemente") e o item muda de certo para errado. Ao errar, anote a pegadinha.
+
+Para começar pelos temas que mais caem, veja [carência dos benefícios do INSS](/artigos/carencia-inss-tabela-beneficios/), [segurados obrigatórios do RGPS](/artigos/segurados-obrigatorios-rgps-categorias/) e [período de graça em tabela](/artigos/periodo-de-graca-inss-tabela/). A [apostila do INSS](/inss/) segue o conteúdo do último edital.
+
+## Perguntas frequentes
+
+**O concurso INSS 2027 já foi autorizado?** Não. O pedido de 10 mil vagas está em análise, e a ministra da Gestão afirmou em novembro de 2026 que o governo deve autorizar um concurso de nível superior em 2027.
+
+**Vai ter concurso INSS para Técnico do Seguro Social?** Não há confirmação. A sinalização do governo foi de um concurso de nível superior, e o pedido de 8.501 vagas de Técnico não teve aval até agora.
+
+**Quem foi a banca do último concurso do INSS para Técnico?** O Cebraspe, em 2022, com 1.000 vagas imediatas e prova de 120 itens Certo ou Errado.
+
+**Quantas questões teve a prova de Técnico do INSS?** Foram 120 itens: 50 de Conhecimentos Básicos e 70 de Conhecimentos Específicos.
+
+**Vale a pena estudar para o INSS sem edital?** A legislação previdenciária é o núcleo da prova de Técnico e de Analista e muda pouco entre editais, então o estudo aproveita para qualquer dos dois cargos. Só não conte com data de prova antes da autorização.
 """),
 dict(
 slug="ibge-recenseador-2027-como-e-a-prova",
@@ -288,4 +339,5 @@ A banca mudou, e o jeito de perguntar muda junto. A FGV costuma trabalhar com te
 
 from artigos2 import ARTIGOS2
 from artigos3 import ARTIGOS3
-ARTIGOS = ARTIGOS3 + ARTIGOS2 + ARTIGOS
+from artigos4 import ARTIGOS4
+ARTIGOS = ARTIGOS4 + ARTIGOS3 + ARTIGOS2 + ARTIGOS
